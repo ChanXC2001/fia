@@ -45,38 +45,32 @@ struct WidgetsScreen: View {
     }
 
     private var visibleShelves: [WidgetShelfData] {
-        let allShelves = [
-            WidgetShelfData(
-                id: "home",
-                title: "主屏模板",
-                meta: "Home Screen",
-                templates: templates(where: { $0.type == "主屏" })
-            ),
-            WidgetShelfData(
-                id: "lock",
-                title: "锁屏模板",
-                meta: "Lock Screen",
-                templates: templates(where: { $0.type == "锁屏" && !isLiveActivityTemplate($0) })
-            ),
-            WidgetShelfData(
-                id: "live",
-                title: "Live Activity 预览",
-                meta: "Live Race",
-                templates: templates(where: isLiveActivityTemplate)
-            ),
-            WidgetShelfData(
-                id: "theme",
-                title: "主题模板",
-                meta: "Style",
-                templates: templates(where: { $0.type == "主题" })
-            ),
-            WidgetShelfData(
-                id: "more",
-                title: "更多设备",
-                meta: "Companion",
-                templates: templates(where: { $0.type != "主屏" && $0.type != "锁屏" && $0.type != "主题" && !isLiveActivityTemplate($0) })
-            )
-        ].filter { !$0.templates.isEmpty }
+        // Phase 3D.1 fix W-1: classify templates in one pass via
+        // `Dictionary(grouping:)` instead of five `filter` passes. Behaviour
+        // is identical — `live` still wins over the type label, and the
+        // ordering / titles of shelves are preserved.
+        let groups = Dictionary(grouping: store.snapshot.widgetTemplates) { template -> String in
+            if isLiveActivityTemplate(template) { return "live" }
+            switch template.type {
+            case "主屏":  return "home"
+            case "锁屏":  return "lock"
+            case "主题":  return "theme"
+            default:      return "more"
+            }
+        }
+
+        let definitions: [(id: String, title: String, meta: String)] = [
+            ("home",  "主屏模板",         "Home Screen"),
+            ("lock",  "锁屏模板",         "Lock Screen"),
+            ("live",  "Live Activity 预览", "Live Race"),
+            ("theme", "主题模板",         "Style"),
+            ("more",  "更多设备",         "Companion"),
+        ]
+
+        let allShelves: [WidgetShelfData] = definitions.compactMap { def in
+            guard let templates = groups[def.id], !templates.isEmpty else { return nil }
+            return WidgetShelfData(id: def.id, title: def.title, meta: def.meta, templates: templates)
+        }
 
         if activeCategory == "all" {
             return allShelves
@@ -119,10 +113,6 @@ struct WidgetsScreen: View {
                 .padding(.horizontal, PTSpacing.screenEdge)
             }
         }
-    }
-
-    private func templates(where predicate: (WidgetTemplate) -> Bool) -> [WidgetTemplate] {
-        store.snapshot.widgetTemplates.filter(predicate)
     }
 
     private func isLiveActivityTemplate(_ template: WidgetTemplate) -> Bool {

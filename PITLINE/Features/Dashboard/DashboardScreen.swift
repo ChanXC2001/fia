@@ -40,10 +40,16 @@ struct DashboardScreen: View {
                     onOpenStandings: { openTab(.standings) }
                 )
 
-                LiveRaceEntry {
-                    openLive()
+                // Phase 3D.1 fix D-3: live-race entry is meaningless in archive
+                // seasons — its target race may not exist in the year the user
+                // selected, and even if it does, the LiveRace fixture is the
+                // current-season mock. Hide entirely in archive mode.
+                if store.snapshot.season.phase == "赛季进行中" {
+                    LiveRaceEntry {
+                        openLive()
+                    }
+                    .padding(.horizontal, PTSpacing.screenEdge)
                 }
-                .padding(.horizontal, PTSpacing.screenEdge)
             }
         }
     }
@@ -64,9 +70,14 @@ private struct TodayRaceHero: View {
         let meta = store.repository.raceStatusMeta(race.status)
         let length = race.stats.first(where: { $0.label == "赛道长度" })
         let laps = race.stats.first(where: { $0.label == "比赛圈数" })
+        // Phase 3D.1 fix D-1: archive-mode eyebrow copy. The "下一站大奖赛"
+        // string only makes sense on the live current season; in archive
+        // seasons it contradicts the `已结束` status badge in the footer.
+        let isLiveSeason = store.snapshot.season.phase == "赛季进行中"
+        let eyebrow = isLiveSeason ? "下一站大奖赛" : "归档赛季首站"
 
         FeaturedHeroCard(
-            eyebrow: "下一站大奖赛",
+            eyebrow: eyebrow,
             title: race.name,
             subtitle: race.englishName,
             actionTitle: "查看赛站",
