@@ -1,0 +1,14 @@
+{
+  "output": "DataSeeds/build/PitlineSnapshot.2024.json",
+  "year": 2024,
+  "counts": {
+    "teams": 10,
+    "drivers": 24,
+    "races": 24,
+    "links": 88
+  },
+  "notes": [
+    "This snapshot is generated outside the app bundle and does not replace PITLINE/Resources/MockData.json.",
+    "Current app models store points as Int, so decimal historical points are rounded for Codable compatibility."
+  ]
+}

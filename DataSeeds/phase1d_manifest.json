@@ -1,0 +1,40 @@
+{
+  "updatedAt": "2026-04-29T00:32:56Z",
+  "year": 2026,
+  "calendarSource": "https://www.formula1.com/en/racing/2026",
+  "raceWeekends": 22,
+  "completedRounds": 3,
+  "nextRound": 4,
+  "raceSessions": 110,
+  "sessionCounts": {
+    "2026-australia": 5,
+    "2026-china": 5,
+    "2026-japan": 5,
+    "2026-miami": 5,
+    "2026-canada": 5,
+    "2026-monaco": 5,
+    "2026-barcelona-catalunya": 5,
+    "2026-austria": 5,
+    "2026-great-britain": 5,
+    "2026-belgium": 5,
+    "2026-hungary": 5,
+    "2026-netherlands": 5,
+    "2026-italy": 5,
+    "2026-spain": 5,
+    "2026-azerbaijan": 5,
+    "2026-singapore": 5,
+    "2026-united-states": 5,
+    "2026-mexico": 5,
+    "2026-brazil": 5,
+    "2026-las-vegas": 5,
+    "2026-qatar": 5,
+    "2026-abu-dhabi": 5
+  },
+  "newCircuits": [
+    "madring"
+  ],
+  "notes": [
+    "Generated from Formula1.com current official 2026 racing calendar and race detail pages.",
+    "The current Formula1.com racing calendar lists 22 rounds as of this Phase 1D run."
+  ]
+}

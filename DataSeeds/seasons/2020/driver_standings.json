@@ -1,0 +1,209 @@
+[
+  {
+    "id": "2020-driver-standings-1",
+    "year": 2020,
+    "driverId": "lewis-hamilton",
+    "position": 1,
+    "points": 347,
+    "sourceId": "f1-official-2020-drivers",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2020-driver-standings-10",
+    "year": 2020,
+    "driverId": "pierre-gasly",
+    "position": 10,
+    "points": 75,
+    "sourceId": "f1-official-2020-drivers",
+    "officialTeamName": "AlphaTauri Honda"
+  },
+  {
+    "id": "2020-driver-standings-11",
+    "year": 2020,
+    "driverId": "lance-stroll",
+    "position": 11,
+    "points": 75,
+    "sourceId": "f1-official-2020-drivers",
+    "officialTeamName": "Racing Point BWT Mercedes"
+  },
+  {
+    "id": "2020-driver-standings-12",
+    "year": 2020,
+    "driverId": "esteban-ocon",
+    "position": 12,
+    "points": 62,
+    "sourceId": "f1-official-2020-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2020-driver-standings-13",
+    "year": 2020,
+    "driverId": "sebastian-vettel",
+    "position": 13,
+    "points": 33,
+    "sourceId": "f1-official-2020-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2020-driver-standings-14",
+    "year": 2020,
+    "driverId": "daniil-kvyat",
+    "position": 14,
+    "points": 32,
+    "sourceId": "f1-official-2020-drivers",
+    "officialTeamName": "AlphaTauri Honda"
+  },
+  {
+    "id": "2020-driver-standings-15",
+    "year": 2020,
+    "driverId": "nico-hulkenberg",
+    "position": 15,
+    "points": 10,
+    "sourceId": "f1-official-2020-drivers",
+    "officialTeamName": "Racing Point BWT Mercedes"
+  },
+  {
+    "id": "2020-driver-standings-16",
+    "year": 2020,
+    "driverId": "kimi-raikkonen",
+    "position": 16,
+    "points": 4,
+    "sourceId": "f1-official-2020-drivers",
+    "officialTeamName": "Alfa Romeo Racing Ferrari"
+  },
+  {
+    "id": "2020-driver-standings-17",
+    "year": 2020,
+    "driverId": "antonio-giovinazzi",
+    "position": 17,
+    "points": 4,
+    "sourceId": "f1-official-2020-drivers",
+    "officialTeamName": "Alfa Romeo Racing Ferrari"
+  },
+  {
+    "id": "2020-driver-standings-18",
+    "year": 2020,
+    "driverId": "george-russell",
+    "position": 18,
+    "points": 3,
+    "sourceId": "f1-official-2020-drivers",
+    "officialTeamName": "Williams Mercedes"
+  },
+  {
+    "id": "2020-driver-standings-19",
+    "year": 2020,
+    "driverId": "romain-grosjean",
+    "position": 19,
+    "points": 2,
+    "sourceId": "f1-official-2020-drivers",
+    "officialTeamName": "Haas Ferrari"
+  },
+  {
+    "id": "2020-driver-standings-2",
+    "year": 2020,
+    "driverId": "valtteri-bottas",
+    "position": 2,
+    "points": 223,
+    "sourceId": "f1-official-2020-drivers",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2020-driver-standings-20",
+    "year": 2020,
+    "driverId": "kevin-magnussen",
+    "position": 20,
+    "points": 1,
+    "sourceId": "f1-official-2020-drivers",
+    "officialTeamName": "Haas Ferrari"
+  },
+  {
+    "id": "2020-driver-standings-21",
+    "year": 2020,
+    "driverId": "nicholas-latifi",
+    "position": 21,
+    "points": 0,
+    "sourceId": "f1-official-2020-drivers",
+    "officialTeamName": "Williams Mercedes"
+  },
+  {
+    "id": "2020-driver-standings-22",
+    "year": 2020,
+    "driverId": "jack-aitken",
+    "position": 22,
+    "points": 0,
+    "sourceId": "f1-official-2020-drivers",
+    "officialTeamName": "Williams Mercedes"
+  },
+  {
+    "id": "2020-driver-standings-23",
+    "year": 2020,
+    "driverId": "pietro-fittipaldi",
+    "position": 23,
+    "points": 0,
+    "sourceId": "f1-official-2020-drivers",
+    "officialTeamName": "Haas Ferrari"
+  },
+  {
+    "id": "2020-driver-standings-3",
+    "year": 2020,
+    "driverId": "max-verstappen",
+    "position": 3,
+    "points": 214,
+    "sourceId": "f1-official-2020-drivers",
+    "officialTeamName": "Red Bull Racing Honda"
+  },
+  {
+    "id": "2020-driver-standings-4",
+    "year": 2020,
+    "driverId": "sergio-perez",
+    "position": 4,
+    "points": 125,
+    "sourceId": "f1-official-2020-drivers",
+    "officialTeamName": "Racing Point BWT Mercedes"
+  },
+  {
+    "id": "2020-driver-standings-5",
+    "year": 2020,
+    "driverId": "daniel-ricciardo",
+    "position": 5,
+    "points": 119,
+    "sourceId": "f1-official-2020-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2020-driver-standings-6",
+    "year": 2020,
+    "driverId": "carlos-sainz",
+    "position": 6,
+    "points": 105,
+    "sourceId": "f1-official-2020-drivers",
+    "officialTeamName": "McLaren Renault"
+  },
+  {
+    "id": "2020-driver-standings-7",
+    "year": 2020,
+    "driverId": "alexander-albon",
+    "position": 7,
+    "points": 105,
+    "sourceId": "f1-official-2020-drivers",
+    "officialTeamName": "Red Bull Racing Honda"
+  },
+  {
+    "id": "2020-driver-standings-8",
+    "year": 2020,
+    "driverId": "charles-leclerc",
+    "position": 8,
+    "points": 98,
+    "sourceId": "f1-official-2020-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2020-driver-standings-9",
+    "year": 2020,
+    "driverId": "lando-norris",
+    "position": 9,
+    "points": 97,
+    "sourceId": "f1-official-2020-drivers",
+    "officialTeamName": "McLaren Renault"
+  }
+]

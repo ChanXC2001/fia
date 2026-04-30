@@ -1,0 +1,55 @@
+{
+  "phase": "3B",
+  "updatedAt": "2026-04-30",
+  "goal": "Activate PitlineArchive.sqlite as the runtime source for season + drivers + teams + races; keep JSON shell for liveRace + user + widgets and as fallback.",
+  "runbook": "Docs/PITLINE_DataIntegration_Phase3B_Runbook.md",
+  "validatorScript": "Scripts/validate_phase3b_sqlite_runtime.py",
+  "addedSwiftFiles": [
+    "PITLINE/Data/SQLiteConnection.swift",
+    "PITLINE/Data/SQLiteSnapshotLoader.swift"
+  ],
+  "modifiedSwiftFiles": [
+    "PITLINE/Data/Repository.swift"
+  ],
+  "addedResources": [
+    "PITLINE/Resources/PitlineArchive.sqlite"
+  ],
+  "screenshotEvidence": [
+    "DataSeeds/phase3b/screenshots/01_home_sqlite_source.jpg"
+  ],
+  "loadingOrder": [
+    "JSON shell (PitlineSnapshot.2026.json -> MockData.json -> in-memory fallback)",
+    "SQLite overlay (PitlineArchive.sqlite via SQLiteSnapshotLoader.load(year:))",
+    "If overlay fails, JSON shell stands alone — preserves Phase 2A offline-first guarantee"
+  ],
+  "sqliteAccessLayer": "Apple system SQLite3 module (import SQLite3); no third-party deps",
+  "raceIdConvention": "SQLite stores year-prefixed IDs (e.g. 2026-australia); loader strips the YYYY- prefix to match JSON convention so LiveRace.raceId continues to resolve.",
+  "publicApiChanged": false,
+  "modelFieldsChanged": false,
+  "runtimeSQLiteEnabled": true,
+  "realApiEnabled": false,
+  "widgetExtensionCreated": false,
+  "activityKitExtensionCreated": false,
+  "thirdPartyDependenciesAdded": 0,
+  "verification": {
+    "phase3bSqliteRuntime": "python3 Scripts/validate_phase3b_sqlite_runtime.py",
+    "phase3aCoverage": "python3 Scripts/validate_phase3a_test_coverage.py",
+    "runAllTests": "xcodebuild test -project PITLINE.xcodeproj -scheme PITLINE -destination 'platform=iOS Simulator,id=5B3A1A91-84DE-46A0-ADA6-B88CAF99BEE3' -derivedDataPath /tmp/PITLINE_DerivedData_Test CODE_SIGNING_ALLOWED=NO",
+    "uiTimeSurface": "python3 Scripts/validate_phase2e_ui_time_surface.py",
+    "timeSemantics": "python3 Scripts/validate_phase2d_time_semantics.py",
+    "navigationMatrix": "python3 Scripts/validate_phase2c_navigation_matrix.py",
+    "appSnapshotCompatibility": "python3 Scripts/validate_phase2b_app_snapshot.py",
+    "dataQuality": "python3 Scripts/validate_pitline_data_quality.py --year 2026",
+    "iphoneosBuild": "xcodebuild -project PITLINE.xcodeproj -scheme PITLINE -destination 'generic/platform=iOS' -derivedDataPath /tmp/PITLINE_DerivedData build CODE_SIGNING_ALLOWED=NO"
+  },
+  "exitCriteriaResults": {
+    "appLoadsRacesFromSQLite": true,
+    "jsonShellPreserved": true,
+    "phase3aTestsPass": "22 / 22",
+    "phase2ValidatorsGreen": true,
+    "noThirdPartyDeps": true,
+    "noModelFieldChanges": true,
+    "simulatorBuildSucceeds": true,
+    "iphoneOSBuildSucceeds": true
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "year": 2026,
+  "name": "2026 Formula 1 Season",
+  "currentRound": 4,
+  "completedRounds": 3,
+  "totalRounds": 22,
+  "phase": "in-progress",
+  "sourceId": "f1-official-2026-calendar",
+  "notes": "Phase 1D total round count is based on Formula1.com current official race calendar, not only completed results."
+}

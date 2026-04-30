@@ -2,7 +2,8 @@
 //  PITLINEApp.swift
 //  PITLINE
 //
-//  Created by Xc on 2026/4/27.
+//  App entry — delegates immediately to RootShell.
+//  Per whitepaper §7.2:2 the entry stays minimal.
 //
 
 import SwiftUI
@@ -11,7 +12,7 @@ import SwiftUI
 struct PITLINEApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            RootShell()
         }
     }
 }

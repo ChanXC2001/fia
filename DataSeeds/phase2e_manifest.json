@@ -1,0 +1,65 @@
+{
+  "phase": "2E",
+  "updatedAt": "2026-04-29",
+  "goal": "Move time correctness from data layer to user-perception layer; verify structured instants render correctly in zh_CN across the device time-zone matrix on simulator and real device.",
+  "appSnapshot": "PITLINE/Resources/PitlineSnapshot.2026.json",
+  "uiTimeSurfaceScript": "Scripts/validate_phase2e_ui_time_surface.py",
+  "runbook": "Docs/PITLINE_DataIntegration_Phase2E_Runbook.md",
+  "screenshotDir": "DataSeeds/phase2e/screenshots/",
+  "changedRuntimeBehavior": [
+    "TodayRaceHero now renders Race.displayLocalStart on its own line in the footer (was inside subtitle), preventing AX1 truncation.",
+    "HeroInfoPill applies minimumScaleFactor(0.7) and allowsTightening(true) so city/track meta survives XXXL+ sizes without ellipsis.",
+    "CategoryChipStrip uses .scrollIndicators(.automatic) instead of showsIndicators:false; chip text uses .fixedSize(horizontal:true) so chips stay whole and scroll affordance surfaces at AX sizes.",
+    "AppStore observes .NSSystemTimeZoneDidChange and bumps timezoneRevision; RootShell carries .id(store.timezoneRevision) so the tab tree re-evaluates on system time zone change."
+  ],
+  "publicApiChanged": false,
+  "modelFieldsChanged": false,
+  "runtimeSQLiteEnabled": false,
+  "realApiEnabled": false,
+  "widgetExtensionCreated": false,
+  "activityKitExtensionCreated": false,
+  "referenceRace": {
+    "raceId": "miami-2026",
+    "raceStartAt": "2026-05-03T20:00:00Z"
+  },
+  "timeZoneMatrix": [
+    { "tz": "Asia/Shanghai", "expected": "05/04 正赛 04:00", "screenshot": "01_baseline_home_default_tz.jpg", "status": "pass" },
+    { "tz": "America/Los_Angeles", "expected": "05/03 正赛 13:00", "screenshot": "02_home_LA.jpg", "status": "pass" },
+    { "tz": "Europe/London", "expected": "05/03 正赛 21:00", "screenshot": "03_home_London.jpg", "status": "pass" },
+    { "tz": "Pacific/Auckland", "expected": "05/04 正赛 08:00", "screenshot": "04_home_Auckland.jpg", "status": "pass" },
+    { "tz": "America/New_York", "expected": "05/03 正赛 16:00", "screenshot": "05_home_NewYork.jpg", "status": "pass" }
+  ],
+  "verification": {
+    "uiTimeSurface": "python3 Scripts/validate_phase2e_ui_time_surface.py",
+    "timeSemantics": "python3 Scripts/validate_phase2d_time_semantics.py",
+    "navigationMatrix": "python3 Scripts/validate_phase2c_navigation_matrix.py",
+    "appSnapshotCompatibility": "python3 Scripts/validate_phase2b_app_snapshot.py",
+    "dataQuality": "python3 Scripts/validate_pitline_data_quality.py --year 2026",
+    "simulatorBuild": "xcodebuild -project PITLINE.xcodeproj -scheme PITLINE -destination 'platform=iOS Simulator,id=5B3A1A91-84DE-46A0-ADA6-B88CAF99BEE3' -derivedDataPath /tmp/PITLINE_DerivedData_Sim build CODE_SIGNING_ALLOWED=NO",
+    "iphoneosBuild": "xcodebuild -project PITLINE.xcodeproj -scheme PITLINE -destination 'generic/platform=iOS' -derivedDataPath /tmp/PITLINE_DerivedData build CODE_SIGNING_ALLOWED=NO"
+  },
+  "dynamicTypeMatrix": [
+    { "size": "extra-small", "label": "XS", "screenshot": "06_dynamicType_XS.jpg", "verdict": "clean" },
+    { "size": "large", "label": "L (default)", "screenshot": "01_baseline_home_default_tz.jpg", "verdict": "clean" },
+    { "size": "extra-extra-extra-large", "label": "XXXL", "screenshot": "07_dynamicType_XXXL.jpg", "verdict": "minor-truncation", "issues": ["category-chip-shizhi-clipped", "racecard-meta-trailing-char-truncated"] },
+    { "size": "accessibility-medium", "label": "AX1", "screenshot": "08_dynamicType_AX1.jpg", "verdict": "blocker", "issues": ["nextrace-card-displayLocalStart-row-invisible", "miami-grand-prix-truncated", "shizhi-chip-cut", "city-and-track-meta-truncated"] }
+  ],
+  "manualChecklistStatus": {
+    "item1_liveTimezoneSwitch": { "status": "code-verified-with-known-limitation", "note": "formatter.timeZone=.current is correct; SwiftUI value-diffing means redraw waits for next view rebuild; fix candidate: AppStore subscribes NSSystemTimeZoneDidChange." },
+    "item2_countdownCrossingZero": { "status": "code-verified", "note": "Countdown.swift:43 max(0,...) guarantees no negative; UI stays at 00 00 00 indefinitely." },
+    "item3_dynamicType": { "status": "automated", "note": "4 sizes captured via simctl ui content_size; see dynamicTypeMatrix above." },
+    "item4_displayTimeReferenceBranches": { "status": "code-verified", "note": "PitlineModels.swift:202 ternary; 22/22 races trigger modern branch; legacy fallback path correct but unexercised by current data." },
+    "item5_voiceOverRaceRow": { "status": "code-verified", "note": "RaceRow.swift:106 + 140 use displayLocalStart/displayDate/displayTime; VoiceOver reads structured time-zone-aware strings." }
+  },
+  "phase2eOpenItems": [
+    { "id": "2E-DT-1", "severity": "minor", "status": "closed", "fix": "AppStoreFlowComponents.swift:15-58 — .scrollIndicators(.automatic) + .fixedSize on chip text" },
+    { "id": "2E-DT-2", "severity": "minor", "status": "closed", "fix": "DashboardScreen.swift:107-130 — .minimumScaleFactor(0.7) + .allowsTightening on HeroInfoPill" },
+    { "id": "2E-DT-3", "severity": "blocker", "status": "closed", "fix": "DashboardScreen.swift:68-105 — displayLocalStart pulled out of subtitle into footer with .fixedSize(horizontal:false, vertical:true)" },
+    { "id": "2E-TZ-1", "severity": "known-limitation", "status": "closed", "fix": "Repository.swift:297-326 + RootShell.swift:48 — NotificationCenter subscription on .NSSystemTimeZoneDidChange + .id(timezoneRevision) on tab tree" }
+  ],
+  "knownLimitations": [
+    "simctl does not expose tap automation in this environment; deeper screens are manual until a UI test target is added.",
+    "Simulator status-bar time can drift after a TZ-different launch; not a Phase 2E concern.",
+    "RaceStatus does not auto-transition .next -> .live when targetAt passes zero; deferred to Live Activity phase."
+  ]
+}

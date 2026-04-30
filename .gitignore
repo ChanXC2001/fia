@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Xcode user-specific state
+xcuserdata/
+
+# Project file backups (created by Phase 3A pbxproj rewrite)
+*.pbxproj.backup-*

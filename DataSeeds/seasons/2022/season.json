@@ -1,0 +1,10 @@
+{
+  "year": 2022,
+  "name": "2022 Formula 1 Season",
+  "currentRound": 22,
+  "completedRounds": 22,
+  "totalRounds": 22,
+  "phase": "completed",
+  "sourceId": "f1-official-2022-races",
+  "notes": "Round count is based on Formula1.com race-results rows, not the full future schedule for an in-progress season."
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "2020-constructor-standings-1",
+    "year": 2020,
+    "teamId": "mercedes",
+    "position": 1,
+    "points": 573,
+    "sourceId": "f1-official-2020-constructors",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2020-constructor-standings-2",
+    "year": 2020,
+    "teamId": "red-bull",
+    "position": 2,
+    "points": 319,
+    "sourceId": "f1-official-2020-constructors",
+    "officialTeamName": "Red Bull Racing Honda"
+  },
+  {
+    "id": "2020-constructor-standings-3",
+    "year": 2020,
+    "teamId": "mclaren",
+    "position": 3,
+    "points": 202,
+    "sourceId": "f1-official-2020-constructors",
+    "officialTeamName": "McLaren Renault"
+  },
+  {
+    "id": "2020-constructor-standings-4",
+    "year": 2020,
+    "teamId": "racing-point",
+    "position": 4,
+    "points": 195,
+    "sourceId": "f1-official-2020-constructors",
+    "officialTeamName": "Racing Point BWT Mercedes"
+  },
+  {
+    "id": "2020-constructor-standings-5",
+    "year": 2020,
+    "teamId": "renault",
+    "position": 5,
+    "points": 181,
+    "sourceId": "f1-official-2020-constructors",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2020-constructor-standings-6",
+    "year": 2020,
+    "teamId": "ferrari",
+    "position": 6,
+    "points": 131,
+    "sourceId": "f1-official-2020-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2020-constructor-standings-7",
+    "year": 2020,
+    "teamId": "alphatauri",
+    "position": 7,
+    "points": 107,
+    "sourceId": "f1-official-2020-constructors",
+    "officialTeamName": "AlphaTauri Honda"
+  },
+  {
+    "id": "2020-constructor-standings-8",
+    "year": 2020,
+    "teamId": "alfa-romeo",
+    "position": 8,
+    "points": 8,
+    "sourceId": "f1-official-2020-constructors",
+    "officialTeamName": "Alfa Romeo Racing Ferrari"
+  },
+  {
+    "id": "2020-constructor-standings-9",
+    "year": 2020,
+    "teamId": "haas",
+    "position": 9,
+    "points": 3,
+    "sourceId": "f1-official-2020-constructors",
+    "officialTeamName": "Haas Ferrari"
+  },
+  {
+    "id": "2020-constructor-standings-10",
+    "year": 2020,
+    "teamId": "williams",
+    "position": 10,
+    "points": 0,
+    "sourceId": "f1-official-2020-constructors",
+    "officialTeamName": "Williams Mercedes"
+  }
+]

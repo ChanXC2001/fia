@@ -1,0 +1,74 @@
+{
+  "phase": "3C",
+  "updatedAt": "2026-04-30",
+  "goal": "Activate user-visible multi-season switching across 2020-2026 via a Profile-anchored sheet, backed by Phase 3B's SQLite overlay path.",
+  "runbook": "Docs/PITLINE_DataIntegration_Phase3C_Runbook.md",
+  "validatorScript": "Scripts/validate_phase3c_multi_season.py",
+  "addedSwiftFiles": [
+    "PITLINE/Features/Profile/SeasonPicker.swift",
+    "PITLINETests/MultiSeasonTests.swift"
+  ],
+  "modifiedSwiftFiles": [
+    "PITLINE/Data/Repository.swift",
+    "PITLINE/Shell/RootShell.swift",
+    "PITLINE/Features/Profile/ProfileScreen.swift"
+  ],
+  "addedScreenshots": [
+    "DataSeeds/phase3c/screenshots/season_2020.jpg",
+    "DataSeeds/phase3c/screenshots/season_2021.jpg",
+    "DataSeeds/phase3c/screenshots/season_2022.jpg",
+    "DataSeeds/phase3c/screenshots/season_2023.jpg",
+    "DataSeeds/phase3c/screenshots/season_2024.jpg",
+    "DataSeeds/phase3c/screenshots/season_2025.jpg",
+    "DataSeeds/phase3c/screenshots/season_2026.jpg"
+  ],
+  "uiEntryPoint": "Profile -> '归档赛季' DetailSectionCard -> SeasonPickerSheet",
+  "developmentEnvHook": "PITLINE_INITIAL_SEASON=YYYY for screenshot matrix capture (no production read)",
+  "rootDiffComposite": ".id(\"tz=\\(timezoneRevision)|season=\\(selectedSeason)\")",
+  "publicApiChanged": false,
+  "modelFieldsChanged": false,
+  "runtimeSQLiteEnabled": true,
+  "realApiEnabled": false,
+  "widgetExtensionCreated": false,
+  "activityKitExtensionCreated": false,
+  "thirdPartyDependenciesAdded": 0,
+  "availableSeasonsFromSQLite": [2026, 2025, 2024, 2023, 2022, 2021, 2020],
+  "tests": {
+    "totalCases": 28,
+    "newPhase3CCases": [
+      "MultiSeasonTests/availableSeasonsRange",
+      "MultiSeasonTests/defaultSelectedSeason",
+      "MultiSeasonTests/switchSeasonReplacesData",
+      "MultiSeasonTests/switchSeasonNoOpForCurrent",
+      "MultiSeasonTests/switchSeasonIgnoresUnknown",
+      "MultiSeasonTests/timezoneRenderingSurvivesSwap"
+    ]
+  },
+  "verification": {
+    "phase3cMultiSeason": "python3 Scripts/validate_phase3c_multi_season.py",
+    "phase3bSqliteRuntime": "python3 Scripts/validate_phase3b_sqlite_runtime.py",
+    "phase3aCoverage": "python3 Scripts/validate_phase3a_test_coverage.py",
+    "runAllTests": "xcodebuild test -project PITLINE.xcodeproj -scheme PITLINE -destination 'platform=iOS Simulator,id=5B3A1A91-84DE-46A0-ADA6-B88CAF99BEE3' -derivedDataPath /tmp/PITLINE_DerivedData_Test CODE_SIGNING_ALLOWED=NO",
+    "uiTimeSurface": "python3 Scripts/validate_phase2e_ui_time_surface.py",
+    "timeSemantics": "python3 Scripts/validate_phase2d_time_semantics.py",
+    "navigationMatrix": "python3 Scripts/validate_phase2c_navigation_matrix.py",
+    "appSnapshotCompatibility": "python3 Scripts/validate_phase2b_app_snapshot.py",
+    "dataQuality": "python3 Scripts/validate_pitline_data_quality.py --year 2026",
+    "iphoneosBuild": "xcodebuild -project PITLINE.xcodeproj -scheme PITLINE -destination 'generic/platform=iOS' -derivedDataPath /tmp/PITLINE_DerivedData build CODE_SIGNING_ALLOWED=NO"
+  },
+  "exitCriteriaResults": {
+    "userCanSwitchSeason": true,
+    "switchTriggersViewRebuild": true,
+    "unknownYearIsNoOp": true,
+    "phase2ETimezoneSurvivesSwap": true,
+    "regressionGreen": true,
+    "buildSucceeds": true,
+    "screenshotMatrixComplete": true
+  },
+  "deferredToPhase3D": [
+    "Archive-mode UI polish: hide '下一站' badge when all races in selected season are .done",
+    "Archive-mode countdown: switch to '已结束 N 天' or hide entirely",
+    "LiveRace tab archive-mode banner",
+    "Profile header: emphasise that user is in archive mode"
+  ]
+}

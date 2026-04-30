@@ -1,0 +1,20 @@
+{
+  "phase": "2B",
+  "updatedAt": "2026-04-29",
+  "goal": "Verify and harden app screens against generated 2026 snapshot IDs and references.",
+  "appSnapshot": "PITLINE/Resources/PitlineSnapshot.2026.json",
+  "sourceSnapshot": "DataSeeds/build/PitlineSnapshot.2026.json",
+  "compatibilityScript": "Scripts/validate_phase2b_app_snapshot.py",
+  "runbook": "Docs/PITLINE_DataIntegration_Phase2B_Runbook.md",
+  "publicApiChanged": false,
+  "modelFieldsChanged": false,
+  "runtimeSQLiteEnabled": false,
+  "realApiEnabled": false,
+  "widgetExtensionCreated": false,
+  "activityKitExtensionCreated": false,
+  "verification": {
+    "appSnapshotCompatibility": "python3 Scripts/validate_phase2b_app_snapshot.py",
+    "dataQuality": "python3 Scripts/validate_pitline_data_quality.py --year 2026",
+    "xcodebuild": "xcodebuild -project PITLINE.xcodeproj -scheme PITLINE -destination 'generic/platform=iOS' -derivedDataPath /tmp/PITLINE_DerivedData build CODE_SIGNING_ALLOWED=NO"
+  }
+}

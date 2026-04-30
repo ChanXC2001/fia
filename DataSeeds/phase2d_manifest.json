@@ -1,0 +1,27 @@
+{
+  "phase": "2D",
+  "updatedAt": "2026-04-29",
+  "goal": "Clarify time semantics and format structured race/session instants in the device time zone.",
+  "appSnapshot": "PITLINE/Resources/PitlineSnapshot.2026.json",
+  "timeSemanticsScript": "Scripts/validate_phase2d_time_semantics.py",
+  "runbook": "Docs/PITLINE_DataIntegration_Phase2D_Runbook.md",
+  "changedRuntimeBehavior": [
+    "Race display start labels prefer raceStartAt over localStart.",
+    "Session display date/time labels prefer startAt/endAt over legacy display fields.",
+    "Race detail shows device-local time reference when structured time exists."
+  ],
+  "publicApiChanged": false,
+  "modelFieldsChanged": false,
+  "runtimeSQLiteEnabled": false,
+  "realApiEnabled": false,
+  "widgetExtensionCreated": false,
+  "activityKitExtensionCreated": false,
+  "verification": {
+    "timeSemantics": "python3 Scripts/validate_phase2d_time_semantics.py",
+    "navigationMatrix": "python3 Scripts/validate_phase2c_navigation_matrix.py",
+    "appSnapshotCompatibility": "python3 Scripts/validate_phase2b_app_snapshot.py",
+    "dataQuality": "python3 Scripts/validate_pitline_data_quality.py --year 2026",
+    "simulatorBuild": "xcodebuild -project PITLINE.xcodeproj -scheme PITLINE -destination 'platform=iOS Simulator,id=5B3A1A91-84DE-46A0-ADA6-B88CAF99BEE3' -derivedDataPath /tmp/PITLINE_DerivedData_Sim build CODE_SIGNING_ALLOWED=NO",
+    "iphoneosBuild": "xcodebuild -project PITLINE.xcodeproj -scheme PITLINE -destination 'generic/platform=iOS' -derivedDataPath /tmp/PITLINE_DerivedData build CODE_SIGNING_ALLOWED=NO"
+  }
+}

@@ -1,0 +1,2954 @@
+[
+  {
+    "id": "f1-official-2020-70th-anniversary-qualifying",
+    "name": "Formula1.com 2020-70th-anniversary Qualifying",
+    "url": "https://www.formula1.com/en/results/2020/races/1049/70th-anniversary/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-70th-anniversary-race-result",
+    "name": "Formula1.com 2020-70th-anniversary Race Result",
+    "url": "https://www.formula1.com/en/results/2020/races/1049/70th-anniversary/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-abu-dhabi-qualifying",
+    "name": "Formula1.com 2020-abu-dhabi Qualifying",
+    "url": "https://www.formula1.com/en/results/2020/races/1061/abu-dhabi/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-abu-dhabi-race-result",
+    "name": "Formula1.com 2020-abu-dhabi Race Result",
+    "url": "https://www.formula1.com/en/results/2020/races/1061/abu-dhabi/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-austria-qualifying",
+    "name": "Formula1.com 2020-austria Qualifying",
+    "url": "https://www.formula1.com/en/results/2020/races/1045/austria/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-austria-race-result",
+    "name": "Formula1.com 2020-austria Race Result",
+    "url": "https://www.formula1.com/en/results/2020/races/1045/austria/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-bahrain-qualifying",
+    "name": "Formula1.com 2020-bahrain Qualifying",
+    "url": "https://www.formula1.com/en/results/2020/races/1059/bahrain/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-bahrain-race-result",
+    "name": "Formula1.com 2020-bahrain Race Result",
+    "url": "https://www.formula1.com/en/results/2020/races/1059/bahrain/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-belgium-qualifying",
+    "name": "Formula1.com 2020-belgium Qualifying",
+    "url": "https://www.formula1.com/en/results/2020/races/1051/belgium/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-belgium-race-result",
+    "name": "Formula1.com 2020-belgium Race Result",
+    "url": "https://www.formula1.com/en/results/2020/races/1051/belgium/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-constructors",
+    "name": "Formula1.com 2020 Teams' Standings",
+    "url": "https://www.formula1.com/en/results/2020/team",
+    "retrievedAt": "2026-04-28T14:09:32Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-drivers",
+    "name": "Formula1.com 2020 Drivers' Standings",
+    "url": "https://www.formula1.com/en/results/2020/drivers",
+    "retrievedAt": "2026-04-28T14:09:32Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-eifel-qualifying",
+    "name": "Formula1.com 2020-eifel Qualifying",
+    "url": "https://www.formula1.com/en/results/2020/races/1055/eifel/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-eifel-race-result",
+    "name": "Formula1.com 2020-eifel Race Result",
+    "url": "https://www.formula1.com/en/results/2020/races/1055/eifel/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-emilia-romagna-qualifying",
+    "name": "Formula1.com 2020-emilia-romagna Qualifying",
+    "url": "https://www.formula1.com/en/results/2020/races/1057/emilia-romagna/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-emilia-romagna-race-result",
+    "name": "Formula1.com 2020-emilia-romagna Race Result",
+    "url": "https://www.formula1.com/en/results/2020/races/1057/emilia-romagna/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-great-britain-qualifying",
+    "name": "Formula1.com 2020-great-britain Qualifying",
+    "url": "https://www.formula1.com/en/results/2020/races/1048/great-britain/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-great-britain-race-result",
+    "name": "Formula1.com 2020-great-britain Race Result",
+    "url": "https://www.formula1.com/en/results/2020/races/1048/great-britain/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-hungary-qualifying",
+    "name": "Formula1.com 2020-hungary Qualifying",
+    "url": "https://www.formula1.com/en/results/2020/races/1047/hungary/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-hungary-race-result",
+    "name": "Formula1.com 2020-hungary Race Result",
+    "url": "https://www.formula1.com/en/results/2020/races/1047/hungary/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-italy-qualifying",
+    "name": "Formula1.com 2020-italy Qualifying",
+    "url": "https://www.formula1.com/en/results/2020/races/1052/italy/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-italy-race-result",
+    "name": "Formula1.com 2020-italy Race Result",
+    "url": "https://www.formula1.com/en/results/2020/races/1052/italy/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-portugal-qualifying",
+    "name": "Formula1.com 2020-portugal Qualifying",
+    "url": "https://www.formula1.com/en/results/2020/races/1056/portugal/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-portugal-race-result",
+    "name": "Formula1.com 2020-portugal Race Result",
+    "url": "https://www.formula1.com/en/results/2020/races/1056/portugal/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-races",
+    "name": "Formula1.com 2020 Race Results",
+    "url": "https://www.formula1.com/en/results/2020/races",
+    "retrievedAt": "2026-04-28T14:09:32Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race-results page parsed into PITLINE race-weekend skeleton format."
+  },
+  {
+    "id": "f1-official-2020-russia-qualifying",
+    "name": "Formula1.com 2020-russia Qualifying",
+    "url": "https://www.formula1.com/en/results/2020/races/1054/russia/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-russia-race-result",
+    "name": "Formula1.com 2020-russia Race Result",
+    "url": "https://www.formula1.com/en/results/2020/races/1054/russia/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-sakhir-qualifying",
+    "name": "Formula1.com 2020-sakhir Qualifying",
+    "url": "https://www.formula1.com/en/results/2020/races/1060/sakhir/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-sakhir-race-result",
+    "name": "Formula1.com 2020-sakhir Race Result",
+    "url": "https://www.formula1.com/en/results/2020/races/1060/sakhir/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-spain-qualifying",
+    "name": "Formula1.com 2020-spain Qualifying",
+    "url": "https://www.formula1.com/en/results/2020/races/1050/spain/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-spain-race-result",
+    "name": "Formula1.com 2020-spain Race Result",
+    "url": "https://www.formula1.com/en/results/2020/races/1050/spain/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-styria-qualifying",
+    "name": "Formula1.com 2020-styria Qualifying",
+    "url": "https://www.formula1.com/en/results/2020/races/1046/styria/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-styria-race-result",
+    "name": "Formula1.com 2020-styria Race Result",
+    "url": "https://www.formula1.com/en/results/2020/races/1046/styria/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-turkey-qualifying",
+    "name": "Formula1.com 2020-turkey Qualifying",
+    "url": "https://www.formula1.com/en/results/2020/races/1058/turkey/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-turkey-race-result",
+    "name": "Formula1.com 2020-turkey Race Result",
+    "url": "https://www.formula1.com/en/results/2020/races/1058/turkey/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-tuscany-qualifying",
+    "name": "Formula1.com 2020-tuscany Qualifying",
+    "url": "https://www.formula1.com/en/results/2020/races/1053/tuscany/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2020-tuscany-race-result",
+    "name": "Formula1.com 2020-tuscany Race Result",
+    "url": "https://www.formula1.com/en/results/2020/races/1053/tuscany/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-abu-dhabi-qualifying",
+    "name": "Formula1.com 2021-abu-dhabi Qualifying",
+    "url": "https://www.formula1.com/en/results/2021/races/1107/abu-dhabi/qualifying",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-abu-dhabi-race-result",
+    "name": "Formula1.com 2021-abu-dhabi Race Result",
+    "url": "https://www.formula1.com/en/results/2021/races/1107/abu-dhabi/race-result",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-austria-qualifying",
+    "name": "Formula1.com 2021-austria Qualifying",
+    "url": "https://www.formula1.com/en/results/2021/races/1071/austria/qualifying",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-austria-race-result",
+    "name": "Formula1.com 2021-austria Race Result",
+    "url": "https://www.formula1.com/en/results/2021/races/1071/austria/race-result",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-azerbaijan-qualifying",
+    "name": "Formula1.com 2021-azerbaijan Qualifying",
+    "url": "https://www.formula1.com/en/results/2021/races/1068/azerbaijan/qualifying",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-azerbaijan-race-result",
+    "name": "Formula1.com 2021-azerbaijan Race Result",
+    "url": "https://www.formula1.com/en/results/2021/races/1068/azerbaijan/race-result",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-bahrain-qualifying",
+    "name": "Formula1.com 2021-bahrain Qualifying",
+    "url": "https://www.formula1.com/en/results/2021/races/1064/bahrain/qualifying",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-bahrain-race-result",
+    "name": "Formula1.com 2021-bahrain Race Result",
+    "url": "https://www.formula1.com/en/results/2021/races/1064/bahrain/race-result",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-belgium-qualifying",
+    "name": "Formula1.com 2021-belgium Qualifying",
+    "url": "https://www.formula1.com/en/results/2021/races/1074/belgium/qualifying",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-belgium-race-result",
+    "name": "Formula1.com 2021-belgium Race Result",
+    "url": "https://www.formula1.com/en/results/2021/races/1074/belgium/race-result",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-brazil-qualifying",
+    "name": "Formula1.com 2021-brazil Qualifying",
+    "url": "https://www.formula1.com/en/results/2021/races/1104/brazil/qualifying",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-brazil-race-result",
+    "name": "Formula1.com 2021-brazil Race Result",
+    "url": "https://www.formula1.com/en/results/2021/races/1104/brazil/race-result",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-brazil-sprint-result",
+    "name": "Formula1.com 2021-brazil Sprint Result",
+    "url": "https://www.formula1.com/en/results/2021/races/1104/brazil/sprint-results",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 sprint result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-constructors",
+    "name": "Formula1.com 2021 Teams' Standings",
+    "url": "https://www.formula1.com/en/results/2021/team",
+    "retrievedAt": "2026-04-28T14:09:32Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-drivers",
+    "name": "Formula1.com 2021 Drivers' Standings",
+    "url": "https://www.formula1.com/en/results/2021/drivers",
+    "retrievedAt": "2026-04-28T14:09:32Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-emilia-romagna-qualifying",
+    "name": "Formula1.com 2021-emilia-romagna Qualifying",
+    "url": "https://www.formula1.com/en/results/2021/races/1065/emilia-romagna/qualifying",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-emilia-romagna-race-result",
+    "name": "Formula1.com 2021-emilia-romagna Race Result",
+    "url": "https://www.formula1.com/en/results/2021/races/1065/emilia-romagna/race-result",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-france-qualifying",
+    "name": "Formula1.com 2021-france Qualifying",
+    "url": "https://www.formula1.com/en/results/2021/races/1070/france/qualifying",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-france-race-result",
+    "name": "Formula1.com 2021-france Race Result",
+    "url": "https://www.formula1.com/en/results/2021/races/1070/france/race-result",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-great-britain-qualifying",
+    "name": "Formula1.com 2021-great-britain Qualifying",
+    "url": "https://www.formula1.com/en/results/2021/races/1072/great-britain/qualifying",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-great-britain-race-result",
+    "name": "Formula1.com 2021-great-britain Race Result",
+    "url": "https://www.formula1.com/en/results/2021/races/1072/great-britain/race-result",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-great-britain-sprint-result",
+    "name": "Formula1.com 2021-great-britain Sprint Result",
+    "url": "https://www.formula1.com/en/results/2021/races/1072/great-britain/sprint-results",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 sprint result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-hungary-qualifying",
+    "name": "Formula1.com 2021-hungary Qualifying",
+    "url": "https://www.formula1.com/en/results/2021/races/1073/hungary/qualifying",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-hungary-race-result",
+    "name": "Formula1.com 2021-hungary Race Result",
+    "url": "https://www.formula1.com/en/results/2021/races/1073/hungary/race-result",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-italy-qualifying",
+    "name": "Formula1.com 2021-italy Qualifying",
+    "url": "https://www.formula1.com/en/results/2021/races/1076/italy/qualifying",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-italy-race-result",
+    "name": "Formula1.com 2021-italy Race Result",
+    "url": "https://www.formula1.com/en/results/2021/races/1076/italy/race-result",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-italy-sprint-result",
+    "name": "Formula1.com 2021-italy Sprint Result",
+    "url": "https://www.formula1.com/en/results/2021/races/1076/italy/sprint-results",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 sprint result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-mexico-qualifying",
+    "name": "Formula1.com 2021-mexico Qualifying",
+    "url": "https://www.formula1.com/en/results/2021/races/1103/mexico/qualifying",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-mexico-race-result",
+    "name": "Formula1.com 2021-mexico Race Result",
+    "url": "https://www.formula1.com/en/results/2021/races/1103/mexico/race-result",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-monaco-qualifying",
+    "name": "Formula1.com 2021-monaco Qualifying",
+    "url": "https://www.formula1.com/en/results/2021/races/1067/monaco/qualifying",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-monaco-race-result",
+    "name": "Formula1.com 2021-monaco Race Result",
+    "url": "https://www.formula1.com/en/results/2021/races/1067/monaco/race-result",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-netherlands-qualifying",
+    "name": "Formula1.com 2021-netherlands Qualifying",
+    "url": "https://www.formula1.com/en/results/2021/races/1075/netherlands/qualifying",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-netherlands-race-result",
+    "name": "Formula1.com 2021-netherlands Race Result",
+    "url": "https://www.formula1.com/en/results/2021/races/1075/netherlands/race-result",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-portugal-qualifying",
+    "name": "Formula1.com 2021-portugal Qualifying",
+    "url": "https://www.formula1.com/en/results/2021/races/1066/portugal/qualifying",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-portugal-race-result",
+    "name": "Formula1.com 2021-portugal Race Result",
+    "url": "https://www.formula1.com/en/results/2021/races/1066/portugal/race-result",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-qatar-qualifying",
+    "name": "Formula1.com 2021-qatar Qualifying",
+    "url": "https://www.formula1.com/en/results/2021/races/1105/qatar/qualifying",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-qatar-race-result",
+    "name": "Formula1.com 2021-qatar Race Result",
+    "url": "https://www.formula1.com/en/results/2021/races/1105/qatar/race-result",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-races",
+    "name": "Formula1.com 2021 Race Results",
+    "url": "https://www.formula1.com/en/results/2021/races",
+    "retrievedAt": "2026-04-28T14:09:32Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race-results page parsed into PITLINE race-weekend skeleton format."
+  },
+  {
+    "id": "f1-official-2021-russia-qualifying",
+    "name": "Formula1.com 2021-russia Qualifying",
+    "url": "https://www.formula1.com/en/results/2021/races/1077/russia/qualifying",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-russia-race-result",
+    "name": "Formula1.com 2021-russia Race Result",
+    "url": "https://www.formula1.com/en/results/2021/races/1077/russia/race-result",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-saudi-arabia-qualifying",
+    "name": "Formula1.com 2021-saudi-arabia Qualifying",
+    "url": "https://www.formula1.com/en/results/2021/races/1106/saudi-arabia/qualifying",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-saudi-arabia-race-result",
+    "name": "Formula1.com 2021-saudi-arabia Race Result",
+    "url": "https://www.formula1.com/en/results/2021/races/1106/saudi-arabia/race-result",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-spain-qualifying",
+    "name": "Formula1.com 2021-spain Qualifying",
+    "url": "https://www.formula1.com/en/results/2021/races/1086/spain/qualifying",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-spain-race-result",
+    "name": "Formula1.com 2021-spain Race Result",
+    "url": "https://www.formula1.com/en/results/2021/races/1086/spain/race-result",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-styria-qualifying",
+    "name": "Formula1.com 2021-styria Qualifying",
+    "url": "https://www.formula1.com/en/results/2021/races/1092/styria/qualifying",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-styria-race-result",
+    "name": "Formula1.com 2021-styria Race Result",
+    "url": "https://www.formula1.com/en/results/2021/races/1092/styria/race-result",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-turkey-qualifying",
+    "name": "Formula1.com 2021-turkey Qualifying",
+    "url": "https://www.formula1.com/en/results/2021/races/1078/turkey/qualifying",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-turkey-race-result",
+    "name": "Formula1.com 2021-turkey Race Result",
+    "url": "https://www.formula1.com/en/results/2021/races/1078/turkey/race-result",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-united-states-qualifying",
+    "name": "Formula1.com 2021-united-states Qualifying",
+    "url": "https://www.formula1.com/en/results/2021/races/1102/united-states/qualifying",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2021-united-states-race-result",
+    "name": "Formula1.com 2021-united-states Race Result",
+    "url": "https://www.formula1.com/en/results/2021/races/1102/united-states/race-result",
+    "retrievedAt": "2026-04-28T14:26:07Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-abu-dhabi-qualifying",
+    "name": "Formula1.com 2022-abu-dhabi Qualifying",
+    "url": "https://www.formula1.com/en/results/2022/races/1138/abu-dhabi/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-abu-dhabi-race-result",
+    "name": "Formula1.com 2022-abu-dhabi Race Result",
+    "url": "https://www.formula1.com/en/results/2022/races/1138/abu-dhabi/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-australia-qualifying",
+    "name": "Formula1.com 2022-australia Qualifying",
+    "url": "https://www.formula1.com/en/results/2022/races/1108/australia/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-australia-race-result",
+    "name": "Formula1.com 2022-australia Race Result",
+    "url": "https://www.formula1.com/en/results/2022/races/1108/australia/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-austria-qualifying",
+    "name": "Formula1.com 2022-austria Qualifying",
+    "url": "https://www.formula1.com/en/results/2022/races/1115/austria/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-austria-race-result",
+    "name": "Formula1.com 2022-austria Race Result",
+    "url": "https://www.formula1.com/en/results/2022/races/1115/austria/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-austria-sprint-result",
+    "name": "Formula1.com 2022-austria Sprint Result",
+    "url": "https://www.formula1.com/en/results/2022/races/1115/austria/sprint-results",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 sprint result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-azerbaijan-qualifying",
+    "name": "Formula1.com 2022-azerbaijan Qualifying",
+    "url": "https://www.formula1.com/en/results/2022/races/1126/azerbaijan/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-azerbaijan-race-result",
+    "name": "Formula1.com 2022-azerbaijan Race Result",
+    "url": "https://www.formula1.com/en/results/2022/races/1126/azerbaijan/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-bahrain-qualifying",
+    "name": "Formula1.com 2022-bahrain Qualifying",
+    "url": "https://www.formula1.com/en/results/2022/races/1124/bahrain/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-bahrain-race-result",
+    "name": "Formula1.com 2022-bahrain Race Result",
+    "url": "https://www.formula1.com/en/results/2022/races/1124/bahrain/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-belgium-qualifying",
+    "name": "Formula1.com 2022-belgium Qualifying",
+    "url": "https://www.formula1.com/en/results/2022/races/1118/belgium/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-belgium-race-result",
+    "name": "Formula1.com 2022-belgium Race Result",
+    "url": "https://www.formula1.com/en/results/2022/races/1118/belgium/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-brazil-qualifying",
+    "name": "Formula1.com 2022-brazil Qualifying",
+    "url": "https://www.formula1.com/en/results/2022/races/1137/brazil/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-brazil-race-result",
+    "name": "Formula1.com 2022-brazil Race Result",
+    "url": "https://www.formula1.com/en/results/2022/races/1137/brazil/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-brazil-sprint-result",
+    "name": "Formula1.com 2022-brazil Sprint Result",
+    "url": "https://www.formula1.com/en/results/2022/races/1137/brazil/sprint-results",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 sprint result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-canada-qualifying",
+    "name": "Formula1.com 2022-canada Qualifying",
+    "url": "https://www.formula1.com/en/results/2022/races/1113/canada/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-canada-race-result",
+    "name": "Formula1.com 2022-canada Race Result",
+    "url": "https://www.formula1.com/en/results/2022/races/1113/canada/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-constructors",
+    "name": "Formula1.com 2022 Teams' Standings",
+    "url": "https://www.formula1.com/en/results/2022/team",
+    "retrievedAt": "2026-04-28T14:09:32Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-drivers",
+    "name": "Formula1.com 2022 Drivers' Standings",
+    "url": "https://www.formula1.com/en/results/2022/drivers",
+    "retrievedAt": "2026-04-28T14:09:32Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-emilia-romagna-qualifying",
+    "name": "Formula1.com 2022-emilia-romagna Qualifying",
+    "url": "https://www.formula1.com/en/results/2022/races/1109/emilia-romagna/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-emilia-romagna-race-result",
+    "name": "Formula1.com 2022-emilia-romagna Race Result",
+    "url": "https://www.formula1.com/en/results/2022/races/1109/emilia-romagna/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-emilia-romagna-sprint-result",
+    "name": "Formula1.com 2022-emilia-romagna Sprint Result",
+    "url": "https://www.formula1.com/en/results/2022/races/1109/emilia-romagna/sprint-results",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 sprint result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-france-qualifying",
+    "name": "Formula1.com 2022-france Qualifying",
+    "url": "https://www.formula1.com/en/results/2022/races/1116/france/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-france-race-result",
+    "name": "Formula1.com 2022-france Race Result",
+    "url": "https://www.formula1.com/en/results/2022/races/1116/france/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-great-britain-qualifying",
+    "name": "Formula1.com 2022-great-britain Qualifying",
+    "url": "https://www.formula1.com/en/results/2022/races/1114/great-britain/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-great-britain-race-result",
+    "name": "Formula1.com 2022-great-britain Race Result",
+    "url": "https://www.formula1.com/en/results/2022/races/1114/great-britain/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-hungary-qualifying",
+    "name": "Formula1.com 2022-hungary Qualifying",
+    "url": "https://www.formula1.com/en/results/2022/races/1117/hungary/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-hungary-race-result",
+    "name": "Formula1.com 2022-hungary Race Result",
+    "url": "https://www.formula1.com/en/results/2022/races/1117/hungary/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-italy-qualifying",
+    "name": "Formula1.com 2022-italy Qualifying",
+    "url": "https://www.formula1.com/en/results/2022/races/1120/italy/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-italy-race-result",
+    "name": "Formula1.com 2022-italy Race Result",
+    "url": "https://www.formula1.com/en/results/2022/races/1120/italy/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-japan-qualifying",
+    "name": "Formula1.com 2022-japan Qualifying",
+    "url": "https://www.formula1.com/en/results/2022/races/1134/japan/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-japan-race-result",
+    "name": "Formula1.com 2022-japan Race Result",
+    "url": "https://www.formula1.com/en/results/2022/races/1134/japan/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-mexico-qualifying",
+    "name": "Formula1.com 2022-mexico Qualifying",
+    "url": "https://www.formula1.com/en/results/2022/races/1136/mexico/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-mexico-race-result",
+    "name": "Formula1.com 2022-mexico Race Result",
+    "url": "https://www.formula1.com/en/results/2022/races/1136/mexico/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-miami-qualifying",
+    "name": "Formula1.com 2022-miami Qualifying",
+    "url": "https://www.formula1.com/en/results/2022/races/1110/miami/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-miami-race-result",
+    "name": "Formula1.com 2022-miami Race Result",
+    "url": "https://www.formula1.com/en/results/2022/races/1110/miami/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-monaco-qualifying",
+    "name": "Formula1.com 2022-monaco Qualifying",
+    "url": "https://www.formula1.com/en/results/2022/races/1112/monaco/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-monaco-race-result",
+    "name": "Formula1.com 2022-monaco Race Result",
+    "url": "https://www.formula1.com/en/results/2022/races/1112/monaco/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-netherlands-qualifying",
+    "name": "Formula1.com 2022-netherlands Qualifying",
+    "url": "https://www.formula1.com/en/results/2022/races/1119/netherlands/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-netherlands-race-result",
+    "name": "Formula1.com 2022-netherlands Race Result",
+    "url": "https://www.formula1.com/en/results/2022/races/1119/netherlands/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-races",
+    "name": "Formula1.com 2022 Race Results",
+    "url": "https://www.formula1.com/en/results/2022/races",
+    "retrievedAt": "2026-04-28T14:09:32Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race-results page parsed into PITLINE race-weekend skeleton format."
+  },
+  {
+    "id": "f1-official-2022-saudi-arabia-qualifying",
+    "name": "Formula1.com 2022-saudi-arabia Qualifying",
+    "url": "https://www.formula1.com/en/results/2022/races/1125/saudi-arabia/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-saudi-arabia-race-result",
+    "name": "Formula1.com 2022-saudi-arabia Race Result",
+    "url": "https://www.formula1.com/en/results/2022/races/1125/saudi-arabia/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-singapore-qualifying",
+    "name": "Formula1.com 2022-singapore Qualifying",
+    "url": "https://www.formula1.com/en/results/2022/races/1133/singapore/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-singapore-race-result",
+    "name": "Formula1.com 2022-singapore Race Result",
+    "url": "https://www.formula1.com/en/results/2022/races/1133/singapore/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-spain-qualifying",
+    "name": "Formula1.com 2022-spain Qualifying",
+    "url": "https://www.formula1.com/en/results/2022/races/1111/spain/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-spain-race-result",
+    "name": "Formula1.com 2022-spain Race Result",
+    "url": "https://www.formula1.com/en/results/2022/races/1111/spain/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-united-states-qualifying",
+    "name": "Formula1.com 2022-united-states Qualifying",
+    "url": "https://www.formula1.com/en/results/2022/races/1135/united-states/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2022-united-states-race-result",
+    "name": "Formula1.com 2022-united-states Race Result",
+    "url": "https://www.formula1.com/en/results/2022/races/1135/united-states/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-abu-dhabi-qualifying",
+    "name": "Formula1.com 2023-abu-dhabi Qualifying",
+    "url": "https://www.formula1.com/en/results/2023/races/1226/abu-dhabi/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-abu-dhabi-race-result",
+    "name": "Formula1.com 2023-abu-dhabi Race Result",
+    "url": "https://www.formula1.com/en/results/2023/races/1226/abu-dhabi/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-australia-qualifying",
+    "name": "Formula1.com 2023-australia Qualifying",
+    "url": "https://www.formula1.com/en/results/2023/races/1143/australia/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-australia-race-result",
+    "name": "Formula1.com 2023-australia Race Result",
+    "url": "https://www.formula1.com/en/results/2023/races/1143/australia/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-austria-qualifying",
+    "name": "Formula1.com 2023-austria Qualifying",
+    "url": "https://www.formula1.com/en/results/2023/races/1213/austria/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-austria-race-result",
+    "name": "Formula1.com 2023-austria Race Result",
+    "url": "https://www.formula1.com/en/results/2023/races/1213/austria/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-austria-sprint-result",
+    "name": "Formula1.com 2023-austria Sprint Result",
+    "url": "https://www.formula1.com/en/results/2023/races/1213/austria/sprint-results",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 sprint result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-azerbaijan-qualifying",
+    "name": "Formula1.com 2023-azerbaijan Qualifying",
+    "url": "https://www.formula1.com/en/results/2023/races/1207/azerbaijan/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-azerbaijan-race-result",
+    "name": "Formula1.com 2023-azerbaijan Race Result",
+    "url": "https://www.formula1.com/en/results/2023/races/1207/azerbaijan/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-azerbaijan-sprint-result",
+    "name": "Formula1.com 2023-azerbaijan Sprint Result",
+    "url": "https://www.formula1.com/en/results/2023/races/1207/azerbaijan/sprint-results",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 sprint result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-bahrain-qualifying",
+    "name": "Formula1.com 2023-bahrain Qualifying",
+    "url": "https://www.formula1.com/en/results/2023/races/1141/bahrain/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-bahrain-race-result",
+    "name": "Formula1.com 2023-bahrain Race Result",
+    "url": "https://www.formula1.com/en/results/2023/races/1141/bahrain/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-belgium-qualifying",
+    "name": "Formula1.com 2023-belgium Qualifying",
+    "url": "https://www.formula1.com/en/results/2023/races/1216/belgium/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-belgium-race-result",
+    "name": "Formula1.com 2023-belgium Race Result",
+    "url": "https://www.formula1.com/en/results/2023/races/1216/belgium/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-belgium-sprint-result",
+    "name": "Formula1.com 2023-belgium Sprint Result",
+    "url": "https://www.formula1.com/en/results/2023/races/1216/belgium/sprint-results",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 sprint result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-brazil-qualifying",
+    "name": "Formula1.com 2023-brazil Qualifying",
+    "url": "https://www.formula1.com/en/results/2023/races/1224/brazil/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-brazil-race-result",
+    "name": "Formula1.com 2023-brazil Race Result",
+    "url": "https://www.formula1.com/en/results/2023/races/1224/brazil/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-brazil-sprint-result",
+    "name": "Formula1.com 2023-brazil Sprint Result",
+    "url": "https://www.formula1.com/en/results/2023/races/1224/brazil/sprint-results",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 sprint result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-canada-qualifying",
+    "name": "Formula1.com 2023-canada Qualifying",
+    "url": "https://www.formula1.com/en/results/2023/races/1212/canada/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-canada-race-result",
+    "name": "Formula1.com 2023-canada Race Result",
+    "url": "https://www.formula1.com/en/results/2023/races/1212/canada/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-constructors",
+    "name": "Formula1.com 2023 Teams' Standings",
+    "url": "https://www.formula1.com/en/results/2023/team",
+    "retrievedAt": "2026-04-28T14:09:32Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-drivers",
+    "name": "Formula1.com 2023 Drivers' Standings",
+    "url": "https://www.formula1.com/en/results/2023/drivers",
+    "retrievedAt": "2026-04-28T14:09:32Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-great-britain-qualifying",
+    "name": "Formula1.com 2023-great-britain Qualifying",
+    "url": "https://www.formula1.com/en/results/2023/races/1214/great-britain/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-great-britain-race-result",
+    "name": "Formula1.com 2023-great-britain Race Result",
+    "url": "https://www.formula1.com/en/results/2023/races/1214/great-britain/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-hungary-qualifying",
+    "name": "Formula1.com 2023-hungary Qualifying",
+    "url": "https://www.formula1.com/en/results/2023/races/1215/hungary/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-hungary-race-result",
+    "name": "Formula1.com 2023-hungary Race Result",
+    "url": "https://www.formula1.com/en/results/2023/races/1215/hungary/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-italy-qualifying",
+    "name": "Formula1.com 2023-italy Qualifying",
+    "url": "https://www.formula1.com/en/results/2023/races/1218/italy/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-italy-race-result",
+    "name": "Formula1.com 2023-italy Race Result",
+    "url": "https://www.formula1.com/en/results/2023/races/1218/italy/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-japan-qualifying",
+    "name": "Formula1.com 2023-japan Qualifying",
+    "url": "https://www.formula1.com/en/results/2023/races/1220/japan/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-japan-race-result",
+    "name": "Formula1.com 2023-japan Race Result",
+    "url": "https://www.formula1.com/en/results/2023/races/1220/japan/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-las-vegas-qualifying",
+    "name": "Formula1.com 2023-las-vegas Qualifying",
+    "url": "https://www.formula1.com/en/results/2023/races/1225/las-vegas/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-las-vegas-race-result",
+    "name": "Formula1.com 2023-las-vegas Race Result",
+    "url": "https://www.formula1.com/en/results/2023/races/1225/las-vegas/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-mexico-qualifying",
+    "name": "Formula1.com 2023-mexico Qualifying",
+    "url": "https://www.formula1.com/en/results/2023/races/1223/mexico/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-mexico-race-result",
+    "name": "Formula1.com 2023-mexico Race Result",
+    "url": "https://www.formula1.com/en/results/2023/races/1223/mexico/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-miami-qualifying",
+    "name": "Formula1.com 2023-miami Qualifying",
+    "url": "https://www.formula1.com/en/results/2023/races/1208/miami/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-miami-race-result",
+    "name": "Formula1.com 2023-miami Race Result",
+    "url": "https://www.formula1.com/en/results/2023/races/1208/miami/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-monaco-qualifying",
+    "name": "Formula1.com 2023-monaco Qualifying",
+    "url": "https://www.formula1.com/en/results/2023/races/1210/monaco/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-monaco-race-result",
+    "name": "Formula1.com 2023-monaco Race Result",
+    "url": "https://www.formula1.com/en/results/2023/races/1210/monaco/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-netherlands-qualifying",
+    "name": "Formula1.com 2023-netherlands Qualifying",
+    "url": "https://www.formula1.com/en/results/2023/races/1217/netherlands/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-netherlands-race-result",
+    "name": "Formula1.com 2023-netherlands Race Result",
+    "url": "https://www.formula1.com/en/results/2023/races/1217/netherlands/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-qatar-qualifying",
+    "name": "Formula1.com 2023-qatar Qualifying",
+    "url": "https://www.formula1.com/en/results/2023/races/1221/qatar/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-qatar-race-result",
+    "name": "Formula1.com 2023-qatar Race Result",
+    "url": "https://www.formula1.com/en/results/2023/races/1221/qatar/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-qatar-sprint-result",
+    "name": "Formula1.com 2023-qatar Sprint Result",
+    "url": "https://www.formula1.com/en/results/2023/races/1221/qatar/sprint-results",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 sprint result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-races",
+    "name": "Formula1.com 2023 Race Results",
+    "url": "https://www.formula1.com/en/results/2023/races",
+    "retrievedAt": "2026-04-28T14:09:32Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race-results page parsed into PITLINE race-weekend skeleton format."
+  },
+  {
+    "id": "f1-official-2023-saudi-arabia-qualifying",
+    "name": "Formula1.com 2023-saudi-arabia Qualifying",
+    "url": "https://www.formula1.com/en/results/2023/races/1142/saudi-arabia/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-saudi-arabia-race-result",
+    "name": "Formula1.com 2023-saudi-arabia Race Result",
+    "url": "https://www.formula1.com/en/results/2023/races/1142/saudi-arabia/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-singapore-qualifying",
+    "name": "Formula1.com 2023-singapore Qualifying",
+    "url": "https://www.formula1.com/en/results/2023/races/1219/singapore/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-singapore-race-result",
+    "name": "Formula1.com 2023-singapore Race Result",
+    "url": "https://www.formula1.com/en/results/2023/races/1219/singapore/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-spain-qualifying",
+    "name": "Formula1.com 2023-spain Qualifying",
+    "url": "https://www.formula1.com/en/results/2023/races/1211/spain/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-spain-race-result",
+    "name": "Formula1.com 2023-spain Race Result",
+    "url": "https://www.formula1.com/en/results/2023/races/1211/spain/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-united-states-qualifying",
+    "name": "Formula1.com 2023-united-states Qualifying",
+    "url": "https://www.formula1.com/en/results/2023/races/1222/united-states/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-united-states-race-result",
+    "name": "Formula1.com 2023-united-states Race Result",
+    "url": "https://www.formula1.com/en/results/2023/races/1222/united-states/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2023-united-states-sprint-result",
+    "name": "Formula1.com 2023-united-states Sprint Result",
+    "url": "https://www.formula1.com/en/results/2023/races/1222/united-states/sprint-results",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 sprint result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-abu-dhabi-qualifying",
+    "name": "Formula1.com 2024-abu-dhabi Qualifying",
+    "url": "https://www.formula1.com/en/results/2024/races/1252/abu-dhabi/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-abu-dhabi-race-result",
+    "name": "Formula1.com 2024-abu-dhabi Race Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1252/abu-dhabi/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-australia-qualifying",
+    "name": "Formula1.com 2024-australia Qualifying",
+    "url": "https://www.formula1.com/en/results/2024/races/1231/australia/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-australia-race-result",
+    "name": "Formula1.com 2024-australia Race Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1231/australia/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-austria-qualifying",
+    "name": "Formula1.com 2024-austria Qualifying",
+    "url": "https://www.formula1.com/en/results/2024/races/1239/austria/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-austria-race-result",
+    "name": "Formula1.com 2024-austria Race Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1239/austria/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-austria-sprint-result",
+    "name": "Formula1.com 2024-austria Sprint Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1239/austria/sprint-results",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 sprint result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-azerbaijan-qualifying",
+    "name": "Formula1.com 2024-azerbaijan Qualifying",
+    "url": "https://www.formula1.com/en/results/2024/races/1245/azerbaijan/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-azerbaijan-race-result",
+    "name": "Formula1.com 2024-azerbaijan Race Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1245/azerbaijan/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-bahrain-qualifying",
+    "name": "Formula1.com 2024-bahrain Qualifying",
+    "url": "https://www.formula1.com/en/results/2024/races/1229/bahrain/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-bahrain-race-result",
+    "name": "Formula1.com 2024-bahrain Race Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1229/bahrain/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-belgium-qualifying",
+    "name": "Formula1.com 2024-belgium Qualifying",
+    "url": "https://www.formula1.com/en/results/2024/races/1242/belgium/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-belgium-race-result",
+    "name": "Formula1.com 2024-belgium Race Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1242/belgium/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-brazil-qualifying",
+    "name": "Formula1.com 2024-brazil Qualifying",
+    "url": "https://www.formula1.com/en/results/2024/races/1249/brazil/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-brazil-race-result",
+    "name": "Formula1.com 2024-brazil Race Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1249/brazil/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-brazil-sprint-result",
+    "name": "Formula1.com 2024-brazil Sprint Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1249/brazil/sprint-results",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 sprint result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-canada-qualifying",
+    "name": "Formula1.com 2024-canada Qualifying",
+    "url": "https://www.formula1.com/en/results/2024/races/1237/canada/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-canada-race-result",
+    "name": "Formula1.com 2024-canada Race Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1237/canada/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-china-qualifying",
+    "name": "Formula1.com 2024-china Qualifying",
+    "url": "https://www.formula1.com/en/results/2024/races/1233/china/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-china-race-result",
+    "name": "Formula1.com 2024-china Race Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1233/china/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-china-sprint-result",
+    "name": "Formula1.com 2024-china Sprint Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1233/china/sprint-results",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 sprint result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-constructors",
+    "name": "Formula1.com 2024 Teams' Standings",
+    "url": "https://www.formula1.com/en/results/2024/team",
+    "retrievedAt": "2026-04-28T14:09:32Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-drivers",
+    "name": "Formula1.com 2024 Drivers' Standings",
+    "url": "https://www.formula1.com/en/results/2024/drivers",
+    "retrievedAt": "2026-04-28T14:09:32Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-emilia-romagna-qualifying",
+    "name": "Formula1.com 2024-emilia-romagna Qualifying",
+    "url": "https://www.formula1.com/en/results/2024/races/1235/emilia-romagna/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-emilia-romagna-race-result",
+    "name": "Formula1.com 2024-emilia-romagna Race Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1235/emilia-romagna/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-great-britain-qualifying",
+    "name": "Formula1.com 2024-great-britain Qualifying",
+    "url": "https://www.formula1.com/en/results/2024/races/1240/great-britain/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-great-britain-race-result",
+    "name": "Formula1.com 2024-great-britain Race Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1240/great-britain/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-hungary-qualifying",
+    "name": "Formula1.com 2024-hungary Qualifying",
+    "url": "https://www.formula1.com/en/results/2024/races/1241/hungary/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-hungary-race-result",
+    "name": "Formula1.com 2024-hungary Race Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1241/hungary/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-italy-qualifying",
+    "name": "Formula1.com 2024-italy Qualifying",
+    "url": "https://www.formula1.com/en/results/2024/races/1244/italy/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-italy-race-result",
+    "name": "Formula1.com 2024-italy Race Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1244/italy/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-japan-qualifying",
+    "name": "Formula1.com 2024-japan Qualifying",
+    "url": "https://www.formula1.com/en/results/2024/races/1232/japan/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-japan-race-result",
+    "name": "Formula1.com 2024-japan Race Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1232/japan/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-las-vegas-qualifying",
+    "name": "Formula1.com 2024-las-vegas Qualifying",
+    "url": "https://www.formula1.com/en/results/2024/races/1250/las-vegas/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-las-vegas-race-result",
+    "name": "Formula1.com 2024-las-vegas Race Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1250/las-vegas/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-mexico-qualifying",
+    "name": "Formula1.com 2024-mexico Qualifying",
+    "url": "https://www.formula1.com/en/results/2024/races/1248/mexico/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-mexico-race-result",
+    "name": "Formula1.com 2024-mexico Race Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1248/mexico/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-miami-qualifying",
+    "name": "Formula1.com 2024-miami Qualifying",
+    "url": "https://www.formula1.com/en/results/2024/races/1234/miami/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-miami-race-result",
+    "name": "Formula1.com 2024-miami Race Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1234/miami/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-miami-sprint-result",
+    "name": "Formula1.com 2024-miami Sprint Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1234/miami/sprint-results",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 sprint result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-monaco-qualifying",
+    "name": "Formula1.com 2024-monaco Qualifying",
+    "url": "https://www.formula1.com/en/results/2024/races/1236/monaco/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-monaco-race-result",
+    "name": "Formula1.com 2024-monaco Race Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1236/monaco/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-netherlands-qualifying",
+    "name": "Formula1.com 2024-netherlands Qualifying",
+    "url": "https://www.formula1.com/en/results/2024/races/1243/netherlands/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-netherlands-race-result",
+    "name": "Formula1.com 2024-netherlands Race Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1243/netherlands/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-qatar-qualifying",
+    "name": "Formula1.com 2024-qatar Qualifying",
+    "url": "https://www.formula1.com/en/results/2024/races/1251/qatar/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-qatar-race-result",
+    "name": "Formula1.com 2024-qatar Race Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1251/qatar/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-qatar-sprint-result",
+    "name": "Formula1.com 2024-qatar Sprint Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1251/qatar/sprint-results",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 sprint result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-races",
+    "name": "Formula1.com 2024 Race Results",
+    "url": "https://www.formula1.com/en/results/2024/races",
+    "retrievedAt": "2026-04-28T14:09:32Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race-results page parsed into PITLINE race-weekend skeleton format."
+  },
+  {
+    "id": "f1-official-2024-saudi-arabia-qualifying",
+    "name": "Formula1.com 2024-saudi-arabia Qualifying",
+    "url": "https://www.formula1.com/en/results/2024/races/1230/saudi-arabia/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-saudi-arabia-race-result",
+    "name": "Formula1.com 2024-saudi-arabia Race Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1230/saudi-arabia/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-singapore-qualifying",
+    "name": "Formula1.com 2024-singapore Qualifying",
+    "url": "https://www.formula1.com/en/results/2024/races/1246/singapore/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-singapore-race-result",
+    "name": "Formula1.com 2024-singapore Race Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1246/singapore/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-spain-qualifying",
+    "name": "Formula1.com 2024-spain Qualifying",
+    "url": "https://www.formula1.com/en/results/2024/races/1238/spain/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-spain-race-result",
+    "name": "Formula1.com 2024-spain Race Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1238/spain/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-united-states-qualifying",
+    "name": "Formula1.com 2024-united-states Qualifying",
+    "url": "https://www.formula1.com/en/results/2024/races/1247/united-states/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-united-states-race-result",
+    "name": "Formula1.com 2024-united-states Race Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1247/united-states/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2024-united-states-sprint-result",
+    "name": "Formula1.com 2024-united-states Sprint Result",
+    "url": "https://www.formula1.com/en/results/2024/races/1247/united-states/sprint-results",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 sprint result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-abu-dhabi-qualifying",
+    "name": "Formula1.com 2025-abu-dhabi Qualifying",
+    "url": "https://www.formula1.com/en/results/2025/races/1276/abu-dhabi/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-abu-dhabi-race-result",
+    "name": "Formula1.com 2025-abu-dhabi Race Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1276/abu-dhabi/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-australia-qualifying",
+    "name": "Formula1.com 2025-australia Qualifying",
+    "url": "https://www.formula1.com/en/results/2025/races/1254/australia/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-australia-race-result",
+    "name": "Formula1.com 2025-australia Race Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1254/australia/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-austria-qualifying",
+    "name": "Formula1.com 2025-austria Qualifying",
+    "url": "https://www.formula1.com/en/results/2025/races/1264/austria/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-austria-race-result",
+    "name": "Formula1.com 2025-austria Race Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1264/austria/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-azerbaijan-qualifying",
+    "name": "Formula1.com 2025-azerbaijan Qualifying",
+    "url": "https://www.formula1.com/en/results/2025/races/1269/azerbaijan/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-azerbaijan-race-result",
+    "name": "Formula1.com 2025-azerbaijan Race Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1269/azerbaijan/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-bahrain-qualifying",
+    "name": "Formula1.com 2025-bahrain Qualifying",
+    "url": "https://www.formula1.com/en/results/2025/races/1257/bahrain/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-bahrain-race-result",
+    "name": "Formula1.com 2025-bahrain Race Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1257/bahrain/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-belgium-qualifying",
+    "name": "Formula1.com 2025-belgium Qualifying",
+    "url": "https://www.formula1.com/en/results/2025/races/1265/belgium/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-belgium-race-result",
+    "name": "Formula1.com 2025-belgium Race Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1265/belgium/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-belgium-sprint-result",
+    "name": "Formula1.com 2025-belgium Sprint Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1265/belgium/sprint-results",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 sprint result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-brazil-qualifying",
+    "name": "Formula1.com 2025-brazil Qualifying",
+    "url": "https://www.formula1.com/en/results/2025/races/1273/brazil/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-brazil-race-result",
+    "name": "Formula1.com 2025-brazil Race Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1273/brazil/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-brazil-sprint-result",
+    "name": "Formula1.com 2025-brazil Sprint Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1273/brazil/sprint-results",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 sprint result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-canada-qualifying",
+    "name": "Formula1.com 2025-canada Qualifying",
+    "url": "https://www.formula1.com/en/results/2025/races/1263/canada/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-canada-race-result",
+    "name": "Formula1.com 2025-canada Race Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1263/canada/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-china-qualifying",
+    "name": "Formula1.com 2025-china Qualifying",
+    "url": "https://www.formula1.com/en/results/2025/races/1255/china/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-china-race-result",
+    "name": "Formula1.com 2025-china Race Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1255/china/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-china-sprint-result",
+    "name": "Formula1.com 2025-china Sprint Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1255/china/sprint-results",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 sprint result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-constructors",
+    "name": "Formula1.com 2025 Teams' Standings",
+    "url": "https://www.formula1.com/en/results/2025/team",
+    "retrievedAt": "2026-04-28T14:09:32Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-drivers",
+    "name": "Formula1.com 2025 Drivers' Standings",
+    "url": "https://www.formula1.com/en/results/2025/drivers",
+    "retrievedAt": "2026-04-28T14:09:32Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-emilia-romagna-qualifying",
+    "name": "Formula1.com 2025-emilia-romagna Qualifying",
+    "url": "https://www.formula1.com/en/results/2025/races/1260/emilia-romagna/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-emilia-romagna-race-result",
+    "name": "Formula1.com 2025-emilia-romagna Race Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1260/emilia-romagna/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-great-britain-qualifying",
+    "name": "Formula1.com 2025-great-britain Qualifying",
+    "url": "https://www.formula1.com/en/results/2025/races/1277/great-britain/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-great-britain-race-result",
+    "name": "Formula1.com 2025-great-britain Race Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1277/great-britain/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-hungary-qualifying",
+    "name": "Formula1.com 2025-hungary Qualifying",
+    "url": "https://www.formula1.com/en/results/2025/races/1266/hungary/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-hungary-race-result",
+    "name": "Formula1.com 2025-hungary Race Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1266/hungary/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-italy-qualifying",
+    "name": "Formula1.com 2025-italy Qualifying",
+    "url": "https://www.formula1.com/en/results/2025/races/1268/italy/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-italy-race-result",
+    "name": "Formula1.com 2025-italy Race Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1268/italy/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-japan-qualifying",
+    "name": "Formula1.com 2025-japan Qualifying",
+    "url": "https://www.formula1.com/en/results/2025/races/1256/japan/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-japan-race-result",
+    "name": "Formula1.com 2025-japan Race Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1256/japan/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-las-vegas-qualifying",
+    "name": "Formula1.com 2025-las-vegas Qualifying",
+    "url": "https://www.formula1.com/en/results/2025/races/1274/las-vegas/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-las-vegas-race-result",
+    "name": "Formula1.com 2025-las-vegas Race Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1274/las-vegas/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-mexico-qualifying",
+    "name": "Formula1.com 2025-mexico Qualifying",
+    "url": "https://www.formula1.com/en/results/2025/races/1272/mexico/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-mexico-race-result",
+    "name": "Formula1.com 2025-mexico Race Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1272/mexico/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-miami-qualifying",
+    "name": "Formula1.com 2025-miami Qualifying",
+    "url": "https://www.formula1.com/en/results/2025/races/1259/miami/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-miami-race-result",
+    "name": "Formula1.com 2025-miami Race Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1259/miami/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-miami-sprint-result",
+    "name": "Formula1.com 2025-miami Sprint Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1259/miami/sprint-results",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 sprint result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-monaco-qualifying",
+    "name": "Formula1.com 2025-monaco Qualifying",
+    "url": "https://www.formula1.com/en/results/2025/races/1261/monaco/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-monaco-race-result",
+    "name": "Formula1.com 2025-monaco Race Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1261/monaco/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-netherlands-qualifying",
+    "name": "Formula1.com 2025-netherlands Qualifying",
+    "url": "https://www.formula1.com/en/results/2025/races/1267/netherlands/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-netherlands-race-result",
+    "name": "Formula1.com 2025-netherlands Race Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1267/netherlands/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-qatar-qualifying",
+    "name": "Formula1.com 2025-qatar Qualifying",
+    "url": "https://www.formula1.com/en/results/2025/races/1275/qatar/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-qatar-race-result",
+    "name": "Formula1.com 2025-qatar Race Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1275/qatar/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-qatar-sprint-result",
+    "name": "Formula1.com 2025-qatar Sprint Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1275/qatar/sprint-results",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 sprint result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-races",
+    "name": "Formula1.com 2025 Race Results",
+    "url": "https://www.formula1.com/en/results/2025/races",
+    "retrievedAt": "2026-04-28T14:09:32Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race-results page parsed into PITLINE race-weekend skeleton format."
+  },
+  {
+    "id": "f1-official-2025-saudi-arabia-qualifying",
+    "name": "Formula1.com 2025-saudi-arabia Qualifying",
+    "url": "https://www.formula1.com/en/results/2025/races/1258/saudi-arabia/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-saudi-arabia-race-result",
+    "name": "Formula1.com 2025-saudi-arabia Race Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1258/saudi-arabia/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-singapore-qualifying",
+    "name": "Formula1.com 2025-singapore Qualifying",
+    "url": "https://www.formula1.com/en/results/2025/races/1270/singapore/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-singapore-race-result",
+    "name": "Formula1.com 2025-singapore Race Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1270/singapore/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-spain-qualifying",
+    "name": "Formula1.com 2025-spain Qualifying",
+    "url": "https://www.formula1.com/en/results/2025/races/1262/spain/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-spain-race-result",
+    "name": "Formula1.com 2025-spain Race Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1262/spain/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-united-states-qualifying",
+    "name": "Formula1.com 2025-united-states Qualifying",
+    "url": "https://www.formula1.com/en/results/2025/races/1271/united-states/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-united-states-race-result",
+    "name": "Formula1.com 2025-united-states Race Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1271/united-states/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2025-united-states-sprint-result",
+    "name": "Formula1.com 2025-united-states Sprint Result",
+    "url": "https://www.formula1.com/en/results/2025/races/1271/united-states/sprint-results",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 sprint result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2026-abu-dhabi-schedule",
+    "name": "Formula1.com 2026 Abu Dhabi Grand Prix schedule",
+    "url": "https://www.formula1.com/en/racing/2026/united-arab-emirates",
+    "retrievedAt": "2026-04-29T00:32:56Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com race page parsed into PITLINE race_sessions seed."
+  },
+  {
+    "id": "f1-official-2026-australia-qualifying",
+    "name": "Formula1.com 2026-australia Qualifying",
+    "url": "https://www.formula1.com/en/results/2026/races/1279/australia/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2026-australia-race-result",
+    "name": "Formula1.com 2026-australia Race Result",
+    "url": "https://www.formula1.com/en/results/2026/races/1279/australia/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2026-australia-schedule",
+    "name": "Formula1.com 2026 Australia Grand Prix schedule",
+    "url": "https://www.formula1.com/en/racing/2026/australia",
+    "retrievedAt": "2026-04-29T00:32:56Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com race page parsed into PITLINE race_sessions seed."
+  },
+  {
+    "id": "f1-official-2026-austria-schedule",
+    "name": "Formula1.com 2026 Austria Grand Prix schedule",
+    "url": "https://www.formula1.com/en/racing/2026/austria",
+    "retrievedAt": "2026-04-29T00:32:56Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com race page parsed into PITLINE race_sessions seed."
+  },
+  {
+    "id": "f1-official-2026-azerbaijan-schedule",
+    "name": "Formula1.com 2026 Azerbaijan Grand Prix schedule",
+    "url": "https://www.formula1.com/en/racing/2026/azerbaijan",
+    "retrievedAt": "2026-04-29T00:32:56Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com race page parsed into PITLINE race_sessions seed."
+  },
+  {
+    "id": "f1-official-2026-barcelona-catalunya-schedule",
+    "name": "Formula1.com 2026 Barcelona-Catalunya Grand Prix schedule",
+    "url": "https://www.formula1.com/en/racing/2026/barcelona-catalunya",
+    "retrievedAt": "2026-04-29T00:32:56Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com race page parsed into PITLINE race_sessions seed."
+  },
+  {
+    "id": "f1-official-2026-belgium-schedule",
+    "name": "Formula1.com 2026 Belgium Grand Prix schedule",
+    "url": "https://www.formula1.com/en/racing/2026/belgium",
+    "retrievedAt": "2026-04-29T00:32:56Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com race page parsed into PITLINE race_sessions seed."
+  },
+  {
+    "id": "f1-official-2026-brazil-schedule",
+    "name": "Formula1.com 2026 Brazil Grand Prix schedule",
+    "url": "https://www.formula1.com/en/racing/2026/brazil",
+    "retrievedAt": "2026-04-29T00:32:56Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com race page parsed into PITLINE race_sessions seed."
+  },
+  {
+    "id": "f1-official-2026-calendar",
+    "name": "Formula1.com 2026 official race calendar",
+    "url": "https://www.formula1.com/en/racing/2026",
+    "retrievedAt": "2026-04-29T00:32:56Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com race calendar parsed into PITLINE current-season schedule seed."
+  },
+  {
+    "id": "f1-official-2026-canada-schedule",
+    "name": "Formula1.com 2026 Canada Grand Prix schedule",
+    "url": "https://www.formula1.com/en/racing/2026/canada",
+    "retrievedAt": "2026-04-29T00:32:56Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com race page parsed into PITLINE race_sessions seed."
+  },
+  {
+    "id": "f1-official-2026-china-qualifying",
+    "name": "Formula1.com 2026-china Qualifying",
+    "url": "https://www.formula1.com/en/results/2026/races/1280/china/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2026-china-race-result",
+    "name": "Formula1.com 2026-china Race Result",
+    "url": "https://www.formula1.com/en/results/2026/races/1280/china/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2026-china-schedule",
+    "name": "Formula1.com 2026 China Grand Prix schedule",
+    "url": "https://www.formula1.com/en/racing/2026/china",
+    "retrievedAt": "2026-04-29T00:32:56Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com race page parsed into PITLINE race_sessions seed."
+  },
+  {
+    "id": "f1-official-2026-china-sprint-result",
+    "name": "Formula1.com 2026-china Sprint Result",
+    "url": "https://www.formula1.com/en/results/2026/races/1280/china/sprint-results",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 sprint result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2026-constructors",
+    "name": "Formula1.com 2026 Teams' Standings",
+    "url": "https://www.formula1.com/en/results/2026/team",
+    "retrievedAt": "2026-04-28T14:09:32Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2026-drivers",
+    "name": "Formula1.com 2026 Drivers' Standings",
+    "url": "https://www.formula1.com/en/results/2026/drivers",
+    "retrievedAt": "2026-04-28T14:09:32Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2026-great-britain-schedule",
+    "name": "Formula1.com 2026 Great Britain Grand Prix schedule",
+    "url": "https://www.formula1.com/en/racing/2026/great-britain",
+    "retrievedAt": "2026-04-29T00:32:56Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com race page parsed into PITLINE race_sessions seed."
+  },
+  {
+    "id": "f1-official-2026-hungary-schedule",
+    "name": "Formula1.com 2026 Hungary Grand Prix schedule",
+    "url": "https://www.formula1.com/en/racing/2026/hungary",
+    "retrievedAt": "2026-04-29T00:32:56Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com race page parsed into PITLINE race_sessions seed."
+  },
+  {
+    "id": "f1-official-2026-italy-schedule",
+    "name": "Formula1.com 2026 Italy Grand Prix schedule",
+    "url": "https://www.formula1.com/en/racing/2026/italy",
+    "retrievedAt": "2026-04-29T00:32:56Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com race page parsed into PITLINE race_sessions seed."
+  },
+  {
+    "id": "f1-official-2026-japan-qualifying",
+    "name": "Formula1.com 2026-japan Qualifying",
+    "url": "https://www.formula1.com/en/results/2026/races/1281/japan/qualifying",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 qualifying result page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2026-japan-race-result",
+    "name": "Formula1.com 2026-japan Race Result",
+    "url": "https://www.formula1.com/en/results/2026/races/1281/japan/race-result",
+    "retrievedAt": "2026-04-28T14:30:36Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race result detail page parsed into PITLINE seed format."
+  },
+  {
+    "id": "f1-official-2026-japan-schedule",
+    "name": "Formula1.com 2026 Japan Grand Prix schedule",
+    "url": "https://www.formula1.com/en/racing/2026/japan",
+    "retrievedAt": "2026-04-29T00:32:56Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com race page parsed into PITLINE race_sessions seed."
+  },
+  {
+    "id": "f1-official-2026-las-vegas-schedule",
+    "name": "Formula1.com 2026 Las Vegas Grand Prix schedule",
+    "url": "https://www.formula1.com/en/racing/2026/las-vegas",
+    "retrievedAt": "2026-04-29T00:32:56Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com race page parsed into PITLINE race_sessions seed."
+  },
+  {
+    "id": "f1-official-2026-mexico-schedule",
+    "name": "Formula1.com 2026 Mexico Grand Prix schedule",
+    "url": "https://www.formula1.com/en/racing/2026/mexico",
+    "retrievedAt": "2026-04-29T00:32:56Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com race page parsed into PITLINE race_sessions seed."
+  },
+  {
+    "id": "f1-official-2026-miami-schedule",
+    "name": "Formula1.com 2026 Miami Grand Prix schedule",
+    "url": "https://www.formula1.com/en/racing/2026/miami",
+    "retrievedAt": "2026-04-29T00:32:56Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com race page parsed into PITLINE race_sessions seed."
+  },
+  {
+    "id": "f1-official-2026-monaco-schedule",
+    "name": "Formula1.com 2026 Monaco Grand Prix schedule",
+    "url": "https://www.formula1.com/en/racing/2026/monaco",
+    "retrievedAt": "2026-04-29T00:32:56Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com race page parsed into PITLINE race_sessions seed."
+  },
+  {
+    "id": "f1-official-2026-netherlands-schedule",
+    "name": "Formula1.com 2026 Netherlands Grand Prix schedule",
+    "url": "https://www.formula1.com/en/racing/2026/netherlands",
+    "retrievedAt": "2026-04-29T00:32:56Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com race page parsed into PITLINE race_sessions seed."
+  },
+  {
+    "id": "f1-official-2026-qatar-schedule",
+    "name": "Formula1.com 2026 Qatar Grand Prix schedule",
+    "url": "https://www.formula1.com/en/racing/2026/qatar",
+    "retrievedAt": "2026-04-29T00:32:56Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com race page parsed into PITLINE race_sessions seed."
+  },
+  {
+    "id": "f1-official-2026-races",
+    "name": "Formula1.com 2026 Race Results",
+    "url": "https://www.formula1.com/en/results/2026/races",
+    "retrievedAt": "2026-04-28T14:09:32Z",
+    "trustLevel": "official-reference",
+    "notes": "Official F1 race-results page parsed into PITLINE race-weekend skeleton format."
+  },
+  {
+    "id": "f1-official-2026-singapore-schedule",
+    "name": "Formula1.com 2026 Singapore Grand Prix schedule",
+    "url": "https://www.formula1.com/en/racing/2026/singapore",
+    "retrievedAt": "2026-04-29T00:32:56Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com race page parsed into PITLINE race_sessions seed."
+  },
+  {
+    "id": "f1-official-2026-spain-schedule",
+    "name": "Formula1.com 2026 Spain Grand Prix schedule",
+    "url": "https://www.formula1.com/en/racing/2026/spain",
+    "retrievedAt": "2026-04-29T00:32:56Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com race page parsed into PITLINE race_sessions seed."
+  },
+  {
+    "id": "f1-official-2026-united-arab-emirates-schedule",
+    "name": "Formula1.com 2026 Abu Dhabi Grand Prix schedule",
+    "url": "https://www.formula1.com/en/racing/2026/united-arab-emirates",
+    "retrievedAt": "2026-04-29T00:28:31Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com race page parsed into PITLINE race_sessions seed."
+  },
+  {
+    "id": "f1-official-2026-united-states-schedule",
+    "name": "Formula1.com 2026 United States Grand Prix schedule",
+    "url": "https://www.formula1.com/en/racing/2026/united-states",
+    "retrievedAt": "2026-04-29T00:32:56Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com race page parsed into PITLINE race_sessions seed."
+  },
+  {
+    "id": "f1-official-circuit-facts-albert-park-grand-prix-circuit",
+    "name": "Formula1.com circuit facts for Albert Park Grand Prix Circuit",
+    "url": "https://www.formula1.com/en/racing/2026/australia",
+    "retrievedAt": "2026-04-28T15:08:17Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-aut-dromo-hermanos-rodr-guez",
+    "name": "Formula1.com circuit facts for Autódromo Hermanos Rodríguez",
+    "url": "https://www.formula1.com/en/racing/2025/mexico",
+    "retrievedAt": "2026-04-28T15:08:17Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-aut-dromo-internacional-do-algarve",
+    "name": "Formula1.com circuit facts for Autódromo Internacional do Algarve",
+    "url": "https://www.formula1.com/en/racing/2021/portugal",
+    "retrievedAt": "2026-04-28T15:08:17Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-aut-dromo-jos-carlos-pace",
+    "name": "Formula1.com circuit facts for Autódromo José Carlos Pace",
+    "url": "https://www.formula1.com/en/racing/2025/brazil",
+    "retrievedAt": "2026-04-28T15:08:17Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-autodromo-internazionale-enzo-e-dino-ferrari",
+    "name": "Formula1.com circuit facts for Autodromo Internazionale Enzo e Dino Ferrari",
+    "url": "https://www.formula1.com/en/racing/2025/EmiliaRomagna.html",
+    "retrievedAt": "2026-04-28T15:08:17Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-autodromo-nazionale-monza",
+    "name": "Formula1.com circuit facts for Autodromo Nazionale Monza",
+    "url": "https://www.formula1.com/en/racing/2025/italy",
+    "retrievedAt": "2026-04-28T15:08:17Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-bahrain-international-circuit",
+    "name": "Formula1.com circuit facts for Bahrain International Circuit",
+    "url": "https://www.formula1.com/en/racing/2025/bahrain",
+    "retrievedAt": "2026-04-28T15:08:17Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-bahrain-international-circuit-outer-track",
+    "name": "Formula1.com circuit facts for Bahrain International Circuit – Outer Track",
+    "url": "https://www.formula1.com/en/racing/2020/sakhir",
+    "retrievedAt": "2026-04-28T15:08:17Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-baku-city-circuit",
+    "name": "Formula1.com circuit facts for Baku City Circuit",
+    "url": "https://www.formula1.com/en/racing/2025/azerbaijan",
+    "retrievedAt": "2026-04-28T15:08:17Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-circuit-de-barcelona-catalunya",
+    "name": "Formula1.com circuit facts for Circuit de Barcelona-Catalunya",
+    "url": "https://www.formula1.com/en/racing/2025/spain",
+    "retrievedAt": "2026-04-28T15:08:17Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-circuit-de-monaco",
+    "name": "Formula1.com circuit facts for Circuit de Monaco",
+    "url": "https://www.formula1.com/en/racing/2025/monaco",
+    "retrievedAt": "2026-04-28T15:08:17Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-circuit-de-spa-francorchamps",
+    "name": "Formula1.com circuit facts for Circuit de Spa-Francorchamps",
+    "url": "https://www.formula1.com/en/racing/2025/belgium",
+    "retrievedAt": "2026-04-28T15:08:17Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-circuit-gilles-villeneuve",
+    "name": "Formula1.com circuit facts for Circuit Gilles-Villeneuve",
+    "url": "https://www.formula1.com/en/racing/2025/canada",
+    "retrievedAt": "2026-04-28T15:08:17Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-circuit-of-the-americas",
+    "name": "Formula1.com circuit facts for Circuit of The Americas",
+    "url": "https://www.formula1.com/en/racing/2025/united-states",
+    "retrievedAt": "2026-04-28T15:08:17Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-circuit-paul-ricard",
+    "name": "Formula1.com circuit facts for Circuit Paul Ricard",
+    "url": "https://www.formula1.com/en/racing/2022/france",
+    "retrievedAt": "2026-04-28T15:08:17Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-circuit-zandvoort",
+    "name": "Formula1.com circuit facts for Circuit Zandvoort",
+    "url": "https://www.formula1.com/en/racing/2025/netherlands",
+    "retrievedAt": "2026-04-28T15:08:17Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-hungaroring",
+    "name": "Formula1.com circuit facts for Hungaroring",
+    "url": "https://www.formula1.com/en/racing/2025/hungary",
+    "retrievedAt": "2026-04-28T15:08:17Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-intercity-istanbul-park",
+    "name": "Formula1.com circuit facts for Intercity Istanbul Park",
+    "url": "https://www.formula1.com/en/racing/2021/turkey",
+    "retrievedAt": "2026-04-28T15:08:17Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-jeddah-corniche-circuit",
+    "name": "Formula1.com circuit facts for Jeddah Corniche Circuit",
+    "url": "https://www.formula1.com/en/racing/2025/saudi-arabia",
+    "retrievedAt": "2026-04-28T15:08:17Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-las-vegas-strip-circuit",
+    "name": "Formula1.com circuit facts for Las Vegas Strip Circuit",
+    "url": "https://www.formula1.com/en/racing/2025/las-vegas",
+    "retrievedAt": "2026-04-28T15:08:17Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-lusail-international-circuit",
+    "name": "Formula1.com circuit facts for Lusail International Circuit",
+    "url": "https://www.formula1.com/en/racing/2025/qatar",
+    "retrievedAt": "2026-04-28T15:08:17Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-marina-bay-street-circuit",
+    "name": "Formula1.com circuit facts for Marina Bay Street Circuit",
+    "url": "https://www.formula1.com/en/racing/2025/singapore",
+    "retrievedAt": "2026-04-28T15:08:17Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-miami-international-autodrome",
+    "name": "Formula1.com circuit facts for Miami International Autodrome",
+    "url": "https://www.formula1.com/en/racing/2025/miami",
+    "retrievedAt": "2026-04-28T15:08:17Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-mugello",
+    "name": "Formula1.com circuit facts for Mugello",
+    "url": "https://www.formula1.com/en/racing/2020/tuscany",
+    "retrievedAt": "2026-04-28T15:08:17Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-n-rburgring",
+    "name": "Formula1.com circuit facts for Nürburgring",
+    "url": "https://www.formula1.com/en/racing/2020/germany",
+    "retrievedAt": "2026-04-28T15:17:43Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-red-bull-ring",
+    "name": "Formula1.com circuit facts for Red Bull Ring",
+    "url": "https://www.formula1.com/en/racing/2025/austria",
+    "retrievedAt": "2026-04-28T15:08:17Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-shanghai-international-circuit",
+    "name": "Formula1.com circuit facts for Shanghai International Circuit",
+    "url": "https://www.formula1.com/en/racing/2026/china",
+    "retrievedAt": "2026-04-28T15:08:17Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-silverstone-circuit",
+    "name": "Formula1.com circuit facts for Silverstone Circuit",
+    "url": "https://www.formula1.com/en/racing/2025/great-britain",
+    "retrievedAt": "2026-04-28T15:08:17Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-sochi-autodrom",
+    "name": "Formula1.com circuit facts for Sochi Autodrom",
+    "url": "https://www.formula1.com/en/racing/2021/russia",
+    "retrievedAt": "2026-04-28T15:08:17Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-suzuka-circuit",
+    "name": "Formula1.com circuit facts for Suzuka Circuit",
+    "url": "https://www.formula1.com/en/racing/2026/japan",
+    "retrievedAt": "2026-04-28T15:08:17Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  },
+  {
+    "id": "f1-official-circuit-facts-yas-marina-circuit",
+    "name": "Formula1.com circuit facts for Yas Marina Circuit",
+    "url": "https://www.formula1.com/en/racing/2025/united-arab-emirates",
+    "retrievedAt": "2026-04-28T15:17:43Z",
+    "trustLevel": "official-reference",
+    "notes": "Official Formula1.com racing page facts parsed into PITLINE circuit catalog."
+  }
+]

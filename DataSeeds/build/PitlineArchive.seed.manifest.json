@@ -1,0 +1,20 @@
+{
+  "output": "DataSeeds/build/PitlineArchive.seed.sqlite",
+  "counts": {
+    "data_sources": 369,
+    "drivers": 40,
+    "teams": 17,
+    "circuits": 32,
+    "seasons": 7,
+    "team_season_identities": 71,
+    "driver_team_seasons": 155,
+    "race_weekends": 153,
+    "race_sessions": 110,
+    "race_results": 2681,
+    "qualifying_results": 2677,
+    "sprint_results": 501,
+    "driver_season_standings": 155,
+    "constructor_season_standings": 71
+  },
+  "foreignKeyErrors": []
+}

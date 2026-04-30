@@ -1,0 +1,19 @@
+{
+  "phase": "2A",
+  "updatedAt": "2026-04-29",
+  "goal": "Wire the generated 2026 app snapshot into LocalRepository while preserving MockData.json fallback.",
+  "primaryAppResource": "PITLINE/Resources/PitlineSnapshot.2026.json",
+  "sourceSnapshot": "DataSeeds/build/PitlineSnapshot.2026.json",
+  "fallbackAppResource": "PITLINE/Resources/MockData.json",
+  "repository": "PITLINE/Data/Repository.swift",
+  "publicApiChanged": false,
+  "runtimeSQLiteEnabled": false,
+  "realApiEnabled": false,
+  "widgetExtensionCreated": false,
+  "activityKitExtensionCreated": false,
+  "verification": {
+    "dataQuality": "python3 Scripts/validate_pitline_data_quality.py --year 2026",
+    "xcodebuild": "xcodebuild -project PITLINE.xcodeproj -scheme PITLINE -destination 'generic/platform=iOS' -derivedDataPath /tmp/PITLINE_DerivedData build CODE_SIGNING_ALLOWED=NO",
+    "resourceCheck": "find /tmp/PITLINE_DerivedData -name 'PitlineSnapshot.2026.json' -print"
+  }
+}

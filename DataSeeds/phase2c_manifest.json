@@ -1,0 +1,28 @@
+{
+  "phase": "2C",
+  "updatedAt": "2026-04-29",
+  "goal": "Run the first simulator startup/navigation data sweep after generated snapshot integration.",
+  "appSnapshot": "PITLINE/Resources/PitlineSnapshot.2026.json",
+  "navigationMatrixScript": "Scripts/validate_phase2c_navigation_matrix.py",
+  "runbook": "Docs/PITLINE_DataIntegration_Phase2C_Runbook.md",
+  "simulator": {
+    "device": "iPhone 17 Pro",
+    "udid": "5B3A1A91-84DE-46A0-ADA6-B88CAF99BEE3",
+    "runtime": "iOS 26.4"
+  },
+  "changedRuntimeBehavior": [
+    "CountdownView computes from CountdownFixture.targetAt when available."
+  ],
+  "publicApiChanged": false,
+  "modelFieldsChanged": false,
+  "runtimeSQLiteEnabled": false,
+  "realApiEnabled": false,
+  "widgetExtensionCreated": false,
+  "activityKitExtensionCreated": false,
+  "verification": {
+    "navigationMatrix": "python3 Scripts/validate_phase2c_navigation_matrix.py",
+    "dataQuality": "python3 Scripts/validate_pitline_data_quality.py --year 2026",
+    "simulatorBuild": "xcodebuild -project PITLINE.xcodeproj -scheme PITLINE -destination 'platform=iOS Simulator,id=5B3A1A91-84DE-46A0-ADA6-B88CAF99BEE3' -derivedDataPath /tmp/PITLINE_DerivedData_Sim build CODE_SIGNING_ALLOWED=NO",
+    "iphoneosBuild": "xcodebuild -project PITLINE.xcodeproj -scheme PITLINE -destination 'generic/platform=iOS' -derivedDataPath /tmp/PITLINE_DerivedData build CODE_SIGNING_ALLOWED=NO"
+  }
+}

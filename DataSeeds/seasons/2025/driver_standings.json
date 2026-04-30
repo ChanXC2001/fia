@@ -1,0 +1,191 @@
+[
+  {
+    "id": "2025-driver-standings-1",
+    "year": 2025,
+    "driverId": "lando-norris",
+    "position": 1,
+    "points": 423,
+    "sourceId": "f1-official-2025-drivers",
+    "officialTeamName": "McLaren"
+  },
+  {
+    "id": "2025-driver-standings-10",
+    "year": 2025,
+    "driverId": "fernando-alonso",
+    "position": 10,
+    "points": 56,
+    "sourceId": "f1-official-2025-drivers",
+    "officialTeamName": "Aston Martin"
+  },
+  {
+    "id": "2025-driver-standings-11",
+    "year": 2025,
+    "driverId": "nico-hulkenberg",
+    "position": 11,
+    "points": 51,
+    "sourceId": "f1-official-2025-drivers",
+    "officialTeamName": "Kick Sauber"
+  },
+  {
+    "id": "2025-driver-standings-12",
+    "year": 2025,
+    "driverId": "isack-hadjar",
+    "position": 12,
+    "points": 51,
+    "sourceId": "f1-official-2025-drivers",
+    "officialTeamName": "Racing Bulls"
+  },
+  {
+    "id": "2025-driver-standings-13",
+    "year": 2025,
+    "driverId": "oliver-bearman",
+    "position": 13,
+    "points": 41,
+    "sourceId": "f1-official-2025-drivers",
+    "officialTeamName": "Haas F1 Team"
+  },
+  {
+    "id": "2025-driver-standings-14",
+    "year": 2025,
+    "driverId": "liam-lawson",
+    "position": 14,
+    "points": 38,
+    "sourceId": "f1-official-2025-drivers",
+    "officialTeamName": "Racing Bulls"
+  },
+  {
+    "id": "2025-driver-standings-15",
+    "year": 2025,
+    "driverId": "esteban-ocon",
+    "position": 15,
+    "points": 38,
+    "sourceId": "f1-official-2025-drivers",
+    "officialTeamName": "Haas F1 Team"
+  },
+  {
+    "id": "2025-driver-standings-16",
+    "year": 2025,
+    "driverId": "lance-stroll",
+    "position": 16,
+    "points": 33,
+    "sourceId": "f1-official-2025-drivers",
+    "officialTeamName": "Aston Martin"
+  },
+  {
+    "id": "2025-driver-standings-17",
+    "year": 2025,
+    "driverId": "yuki-tsunoda",
+    "position": 17,
+    "points": 33,
+    "sourceId": "f1-official-2025-drivers",
+    "officialTeamName": "Red Bull Racing"
+  },
+  {
+    "id": "2025-driver-standings-18",
+    "year": 2025,
+    "driverId": "pierre-gasly",
+    "position": 18,
+    "points": 22,
+    "sourceId": "f1-official-2025-drivers",
+    "officialTeamName": "Alpine"
+  },
+  {
+    "id": "2025-driver-standings-19",
+    "year": 2025,
+    "driverId": "gabriel-bortoleto",
+    "position": 19,
+    "points": 19,
+    "sourceId": "f1-official-2025-drivers",
+    "officialTeamName": "Kick Sauber"
+  },
+  {
+    "id": "2025-driver-standings-2",
+    "year": 2025,
+    "driverId": "max-verstappen",
+    "position": 2,
+    "points": 421,
+    "sourceId": "f1-official-2025-drivers",
+    "officialTeamName": "Red Bull Racing"
+  },
+  {
+    "id": "2025-driver-standings-20",
+    "year": 2025,
+    "driverId": "franco-colapinto",
+    "position": 20,
+    "points": 0,
+    "sourceId": "f1-official-2025-drivers",
+    "officialTeamName": "Alpine"
+  },
+  {
+    "id": "2025-driver-standings-21",
+    "year": 2025,
+    "driverId": "jack-doohan",
+    "position": 21,
+    "points": 0,
+    "sourceId": "f1-official-2025-drivers",
+    "officialTeamName": "Alpine"
+  },
+  {
+    "id": "2025-driver-standings-3",
+    "year": 2025,
+    "driverId": "oscar-piastri",
+    "position": 3,
+    "points": 410,
+    "sourceId": "f1-official-2025-drivers",
+    "officialTeamName": "McLaren"
+  },
+  {
+    "id": "2025-driver-standings-4",
+    "year": 2025,
+    "driverId": "george-russell",
+    "position": 4,
+    "points": 319,
+    "sourceId": "f1-official-2025-drivers",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2025-driver-standings-5",
+    "year": 2025,
+    "driverId": "charles-leclerc",
+    "position": 5,
+    "points": 242,
+    "sourceId": "f1-official-2025-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2025-driver-standings-6",
+    "year": 2025,
+    "driverId": "lewis-hamilton",
+    "position": 6,
+    "points": 156,
+    "sourceId": "f1-official-2025-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2025-driver-standings-7",
+    "year": 2025,
+    "driverId": "kimi-antonelli",
+    "position": 7,
+    "points": 150,
+    "sourceId": "f1-official-2025-drivers",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2025-driver-standings-8",
+    "year": 2025,
+    "driverId": "alexander-albon",
+    "position": 8,
+    "points": 73,
+    "sourceId": "f1-official-2025-drivers",
+    "officialTeamName": "Williams"
+  },
+  {
+    "id": "2025-driver-standings-9",
+    "year": 2025,
+    "driverId": "carlos-sainz",
+    "position": 9,
+    "points": 64,
+    "sourceId": "f1-official-2025-drivers",
+    "officialTeamName": "Williams"
+  }
+]

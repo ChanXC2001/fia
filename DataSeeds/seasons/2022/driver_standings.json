@@ -1,0 +1,200 @@
+[
+  {
+    "id": "2022-driver-standings-1",
+    "year": 2022,
+    "driverId": "max-verstappen",
+    "position": 1,
+    "points": 454,
+    "sourceId": "f1-official-2022-drivers",
+    "officialTeamName": "Red Bull Racing RBPT"
+  },
+  {
+    "id": "2022-driver-standings-10",
+    "year": 2022,
+    "driverId": "valtteri-bottas",
+    "position": 10,
+    "points": 49,
+    "sourceId": "f1-official-2022-drivers",
+    "officialTeamName": "Alfa Romeo Ferrari"
+  },
+  {
+    "id": "2022-driver-standings-11",
+    "year": 2022,
+    "driverId": "daniel-ricciardo",
+    "position": 11,
+    "points": 37,
+    "sourceId": "f1-official-2022-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2022-driver-standings-12",
+    "year": 2022,
+    "driverId": "sebastian-vettel",
+    "position": 12,
+    "points": 37,
+    "sourceId": "f1-official-2022-drivers",
+    "officialTeamName": "Aston Martin Aramco Mercedes"
+  },
+  {
+    "id": "2022-driver-standings-13",
+    "year": 2022,
+    "driverId": "kevin-magnussen",
+    "position": 13,
+    "points": 25,
+    "sourceId": "f1-official-2022-drivers",
+    "officialTeamName": "Haas Ferrari"
+  },
+  {
+    "id": "2022-driver-standings-14",
+    "year": 2022,
+    "driverId": "pierre-gasly",
+    "position": 14,
+    "points": 23,
+    "sourceId": "f1-official-2022-drivers",
+    "officialTeamName": "AlphaTauri RBPT"
+  },
+  {
+    "id": "2022-driver-standings-15",
+    "year": 2022,
+    "driverId": "lance-stroll",
+    "position": 15,
+    "points": 18,
+    "sourceId": "f1-official-2022-drivers",
+    "officialTeamName": "Aston Martin Aramco Mercedes"
+  },
+  {
+    "id": "2022-driver-standings-16",
+    "year": 2022,
+    "driverId": "mick-schumacher",
+    "position": 16,
+    "points": 12,
+    "sourceId": "f1-official-2022-drivers",
+    "officialTeamName": "Haas Ferrari"
+  },
+  {
+    "id": "2022-driver-standings-17",
+    "year": 2022,
+    "driverId": "yuki-tsunoda",
+    "position": 17,
+    "points": 12,
+    "sourceId": "f1-official-2022-drivers",
+    "officialTeamName": "AlphaTauri RBPT"
+  },
+  {
+    "id": "2022-driver-standings-18",
+    "year": 2022,
+    "driverId": "zhou-guanyu",
+    "position": 18,
+    "points": 6,
+    "sourceId": "f1-official-2022-drivers",
+    "officialTeamName": "Alfa Romeo Ferrari"
+  },
+  {
+    "id": "2022-driver-standings-19",
+    "year": 2022,
+    "driverId": "alexander-albon",
+    "position": 19,
+    "points": 4,
+    "sourceId": "f1-official-2022-drivers",
+    "officialTeamName": "Williams Mercedes"
+  },
+  {
+    "id": "2022-driver-standings-2",
+    "year": 2022,
+    "driverId": "charles-leclerc",
+    "position": 2,
+    "points": 308,
+    "sourceId": "f1-official-2022-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2022-driver-standings-20",
+    "year": 2022,
+    "driverId": "nicholas-latifi",
+    "position": 20,
+    "points": 2,
+    "sourceId": "f1-official-2022-drivers",
+    "officialTeamName": "Williams Mercedes"
+  },
+  {
+    "id": "2022-driver-standings-21",
+    "year": 2022,
+    "driverId": "nyck-de-vries",
+    "position": 21,
+    "points": 2,
+    "sourceId": "f1-official-2022-drivers",
+    "officialTeamName": "Williams Mercedes"
+  },
+  {
+    "id": "2022-driver-standings-22",
+    "year": 2022,
+    "driverId": "nico-hulkenberg",
+    "position": 22,
+    "points": 0,
+    "sourceId": "f1-official-2022-drivers",
+    "officialTeamName": "Aston Martin Aramco Mercedes"
+  },
+  {
+    "id": "2022-driver-standings-3",
+    "year": 2022,
+    "driverId": "sergio-perez",
+    "position": 3,
+    "points": 305,
+    "sourceId": "f1-official-2022-drivers",
+    "officialTeamName": "Red Bull Racing RBPT"
+  },
+  {
+    "id": "2022-driver-standings-4",
+    "year": 2022,
+    "driverId": "george-russell",
+    "position": 4,
+    "points": 275,
+    "sourceId": "f1-official-2022-drivers",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2022-driver-standings-5",
+    "year": 2022,
+    "driverId": "carlos-sainz",
+    "position": 5,
+    "points": 246,
+    "sourceId": "f1-official-2022-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2022-driver-standings-6",
+    "year": 2022,
+    "driverId": "lewis-hamilton",
+    "position": 6,
+    "points": 240,
+    "sourceId": "f1-official-2022-drivers",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2022-driver-standings-7",
+    "year": 2022,
+    "driverId": "lando-norris",
+    "position": 7,
+    "points": 122,
+    "sourceId": "f1-official-2022-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2022-driver-standings-8",
+    "year": 2022,
+    "driverId": "esteban-ocon",
+    "position": 8,
+    "points": 92,
+    "sourceId": "f1-official-2022-drivers",
+    "officialTeamName": "Alpine Renault"
+  },
+  {
+    "id": "2022-driver-standings-9",
+    "year": 2022,
+    "driverId": "fernando-alonso",
+    "position": 9,
+    "points": 81,
+    "sourceId": "f1-official-2022-drivers",
+    "officialTeamName": "Alpine Renault"
+  }
+]

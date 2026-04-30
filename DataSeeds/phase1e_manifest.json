@@ -1,0 +1,20 @@
+{
+  "updatedAt": "2026-04-30T05:58:28Z",
+  "year": 2026,
+  "overall": "pass",
+  "outputs": {
+    "json": "DataSeeds/build/PitlineDataQuality.2026.json",
+    "markdown": "DataSeeds/build/PitlineDataQuality.2026.md"
+  },
+  "issueCounts": {
+    "blocker": 0,
+    "warning": 0,
+    "info": 0
+  },
+  "swiftCodableDecode": {
+    "status": "pass",
+    "snapshot": "DataSeeds/build/PitlineSnapshot.2026.json",
+    "model": "PITLINE/Models/PitlineModels.swift",
+    "note": "Validated with a temporary Swift decode checker in /private/tmp; no app source files were modified."
+  }
+}

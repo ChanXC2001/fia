@@ -1,0 +1,92 @@
+[
+  {
+    "id": "2021-constructor-standings-1",
+    "year": 2021,
+    "teamId": "mercedes",
+    "position": 1,
+    "points": 613.5,
+    "sourceId": "f1-official-2021-constructors",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2021-constructor-standings-2",
+    "year": 2021,
+    "teamId": "red-bull",
+    "position": 2,
+    "points": 585.5,
+    "sourceId": "f1-official-2021-constructors",
+    "officialTeamName": "Red Bull Racing Honda"
+  },
+  {
+    "id": "2021-constructor-standings-3",
+    "year": 2021,
+    "teamId": "ferrari",
+    "position": 3,
+    "points": 323.5,
+    "sourceId": "f1-official-2021-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2021-constructor-standings-4",
+    "year": 2021,
+    "teamId": "mclaren",
+    "position": 4,
+    "points": 275,
+    "sourceId": "f1-official-2021-constructors",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2021-constructor-standings-5",
+    "year": 2021,
+    "teamId": "alpine",
+    "position": 5,
+    "points": 155,
+    "sourceId": "f1-official-2021-constructors",
+    "officialTeamName": "Alpine Renault"
+  },
+  {
+    "id": "2021-constructor-standings-6",
+    "year": 2021,
+    "teamId": "alphatauri",
+    "position": 6,
+    "points": 142,
+    "sourceId": "f1-official-2021-constructors",
+    "officialTeamName": "AlphaTauri Honda"
+  },
+  {
+    "id": "2021-constructor-standings-7",
+    "year": 2021,
+    "teamId": "aston-martin",
+    "position": 7,
+    "points": 77,
+    "sourceId": "f1-official-2021-constructors",
+    "officialTeamName": "Aston Martin Mercedes"
+  },
+  {
+    "id": "2021-constructor-standings-8",
+    "year": 2021,
+    "teamId": "williams",
+    "position": 8,
+    "points": 23,
+    "sourceId": "f1-official-2021-constructors",
+    "officialTeamName": "Williams Mercedes"
+  },
+  {
+    "id": "2021-constructor-standings-9",
+    "year": 2021,
+    "teamId": "alfa-romeo",
+    "position": 9,
+    "points": 13,
+    "sourceId": "f1-official-2021-constructors",
+    "officialTeamName": "Alfa Romeo Racing Ferrari"
+  },
+  {
+    "id": "2021-constructor-standings-10",
+    "year": 2021,
+    "teamId": "haas",
+    "position": 10,
+    "points": 0,
+    "sourceId": "f1-official-2021-constructors",
+    "officialTeamName": "Haas Ferrari"
+  }
+]

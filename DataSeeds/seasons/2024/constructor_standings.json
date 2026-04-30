@@ -1,0 +1,92 @@
+[
+  {
+    "id": "2024-constructor-standings-1",
+    "year": 2024,
+    "teamId": "mclaren",
+    "position": 1,
+    "points": 666,
+    "sourceId": "f1-official-2024-constructors",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2024-constructor-standings-2",
+    "year": 2024,
+    "teamId": "ferrari",
+    "position": 2,
+    "points": 652,
+    "sourceId": "f1-official-2024-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2024-constructor-standings-3",
+    "year": 2024,
+    "teamId": "red-bull",
+    "position": 3,
+    "points": 589,
+    "sourceId": "f1-official-2024-constructors",
+    "officialTeamName": "Red Bull Racing Honda RBPT"
+  },
+  {
+    "id": "2024-constructor-standings-4",
+    "year": 2024,
+    "teamId": "mercedes",
+    "position": 4,
+    "points": 468,
+    "sourceId": "f1-official-2024-constructors",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2024-constructor-standings-5",
+    "year": 2024,
+    "teamId": "aston-martin",
+    "position": 5,
+    "points": 94,
+    "sourceId": "f1-official-2024-constructors",
+    "officialTeamName": "Aston Martin Aramco Mercedes"
+  },
+  {
+    "id": "2024-constructor-standings-6",
+    "year": 2024,
+    "teamId": "alpine",
+    "position": 6,
+    "points": 65,
+    "sourceId": "f1-official-2024-constructors",
+    "officialTeamName": "Alpine Renault"
+  },
+  {
+    "id": "2024-constructor-standings-7",
+    "year": 2024,
+    "teamId": "haas",
+    "position": 7,
+    "points": 58,
+    "sourceId": "f1-official-2024-constructors",
+    "officialTeamName": "Haas Ferrari"
+  },
+  {
+    "id": "2024-constructor-standings-8",
+    "year": 2024,
+    "teamId": "rb",
+    "position": 8,
+    "points": 46,
+    "sourceId": "f1-official-2024-constructors",
+    "officialTeamName": "RB Honda RBPT"
+  },
+  {
+    "id": "2024-constructor-standings-9",
+    "year": 2024,
+    "teamId": "williams",
+    "position": 9,
+    "points": 17,
+    "sourceId": "f1-official-2024-constructors",
+    "officialTeamName": "Williams Mercedes"
+  },
+  {
+    "id": "2024-constructor-standings-10",
+    "year": 2024,
+    "teamId": "sauber",
+    "position": 10,
+    "points": 4,
+    "sourceId": "f1-official-2024-constructors",
+    "officialTeamName": "Kick Sauber Ferrari"
+  }
+]

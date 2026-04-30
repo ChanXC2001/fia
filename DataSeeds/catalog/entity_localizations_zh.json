@@ -1,0 +1,401 @@
+{
+  "driverAliases": {
+    "guanyu-zhou": "zhou-guanyu",
+    "kimi-r-ikk-nen": "kimi-raikkonen"
+  },
+  "drivers": {
+    "alexander-albon": "亚历山大·阿尔本",
+    "antonio-giovinazzi": "安东尼奥·吉奥维纳兹",
+    "arvid-lindblad": "阿尔维德·林德布拉德",
+    "carlos-sainz": "卡洛斯·塞恩斯",
+    "charles-leclerc": "夏尔·勒克莱尔",
+    "daniel-ricciardo": "丹尼尔·里卡多",
+    "daniil-kvyat": "丹尼尔·科维亚特",
+    "esteban-ocon": "埃斯特班·奥康",
+    "fernando-alonso": "费尔南多·阿隆索",
+    "franco-colapinto": "弗朗科·科拉平托",
+    "gabriel-bortoleto": "加布里埃尔·博托莱托",
+    "george-russell": "乔治·拉塞尔",
+    "isack-hadjar": "伊萨克·哈贾尔",
+    "jack-aitken": "杰克·艾特肯",
+    "jack-doohan": "杰克·杜汉",
+    "kevin-magnussen": "凯文·马格努森",
+    "kimi-antonelli": "基米·安东内利",
+    "kimi-raikkonen": "基米·莱科宁",
+    "lance-stroll": "兰斯·斯特罗尔",
+    "lando-norris": "兰多·诺里斯",
+    "lewis-hamilton": "刘易斯·汉密尔顿",
+    "liam-lawson": "利亚姆·劳森",
+    "logan-sargeant": "洛根·萨金特",
+    "max-verstappen": "马克斯·维斯塔潘",
+    "mick-schumacher": "米克·舒马赫",
+    "nicholas-latifi": "尼古拉斯·拉提菲",
+    "nico-hulkenberg": "尼科·霍肯伯格",
+    "nikita-mazepin": "尼基塔·马泽平",
+    "nyck-de-vries": "尼克·德弗里斯",
+    "oliver-bearman": "奥利弗·贝尔曼",
+    "oscar-piastri": "奥斯卡·皮亚斯特里",
+    "pierre-gasly": "皮埃尔·加斯利",
+    "pietro-fittipaldi": "彼得罗·菲蒂帕尔迪",
+    "robert-kubica": "罗伯特·库比卡",
+    "romain-grosjean": "罗曼·格罗斯让",
+    "sebastian-vettel": "塞巴斯蒂安·维特尔",
+    "sergio-perez": "塞尔吉奥·佩雷兹",
+    "valtteri-bottas": "瓦尔特里·博塔斯",
+    "yuki-tsunoda": "角田裕毅",
+    "zhou-guanyu": "周冠宇"
+  },
+  "teams": {
+    "alfa-romeo": {
+      "displayNameZh": "阿尔法·罗密欧",
+      "displayNameEn": "Alfa Romeo",
+      "code": "ALF",
+      "country": "瑞士",
+      "countryCode": "CH",
+      "primaryColor": "#900000",
+      "accentColor": "#f4d03f"
+    },
+    "alphatauri": {
+      "displayNameZh": "阿尔法托利",
+      "displayNameEn": "AlphaTauri",
+      "code": "AT",
+      "country": "意大利",
+      "countryCode": "IT",
+      "primaryColor": "#2b4562",
+      "accentColor": "#ffffff"
+    },
+    "alpine": {
+      "displayNameZh": "阿尔派",
+      "displayNameEn": "Alpine",
+      "code": "ALP",
+      "country": "法国",
+      "countryCode": "FR",
+      "primaryColor": "#2293d1",
+      "accentColor": "#ff87bc"
+    },
+    "aston-martin": {
+      "displayNameZh": "阿斯顿·马丁",
+      "displayNameEn": "Aston Martin",
+      "code": "AMR",
+      "country": "英国",
+      "countryCode": "GB",
+      "primaryColor": "#006f62",
+      "accentColor": "#cedc00"
+    },
+    "audi": {
+      "displayNameZh": "奥迪",
+      "displayNameEn": "Audi",
+      "code": "AUD",
+      "country": "德国",
+      "countryCode": "DE",
+      "primaryColor": "#52e252",
+      "accentColor": "#c9ffc9"
+    },
+    "cadillac": {
+      "displayNameZh": "凯迪拉克",
+      "displayNameEn": "Cadillac",
+      "code": "CAD",
+      "country": "美国",
+      "countryCode": "US",
+      "primaryColor": "#111827",
+      "accentColor": "#d1d5db"
+    },
+    "ferrari": {
+      "displayNameZh": "法拉利",
+      "displayNameEn": "Ferrari",
+      "code": "FER",
+      "country": "意大利",
+      "countryCode": "IT",
+      "primaryColor": "#e80020",
+      "accentColor": "#ffc0c5"
+    },
+    "haas": {
+      "displayNameZh": "哈斯",
+      "displayNameEn": "Haas",
+      "code": "HAA",
+      "country": "美国",
+      "countryCode": "US",
+      "primaryColor": "#b6babd",
+      "accentColor": "#ffffff"
+    },
+    "mclaren": {
+      "displayNameZh": "迈凯伦",
+      "displayNameEn": "McLaren",
+      "code": "MCL",
+      "country": "英国",
+      "countryCode": "GB",
+      "primaryColor": "#ff8000",
+      "accentColor": "#ffd0a3"
+    },
+    "mercedes": {
+      "displayNameZh": "梅赛德斯",
+      "displayNameEn": "Mercedes",
+      "code": "MER",
+      "country": "德国",
+      "countryCode": "DE",
+      "primaryColor": "#00a19c",
+      "accentColor": "#baf7f0"
+    },
+    "racing-bulls": {
+      "displayNameZh": "Racing Bulls",
+      "displayNameEn": "Racing Bulls",
+      "code": "RB",
+      "country": "意大利",
+      "countryCode": "IT",
+      "primaryColor": "#1634cb",
+      "accentColor": "#d4defd"
+    },
+    "racing-point": {
+      "displayNameZh": "赛点",
+      "displayNameEn": "Racing Point",
+      "code": "RPF",
+      "country": "英国",
+      "countryCode": "GB",
+      "primaryColor": "#f596c8",
+      "accentColor": "#ffffff"
+    },
+    "rb": {
+      "displayNameZh": "RB",
+      "displayNameEn": "RB",
+      "code": "RB",
+      "country": "意大利",
+      "countryCode": "IT",
+      "primaryColor": "#1634cb",
+      "accentColor": "#d4defd"
+    },
+    "red-bull": {
+      "displayNameZh": "红牛车队",
+      "displayNameEn": "Red Bull Racing",
+      "code": "RBR",
+      "country": "奥地利",
+      "countryCode": "AT",
+      "primaryColor": "#1e41ff",
+      "accentColor": "#fcd700"
+    },
+    "renault": {
+      "displayNameZh": "雷诺",
+      "displayNameEn": "Renault",
+      "code": "REN",
+      "country": "法国",
+      "countryCode": "FR",
+      "primaryColor": "#fff500",
+      "accentColor": "#111111"
+    },
+    "sauber": {
+      "displayNameZh": "索伯",
+      "displayNameEn": "Sauber",
+      "code": "SAU",
+      "country": "瑞士",
+      "countryCode": "CH",
+      "primaryColor": "#52e252",
+      "accentColor": "#111111"
+    },
+    "williams": {
+      "displayNameZh": "威廉姆斯",
+      "displayNameEn": "Williams",
+      "code": "WIL",
+      "country": "英国",
+      "countryCode": "GB",
+      "primaryColor": "#00a3e0",
+      "accentColor": "#b7e8ff"
+    }
+  },
+  "circuits": {
+    "albert-park-grand-prix-circuit": {
+      "displayNameZh": "阿尔伯特公园赛道",
+      "country": "澳大利亚",
+      "countryCode": "AU"
+    },
+    "aut-dromo-hermanos-rodr-guez": {
+      "displayNameZh": "罗德里格斯兄弟赛道",
+      "country": "墨西哥",
+      "countryCode": "MX"
+    },
+    "aut-dromo-internacional-do-algarve": {
+      "displayNameZh": "阿尔加维国际赛道",
+      "country": "葡萄牙",
+      "countryCode": "PT"
+    },
+    "aut-dromo-jos-carlos-pace": {
+      "displayNameZh": "若泽·卡洛斯·帕塞赛道",
+      "country": "巴西",
+      "countryCode": "BR"
+    },
+    "autodromo-internazionale-enzo-e-dino-ferrari": {
+      "displayNameZh": "恩佐与迪诺·法拉利赛道",
+      "country": "意大利",
+      "countryCode": "IT"
+    },
+    "autodromo-nazionale-monza": {
+      "displayNameZh": "蒙扎国家赛车场",
+      "country": "意大利",
+      "countryCode": "IT"
+    },
+    "bahrain-international-circuit": {
+      "displayNameZh": "巴林国际赛道",
+      "country": "巴林",
+      "countryCode": "BH"
+    },
+    "bahrain-international-circuit-outer-track": {
+      "displayNameZh": "巴林国际赛道外圈",
+      "country": "巴林",
+      "countryCode": "BH"
+    },
+    "baku-city-circuit": {
+      "displayNameZh": "巴库城市赛道",
+      "country": "阿塞拜疆",
+      "countryCode": "AZ"
+    },
+    "circuit-de-barcelona-catalunya": {
+      "displayNameZh": "巴塞罗那-加泰罗尼亚赛道",
+      "country": "西班牙",
+      "countryCode": "ES"
+    },
+    "circuit-de-monaco": {
+      "displayNameZh": "摩纳哥赛道",
+      "country": "摩纳哥",
+      "countryCode": "MC"
+    },
+    "circuit-de-spa-francorchamps": {
+      "displayNameZh": "斯帕-弗朗科尔尚赛道",
+      "country": "比利时",
+      "countryCode": "BE"
+    },
+    "circuit-gilles-villeneuve": {
+      "displayNameZh": "吉尔·维伦纽夫赛道",
+      "country": "加拿大",
+      "countryCode": "CA"
+    },
+    "circuit-of-the-americas": {
+      "displayNameZh": "美洲赛道",
+      "country": "美国",
+      "countryCode": "US"
+    },
+    "circuit-paul-ricard": {
+      "displayNameZh": "保罗·里卡尔赛道",
+      "country": "法国",
+      "countryCode": "FR"
+    },
+    "circuit-zandvoort": {
+      "displayNameZh": "赞德沃特赛道",
+      "country": "荷兰",
+      "countryCode": "NL"
+    },
+    "hungaroring": {
+      "displayNameZh": "亨格罗宁赛道",
+      "country": "匈牙利",
+      "countryCode": "HU"
+    },
+    "intercity-istanbul-park": {
+      "displayNameZh": "伊斯坦布尔公园赛道",
+      "country": "土耳其",
+      "countryCode": "TR"
+    },
+    "jeddah-corniche-circuit": {
+      "displayNameZh": "吉达滨海赛道",
+      "country": "沙特阿拉伯",
+      "countryCode": "SA"
+    },
+    "las-vegas-strip-circuit": {
+      "displayNameZh": "拉斯维加斯大道赛道",
+      "country": "美国",
+      "countryCode": "US"
+    },
+    "lusail-international-circuit": {
+      "displayNameZh": "卢赛尔国际赛道",
+      "country": "卡塔尔",
+      "countryCode": "QA"
+    },
+    "marina-bay-street-circuit": {
+      "displayNameZh": "滨海湾街道赛道",
+      "country": "新加坡",
+      "countryCode": "SG"
+    },
+    "miami-international-autodrome": {
+      "displayNameZh": "迈阿密国际赛道",
+      "country": "美国",
+      "countryCode": "US"
+    },
+    "mugello": {
+      "displayNameZh": "穆杰罗赛道",
+      "country": "意大利",
+      "countryCode": "IT"
+    },
+    "n-rburgring": {
+      "displayNameZh": "纽博格林赛道",
+      "country": "德国",
+      "countryCode": "DE"
+    },
+    "red-bull-ring": {
+      "displayNameZh": "红牛环",
+      "country": "奥地利",
+      "countryCode": "AT"
+    },
+    "shanghai-international-circuit": {
+      "displayNameZh": "上海国际赛车场",
+      "country": "中国",
+      "countryCode": "CN"
+    },
+    "silverstone-circuit": {
+      "displayNameZh": "银石赛道",
+      "country": "英国",
+      "countryCode": "GB"
+    },
+    "sochi-autodrom": {
+      "displayNameZh": "索契赛车场",
+      "country": "俄罗斯",
+      "countryCode": "RU"
+    },
+    "suzuka-circuit": {
+      "displayNameZh": "铃鹿赛道",
+      "country": "日本",
+      "countryCode": "JP"
+    },
+    "yas-marina-circuit": {
+      "displayNameZh": "亚斯码头赛道",
+      "country": "阿拉伯联合酋长国",
+      "countryCode": "AE"
+    },
+    "madring": {
+      "displayNameZh": "Madring 马德里赛道",
+      "country": "西班牙",
+      "countryCode": "ES"
+    }
+  },
+  "grandPrix": {
+    "70th Anniversary": "70 周年",
+    "Abu Dhabi": "阿布扎比",
+    "Australia": "澳大利亚",
+    "Austria": "奥地利",
+    "Azerbaijan": "阿塞拜疆",
+    "Bahrain": "巴林",
+    "Belgium": "比利时",
+    "Brazil": "巴西",
+    "Canada": "加拿大",
+    "China": "中国",
+    "Eifel": "艾费尔",
+    "Emilia-Romagna": "艾米利亚-罗马涅",
+    "France": "法国",
+    "Great Britain": "英国",
+    "Hungary": "匈牙利",
+    "Italy": "意大利",
+    "Japan": "日本",
+    "Las Vegas": "拉斯维加斯",
+    "Mexico": "墨西哥",
+    "Miami": "迈阿密",
+    "Monaco": "摩纳哥",
+    "Netherlands": "荷兰",
+    "Portugal": "葡萄牙",
+    "Qatar": "卡塔尔",
+    "Russia": "俄罗斯",
+    "Sakhir": "萨基尔",
+    "Saudi Arabia": "沙特阿拉伯",
+    "Singapore": "新加坡",
+    "Spain": "西班牙",
+    "Styria": "施蒂利亚",
+    "Turkey": "土耳其",
+    "Tuscany": "托斯卡纳",
+    "United States": "美国",
+    "Barcelona-Catalunya": "巴塞罗那-加泰罗尼亚"
+  }
+}

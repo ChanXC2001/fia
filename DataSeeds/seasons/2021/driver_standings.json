@@ -1,0 +1,191 @@
+[
+  {
+    "id": "2021-driver-standings-1",
+    "year": 2021,
+    "driverId": "max-verstappen",
+    "position": 1,
+    "points": 395.5,
+    "sourceId": "f1-official-2021-drivers",
+    "officialTeamName": "Red Bull Racing Honda"
+  },
+  {
+    "id": "2021-driver-standings-10",
+    "year": 2021,
+    "driverId": "fernando-alonso",
+    "position": 10,
+    "points": 81,
+    "sourceId": "f1-official-2021-drivers",
+    "officialTeamName": "Alpine Renault"
+  },
+  {
+    "id": "2021-driver-standings-11",
+    "year": 2021,
+    "driverId": "esteban-ocon",
+    "position": 11,
+    "points": 74,
+    "sourceId": "f1-official-2021-drivers",
+    "officialTeamName": "Alpine Renault"
+  },
+  {
+    "id": "2021-driver-standings-12",
+    "year": 2021,
+    "driverId": "sebastian-vettel",
+    "position": 12,
+    "points": 43,
+    "sourceId": "f1-official-2021-drivers",
+    "officialTeamName": "Aston Martin Mercedes"
+  },
+  {
+    "id": "2021-driver-standings-13",
+    "year": 2021,
+    "driverId": "lance-stroll",
+    "position": 13,
+    "points": 34,
+    "sourceId": "f1-official-2021-drivers",
+    "officialTeamName": "Aston Martin Mercedes"
+  },
+  {
+    "id": "2021-driver-standings-14",
+    "year": 2021,
+    "driverId": "yuki-tsunoda",
+    "position": 14,
+    "points": 32,
+    "sourceId": "f1-official-2021-drivers",
+    "officialTeamName": "AlphaTauri Honda"
+  },
+  {
+    "id": "2021-driver-standings-15",
+    "year": 2021,
+    "driverId": "george-russell",
+    "position": 15,
+    "points": 16,
+    "sourceId": "f1-official-2021-drivers",
+    "officialTeamName": "Williams Mercedes"
+  },
+  {
+    "id": "2021-driver-standings-16",
+    "year": 2021,
+    "driverId": "kimi-raikkonen",
+    "position": 16,
+    "points": 10,
+    "sourceId": "f1-official-2021-drivers",
+    "officialTeamName": "Alfa Romeo Racing Ferrari"
+  },
+  {
+    "id": "2021-driver-standings-17",
+    "year": 2021,
+    "driverId": "nicholas-latifi",
+    "position": 17,
+    "points": 7,
+    "sourceId": "f1-official-2021-drivers",
+    "officialTeamName": "Williams Mercedes"
+  },
+  {
+    "id": "2021-driver-standings-18",
+    "year": 2021,
+    "driverId": "antonio-giovinazzi",
+    "position": 18,
+    "points": 3,
+    "sourceId": "f1-official-2021-drivers",
+    "officialTeamName": "Alfa Romeo Racing Ferrari"
+  },
+  {
+    "id": "2021-driver-standings-19",
+    "year": 2021,
+    "driverId": "mick-schumacher",
+    "position": 19,
+    "points": 0,
+    "sourceId": "f1-official-2021-drivers",
+    "officialTeamName": "Haas Ferrari"
+  },
+  {
+    "id": "2021-driver-standings-2",
+    "year": 2021,
+    "driverId": "lewis-hamilton",
+    "position": 2,
+    "points": 387.5,
+    "sourceId": "f1-official-2021-drivers",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2021-driver-standings-20",
+    "year": 2021,
+    "driverId": "robert-kubica",
+    "position": 20,
+    "points": 0,
+    "sourceId": "f1-official-2021-drivers",
+    "officialTeamName": "Alfa Romeo Racing Ferrari"
+  },
+  {
+    "id": "2021-driver-standings-21",
+    "year": 2021,
+    "driverId": "nikita-mazepin",
+    "position": 21,
+    "points": 0,
+    "sourceId": "f1-official-2021-drivers",
+    "officialTeamName": "Haas Ferrari"
+  },
+  {
+    "id": "2021-driver-standings-3",
+    "year": 2021,
+    "driverId": "valtteri-bottas",
+    "position": 3,
+    "points": 226,
+    "sourceId": "f1-official-2021-drivers",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2021-driver-standings-4",
+    "year": 2021,
+    "driverId": "sergio-perez",
+    "position": 4,
+    "points": 190,
+    "sourceId": "f1-official-2021-drivers",
+    "officialTeamName": "Red Bull Racing Honda"
+  },
+  {
+    "id": "2021-driver-standings-5",
+    "year": 2021,
+    "driverId": "carlos-sainz",
+    "position": 5,
+    "points": 164.5,
+    "sourceId": "f1-official-2021-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2021-driver-standings-6",
+    "year": 2021,
+    "driverId": "lando-norris",
+    "position": 6,
+    "points": 160,
+    "sourceId": "f1-official-2021-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2021-driver-standings-7",
+    "year": 2021,
+    "driverId": "charles-leclerc",
+    "position": 7,
+    "points": 159,
+    "sourceId": "f1-official-2021-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2021-driver-standings-8",
+    "year": 2021,
+    "driverId": "daniel-ricciardo",
+    "position": 8,
+    "points": 115,
+    "sourceId": "f1-official-2021-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2021-driver-standings-9",
+    "year": 2021,
+    "driverId": "pierre-gasly",
+    "position": 9,
+    "points": 110,
+    "sourceId": "f1-official-2021-drivers",
+    "officialTeamName": "AlphaTauri Honda"
+  }
+]

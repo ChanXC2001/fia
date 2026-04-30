@@ -1,0 +1,47 @@
+{
+  "retrievedAt": "2026-04-28T14:58:12Z",
+  "years": {
+    "2020": {
+      "races": 17,
+      "raceResults": 340,
+      "qualifyingResults": 340,
+      "sprintResults": 0
+    },
+    "2021": {
+      "races": 22,
+      "raceResults": 439,
+      "qualifyingResults": 438,
+      "sprintResults": 60
+    },
+    "2022": {
+      "races": 22,
+      "raceResults": 439,
+      "qualifyingResults": 439,
+      "sprintResults": 60
+    },
+    "2023": {
+      "races": 22,
+      "raceResults": 439,
+      "qualifyingResults": 440,
+      "sprintResults": 119
+    },
+    "2024": {
+      "races": 24,
+      "raceResults": 479,
+      "qualifyingResults": 478,
+      "sprintResults": 120
+    },
+    "2025": {
+      "races": 24,
+      "raceResults": 479,
+      "qualifyingResults": 479,
+      "sprintResults": 120
+    },
+    "2026": {
+      "races": 3,
+      "raceResults": 66,
+      "qualifyingResults": 63,
+      "sprintResults": 22
+    }
+  }
+}

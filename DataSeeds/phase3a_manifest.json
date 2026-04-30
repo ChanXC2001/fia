@@ -1,0 +1,50 @@
+{
+  "phase": "3A",
+  "updatedAt": "2026-04-29",
+  "goal": "Lock Phase 2D/2E invariants as Swift Testing unit tests; promote xcodebuild test from informational to authoritative.",
+  "appSnapshot": "PITLINE/Resources/PitlineSnapshot.2026.json",
+  "runbook": "Docs/PITLINE_DataIntegration_Phase3A_Runbook.md",
+  "validatorScript": "Scripts/validate_phase3a_test_coverage.py",
+  "testsDirectory": "PITLINETests/",
+  "testTargetName": "PITLINETests",
+  "testTargetProductType": "com.apple.product-type.bundle.unit-test",
+  "testHost": "$(BUILT_PRODUCTS_DIR)/PITLINE.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PITLINE",
+  "changedRuntimeBehavior": [],
+  "publicApiChanged": false,
+  "modelFieldsChanged": false,
+  "runtimeSQLiteEnabled": false,
+  "realApiEnabled": false,
+  "widgetExtensionCreated": false,
+  "activityKitExtensionCreated": false,
+  "xcodeprojModified": true,
+  "xcodeprojBackup": "PITLINE.xcodeproj/project.pbxproj.backup-pre-phase3a",
+  "xcodeprojFormat": "xml-plist",
+  "xcodeprojNote": "Xcode GUI will rewrite to OpenStep ASCII on next open+save; xcodebuild accepts both.",
+  "testCounts": {
+    "suites": 8,
+    "explicitTestAnnotations": 19,
+    "totalCasesIncludingParameterized": 22,
+    "minimumTargeted": 12
+  },
+  "verification": {
+    "phase3aCoverage": "python3 Scripts/validate_phase3a_test_coverage.py",
+    "runAllTests": "xcodebuild test -project PITLINE.xcodeproj -scheme PITLINE -destination 'platform=iOS Simulator,id=5B3A1A91-84DE-46A0-ADA6-B88CAF99BEE3' -derivedDataPath /tmp/PITLINE_DerivedData_Test CODE_SIGNING_ALLOWED=NO",
+    "uiTimeSurface": "python3 Scripts/validate_phase2e_ui_time_surface.py",
+    "timeSemantics": "python3 Scripts/validate_phase2d_time_semantics.py",
+    "navigationMatrix": "python3 Scripts/validate_phase2c_navigation_matrix.py",
+    "appSnapshotCompatibility": "python3 Scripts/validate_phase2b_app_snapshot.py",
+    "dataQuality": "python3 Scripts/validate_pitline_data_quality.py --year 2026",
+    "iphoneosBuild": "xcodebuild -project PITLINE.xcodeproj -scheme PITLINE -destination 'generic/platform=iOS' -derivedDataPath /tmp/PITLINE_DerivedData build CODE_SIGNING_ALLOWED=NO"
+  },
+  "testCoverage": {
+    "PitlineInstantDecoder": ["decodesZSuffix", "decodesFractionalSeconds", "decodesObjectFormWithTimeZone"],
+    "DisplayTimeReference": ["modernBranchReturnsDeviceLocal", "legacyBranchReturnsTimezoneString"],
+    "DisplayLocalStartFallback": ["fallsBackWhenNoStructuredTime"],
+    "SessionDisplay": ["sessionWithStructuredTime", "sessionFallback"],
+    "Repository": ["snapshotLoadsExpectedShape", "referenceRaceHasStructuredTime", "indexedLookupConsistency", "driversByTeamIndexPopulated"],
+    "AppStoreTimeZoneObservation": ["initialRevisionIsZero", "revisionIncrementsOnNotification"],
+    "TimezoneRendering": ["miamiPerTimeZone (5 zones parameterized)"],
+    "CountdownLogic": ["negativeClampsToZero", "dayBoundary", "phase2EBaselineCountdown"]
+  },
+  "phase2ScreenshotMatrixSupersededBy": "PITLINETests/TimezoneRenderingTests.swift::miamiPerTimeZone"
+}

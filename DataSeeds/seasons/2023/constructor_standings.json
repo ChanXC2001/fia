@@ -1,0 +1,92 @@
+[
+  {
+    "id": "2023-constructor-standings-1",
+    "year": 2023,
+    "teamId": "red-bull",
+    "position": 1,
+    "points": 860,
+    "sourceId": "f1-official-2023-constructors",
+    "officialTeamName": "Red Bull Racing Honda RBPT"
+  },
+  {
+    "id": "2023-constructor-standings-2",
+    "year": 2023,
+    "teamId": "mercedes",
+    "position": 2,
+    "points": 409,
+    "sourceId": "f1-official-2023-constructors",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2023-constructor-standings-3",
+    "year": 2023,
+    "teamId": "ferrari",
+    "position": 3,
+    "points": 406,
+    "sourceId": "f1-official-2023-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2023-constructor-standings-4",
+    "year": 2023,
+    "teamId": "mclaren",
+    "position": 4,
+    "points": 302,
+    "sourceId": "f1-official-2023-constructors",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2023-constructor-standings-5",
+    "year": 2023,
+    "teamId": "aston-martin",
+    "position": 5,
+    "points": 280,
+    "sourceId": "f1-official-2023-constructors",
+    "officialTeamName": "Aston Martin Aramco Mercedes"
+  },
+  {
+    "id": "2023-constructor-standings-6",
+    "year": 2023,
+    "teamId": "alpine",
+    "position": 6,
+    "points": 120,
+    "sourceId": "f1-official-2023-constructors",
+    "officialTeamName": "Alpine Renault"
+  },
+  {
+    "id": "2023-constructor-standings-7",
+    "year": 2023,
+    "teamId": "williams",
+    "position": 7,
+    "points": 28,
+    "sourceId": "f1-official-2023-constructors",
+    "officialTeamName": "Williams Mercedes"
+  },
+  {
+    "id": "2023-constructor-standings-8",
+    "year": 2023,
+    "teamId": "alphatauri",
+    "position": 8,
+    "points": 25,
+    "sourceId": "f1-official-2023-constructors",
+    "officialTeamName": "AlphaTauri Honda RBPT"
+  },
+  {
+    "id": "2023-constructor-standings-9",
+    "year": 2023,
+    "teamId": "alfa-romeo",
+    "position": 9,
+    "points": 16,
+    "sourceId": "f1-official-2023-constructors",
+    "officialTeamName": "Alfa Romeo Ferrari"
+  },
+  {
+    "id": "2023-constructor-standings-10",
+    "year": 2023,
+    "teamId": "haas",
+    "position": 10,
+    "points": 12,
+    "sourceId": "f1-official-2023-constructors",
+    "officialTeamName": "Haas Ferrari"
+  }
+]

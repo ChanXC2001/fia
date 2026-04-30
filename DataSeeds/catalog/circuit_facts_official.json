@@ -1,0 +1,321 @@
+[
+  {
+    "circuitId": "albert-park-grand-prix-circuit",
+    "raceId": "2026-australia",
+    "url": "https://www.formula1.com/en/racing/2026/australia",
+    "lengthKm": 5.278,
+    "firstGrandPrixYear": 1996,
+    "raceLaps": 58,
+    "lapRecord": "1:19.813 · Charles Leclerc (2024)",
+    "raceDistanceKm": 306.124
+  },
+  {
+    "circuitId": "aut-dromo-hermanos-rodr-guez",
+    "raceId": "2026-mexico",
+    "url": "https://www.formula1.com/en/racing/2026/mexico",
+    "lengthKm": 4.304,
+    "firstGrandPrixYear": 1963,
+    "raceLaps": 71,
+    "lapRecord": "1:17.774 · Valtteri Bottas (2021)",
+    "raceDistanceKm": 305.354
+  },
+  {
+    "circuitId": "aut-dromo-internacional-do-algarve",
+    "raceId": "2021-portugal",
+    "url": "https://www.formula1.com/en/racing/2021/portugal",
+    "lengthKm": 4.653,
+    "firstGrandPrixYear": 2020,
+    "raceLaps": 66,
+    "lapRecord": "1:18.750 · Lewis Hamilton (2020)",
+    "raceDistanceKm": 306.826
+  },
+  {
+    "circuitId": "aut-dromo-jos-carlos-pace",
+    "raceId": "2026-brazil",
+    "url": "https://www.formula1.com/en/racing/2026/brazil",
+    "lengthKm": 4.309,
+    "firstGrandPrixYear": 1973,
+    "raceLaps": 71,
+    "lapRecord": "1:10.540 · Valtteri Bottas (2018)",
+    "raceDistanceKm": 305.879
+  },
+  {
+    "circuitId": "autodromo-internazionale-enzo-e-dino-ferrari",
+    "raceId": "2025-emilia-romagna",
+    "url": "https://www.formula1.com/en/racing/2025/EmiliaRomagna.html",
+    "lengthKm": 4.909,
+    "firstGrandPrixYear": 1980,
+    "raceLaps": 63,
+    "lapRecord": "1:15.484 · Lewis Hamilton (2020)",
+    "raceDistanceKm": 309.049
+  },
+  {
+    "circuitId": "autodromo-nazionale-monza",
+    "raceId": "2026-italy",
+    "url": "https://www.formula1.com/en/racing/2026/italy",
+    "lengthKm": 5.793,
+    "firstGrandPrixYear": 1950,
+    "raceLaps": 53,
+    "lapRecord": "1:20.901 · Lando Norris (2025)",
+    "raceDistanceKm": 306.72
+  },
+  {
+    "circuitId": "bahrain-international-circuit",
+    "raceId": "2025-bahrain",
+    "url": "https://www.formula1.com/en/racing/2025/bahrain",
+    "lengthKm": 5.412,
+    "firstGrandPrixYear": 2004,
+    "raceLaps": 57,
+    "lapRecord": "1:31.447 · Pedro de la Rosa (2005)",
+    "raceDistanceKm": 308.238
+  },
+  {
+    "circuitId": "bahrain-international-circuit-outer-track",
+    "raceId": "2020-sakhir",
+    "url": "https://www.formula1.com/en/racing/2020/sakhir",
+    "lengthKm": 3.543,
+    "firstGrandPrixYear": 2020,
+    "raceLaps": 87,
+    "lapRecord": "55.404 · George Russell (2020)",
+    "raceDistanceKm": 307.995
+  },
+  {
+    "circuitId": "baku-city-circuit",
+    "raceId": "2026-azerbaijan",
+    "url": "https://www.formula1.com/en/racing/2026/azerbaijan",
+    "lengthKm": 6.003,
+    "firstGrandPrixYear": 2016,
+    "raceLaps": 51,
+    "lapRecord": "1:43.009 · Charles Leclerc (2019)",
+    "raceDistanceKm": 306.049
+  },
+  {
+    "circuitId": "circuit-de-barcelona-catalunya",
+    "raceId": "2026-barcelona-catalunya",
+    "url": "https://www.formula1.com/en/racing/2026/barcelona-catalunya",
+    "lengthKm": 4.657,
+    "firstGrandPrixYear": 1991,
+    "raceLaps": 66,
+    "lapRecord": "1:15.743 · Oscar Piastri (2025)",
+    "raceDistanceKm": 307.236
+  },
+  {
+    "circuitId": "circuit-de-monaco",
+    "raceId": "2026-monaco",
+    "url": "https://www.formula1.com/en/racing/2026/monaco",
+    "lengthKm": 3.337,
+    "firstGrandPrixYear": 1950,
+    "raceLaps": 78,
+    "lapRecord": "1:12.909 · Lewis Hamilton (2021)",
+    "raceDistanceKm": 260.286
+  },
+  {
+    "circuitId": "circuit-de-spa-francorchamps",
+    "raceId": "2026-belgium",
+    "url": "https://www.formula1.com/en/racing/2026/belgium",
+    "lengthKm": 7.004,
+    "firstGrandPrixYear": 1950,
+    "raceLaps": 44,
+    "lapRecord": "1:44.701 · Sergio Perez (2024)",
+    "raceDistanceKm": 308.052
+  },
+  {
+    "circuitId": "circuit-gilles-villeneuve",
+    "raceId": "2026-canada",
+    "url": "https://www.formula1.com/en/racing/2026/canada",
+    "lengthKm": 4.361,
+    "firstGrandPrixYear": 1978,
+    "raceLaps": 70,
+    "lapRecord": "1:13.078 · Valtteri Bottas (2019)",
+    "raceDistanceKm": 305.27
+  },
+  {
+    "circuitId": "circuit-of-the-americas",
+    "raceId": "2026-united-states",
+    "url": "https://www.formula1.com/en/racing/2026/united-states",
+    "lengthKm": 5.513,
+    "firstGrandPrixYear": 2012,
+    "raceLaps": 56,
+    "lapRecord": "1:36.169 · Charles Leclerc (2019)",
+    "raceDistanceKm": 308.405
+  },
+  {
+    "circuitId": "circuit-paul-ricard",
+    "raceId": "2022-france",
+    "url": "https://www.formula1.com/en/racing/2022/france",
+    "lengthKm": 5.842,
+    "firstGrandPrixYear": 1971,
+    "raceLaps": 53,
+    "lapRecord": "1:32.740 · Sebastian Vettel (2019)",
+    "raceDistanceKm": 309.69
+  },
+  {
+    "circuitId": "circuit-zandvoort",
+    "raceId": "2026-netherlands",
+    "url": "https://www.formula1.com/en/racing/2026/netherlands",
+    "lengthKm": 4.259,
+    "firstGrandPrixYear": 1952,
+    "raceLaps": 72,
+    "lapRecord": "1:11.097 · Lewis Hamilton (2021)",
+    "raceDistanceKm": 306.587
+  },
+  {
+    "circuitId": "hungaroring",
+    "raceId": "2026-hungary",
+    "url": "https://www.formula1.com/en/racing/2026/hungary",
+    "lengthKm": 4.381,
+    "firstGrandPrixYear": 1986,
+    "raceLaps": 70,
+    "lapRecord": "1:16.627 · Lewis Hamilton (2020)",
+    "raceDistanceKm": 306.63
+  },
+  {
+    "circuitId": "intercity-istanbul-park",
+    "raceId": "2021-turkey",
+    "url": "https://www.formula1.com/en/racing/2021/turkey",
+    "lengthKm": 5.338,
+    "firstGrandPrixYear": 2005,
+    "raceLaps": 58,
+    "lapRecord": "1:24.770 · Juan Pablo Montoya (2005)",
+    "raceDistanceKm": 309.396
+  },
+  {
+    "circuitId": "jeddah-corniche-circuit",
+    "raceId": "2025-saudi-arabia",
+    "url": "https://www.formula1.com/en/racing/2025/saudi-arabia",
+    "lengthKm": 6.174,
+    "firstGrandPrixYear": 2021,
+    "raceLaps": 50,
+    "lapRecord": "1:30.734 · Lewis Hamilton (2021)",
+    "raceDistanceKm": 308.45
+  },
+  {
+    "circuitId": "las-vegas-strip-circuit",
+    "raceId": "2026-las-vegas",
+    "url": "https://www.formula1.com/en/racing/2026/las-vegas",
+    "lengthKm": 6.201,
+    "firstGrandPrixYear": 2023,
+    "raceLaps": 50,
+    "lapRecord": "1:33.365 · Max Verstappen (2025)",
+    "raceDistanceKm": 309.958
+  },
+  {
+    "circuitId": "lusail-international-circuit",
+    "raceId": "2026-qatar",
+    "url": "https://www.formula1.com/en/racing/2026/qatar",
+    "lengthKm": 5.419,
+    "firstGrandPrixYear": 2021,
+    "raceLaps": 57,
+    "lapRecord": "1:22.384 · Lando Norris (2024)",
+    "raceDistanceKm": 308.611
+  },
+  {
+    "circuitId": "madring",
+    "raceId": "2026-spain",
+    "url": "https://www.formula1.com/en/racing/2026/spain",
+    "lengthKm": 5.416,
+    "firstGrandPrixYear": 2026,
+    "raceLaps": 57,
+    "raceDistanceKm": 308.524
+  },
+  {
+    "circuitId": "marina-bay-street-circuit",
+    "raceId": "2026-singapore",
+    "url": "https://www.formula1.com/en/racing/2026/singapore",
+    "lengthKm": 4.927,
+    "firstGrandPrixYear": 2008,
+    "raceLaps": 62,
+    "lapRecord": "1:33.808 · Lewis Hamilton (2025)",
+    "raceDistanceKm": 305.337
+  },
+  {
+    "circuitId": "miami-international-autodrome",
+    "raceId": "2026-miami",
+    "url": "https://www.formula1.com/en/racing/2026/miami",
+    "lengthKm": 5.412,
+    "firstGrandPrixYear": 2022,
+    "raceLaps": 57,
+    "lapRecord": "1:29.708 · Max Verstappen (2023)",
+    "raceDistanceKm": 308.326
+  },
+  {
+    "circuitId": "mugello",
+    "raceId": "2020-tuscany",
+    "url": "https://www.formula1.com/en/racing/2020/tuscany",
+    "lengthKm": 5.245,
+    "firstGrandPrixYear": 2020,
+    "raceLaps": 59,
+    "lapRecord": "1:18.833 · Lewis Hamilton (2020)",
+    "raceDistanceKm": 309.497
+  },
+  {
+    "circuitId": "n-rburgring",
+    "raceId": "2020-eifel",
+    "url": "https://www.formula1.com/en/racing/2020/germany",
+    "lengthKm": 5.148,
+    "firstGrandPrixYear": 1951,
+    "raceLaps": 60,
+    "lapRecord": "1:28.139 · Max Verstappen (2020)",
+    "raceDistanceKm": 308.617
+  },
+  {
+    "circuitId": "red-bull-ring",
+    "raceId": "2026-austria",
+    "url": "https://www.formula1.com/en/racing/2026/austria",
+    "lengthKm": 4.326,
+    "firstGrandPrixYear": 1970,
+    "raceLaps": 71,
+    "lapRecord": "1:07.924 · Oscar Piastri (2025)",
+    "raceDistanceKm": 307.018
+  },
+  {
+    "circuitId": "shanghai-international-circuit",
+    "raceId": "2026-china",
+    "url": "https://www.formula1.com/en/racing/2026/china",
+    "lengthKm": 5.451,
+    "firstGrandPrixYear": 2004,
+    "raceLaps": 56,
+    "lapRecord": "1:32.238 · Michael Schumacher (2004)",
+    "raceDistanceKm": 305.066
+  },
+  {
+    "circuitId": "silverstone-circuit",
+    "raceId": "2026-great-britain",
+    "url": "https://www.formula1.com/en/racing/2026/great-britain",
+    "lengthKm": 5.891,
+    "firstGrandPrixYear": 1950,
+    "raceLaps": 52,
+    "lapRecord": "1:27.097 · Max Verstappen (2020)",
+    "raceDistanceKm": 306.198
+  },
+  {
+    "circuitId": "sochi-autodrom",
+    "raceId": "2021-russia",
+    "url": "https://www.formula1.com/en/racing/2021/russia",
+    "lengthKm": 5.848,
+    "firstGrandPrixYear": 2014,
+    "raceLaps": 53,
+    "lapRecord": "1:35.761 · Lewis Hamilton (2019)",
+    "raceDistanceKm": 309.745
+  },
+  {
+    "circuitId": "suzuka-circuit",
+    "raceId": "2026-japan",
+    "url": "https://www.formula1.com/en/racing/2026/japan",
+    "lengthKm": 5.807,
+    "firstGrandPrixYear": 1987,
+    "raceLaps": 53,
+    "lapRecord": "1:30.965 · Kimi Antonelli (2025)",
+    "raceDistanceKm": 307.471
+  },
+  {
+    "circuitId": "yas-marina-circuit",
+    "raceId": "2026-abu-dhabi",
+    "url": "https://www.formula1.com/en/racing/2026/united-arab-emirates",
+    "lengthKm": 5.281,
+    "firstGrandPrixYear": 2009,
+    "raceLaps": 58,
+    "lapRecord": "1:25.637 · Kevin Magnussen (2024)",
+    "raceDistanceKm": 306.183
+  }
+]

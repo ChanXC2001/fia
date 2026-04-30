@@ -1,0 +1,79 @@
+{
+  "phase": "3E",
+  "updatedAt": "2026-04-30",
+  "goal": "Final lock-down of Phase 3. No new code; cross-phase manifest + regression audit.",
+  "runbook": "Docs/PITLINE_DataIntegration_Phase3E_Runbook.md",
+  "lockSummary": "Docs/PITLINE_Phase3_Lock_Summary.md",
+  "validatorScript": "Scripts/validate_phase3e_lock.py",
+  "appSourcesModified": false,
+  "publicApiChanged": false,
+  "modelFieldsChanged": false,
+  "runtimeSQLiteEnabled": true,
+  "realApiEnabled": false,
+  "widgetExtensionCreated": false,
+  "activityKitExtensionCreated": false,
+  "thirdPartyDependenciesAdded": 0,
+  "subPhases": {
+    "3A": {
+      "title": "Test Infrastructure",
+      "manifest": "DataSeeds/phase3a_manifest.json",
+      "runbook": "Docs/PITLINE_DataIntegration_Phase3A_Runbook.md",
+      "validator": "Scripts/validate_phase3a_test_coverage.py",
+      "validatorOverall": "pass",
+      "headline": "Test target + 22 cases lock Phase 2D/2E invariants"
+    },
+    "3B": {
+      "title": "SQLite Runtime Activation",
+      "manifest": "DataSeeds/phase3b_manifest.json",
+      "runbook": "Docs/PITLINE_DataIntegration_Phase3B_Runbook.md",
+      "validator": "Scripts/validate_phase3b_sqlite_runtime.py",
+      "validatorOverall": "pass",
+      "headline": "PitlineArchive.sqlite is the runtime source"
+    },
+    "3C": {
+      "title": "Multi-Season Selector",
+      "manifest": "DataSeeds/phase3c_manifest.json",
+      "runbook": "Docs/PITLINE_DataIntegration_Phase3C_Runbook.md",
+      "validator": "Scripts/validate_phase3c_multi_season.py",
+      "validatorOverall": "pass",
+      "headline": "Profile -> SeasonPickerSheet covers 7 archived seasons"
+    },
+    "3D": {
+      "title": "Performance + UX Audit",
+      "manifest": "DataSeeds/phase3d_manifest.json",
+      "runbook": "Docs/PITLINE_DataIntegration_Phase3D_Runbook.md",
+      "validator": "Scripts/validate_phase3d_audit.py",
+      "validatorOverall": "pass",
+      "headline": "Audit-only. 16 issues queued into 3D.1-3D.4"
+    }
+  },
+  "regressionResults": {
+    "validate_phase2b_app_snapshot": "pass",
+    "validate_phase2c_navigation_matrix": "pass",
+    "validate_phase2d_time_semantics": "pass",
+    "validate_phase2e_ui_time_surface": "pass",
+    "validate_phase3a_test_coverage": "pass",
+    "validate_phase3b_sqlite_runtime": "pass",
+    "validate_phase3c_multi_season": "pass",
+    "validate_phase3d_audit": "pass",
+    "validate_phase3e_lock": "pass",
+    "validate_pitline_data_quality_2026": "pass",
+    "xcodebuild_test": "TEST SUCCEEDED (28/28 cases)",
+    "xcodebuild_iphoneos_build": "BUILD SUCCEEDED"
+  },
+  "phase4EntryPreconditions": {
+    "testNetReady": true,
+    "sqliteSharedReady": true,
+    "yearAwareQueriesReady": true,
+    "polishBacklogQueued": true
+  },
+  "gitTagRecipeProvided": true,
+  "gitTagExecuted": false,
+  "gitTagDeferralReason": "AGENTS.md rule: never commit unless user explicitly asks. Recipe in Phase 3E Runbook.",
+  "verification": {
+    "phase3eLock": "python3 Scripts/validate_phase3e_lock.py",
+    "fullRegression": "for s in validate_phase3d_audit validate_phase3c_multi_season validate_phase3b_sqlite_runtime validate_phase3a_test_coverage validate_phase2e_ui_time_surface validate_phase2d_time_semantics validate_phase2c_navigation_matrix validate_phase2b_app_snapshot; do python3 Scripts/$s.py; done; python3 Scripts/validate_pitline_data_quality.py --year 2026",
+    "runAllTests": "xcodebuild test -project PITLINE.xcodeproj -scheme PITLINE -destination 'platform=iOS Simulator,id=5B3A1A91-84DE-46A0-ADA6-B88CAF99BEE3' -derivedDataPath /tmp/PITLINE_DerivedData_Test CODE_SIGNING_ALLOWED=NO",
+    "iphoneosBuild": "xcodebuild -project PITLINE.xcodeproj -scheme PITLINE -destination 'generic/platform=iOS' -derivedDataPath /tmp/PITLINE_DerivedData build CODE_SIGNING_ALLOWED=NO"
+  }
+}

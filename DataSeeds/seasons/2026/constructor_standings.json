@@ -1,0 +1,101 @@
+[
+  {
+    "id": "2026-constructor-standings-1",
+    "year": 2026,
+    "teamId": "mercedes",
+    "position": 1,
+    "points": 135,
+    "sourceId": "f1-official-2026-constructors",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2026-constructor-standings-2",
+    "year": 2026,
+    "teamId": "ferrari",
+    "position": 2,
+    "points": 90,
+    "sourceId": "f1-official-2026-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2026-constructor-standings-3",
+    "year": 2026,
+    "teamId": "mclaren",
+    "position": 3,
+    "points": 46,
+    "sourceId": "f1-official-2026-constructors",
+    "officialTeamName": "McLaren"
+  },
+  {
+    "id": "2026-constructor-standings-4",
+    "year": 2026,
+    "teamId": "haas",
+    "position": 4,
+    "points": 18,
+    "sourceId": "f1-official-2026-constructors",
+    "officialTeamName": "Haas F1 Team"
+  },
+  {
+    "id": "2026-constructor-standings-5",
+    "year": 2026,
+    "teamId": "alpine",
+    "position": 5,
+    "points": 16,
+    "sourceId": "f1-official-2026-constructors",
+    "officialTeamName": "Alpine"
+  },
+  {
+    "id": "2026-constructor-standings-6",
+    "year": 2026,
+    "teamId": "red-bull",
+    "position": 6,
+    "points": 16,
+    "sourceId": "f1-official-2026-constructors",
+    "officialTeamName": "Red Bull Racing"
+  },
+  {
+    "id": "2026-constructor-standings-7",
+    "year": 2026,
+    "teamId": "racing-bulls",
+    "position": 7,
+    "points": 14,
+    "sourceId": "f1-official-2026-constructors",
+    "officialTeamName": "Racing Bulls"
+  },
+  {
+    "id": "2026-constructor-standings-8",
+    "year": 2026,
+    "teamId": "audi",
+    "position": 8,
+    "points": 2,
+    "sourceId": "f1-official-2026-constructors",
+    "officialTeamName": "Audi"
+  },
+  {
+    "id": "2026-constructor-standings-9",
+    "year": 2026,
+    "teamId": "williams",
+    "position": 9,
+    "points": 2,
+    "sourceId": "f1-official-2026-constructors",
+    "officialTeamName": "Williams"
+  },
+  {
+    "id": "2026-constructor-standings-10",
+    "year": 2026,
+    "teamId": "cadillac",
+    "position": 10,
+    "points": 0,
+    "sourceId": "f1-official-2026-constructors",
+    "officialTeamName": "Cadillac"
+  },
+  {
+    "id": "2026-constructor-standings-11",
+    "year": 2026,
+    "teamId": "aston-martin",
+    "position": 11,
+    "points": 0,
+    "sourceId": "f1-official-2026-constructors",
+    "officialTeamName": "Aston Martin"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "updatedAt": "2026-04-28T15:17:57Z",
+  "driverAliasesApplied": {
+    "guanyu-zhou": "zhou-guanyu",
+    "kimi-r-ikk-nen": "kimi-raikkonen"
+  },
+  "driverLocalizations": 40,
+  "teamLocalizations": 17,
+  "circuitLocalizations": 31,
+  "grandPrixLocalizations": 33,
+  "officialCircuitFactsFetched": 29,
+  "officialCircuitFactsNotes": "29 fetched by Phase 1C script; 2 official Formula1.com slug exceptions patched offline after local network approval was unavailable.",
+  "officialCircuitFactsPatchedOffline": 2,
+  "officialCircuitFactsAvailable": 31
+}

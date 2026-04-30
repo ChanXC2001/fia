@@ -1,0 +1,2715 @@
+{
+  "source": {
+    "label": "PITLINE SQLite archive seed",
+    "updatedAt": "2026-04-28",
+    "links": [
+      "https://www.formula1.com/en/racing/2020/germany",
+      "https://www.formula1.com/en/racing/2020/sakhir",
+      "https://www.formula1.com/en/racing/2020/tuscany",
+      "https://www.formula1.com/en/racing/2021/portugal",
+      "https://www.formula1.com/en/racing/2021/russia",
+      "https://www.formula1.com/en/racing/2021/turkey",
+      "https://www.formula1.com/en/racing/2022/france",
+      "https://www.formula1.com/en/racing/2025/EmiliaRomagna.html",
+      "https://www.formula1.com/en/racing/2025/austria",
+      "https://www.formula1.com/en/racing/2025/azerbaijan",
+      "https://www.formula1.com/en/racing/2025/bahrain",
+      "https://www.formula1.com/en/racing/2025/belgium",
+      "https://www.formula1.com/en/racing/2025/brazil",
+      "https://www.formula1.com/en/racing/2025/canada",
+      "https://www.formula1.com/en/racing/2025/great-britain",
+      "https://www.formula1.com/en/racing/2025/hungary",
+      "https://www.formula1.com/en/racing/2025/italy",
+      "https://www.formula1.com/en/racing/2025/las-vegas",
+      "https://www.formula1.com/en/racing/2025/mexico",
+      "https://www.formula1.com/en/racing/2025/miami",
+      "https://www.formula1.com/en/racing/2025/monaco",
+      "https://www.formula1.com/en/racing/2025/netherlands",
+      "https://www.formula1.com/en/racing/2025/qatar",
+      "https://www.formula1.com/en/racing/2025/saudi-arabia",
+      "https://www.formula1.com/en/racing/2025/singapore",
+      "https://www.formula1.com/en/racing/2025/spain",
+      "https://www.formula1.com/en/racing/2025/united-arab-emirates",
+      "https://www.formula1.com/en/racing/2025/united-states",
+      "https://www.formula1.com/en/racing/2026/australia",
+      "https://www.formula1.com/en/racing/2026/china",
+      "https://www.formula1.com/en/racing/2026/japan",
+      "https://www.formula1.com/en/results/2020/drivers",
+      "https://www.formula1.com/en/results/2020/races",
+      "https://www.formula1.com/en/results/2020/races/1045/austria/qualifying",
+      "https://www.formula1.com/en/results/2020/races/1045/austria/race-result",
+      "https://www.formula1.com/en/results/2020/races/1046/styria/qualifying",
+      "https://www.formula1.com/en/results/2020/races/1046/styria/race-result",
+      "https://www.formula1.com/en/results/2020/races/1047/hungary/qualifying",
+      "https://www.formula1.com/en/results/2020/races/1047/hungary/race-result",
+      "https://www.formula1.com/en/results/2020/races/1048/great-britain/qualifying",
+      "https://www.formula1.com/en/results/2020/races/1048/great-britain/race-result",
+      "https://www.formula1.com/en/results/2020/races/1049/70th-anniversary/qualifying",
+      "https://www.formula1.com/en/results/2020/races/1049/70th-anniversary/race-result",
+      "https://www.formula1.com/en/results/2020/races/1050/spain/qualifying",
+      "https://www.formula1.com/en/results/2020/races/1050/spain/race-result",
+      "https://www.formula1.com/en/results/2020/races/1051/belgium/qualifying",
+      "https://www.formula1.com/en/results/2020/races/1051/belgium/race-result",
+      "https://www.formula1.com/en/results/2020/races/1052/italy/qualifying",
+      "https://www.formula1.com/en/results/2020/races/1052/italy/race-result",
+      "https://www.formula1.com/en/results/2020/races/1053/tuscany/qualifying",
+      "https://www.formula1.com/en/results/2020/races/1053/tuscany/race-result",
+      "https://www.formula1.com/en/results/2020/races/1054/russia/qualifying",
+      "https://www.formula1.com/en/results/2020/races/1054/russia/race-result",
+      "https://www.formula1.com/en/results/2020/races/1055/eifel/qualifying",
+      "https://www.formula1.com/en/results/2020/races/1055/eifel/race-result",
+      "https://www.formula1.com/en/results/2020/races/1056/portugal/qualifying",
+      "https://www.formula1.com/en/results/2020/races/1056/portugal/race-result",
+      "https://www.formula1.com/en/results/2020/races/1057/emilia-romagna/qualifying",
+      "https://www.formula1.com/en/results/2020/races/1057/emilia-romagna/race-result",
+      "https://www.formula1.com/en/results/2020/races/1058/turkey/qualifying",
+      "https://www.formula1.com/en/results/2020/races/1058/turkey/race-result",
+      "https://www.formula1.com/en/results/2020/races/1059/bahrain/qualifying",
+      "https://www.formula1.com/en/results/2020/races/1059/bahrain/race-result",
+      "https://www.formula1.com/en/results/2020/races/1060/sakhir/qualifying",
+      "https://www.formula1.com/en/results/2020/races/1060/sakhir/race-result",
+      "https://www.formula1.com/en/results/2020/races/1061/abu-dhabi/qualifying",
+      "https://www.formula1.com/en/results/2020/races/1061/abu-dhabi/race-result",
+      "https://www.formula1.com/en/results/2020/team"
+    ]
+  },
+  "user": {
+    "name": "F1 车迷",
+    "handle": "@pitline",
+    "favoriteDriverId": "kimi-antonelli",
+    "favoriteTeamId": "mercedes"
+  },
+  "season": {
+    "year": 2020,
+    "currentRound": 17,
+    "completedRounds": 17,
+    "totalRounds": 17,
+    "phase": "赛季已结束"
+  },
+  "teams": [
+    {
+      "id": "mercedes",
+      "rank": 1,
+      "name": "梅赛德斯",
+      "shortName": "Mercedes",
+      "code": "MER",
+      "country": "德国",
+      "color": "#00a19c",
+      "accent": "#baf7f0",
+      "points": 573,
+      "wins": 13,
+      "podiums": 25,
+      "trend": 0,
+      "recent": [
+        "W",
+        "W",
+        "W",
+        "P8",
+        "P2"
+      ]
+    },
+    {
+      "id": "red-bull",
+      "rank": 2,
+      "name": "红牛车队",
+      "shortName": "Red Bull Racing",
+      "code": "RBR",
+      "country": "奥地利",
+      "color": "#1e41ff",
+      "accent": "#fcd700",
+      "points": 319,
+      "wins": 2,
+      "podiums": 13,
+      "trend": 0,
+      "recent": [
+        "P15",
+        "P6",
+        "P2",
+        "P6",
+        "W"
+      ]
+    },
+    {
+      "id": "mclaren",
+      "rank": 3,
+      "name": "迈凯伦",
+      "shortName": "McLaren",
+      "code": "MCL",
+      "country": "英国",
+      "color": "#ff8000",
+      "accent": "#ffd0a3",
+      "points": 202,
+      "wins": 0,
+      "podiums": 2,
+      "trend": 0,
+      "recent": [
+        "P7",
+        "P5",
+        "P4",
+        "P4",
+        "P5"
+      ]
+    },
+    {
+      "id": "racing-point",
+      "rank": 4,
+      "name": "赛点",
+      "shortName": "Racing Point",
+      "code": "RPF",
+      "country": "英国",
+      "color": "#f596c8",
+      "accent": "#ffffff",
+      "points": 195,
+      "wins": 1,
+      "podiums": 4,
+      "trend": 0,
+      "recent": [
+        "P6",
+        "P2",
+        "P18",
+        "W",
+        "P10"
+      ]
+    },
+    {
+      "id": "renault",
+      "rank": 5,
+      "name": "雷诺",
+      "shortName": "Renault",
+      "code": "REN",
+      "country": "法国",
+      "color": "#fff500",
+      "accent": "#111111",
+      "points": 181,
+      "wins": 0,
+      "podiums": 3,
+      "trend": 0,
+      "recent": [
+        "P3",
+        "P10",
+        "P7",
+        "P2",
+        "P7"
+      ]
+    },
+    {
+      "id": "ferrari",
+      "rank": 6,
+      "name": "法拉利",
+      "shortName": "Ferrari",
+      "code": "FER",
+      "country": "意大利",
+      "color": "#e80020",
+      "accent": "#ffc0c5",
+      "points": 131,
+      "wins": 0,
+      "podiums": 3,
+      "trend": 0,
+      "recent": [
+        "P5",
+        "P3",
+        "P10",
+        "P12",
+        "P13"
+      ]
+    },
+    {
+      "id": "alphatauri",
+      "rank": 7,
+      "name": "阿尔法托利",
+      "shortName": "AlphaTauri",
+      "code": "AT",
+      "country": "意大利",
+      "color": "#2b4562",
+      "accent": "#ffffff",
+      "points": 107,
+      "wins": 1,
+      "podiums": 1,
+      "trend": 0,
+      "recent": [
+        "P4",
+        "P12",
+        "P6",
+        "P7",
+        "P8"
+      ]
+    },
+    {
+      "id": "alfa-romeo",
+      "rank": 8,
+      "name": "阿尔法·罗密欧",
+      "shortName": "Alfa Romeo",
+      "code": "ALF",
+      "country": "瑞士",
+      "color": "#900000",
+      "accent": "#f4d03f",
+      "points": 8,
+      "wins": 0,
+      "podiums": 0,
+      "trend": 0,
+      "recent": [
+        "P9",
+        "P15",
+        "P15",
+        "P13",
+        "P12"
+      ]
+    },
+    {
+      "id": "haas",
+      "rank": 9,
+      "name": "哈斯",
+      "shortName": "Haas",
+      "code": "HAA",
+      "country": "美国",
+      "color": "#b6babd",
+      "accent": "#ffffff",
+      "points": 3,
+      "wins": 0,
+      "podiums": 0,
+      "trend": 0,
+      "recent": [
+        "P14",
+        "P17",
+        "P17",
+        "P15",
+        "P18"
+      ]
+    },
+    {
+      "id": "williams",
+      "rank": 10,
+      "name": "威廉姆斯",
+      "shortName": "Williams",
+      "code": "WIL",
+      "country": "英国",
+      "color": "#00a3e0",
+      "accent": "#b7e8ff",
+      "points": 0,
+      "wins": 0,
+      "podiums": 0,
+      "trend": 0,
+      "recent": [
+        "P11",
+        "P16",
+        "P12",
+        "P16",
+        "P15"
+      ]
+    }
+  ],
+  "drivers": [
+    {
+      "id": "lewis-hamilton",
+      "rank": 1,
+      "number": "",
+      "name": "刘易斯·汉密尔顿",
+      "latinName": "LEWIS HAMILTON",
+      "code": "HAM",
+      "nationality": "GBR",
+      "teamId": "mercedes",
+      "points": 347,
+      "wins": 11,
+      "podiums": 14,
+      "poles": 10,
+      "dnfs": 0,
+      "trend": 0,
+      "seasonPoints": [
+        12,
+        37,
+        63,
+        88,
+        107,
+        132,
+        157,
+        164,
+        190,
+        205,
+        230,
+        256,
+        282,
+        307,
+        332,
+        332,
+        347
+      ],
+      "recent": [
+        "P1",
+        "P1",
+        "P1",
+        "P1",
+        "P3"
+      ]
+    },
+    {
+      "id": "valtteri-bottas",
+      "rank": 2,
+      "number": "",
+      "name": "瓦尔特里·博塔斯",
+      "latinName": "VALTTERI BOTTAS",
+      "code": "BOT",
+      "nationality": "FIN",
+      "teamId": "mercedes",
+      "points": 223,
+      "wins": 2,
+      "podiums": 11,
+      "poles": 5,
+      "dnfs": 0,
+      "trend": 0,
+      "seasonPoints": [
+        25,
+        43,
+        58,
+        58,
+        73,
+        89,
+        107,
+        117,
+        135,
+        161,
+        161,
+        179,
+        197,
+        197,
+        201,
+        205,
+        223
+      ],
+      "recent": [
+        "P2",
+        "P14",
+        "P8",
+        "P8",
+        "P2"
+      ]
+    },
+    {
+      "id": "max-verstappen",
+      "rank": 3,
+      "number": "",
+      "name": "马克斯·维斯塔潘",
+      "latinName": "MAX VERSTAPPEN",
+      "code": "VER",
+      "nationality": "NED",
+      "teamId": "red-bull",
+      "points": 214,
+      "wins": 2,
+      "podiums": 11,
+      "poles": 1,
+      "dnfs": 0,
+      "trend": 0,
+      "seasonPoints": [
+        0,
+        15,
+        33,
+        52,
+        77,
+        95,
+        110,
+        110,
+        110,
+        128,
+        147,
+        162,
+        162,
+        170,
+        189,
+        189,
+        214
+      ],
+      "recent": [
+        "NC",
+        "P6",
+        "P2",
+        "NC",
+        "P1"
+      ]
+    },
+    {
+      "id": "sergio-perez",
+      "rank": 4,
+      "number": "",
+      "name": "塞尔吉奥·佩雷兹",
+      "latinName": "SERGIO PEREZ",
+      "code": "PER",
+      "nationality": "MEX",
+      "teamId": "racing-point",
+      "points": 125,
+      "wins": 1,
+      "podiums": 2,
+      "poles": 0,
+      "dnfs": 0,
+      "trend": 0,
+      "seasonPoints": [
+        8,
+        16,
+        22,
+        22,
+        22,
+        32,
+        33,
+        34,
+        44,
+        56,
+        68,
+        74,
+        82,
+        100,
+        100,
+        125,
+        125
+      ],
+      "recent": [
+        "P6",
+        "P2",
+        "P18",
+        "P1",
+        "NC"
+      ]
+    },
+    {
+      "id": "daniel-ricciardo",
+      "rank": 5,
+      "number": "",
+      "name": "丹尼尔·里卡多",
+      "latinName": "DANIEL RICCIARDO",
+      "code": "RIC",
+      "nationality": "AUS",
+      "teamId": "renault",
+      "points": 119,
+      "wins": 0,
+      "podiums": 2,
+      "poles": 0,
+      "dnfs": 0,
+      "trend": 0,
+      "seasonPoints": [
+        0,
+        4,
+        8,
+        20,
+        20,
+        20,
+        33,
+        41,
+        53,
+        63,
+        78,
+        80,
+        95,
+        96,
+        102,
+        112,
+        119
+      ],
+      "recent": [
+        "P3",
+        "P10",
+        "P7",
+        "P5",
+        "P7"
+      ]
+    },
+    {
+      "id": "carlos-sainz",
+      "rank": 6,
+      "number": "",
+      "name": "卡洛斯·塞恩斯",
+      "latinName": "CARLOS SAINZ",
+      "code": "SAI",
+      "nationality": "ESP",
+      "teamId": "mclaren",
+      "points": 105,
+      "wins": 0,
+      "podiums": 1,
+      "poles": 0,
+      "dnfs": 0,
+      "trend": 0,
+      "seasonPoints": [
+        10,
+        13,
+        15,
+        15,
+        15,
+        23,
+        23,
+        41,
+        41,
+        41,
+        51,
+        59,
+        65,
+        75,
+        85,
+        97,
+        105
+      ],
+      "recent": [
+        "P7",
+        "P5",
+        "P5",
+        "P4",
+        "P6"
+      ]
+    },
+    {
+      "id": "alexander-albon",
+      "rank": 7,
+      "number": "",
+      "name": "亚历山大·阿尔本",
+      "latinName": "ALEXANDER ALBON",
+      "code": "ALB",
+      "nationality": "THA",
+      "teamId": "red-bull",
+      "points": 105,
+      "wins": 0,
+      "podiums": 2,
+      "poles": 0,
+      "dnfs": 0,
+      "trend": 0,
+      "seasonPoints": [
+        0,
+        12,
+        22,
+        26,
+        36,
+        40,
+        48,
+        48,
+        63,
+        64,
+        64,
+        64,
+        64,
+        70,
+        85,
+        93,
+        105
+      ],
+      "recent": [
+        "P15",
+        "P7",
+        "P3",
+        "P6",
+        "P4"
+      ]
+    },
+    {
+      "id": "charles-leclerc",
+      "rank": 8,
+      "number": "",
+      "name": "夏尔·勒克莱尔",
+      "latinName": "CHARLES LECLERC",
+      "code": "LEC",
+      "nationality": "MON",
+      "teamId": "ferrari",
+      "points": 98,
+      "wins": 0,
+      "podiums": 2,
+      "poles": 0,
+      "dnfs": 0,
+      "trend": 0,
+      "seasonPoints": [
+        18,
+        18,
+        18,
+        33,
+        45,
+        45,
+        45,
+        45,
+        49,
+        57,
+        63,
+        75,
+        85,
+        97,
+        98,
+        98,
+        98
+      ],
+      "recent": [
+        "P5",
+        "P4",
+        "P10",
+        "NC",
+        "P13"
+      ]
+    },
+    {
+      "id": "lando-norris",
+      "rank": 9,
+      "number": "",
+      "name": "兰多·诺里斯",
+      "latinName": "LANDO NORRIS",
+      "code": "NOR",
+      "nationality": "GBR",
+      "teamId": "mclaren",
+      "points": 97,
+      "wins": 0,
+      "podiums": 1,
+      "poles": 0,
+      "dnfs": 0,
+      "trend": 0,
+      "seasonPoints": [
+        16,
+        26,
+        26,
+        36,
+        38,
+        39,
+        45,
+        57,
+        65,
+        65,
+        65,
+        65,
+        69,
+        74,
+        86,
+        87,
+        97
+      ],
+      "recent": [
+        "P8",
+        "P8",
+        "P4",
+        "P10",
+        "P5"
+      ]
+    },
+    {
+      "id": "pierre-gasly",
+      "rank": 10,
+      "number": "",
+      "name": "皮埃尔·加斯利",
+      "latinName": "PIERRE GASLY",
+      "code": "GAS",
+      "nationality": "FRA",
+      "teamId": "alphatauri",
+      "points": 75,
+      "wins": 1,
+      "podiums": 1,
+      "poles": 0,
+      "dnfs": 0,
+      "trend": 0,
+      "seasonPoints": [
+        6,
+        6,
+        6,
+        12,
+        12,
+        14,
+        18,
+        43,
+        43,
+        45,
+        53,
+        63,
+        63,
+        63,
+        71,
+        71,
+        75
+      ],
+      "recent": [
+        "NC",
+        "P13",
+        "P6",
+        "P11",
+        "P8"
+      ]
+    },
+    {
+      "id": "lance-stroll",
+      "rank": 11,
+      "number": "",
+      "name": "兰斯·斯特罗尔",
+      "latinName": "LANCE STROLL",
+      "code": "STR",
+      "nationality": "CAN",
+      "teamId": "racing-point",
+      "points": 75,
+      "wins": 0,
+      "podiums": 2,
+      "poles": 1,
+      "dnfs": 0,
+      "trend": 0,
+      "seasonPoints": [
+        0,
+        6,
+        18,
+        20,
+        28,
+        40,
+        42,
+        57,
+        57,
+        57,
+        57,
+        57,
+        57,
+        59,
+        59,
+        74,
+        75
+      ],
+      "recent": [
+        "P13",
+        "P9",
+        "NC",
+        "P3",
+        "P10"
+      ]
+    },
+    {
+      "id": "esteban-ocon",
+      "rank": 12,
+      "number": "",
+      "name": "埃斯特班·奥康",
+      "latinName": "ESTEBAN OCON",
+      "code": "OCO",
+      "nationality": "FRA",
+      "teamId": "renault",
+      "points": 62,
+      "wins": 0,
+      "podiums": 1,
+      "poles": 0,
+      "dnfs": 0,
+      "trend": 0,
+      "seasonPoints": [
+        4,
+        4,
+        4,
+        12,
+        16,
+        16,
+        26,
+        30,
+        30,
+        36,
+        36,
+        40,
+        40,
+        40,
+        42,
+        60,
+        62
+      ],
+      "recent": [
+        "NC",
+        "P11",
+        "P9",
+        "P2",
+        "P9"
+      ]
+    },
+    {
+      "id": "sebastian-vettel",
+      "rank": 13,
+      "number": "",
+      "name": "塞巴斯蒂安·维特尔",
+      "latinName": "SEBASTIAN VETTEL",
+      "code": "VET",
+      "nationality": "GER",
+      "teamId": "ferrari",
+      "points": 33,
+      "wins": 0,
+      "podiums": 1,
+      "poles": 0,
+      "dnfs": 0,
+      "trend": 0,
+      "seasonPoints": [
+        1,
+        1,
+        9,
+        10,
+        10,
+        16,
+        16,
+        16,
+        17,
+        17,
+        17,
+        18,
+        18,
+        33,
+        33,
+        33,
+        33
+      ],
+      "recent": [
+        "P12",
+        "P3",
+        "P13",
+        "P12",
+        "P14"
+      ]
+    },
+    {
+      "id": "daniil-kvyat",
+      "rank": 14,
+      "number": "",
+      "name": "丹尼尔·科维亚特",
+      "latinName": "DANIIL KVYAT",
+      "code": "KVY",
+      "nationality": "RUS",
+      "teamId": "alphatauri",
+      "points": 32,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "dnfs": 0,
+      "trend": 0,
+      "seasonPoints": [
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        4,
+        10,
+        14,
+        14,
+        14,
+        26,
+        26,
+        26,
+        32,
+        32
+      ],
+      "recent": [
+        "P4",
+        "P12",
+        "P11",
+        "P7",
+        "P11"
+      ]
+    },
+    {
+      "id": "nico-hulkenberg",
+      "rank": 15,
+      "number": "",
+      "name": "尼科·霍肯伯格",
+      "latinName": "NICO HULKENBERG",
+      "code": "HUL",
+      "nationality": "GER",
+      "teamId": "racing-point",
+      "points": 10,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "dnfs": 0,
+      "trend": 0,
+      "seasonPoints": [
+        0,
+        0,
+        0,
+        0,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "recent": [
+        "NC",
+        "P7",
+        "P8"
+      ]
+    },
+    {
+      "id": "kimi-raikkonen",
+      "rank": 16,
+      "number": "",
+      "name": "基米·莱科宁",
+      "latinName": "KIMI RÄIKKÖNEN",
+      "code": "RAI",
+      "nationality": "FIN",
+      "teamId": "alfa-romeo",
+      "points": 4,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "dnfs": 0,
+      "trend": 0,
+      "seasonPoints": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "recent": [
+        "P9",
+        "P15",
+        "P15",
+        "P14",
+        "P12"
+      ]
+    },
+    {
+      "id": "antonio-giovinazzi",
+      "rank": 17,
+      "number": "",
+      "name": "安东尼奥·吉奥维纳兹",
+      "latinName": "ANTONIO GIOVINAZZI",
+      "code": "GIO",
+      "nationality": "ITA",
+      "teamId": "alfa-romeo",
+      "points": 4,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "dnfs": 0,
+      "trend": 0,
+      "seasonPoints": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "recent": [
+        "P10",
+        "NC",
+        "P16",
+        "P13",
+        "P16"
+      ]
+    },
+    {
+      "id": "george-russell",
+      "rank": 18,
+      "number": "",
+      "name": "乔治·拉塞尔",
+      "latinName": "GEORGE RUSSELL",
+      "code": "RUS",
+      "nationality": "GBR",
+      "teamId": "williams",
+      "points": 3,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "dnfs": 0,
+      "trend": 0,
+      "seasonPoints": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        3
+      ],
+      "recent": [
+        "NC",
+        "P16",
+        "P12",
+        "P9",
+        "P15"
+      ]
+    },
+    {
+      "id": "romain-grosjean",
+      "rank": 19,
+      "number": "",
+      "name": "罗曼·格罗斯让",
+      "latinName": "ROMAIN GROSJEAN",
+      "code": "GRO",
+      "nationality": "FRA",
+      "teamId": "haas",
+      "points": 2,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "dnfs": 0,
+      "trend": 0,
+      "seasonPoints": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "recent": [
+        "P9",
+        "P17",
+        "P14",
+        "NC",
+        "NC"
+      ]
+    },
+    {
+      "id": "kevin-magnussen",
+      "rank": 20,
+      "number": "",
+      "name": "凯文·马格努森",
+      "latinName": "KEVIN MAGNUSSEN",
+      "code": "MAG",
+      "nationality": "DEN",
+      "teamId": "haas",
+      "points": 1,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "dnfs": 0,
+      "trend": 0,
+      "seasonPoints": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "recent": [
+        "NC",
+        "P17",
+        "P17",
+        "P15",
+        "P18"
+      ]
+    },
+    {
+      "id": "nicholas-latifi",
+      "rank": 21,
+      "number": "",
+      "name": "尼古拉斯·拉提菲",
+      "latinName": "NICHOLAS LATIFI",
+      "code": "LAT",
+      "nationality": "CAN",
+      "teamId": "williams",
+      "points": 0,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "dnfs": 0,
+      "trend": 0,
+      "seasonPoints": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recent": [
+        "P11",
+        "NC",
+        "P14",
+        "NC",
+        "P17"
+      ]
+    },
+    {
+      "id": "jack-aitken",
+      "rank": 22,
+      "number": "",
+      "name": "杰克·艾特肯",
+      "latinName": "JACK AITKEN",
+      "code": "AIT",
+      "nationality": "GBR",
+      "teamId": "williams",
+      "points": 0,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "dnfs": 0,
+      "trend": 0,
+      "seasonPoints": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recent": [
+        "P16"
+      ]
+    },
+    {
+      "id": "pietro-fittipaldi",
+      "rank": 23,
+      "number": "",
+      "name": "彼得罗·菲蒂帕尔迪",
+      "latinName": "PIETRO FITTIPALDI",
+      "code": "FIT",
+      "nationality": "BRA",
+      "teamId": "haas",
+      "points": 0,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "dnfs": 0,
+      "trend": 0,
+      "seasonPoints": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recent": [
+        "P17",
+        "P19"
+      ]
+    }
+  ],
+  "races": [
+    {
+      "id": "austria",
+      "round": 1,
+      "status": "done",
+      "countryFlag": "AT",
+      "name": "奥地利大奖赛",
+      "englishName": "Austria Grand Prix",
+      "circuit": "红牛环",
+      "city": "Spielberg",
+      "country": "奥地利",
+      "dateRange": "07.03 - 07.05",
+      "localStart": "07/05 正赛",
+      "timezone": "F1 官方 My Time",
+      "timeZoneIdentifier": null,
+      "weekendStartAt": "2020-07-03",
+      "weekendEndAt": "2020-07-05",
+      "raceStartAt": "2020-07-05",
+      "weather": "天气数据待接入",
+      "countdown": {
+        "days": "00",
+        "hours": "00",
+        "minutes": "00",
+        "targetAt": "2020-07-05"
+      },
+      "stats": [
+        {
+          "label": "赛道长度",
+          "value": "4.326",
+          "unit": "km"
+        },
+        {
+          "label": "首次办赛",
+          "value": "1970",
+          "unit": ""
+        },
+        {
+          "label": "比赛圈数",
+          "value": "71",
+          "unit": "圈"
+        },
+        {
+          "label": "比赛距离",
+          "value": "307.018",
+          "unit": "km"
+        },
+        {
+          "label": "最快圈速",
+          "value": "1:07.924",
+          "unit": "Oscar Piastri (2025)"
+        }
+      ],
+      "sessions": [
+        {
+          "type": "Q",
+          "name": "排位赛",
+          "date": "07月04日",
+          "time": "已完赛",
+          "status": "done"
+        },
+        {
+          "type": "RACE",
+          "name": "正赛",
+          "date": "07月05日",
+          "time": "已完赛",
+          "status": "done"
+        }
+      ],
+      "trackMap": null
+    },
+    {
+      "id": "styria",
+      "round": 2,
+      "status": "done",
+      "countryFlag": "AT",
+      "name": "施蒂利亚大奖赛",
+      "englishName": "Styria Grand Prix",
+      "circuit": "红牛环",
+      "city": "Spielberg",
+      "country": "奥地利",
+      "dateRange": "07.10 - 07.12",
+      "localStart": "07/12 正赛",
+      "timezone": "F1 官方 My Time",
+      "timeZoneIdentifier": null,
+      "weekendStartAt": "2020-07-10",
+      "weekendEndAt": "2020-07-12",
+      "raceStartAt": "2020-07-12",
+      "weather": "天气数据待接入",
+      "countdown": {
+        "days": "00",
+        "hours": "00",
+        "minutes": "00",
+        "targetAt": "2020-07-12"
+      },
+      "stats": [
+        {
+          "label": "赛道长度",
+          "value": "4.326",
+          "unit": "km"
+        },
+        {
+          "label": "首次办赛",
+          "value": "1970",
+          "unit": ""
+        },
+        {
+          "label": "比赛圈数",
+          "value": "71",
+          "unit": "圈"
+        },
+        {
+          "label": "比赛距离",
+          "value": "307.018",
+          "unit": "km"
+        },
+        {
+          "label": "最快圈速",
+          "value": "1:07.924",
+          "unit": "Oscar Piastri (2025)"
+        }
+      ],
+      "sessions": [
+        {
+          "type": "Q",
+          "name": "排位赛",
+          "date": "07月11日",
+          "time": "已完赛",
+          "status": "done"
+        },
+        {
+          "type": "RACE",
+          "name": "正赛",
+          "date": "07月12日",
+          "time": "已完赛",
+          "status": "done"
+        }
+      ],
+      "trackMap": null
+    },
+    {
+      "id": "hungary",
+      "round": 3,
+      "status": "done",
+      "countryFlag": "HU",
+      "name": "匈牙利大奖赛",
+      "englishName": "Hungary Grand Prix",
+      "circuit": "亨格罗宁赛道",
+      "city": "Budapest",
+      "country": "匈牙利",
+      "dateRange": "07.17 - 07.19",
+      "localStart": "07/19 正赛",
+      "timezone": "F1 官方 My Time",
+      "timeZoneIdentifier": null,
+      "weekendStartAt": "2020-07-17",
+      "weekendEndAt": "2020-07-19",
+      "raceStartAt": "2020-07-19",
+      "weather": "天气数据待接入",
+      "countdown": {
+        "days": "00",
+        "hours": "00",
+        "minutes": "00",
+        "targetAt": "2020-07-19"
+      },
+      "stats": [
+        {
+          "label": "赛道长度",
+          "value": "4.381",
+          "unit": "km"
+        },
+        {
+          "label": "首次办赛",
+          "value": "1986",
+          "unit": ""
+        },
+        {
+          "label": "比赛圈数",
+          "value": "70",
+          "unit": "圈"
+        },
+        {
+          "label": "比赛距离",
+          "value": "306.630",
+          "unit": "km"
+        },
+        {
+          "label": "最快圈速",
+          "value": "1:16.627",
+          "unit": "Lewis Hamilton (2020)"
+        }
+      ],
+      "sessions": [
+        {
+          "type": "Q",
+          "name": "排位赛",
+          "date": "07月18日",
+          "time": "已完赛",
+          "status": "done"
+        },
+        {
+          "type": "RACE",
+          "name": "正赛",
+          "date": "07月19日",
+          "time": "已完赛",
+          "status": "done"
+        }
+      ],
+      "trackMap": null
+    },
+    {
+      "id": "great-britain",
+      "round": 4,
+      "status": "done",
+      "countryFlag": "GB",
+      "name": "英国大奖赛",
+      "englishName": "Great Britain Grand Prix",
+      "circuit": "银石赛道",
+      "city": "Silverstone",
+      "country": "英国",
+      "dateRange": "07.31 - 08.02",
+      "localStart": "08/02 正赛",
+      "timezone": "F1 官方 My Time",
+      "timeZoneIdentifier": null,
+      "weekendStartAt": "2020-07-31",
+      "weekendEndAt": "2020-08-02",
+      "raceStartAt": "2020-08-02",
+      "weather": "天气数据待接入",
+      "countdown": {
+        "days": "00",
+        "hours": "00",
+        "minutes": "00",
+        "targetAt": "2020-08-02"
+      },
+      "stats": [
+        {
+          "label": "赛道长度",
+          "value": "5.891",
+          "unit": "km"
+        },
+        {
+          "label": "首次办赛",
+          "value": "1950",
+          "unit": ""
+        },
+        {
+          "label": "比赛圈数",
+          "value": "52",
+          "unit": "圈"
+        },
+        {
+          "label": "比赛距离",
+          "value": "306.198",
+          "unit": "km"
+        },
+        {
+          "label": "最快圈速",
+          "value": "1:27.097",
+          "unit": "Max Verstappen (2020)"
+        }
+      ],
+      "sessions": [
+        {
+          "type": "Q",
+          "name": "排位赛",
+          "date": "08月01日",
+          "time": "已完赛",
+          "status": "done"
+        },
+        {
+          "type": "RACE",
+          "name": "正赛",
+          "date": "08月02日",
+          "time": "已完赛",
+          "status": "done"
+        }
+      ],
+      "trackMap": null
+    },
+    {
+      "id": "70th-anniversary",
+      "round": 5,
+      "status": "done",
+      "countryFlag": "GB",
+      "name": "70 周年大奖赛",
+      "englishName": "70th Anniversary Grand Prix",
+      "circuit": "银石赛道",
+      "city": "Silverstone",
+      "country": "英国",
+      "dateRange": "08.07 - 08.09",
+      "localStart": "08/09 正赛",
+      "timezone": "F1 官方 My Time",
+      "timeZoneIdentifier": null,
+      "weekendStartAt": "2020-08-07",
+      "weekendEndAt": "2020-08-09",
+      "raceStartAt": "2020-08-09",
+      "weather": "天气数据待接入",
+      "countdown": {
+        "days": "00",
+        "hours": "00",
+        "minutes": "00",
+        "targetAt": "2020-08-09"
+      },
+      "stats": [
+        {
+          "label": "赛道长度",
+          "value": "5.891",
+          "unit": "km"
+        },
+        {
+          "label": "首次办赛",
+          "value": "1950",
+          "unit": ""
+        },
+        {
+          "label": "比赛圈数",
+          "value": "52",
+          "unit": "圈"
+        },
+        {
+          "label": "比赛距离",
+          "value": "306.198",
+          "unit": "km"
+        },
+        {
+          "label": "最快圈速",
+          "value": "1:27.097",
+          "unit": "Max Verstappen (2020)"
+        }
+      ],
+      "sessions": [
+        {
+          "type": "Q",
+          "name": "排位赛",
+          "date": "08月08日",
+          "time": "已完赛",
+          "status": "done"
+        },
+        {
+          "type": "RACE",
+          "name": "正赛",
+          "date": "08月09日",
+          "time": "已完赛",
+          "status": "done"
+        }
+      ],
+      "trackMap": null
+    },
+    {
+      "id": "spain",
+      "round": 6,
+      "status": "done",
+      "countryFlag": "ES",
+      "name": "西班牙大奖赛",
+      "englishName": "Spain Grand Prix",
+      "circuit": "巴塞罗那-加泰罗尼亚赛道",
+      "city": "Barcelona",
+      "country": "西班牙",
+      "dateRange": "08.14 - 08.16",
+      "localStart": "08/16 正赛",
+      "timezone": "F1 官方 My Time",
+      "timeZoneIdentifier": null,
+      "weekendStartAt": "2020-08-14",
+      "weekendEndAt": "2020-08-16",
+      "raceStartAt": "2020-08-16",
+      "weather": "天气数据待接入",
+      "countdown": {
+        "days": "00",
+        "hours": "00",
+        "minutes": "00",
+        "targetAt": "2020-08-16"
+      },
+      "stats": [
+        {
+          "label": "赛道长度",
+          "value": "4.657",
+          "unit": "km"
+        },
+        {
+          "label": "首次办赛",
+          "value": "1991",
+          "unit": ""
+        },
+        {
+          "label": "比赛圈数",
+          "value": "66",
+          "unit": "圈"
+        },
+        {
+          "label": "比赛距离",
+          "value": "307.236",
+          "unit": "km"
+        },
+        {
+          "label": "最快圈速",
+          "value": "1:15.743",
+          "unit": "Oscar Piastri (2025)"
+        }
+      ],
+      "sessions": [
+        {
+          "type": "Q",
+          "name": "排位赛",
+          "date": "08月15日",
+          "time": "已完赛",
+          "status": "done"
+        },
+        {
+          "type": "RACE",
+          "name": "正赛",
+          "date": "08月16日",
+          "time": "已完赛",
+          "status": "done"
+        }
+      ],
+      "trackMap": null
+    },
+    {
+      "id": "belgium",
+      "round": 7,
+      "status": "done",
+      "countryFlag": "BE",
+      "name": "比利时大奖赛",
+      "englishName": "Belgium Grand Prix",
+      "circuit": "斯帕-弗朗科尔尚赛道",
+      "city": "Spa-Francorchamps",
+      "country": "比利时",
+      "dateRange": "08.28 - 08.30",
+      "localStart": "08/30 正赛",
+      "timezone": "F1 官方 My Time",
+      "timeZoneIdentifier": null,
+      "weekendStartAt": "2020-08-28",
+      "weekendEndAt": "2020-08-30",
+      "raceStartAt": "2020-08-30",
+      "weather": "天气数据待接入",
+      "countdown": {
+        "days": "00",
+        "hours": "00",
+        "minutes": "00",
+        "targetAt": "2020-08-30"
+      },
+      "stats": [
+        {
+          "label": "赛道长度",
+          "value": "7.004",
+          "unit": "km"
+        },
+        {
+          "label": "首次办赛",
+          "value": "1950",
+          "unit": ""
+        },
+        {
+          "label": "比赛圈数",
+          "value": "44",
+          "unit": "圈"
+        },
+        {
+          "label": "比赛距离",
+          "value": "308.052",
+          "unit": "km"
+        },
+        {
+          "label": "最快圈速",
+          "value": "1:44.701",
+          "unit": "Sergio Perez (2024)"
+        }
+      ],
+      "sessions": [
+        {
+          "type": "Q",
+          "name": "排位赛",
+          "date": "08月29日",
+          "time": "已完赛",
+          "status": "done"
+        },
+        {
+          "type": "RACE",
+          "name": "正赛",
+          "date": "08月30日",
+          "time": "已完赛",
+          "status": "done"
+        }
+      ],
+      "trackMap": null
+    },
+    {
+      "id": "italy",
+      "round": 8,
+      "status": "done",
+      "countryFlag": "IT",
+      "name": "意大利大奖赛",
+      "englishName": "Italy Grand Prix",
+      "circuit": "蒙扎国家赛车场",
+      "city": "Monza",
+      "country": "意大利",
+      "dateRange": "09.04 - 09.06",
+      "localStart": "09/06 正赛",
+      "timezone": "F1 官方 My Time",
+      "timeZoneIdentifier": null,
+      "weekendStartAt": "2020-09-04",
+      "weekendEndAt": "2020-09-06",
+      "raceStartAt": "2020-09-06",
+      "weather": "天气数据待接入",
+      "countdown": {
+        "days": "00",
+        "hours": "00",
+        "minutes": "00",
+        "targetAt": "2020-09-06"
+      },
+      "stats": [
+        {
+          "label": "赛道长度",
+          "value": "5.793",
+          "unit": "km"
+        },
+        {
+          "label": "首次办赛",
+          "value": "1950",
+          "unit": ""
+        },
+        {
+          "label": "比赛圈数",
+          "value": "53",
+          "unit": "圈"
+        },
+        {
+          "label": "比赛距离",
+          "value": "306.720",
+          "unit": "km"
+        },
+        {
+          "label": "最快圈速",
+          "value": "1:20.901",
+          "unit": "Lando Norris (2025)"
+        }
+      ],
+      "sessions": [
+        {
+          "type": "Q",
+          "name": "排位赛",
+          "date": "09月05日",
+          "time": "已完赛",
+          "status": "done"
+        },
+        {
+          "type": "RACE",
+          "name": "正赛",
+          "date": "09月06日",
+          "time": "已完赛",
+          "status": "done"
+        }
+      ],
+      "trackMap": null
+    },
+    {
+      "id": "tuscany",
+      "round": 9,
+      "status": "done",
+      "countryFlag": "IT",
+      "name": "托斯卡纳大奖赛",
+      "englishName": "Tuscany Grand Prix",
+      "circuit": "穆杰罗赛道",
+      "city": "Mugello",
+      "country": "意大利",
+      "dateRange": "09.11 - 09.13",
+      "localStart": "09/13 正赛",
+      "timezone": "F1 官方 My Time",
+      "timeZoneIdentifier": null,
+      "weekendStartAt": "2020-09-11",
+      "weekendEndAt": "2020-09-13",
+      "raceStartAt": "2020-09-13",
+      "weather": "天气数据待接入",
+      "countdown": {
+        "days": "00",
+        "hours": "00",
+        "minutes": "00",
+        "targetAt": "2020-09-13"
+      },
+      "stats": [
+        {
+          "label": "赛道长度",
+          "value": "5.245",
+          "unit": "km"
+        },
+        {
+          "label": "首次办赛",
+          "value": "2020",
+          "unit": ""
+        },
+        {
+          "label": "比赛圈数",
+          "value": "59",
+          "unit": "圈"
+        },
+        {
+          "label": "比赛距离",
+          "value": "309.497",
+          "unit": "km"
+        },
+        {
+          "label": "最快圈速",
+          "value": "1:18.833",
+          "unit": "Lewis Hamilton (2020)"
+        }
+      ],
+      "sessions": [
+        {
+          "type": "Q",
+          "name": "排位赛",
+          "date": "09月12日",
+          "time": "已完赛",
+          "status": "done"
+        },
+        {
+          "type": "RACE",
+          "name": "正赛",
+          "date": "09月13日",
+          "time": "已完赛",
+          "status": "done"
+        }
+      ],
+      "trackMap": null
+    },
+    {
+      "id": "russia",
+      "round": 10,
+      "status": "done",
+      "countryFlag": "RU",
+      "name": "俄罗斯大奖赛",
+      "englishName": "Russia Grand Prix",
+      "circuit": "索契赛车场",
+      "city": "Sochi",
+      "country": "俄罗斯",
+      "dateRange": "09.25 - 09.27",
+      "localStart": "09/27 正赛",
+      "timezone": "F1 官方 My Time",
+      "timeZoneIdentifier": null,
+      "weekendStartAt": "2020-09-25",
+      "weekendEndAt": "2020-09-27",
+      "raceStartAt": "2020-09-27",
+      "weather": "天气数据待接入",
+      "countdown": {
+        "days": "00",
+        "hours": "00",
+        "minutes": "00",
+        "targetAt": "2020-09-27"
+      },
+      "stats": [
+        {
+          "label": "赛道长度",
+          "value": "5.848",
+          "unit": "km"
+        },
+        {
+          "label": "首次办赛",
+          "value": "2014",
+          "unit": ""
+        },
+        {
+          "label": "比赛圈数",
+          "value": "53",
+          "unit": "圈"
+        },
+        {
+          "label": "比赛距离",
+          "value": "309.745",
+          "unit": "km"
+        },
+        {
+          "label": "最快圈速",
+          "value": "1:35.761",
+          "unit": "Lewis Hamilton (2019)"
+        }
+      ],
+      "sessions": [
+        {
+          "type": "Q",
+          "name": "排位赛",
+          "date": "09月26日",
+          "time": "已完赛",
+          "status": "done"
+        },
+        {
+          "type": "RACE",
+          "name": "正赛",
+          "date": "09月27日",
+          "time": "已完赛",
+          "status": "done"
+        }
+      ],
+      "trackMap": null
+    },
+    {
+      "id": "eifel",
+      "round": 11,
+      "status": "done",
+      "countryFlag": "DE",
+      "name": "艾费尔大奖赛",
+      "englishName": "Eifel Grand Prix",
+      "circuit": "纽博格林赛道",
+      "city": "Nürburgring",
+      "country": "德国",
+      "dateRange": "10.09 - 10.11",
+      "localStart": "10/11 正赛",
+      "timezone": "F1 官方 My Time",
+      "timeZoneIdentifier": null,
+      "weekendStartAt": "2020-10-09",
+      "weekendEndAt": "2020-10-11",
+      "raceStartAt": "2020-10-11",
+      "weather": "天气数据待接入",
+      "countdown": {
+        "days": "00",
+        "hours": "00",
+        "minutes": "00",
+        "targetAt": "2020-10-11"
+      },
+      "stats": [
+        {
+          "label": "赛道长度",
+          "value": "5.148",
+          "unit": "km"
+        },
+        {
+          "label": "首次办赛",
+          "value": "1951",
+          "unit": ""
+        },
+        {
+          "label": "比赛圈数",
+          "value": "60",
+          "unit": "圈"
+        },
+        {
+          "label": "比赛距离",
+          "value": "308.617",
+          "unit": "km"
+        },
+        {
+          "label": "最快圈速",
+          "value": "1:28.139",
+          "unit": "Max Verstappen (2020)"
+        }
+      ],
+      "sessions": [
+        {
+          "type": "Q",
+          "name": "排位赛",
+          "date": "10月10日",
+          "time": "已完赛",
+          "status": "done"
+        },
+        {
+          "type": "RACE",
+          "name": "正赛",
+          "date": "10月11日",
+          "time": "已完赛",
+          "status": "done"
+        }
+      ],
+      "trackMap": null
+    },
+    {
+      "id": "portugal",
+      "round": 12,
+      "status": "done",
+      "countryFlag": "PT",
+      "name": "葡萄牙大奖赛",
+      "englishName": "Portugal Grand Prix",
+      "circuit": "阿尔加维国际赛道",
+      "city": "Portimão",
+      "country": "葡萄牙",
+      "dateRange": "10.23 - 10.25",
+      "localStart": "10/25 正赛",
+      "timezone": "F1 官方 My Time",
+      "timeZoneIdentifier": null,
+      "weekendStartAt": "2020-10-23",
+      "weekendEndAt": "2020-10-25",
+      "raceStartAt": "2020-10-25",
+      "weather": "天气数据待接入",
+      "countdown": {
+        "days": "00",
+        "hours": "00",
+        "minutes": "00",
+        "targetAt": "2020-10-25"
+      },
+      "stats": [
+        {
+          "label": "赛道长度",
+          "value": "4.653",
+          "unit": "km"
+        },
+        {
+          "label": "首次办赛",
+          "value": "2020",
+          "unit": ""
+        },
+        {
+          "label": "比赛圈数",
+          "value": "66",
+          "unit": "圈"
+        },
+        {
+          "label": "比赛距离",
+          "value": "306.826",
+          "unit": "km"
+        },
+        {
+          "label": "最快圈速",
+          "value": "1:18.750",
+          "unit": "Lewis Hamilton (2020)"
+        }
+      ],
+      "sessions": [
+        {
+          "type": "Q",
+          "name": "排位赛",
+          "date": "10月24日",
+          "time": "已完赛",
+          "status": "done"
+        },
+        {
+          "type": "RACE",
+          "name": "正赛",
+          "date": "10月25日",
+          "time": "已完赛",
+          "status": "done"
+        }
+      ],
+      "trackMap": null
+    },
+    {
+      "id": "emilia-romagna",
+      "round": 13,
+      "status": "done",
+      "countryFlag": "IT",
+      "name": "艾米利亚-罗马涅大奖赛",
+      "englishName": "Emilia-Romagna Grand Prix",
+      "circuit": "恩佐与迪诺·法拉利赛道",
+      "city": "Imola",
+      "country": "意大利",
+      "dateRange": "10.30 - 11.01",
+      "localStart": "11/01 正赛",
+      "timezone": "F1 官方 My Time",
+      "timeZoneIdentifier": null,
+      "weekendStartAt": "2020-10-30",
+      "weekendEndAt": "2020-11-01",
+      "raceStartAt": "2020-11-01",
+      "weather": "天气数据待接入",
+      "countdown": {
+        "days": "00",
+        "hours": "00",
+        "minutes": "00",
+        "targetAt": "2020-11-01"
+      },
+      "stats": [
+        {
+          "label": "赛道长度",
+          "value": "4.909",
+          "unit": "km"
+        },
+        {
+          "label": "首次办赛",
+          "value": "1980",
+          "unit": ""
+        },
+        {
+          "label": "比赛圈数",
+          "value": "63",
+          "unit": "圈"
+        },
+        {
+          "label": "比赛距离",
+          "value": "309.049",
+          "unit": "km"
+        },
+        {
+          "label": "最快圈速",
+          "value": "1:15.484",
+          "unit": "Lewis Hamilton (2020)"
+        }
+      ],
+      "sessions": [
+        {
+          "type": "Q",
+          "name": "排位赛",
+          "date": "10月31日",
+          "time": "已完赛",
+          "status": "done"
+        },
+        {
+          "type": "RACE",
+          "name": "正赛",
+          "date": "11月01日",
+          "time": "已完赛",
+          "status": "done"
+        }
+      ],
+      "trackMap": null
+    },
+    {
+      "id": "turkey",
+      "round": 14,
+      "status": "done",
+      "countryFlag": "TR",
+      "name": "土耳其大奖赛",
+      "englishName": "Turkey Grand Prix",
+      "circuit": "伊斯坦布尔公园赛道",
+      "city": "Istanbul",
+      "country": "土耳其",
+      "dateRange": "11.12 - 11.15",
+      "localStart": "11/15 正赛",
+      "timezone": "F1 官方 My Time",
+      "timeZoneIdentifier": null,
+      "weekendStartAt": "2020-11-12",
+      "weekendEndAt": "2020-11-15",
+      "raceStartAt": "2020-11-15",
+      "weather": "天气数据待接入",
+      "countdown": {
+        "days": "00",
+        "hours": "00",
+        "minutes": "00",
+        "targetAt": "2020-11-15"
+      },
+      "stats": [
+        {
+          "label": "赛道长度",
+          "value": "5.338",
+          "unit": "km"
+        },
+        {
+          "label": "首次办赛",
+          "value": "2005",
+          "unit": ""
+        },
+        {
+          "label": "比赛圈数",
+          "value": "58",
+          "unit": "圈"
+        },
+        {
+          "label": "比赛距离",
+          "value": "309.396",
+          "unit": "km"
+        },
+        {
+          "label": "最快圈速",
+          "value": "1:24.770",
+          "unit": "Juan Pablo Montoya (2005)"
+        }
+      ],
+      "sessions": [
+        {
+          "type": "Q",
+          "name": "排位赛",
+          "date": "11月14日",
+          "time": "已完赛",
+          "status": "done"
+        },
+        {
+          "type": "RACE",
+          "name": "正赛",
+          "date": "11月15日",
+          "time": "已完赛",
+          "status": "done"
+        }
+      ],
+      "trackMap": null
+    },
+    {
+      "id": "bahrain",
+      "round": 15,
+      "status": "done",
+      "countryFlag": "BH",
+      "name": "巴林大奖赛",
+      "englishName": "Bahrain Grand Prix",
+      "circuit": "巴林国际赛道",
+      "city": "Sakhir",
+      "country": "巴林",
+      "dateRange": "11.26 - 11.29",
+      "localStart": "11/29 正赛",
+      "timezone": "F1 官方 My Time",
+      "timeZoneIdentifier": null,
+      "weekendStartAt": "2020-11-26",
+      "weekendEndAt": "2020-11-29",
+      "raceStartAt": "2020-11-29",
+      "weather": "天气数据待接入",
+      "countdown": {
+        "days": "00",
+        "hours": "00",
+        "minutes": "00",
+        "targetAt": "2020-11-29"
+      },
+      "stats": [
+        {
+          "label": "赛道长度",
+          "value": "5.412",
+          "unit": "km"
+        },
+        {
+          "label": "首次办赛",
+          "value": "2004",
+          "unit": ""
+        },
+        {
+          "label": "比赛圈数",
+          "value": "57",
+          "unit": "圈"
+        },
+        {
+          "label": "比赛距离",
+          "value": "308.238",
+          "unit": "km"
+        },
+        {
+          "label": "最快圈速",
+          "value": "1:31.447",
+          "unit": "Pedro de la Rosa (2005)"
+        }
+      ],
+      "sessions": [
+        {
+          "type": "Q",
+          "name": "排位赛",
+          "date": "11月28日",
+          "time": "已完赛",
+          "status": "done"
+        },
+        {
+          "type": "RACE",
+          "name": "正赛",
+          "date": "11月29日",
+          "time": "已完赛",
+          "status": "done"
+        }
+      ],
+      "trackMap": null
+    },
+    {
+      "id": "sakhir",
+      "round": 16,
+      "status": "done",
+      "countryFlag": "BH",
+      "name": "萨基尔大奖赛",
+      "englishName": "Sakhir Grand Prix",
+      "circuit": "巴林国际赛道外圈",
+      "city": "Sakhir",
+      "country": "巴林",
+      "dateRange": "12.03 - 12.06",
+      "localStart": "12/06 正赛",
+      "timezone": "F1 官方 My Time",
+      "timeZoneIdentifier": null,
+      "weekendStartAt": "2020-12-03",
+      "weekendEndAt": "2020-12-06",
+      "raceStartAt": "2020-12-06",
+      "weather": "天气数据待接入",
+      "countdown": {
+        "days": "00",
+        "hours": "00",
+        "minutes": "00",
+        "targetAt": "2020-12-06"
+      },
+      "stats": [
+        {
+          "label": "赛道长度",
+          "value": "3.543",
+          "unit": "km"
+        },
+        {
+          "label": "首次办赛",
+          "value": "2020",
+          "unit": ""
+        },
+        {
+          "label": "比赛圈数",
+          "value": "87",
+          "unit": "圈"
+        },
+        {
+          "label": "比赛距离",
+          "value": "307.995",
+          "unit": "km"
+        },
+        {
+          "label": "最快圈速",
+          "value": "55.404",
+          "unit": "George Russell (2020)"
+        }
+      ],
+      "sessions": [
+        {
+          "type": "Q",
+          "name": "排位赛",
+          "date": "12月05日",
+          "time": "已完赛",
+          "status": "done"
+        },
+        {
+          "type": "RACE",
+          "name": "正赛",
+          "date": "12月06日",
+          "time": "已完赛",
+          "status": "done"
+        }
+      ],
+      "trackMap": null
+    },
+    {
+      "id": "abu-dhabi",
+      "round": 17,
+      "status": "done",
+      "countryFlag": "AE",
+      "name": "阿布扎比大奖赛",
+      "englishName": "Abu Dhabi Grand Prix",
+      "circuit": "亚斯码头赛道",
+      "city": "Yas Island",
+      "country": "阿拉伯联合酋长国",
+      "dateRange": "12.10 - 12.13",
+      "localStart": "12/13 正赛",
+      "timezone": "F1 官方 My Time",
+      "timeZoneIdentifier": null,
+      "weekendStartAt": "2020-12-10",
+      "weekendEndAt": "2020-12-13",
+      "raceStartAt": "2020-12-13",
+      "weather": "天气数据待接入",
+      "countdown": {
+        "days": "00",
+        "hours": "00",
+        "minutes": "00",
+        "targetAt": "2020-12-13"
+      },
+      "stats": [
+        {
+          "label": "赛道长度",
+          "value": "5.281",
+          "unit": "km"
+        },
+        {
+          "label": "首次办赛",
+          "value": "2009",
+          "unit": ""
+        },
+        {
+          "label": "比赛圈数",
+          "value": "58",
+          "unit": "圈"
+        },
+        {
+          "label": "比赛距离",
+          "value": "306.183",
+          "unit": "km"
+        },
+        {
+          "label": "最快圈速",
+          "value": "1:25.637",
+          "unit": "Kevin Magnussen (2024)"
+        }
+      ],
+      "sessions": [
+        {
+          "type": "Q",
+          "name": "排位赛",
+          "date": "12月12日",
+          "time": "已完赛",
+          "status": "done"
+        },
+        {
+          "type": "RACE",
+          "name": "正赛",
+          "date": "12月13日",
+          "time": "已完赛",
+          "status": "done"
+        }
+      ],
+      "trackMap": null
+    }
+  ],
+  "liveRace": {
+    "id": "abu-dhabi-live",
+    "raceId": "abu-dhabi",
+    "status": "比赛进行中",
+    "lap": 45,
+    "totalLaps": 58,
+    "leaderDriverId": "max-verstappen",
+    "leaderTeamId": "red-bull",
+    "tyre": "M",
+    "gap": "+15.976s",
+    "nextUpdate": "数据每 3 秒自动更新",
+    "eventTypes": [
+      {
+        "id": "all",
+        "label": "全部"
+      },
+      {
+        "id": "overtake",
+        "label": "超车"
+      },
+      {
+        "id": "pit",
+        "label": "进站"
+      },
+      {
+        "id": "flag",
+        "label": "旗语"
+      },
+      {
+        "id": "system",
+        "label": "系统"
+      }
+    ],
+    "events": [
+      {
+        "id": "e1",
+        "type": "overtake",
+        "time": "12:42:18",
+        "label": "领跑",
+        "detail": "马克斯·维斯塔潘 保持领先，当前模拟 P1",
+        "position": "P1",
+        "tone": "#2f6df6"
+      },
+      {
+        "id": "e2",
+        "type": "system",
+        "time": "12:39:33",
+        "label": "间隔",
+        "detail": "BOT 与领先者差距 +15.976s",
+        "position": "P2",
+        "tone": "#20b486"
+      },
+      {
+        "id": "e3",
+        "type": "pit",
+        "time": "12:37:10",
+        "label": "进站窗口",
+        "detail": "中性胎策略窗口开启，模拟数据用于 UI 验证",
+        "position": "-",
+        "tone": "#f0b429"
+      },
+      {
+        "id": "e4",
+        "type": "flag",
+        "time": "12:34:02",
+        "label": "绿旗",
+        "detail": "赛道状态正常",
+        "position": "-",
+        "tone": "#18b891"
+      }
+    ],
+    "standings": [
+      {
+        "position": 1,
+        "driverId": "max-verstappen",
+        "gap": "Leader"
+      },
+      {
+        "position": 2,
+        "driverId": "valtteri-bottas",
+        "gap": "+15.976s"
+      },
+      {
+        "position": 3,
+        "driverId": "lewis-hamilton",
+        "gap": "+18.415s"
+      },
+      {
+        "position": 4,
+        "driverId": "alexander-albon",
+        "gap": "+19.987s"
+      },
+      {
+        "position": 5,
+        "driverId": "lando-norris",
+        "gap": "+60.729s"
+      },
+      {
+        "position": 6,
+        "driverId": "carlos-sainz",
+        "gap": "+65.662s"
+      },
+      {
+        "position": 7,
+        "driverId": "daniel-ricciardo",
+        "gap": "+73.748s"
+      },
+      {
+        "position": 8,
+        "driverId": "pierre-gasly",
+        "gap": "+89.718s"
+      }
+    ]
+  },
+  "quickActions": [
+    {
+      "id": "stats",
+      "label": "统计",
+      "sublabel": "官方积分",
+      "icon": "chart",
+      "tone": "#2f6df6"
+    },
+    {
+      "id": "strategy",
+      "label": "赛历",
+      "sublabel": "周末时间",
+      "icon": "book",
+      "tone": "#29b89f"
+    },
+    {
+      "id": "academy",
+      "label": "车手",
+      "sublabel": "2026 阵容",
+      "icon": "school",
+      "tone": "#8068ff"
+    },
+    {
+      "id": "topics",
+      "label": "结果",
+      "sublabel": "前三站赛果",
+      "icon": "flame",
+      "tone": "#ff6b64"
+    }
+  ],
+  "quickActionPanels": {
+    "stats": {
+      "title": "官方积分快照",
+      "summary": "当前赛季已完成 3 站，梅赛德斯暂列车队榜首，安东内利领跑车手榜。",
+      "metric": "135",
+      "label": "车队最高积分"
+    },
+    "strategy": {
+      "title": "迈阿密周末节奏",
+      "summary": "下一站采用冲刺赛制，FP1 后直接进入冲刺排位，周末信息密度更高。",
+      "metric": "5",
+      "label": "周末环节"
+    },
+    "academy": {
+      "title": "2026 车手阵容",
+      "summary": "当前数据快照包含 22 位正式车手，可从榜单进入个人详情。",
+      "metric": "22",
+      "label": "登记车手"
+    },
+    "topics": {
+      "title": "前三站赛果",
+      "summary": "澳大利亚、中国、日本站已完成，积分与近况会反映在榜单和详情页。",
+      "metric": "3",
+      "label": "已完赛站"
+    }
+  },
+  "contentCards": [
+    {
+      "id": "radio",
+      "type": "PODCAST",
+      "title": "围场电台",
+      "subtitle": "迈阿密冲刺周末前瞻",
+      "meta": "28:45 · EP.52",
+      "tone": "#10324f"
+    },
+    {
+      "id": "wallpaper",
+      "type": "壁纸",
+      "title": "银箭流线",
+      "subtitle": "Mercedes 主题色块",
+      "meta": "12 张",
+      "tone": "#5f7ea8"
+    },
+    {
+      "id": "challenge",
+      "type": "小游戏",
+      "title": "起步反应",
+      "subtitle": "五灯熄灭模拟挑战",
+      "meta": "最高分 1,248",
+      "tone": "#343945"
+    },
+    {
+      "id": "community",
+      "type": "活动",
+      "title": "车迷社区赛",
+      "subtitle": "竞猜下一站领奖台",
+      "meta": "剩余 9 天",
+      "tone": "#bd4f45"
+    }
+  ],
+  "widgetTemplates": [
+    {
+      "id": "countdown",
+      "name": "比赛倒计时",
+      "type": "主屏",
+      "size": "中尺寸",
+      "tone": 0,
+      "description": "展示下一站比赛与三段倒计时"
+    },
+    {
+      "id": "driver-ranking",
+      "name": "车手排名",
+      "type": "主屏",
+      "size": "中尺寸",
+      "tone": 1,
+      "description": "展示关注车手排名、积分和队伍"
+    },
+    {
+      "id": "team-points",
+      "name": "车队积分",
+      "type": "锁屏",
+      "size": "小尺寸",
+      "tone": 2,
+      "description": "锁屏快速查看车队榜前三"
+    },
+    {
+      "id": "race-weekend",
+      "name": "比赛周末",
+      "type": "手表",
+      "size": "中尺寸",
+      "tone": 3,
+      "description": "Apple Watch 周末 session 速览"
+    },
+    {
+      "id": "live-chip",
+      "name": "实时状态胶囊",
+      "type": "锁屏",
+      "size": "小尺寸",
+      "tone": 4,
+      "description": "比赛中显示圈数、领跑者和差距"
+    },
+    {
+      "id": "theme-card",
+      "name": "主题车手卡",
+      "type": "主题",
+      "size": "大尺寸",
+      "tone": 5,
+      "description": "用关注车手和车队色生成主题卡片"
+    }
+  ],
+  "widgetThemes": [
+    {
+      "id": "white",
+      "name": "默认白",
+      "description": "清爽简洁",
+      "tone": "#2f6df6"
+    },
+    {
+      "id": "glass",
+      "name": "透明玻璃",
+      "description": "高通透感",
+      "tone": "#7fb8ff"
+    },
+    {
+      "id": "track",
+      "name": "赛道蓝",
+      "description": "数据强调",
+      "tone": "#1558ea"
+    },
+    {
+      "id": "carbon",
+      "name": "碳纤黑",
+      "description": "比赛夜间",
+      "tone": "#111827"
+    }
+  ]
+}

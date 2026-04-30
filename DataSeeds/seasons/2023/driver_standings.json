@@ -1,0 +1,200 @@
+[
+  {
+    "id": "2023-driver-standings-1",
+    "year": 2023,
+    "driverId": "max-verstappen",
+    "position": 1,
+    "points": 575,
+    "sourceId": "f1-official-2023-drivers",
+    "officialTeamName": "Red Bull Racing Honda RBPT"
+  },
+  {
+    "id": "2023-driver-standings-10",
+    "year": 2023,
+    "driverId": "lance-stroll",
+    "position": 10,
+    "points": 74,
+    "sourceId": "f1-official-2023-drivers",
+    "officialTeamName": "Aston Martin Aramco Mercedes"
+  },
+  {
+    "id": "2023-driver-standings-11",
+    "year": 2023,
+    "driverId": "pierre-gasly",
+    "position": 11,
+    "points": 62,
+    "sourceId": "f1-official-2023-drivers",
+    "officialTeamName": "Alpine Renault"
+  },
+  {
+    "id": "2023-driver-standings-12",
+    "year": 2023,
+    "driverId": "esteban-ocon",
+    "position": 12,
+    "points": 58,
+    "sourceId": "f1-official-2023-drivers",
+    "officialTeamName": "Alpine Renault"
+  },
+  {
+    "id": "2023-driver-standings-13",
+    "year": 2023,
+    "driverId": "alexander-albon",
+    "position": 13,
+    "points": 27,
+    "sourceId": "f1-official-2023-drivers",
+    "officialTeamName": "Williams Mercedes"
+  },
+  {
+    "id": "2023-driver-standings-14",
+    "year": 2023,
+    "driverId": "yuki-tsunoda",
+    "position": 14,
+    "points": 17,
+    "sourceId": "f1-official-2023-drivers",
+    "officialTeamName": "AlphaTauri Honda RBPT"
+  },
+  {
+    "id": "2023-driver-standings-15",
+    "year": 2023,
+    "driverId": "valtteri-bottas",
+    "position": 15,
+    "points": 10,
+    "sourceId": "f1-official-2023-drivers",
+    "officialTeamName": "Alfa Romeo Ferrari"
+  },
+  {
+    "id": "2023-driver-standings-16",
+    "year": 2023,
+    "driverId": "nico-hulkenberg",
+    "position": 16,
+    "points": 9,
+    "sourceId": "f1-official-2023-drivers",
+    "officialTeamName": "Haas Ferrari"
+  },
+  {
+    "id": "2023-driver-standings-17",
+    "year": 2023,
+    "driverId": "daniel-ricciardo",
+    "position": 17,
+    "points": 6,
+    "sourceId": "f1-official-2023-drivers",
+    "officialTeamName": "AlphaTauri Honda RBPT"
+  },
+  {
+    "id": "2023-driver-standings-18",
+    "year": 2023,
+    "driverId": "zhou-guanyu",
+    "position": 18,
+    "points": 6,
+    "sourceId": "f1-official-2023-drivers",
+    "officialTeamName": "Alfa Romeo Ferrari"
+  },
+  {
+    "id": "2023-driver-standings-19",
+    "year": 2023,
+    "driverId": "kevin-magnussen",
+    "position": 19,
+    "points": 3,
+    "sourceId": "f1-official-2023-drivers",
+    "officialTeamName": "Haas Ferrari"
+  },
+  {
+    "id": "2023-driver-standings-2",
+    "year": 2023,
+    "driverId": "sergio-perez",
+    "position": 2,
+    "points": 285,
+    "sourceId": "f1-official-2023-drivers",
+    "officialTeamName": "Red Bull Racing Honda RBPT"
+  },
+  {
+    "id": "2023-driver-standings-20",
+    "year": 2023,
+    "driverId": "liam-lawson",
+    "position": 20,
+    "points": 2,
+    "sourceId": "f1-official-2023-drivers",
+    "officialTeamName": "AlphaTauri Honda RBPT"
+  },
+  {
+    "id": "2023-driver-standings-21",
+    "year": 2023,
+    "driverId": "logan-sargeant",
+    "position": 21,
+    "points": 1,
+    "sourceId": "f1-official-2023-drivers",
+    "officialTeamName": "Williams Mercedes"
+  },
+  {
+    "id": "2023-driver-standings-22",
+    "year": 2023,
+    "driverId": "nyck-de-vries",
+    "position": 22,
+    "points": 0,
+    "sourceId": "f1-official-2023-drivers",
+    "officialTeamName": "AlphaTauri Honda RBPT"
+  },
+  {
+    "id": "2023-driver-standings-3",
+    "year": 2023,
+    "driverId": "lewis-hamilton",
+    "position": 3,
+    "points": 234,
+    "sourceId": "f1-official-2023-drivers",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2023-driver-standings-4",
+    "year": 2023,
+    "driverId": "fernando-alonso",
+    "position": 4,
+    "points": 206,
+    "sourceId": "f1-official-2023-drivers",
+    "officialTeamName": "Aston Martin Aramco Mercedes"
+  },
+  {
+    "id": "2023-driver-standings-5",
+    "year": 2023,
+    "driverId": "charles-leclerc",
+    "position": 5,
+    "points": 206,
+    "sourceId": "f1-official-2023-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2023-driver-standings-6",
+    "year": 2023,
+    "driverId": "lando-norris",
+    "position": 6,
+    "points": 205,
+    "sourceId": "f1-official-2023-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2023-driver-standings-7",
+    "year": 2023,
+    "driverId": "carlos-sainz",
+    "position": 7,
+    "points": 200,
+    "sourceId": "f1-official-2023-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2023-driver-standings-8",
+    "year": 2023,
+    "driverId": "george-russell",
+    "position": 8,
+    "points": 175,
+    "sourceId": "f1-official-2023-drivers",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2023-driver-standings-9",
+    "year": 2023,
+    "driverId": "oscar-piastri",
+    "position": 9,
+    "points": 97,
+    "sourceId": "f1-official-2023-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  }
+]

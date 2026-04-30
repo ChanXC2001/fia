@@ -1,0 +1,92 @@
+[
+  {
+    "id": "2025-constructor-standings-1",
+    "year": 2025,
+    "teamId": "mclaren",
+    "position": 1,
+    "points": 833,
+    "sourceId": "f1-official-2025-constructors",
+    "officialTeamName": "McLaren"
+  },
+  {
+    "id": "2025-constructor-standings-2",
+    "year": 2025,
+    "teamId": "mercedes",
+    "position": 2,
+    "points": 469,
+    "sourceId": "f1-official-2025-constructors",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2025-constructor-standings-3",
+    "year": 2025,
+    "teamId": "red-bull",
+    "position": 3,
+    "points": 451,
+    "sourceId": "f1-official-2025-constructors",
+    "officialTeamName": "Red Bull Racing"
+  },
+  {
+    "id": "2025-constructor-standings-4",
+    "year": 2025,
+    "teamId": "ferrari",
+    "position": 4,
+    "points": 398,
+    "sourceId": "f1-official-2025-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2025-constructor-standings-5",
+    "year": 2025,
+    "teamId": "williams",
+    "position": 5,
+    "points": 137,
+    "sourceId": "f1-official-2025-constructors",
+    "officialTeamName": "Williams"
+  },
+  {
+    "id": "2025-constructor-standings-6",
+    "year": 2025,
+    "teamId": "racing-bulls",
+    "position": 6,
+    "points": 92,
+    "sourceId": "f1-official-2025-constructors",
+    "officialTeamName": "Racing Bulls"
+  },
+  {
+    "id": "2025-constructor-standings-7",
+    "year": 2025,
+    "teamId": "aston-martin",
+    "position": 7,
+    "points": 89,
+    "sourceId": "f1-official-2025-constructors",
+    "officialTeamName": "Aston Martin"
+  },
+  {
+    "id": "2025-constructor-standings-8",
+    "year": 2025,
+    "teamId": "haas",
+    "position": 8,
+    "points": 79,
+    "sourceId": "f1-official-2025-constructors",
+    "officialTeamName": "Haas F1 Team"
+  },
+  {
+    "id": "2025-constructor-standings-9",
+    "year": 2025,
+    "teamId": "sauber",
+    "position": 9,
+    "points": 70,
+    "sourceId": "f1-official-2025-constructors",
+    "officialTeamName": "Kick Sauber"
+  },
+  {
+    "id": "2025-constructor-standings-10",
+    "year": 2025,
+    "teamId": "alpine",
+    "position": 10,
+    "points": 22,
+    "sourceId": "f1-official-2025-constructors",
+    "officialTeamName": "Alpine"
+  }
+]
