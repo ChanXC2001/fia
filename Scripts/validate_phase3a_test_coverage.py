@@ -25,6 +25,9 @@ EXPECTED_FILES = [
     "RepositoryTests.swift",
     "CountdownLogicTests.swift",
     "TimezoneRenderingTests.swift",
+    # Path C (Phase 3D.1) UI test net additions
+    "ViewSmokeTests.swift",
+    "ArchiveSeasonIntegrationTests.swift",
 ]
 
 REQUIRED_TIMEZONE_PAIRS = [
