@@ -45,7 +45,15 @@ struct GlobeRendererView: View {
     @State private var dragStartYaw: Double = 0
     @State private var dragStartPitch: Double = 0
     @State private var isDragging: Bool = false
+    @State private var isPinching: Bool = false
+    @State private var pinchStartZoom: Double = 1.0
     @State private var lastFrameDate: Date?
+    /// Phase 6E #8 — When the renderer first appears we play a 1.7 s
+    /// "trace" animation that draws the season's 21 arcs from R01 to R22.
+    @State private var arcTraceStart: Date?
+    /// Phase 6E #7 — Wall-clock time of the most recent selection, used to
+    /// drive a brief "bounce" scale on the freshly-selected marker.
+    @State private var selectionTickAt: Date?
 
     init(markers: [GlobeRaceMarker],
          selectedRaceId: Binding<String?>,
@@ -70,18 +78,24 @@ struct GlobeRendererView: View {
             Canvas { gc, size in
                 let now = context.date
                 let center = CGPoint(x: size.width / 2, y: size.height / 2)
-                let radius = min(size.width, size.height) / 2 - 2
+                // Phase 6F #11 — Apply pinch zoom to the rendering radius.
+                let baseRadius = min(size.width, size.height) / 2 - 2
+                let radius = baseRadius * CGFloat(viewport.zoom)
 
                 paintSphereBackdrop(into: &gc, center: center, radius: radius)
                 paintLandDots(into: &gc, center: center, radius: radius)
                 if showsRouteArcs {
-                    paintRouteArcs(into: &gc, center: center, radius: radius)
+                    paintRouteArcs(into: &gc, center: center, radius: radius,
+                                   now: now, traceStart: arcTraceStart)
                 }
-                paintMarkers(into: &gc, center: center, radius: radius, now: now)
+                paintMarkers(into: &gc, center: center, radius: radius,
+                             now: now, selectionTickAt: selectionTickAt)
                 paintSelectionRing(into: &gc, center: center, radius: radius)
             }
             .frame(width: diameter, height: diameter)
-            .gesture(dragGesture)
+            // Drag rotates, pinch zooms. `simultaneously` so a two-finger
+            // gesture can still rotate the lead finger's component.
+            .gesture(dragGesture.simultaneously(with: zoomGesture))
             .onTapGesture { location in
                 handleTap(at: location, canvasSize: CGSize(width: diameter, height: diameter))
             }
@@ -91,8 +105,20 @@ struct GlobeRendererView: View {
             .onChange(of: context.date) { _, newDate in
                 advanceAutoSpinIfNeeded(at: newDate)
             }
+            // Phase 6D #5 — Tactile feedback on selection / navigation so
+            // tapping markers feels like flipping a switch, not poking glass.
+            .sensoryFeedback(.selection, trigger: selectedRaceId)
             .accessibilityLabel("2026 赛季环球路线图")
             .accessibilityValue(selectedAccessibilityValue)
+            // Phase 6E #8 — Start the arc trace on first appear.
+            .onAppear {
+                if arcTraceStart == nil { arcTraceStart = Date() }
+            }
+            // Phase 6E #7 — Record a selection tick so we can bounce the
+            // freshly-selected marker for ~280 ms.
+            .onChange(of: selectedRaceId) { _, _ in
+                selectionTickAt = Date()
+            }
         }
     }
 
@@ -150,8 +176,9 @@ struct GlobeRendererView: View {
         // Single colour, alpha varies by depth → cheaper than per-dot shading.
         let baseColor = landDotColor
 
-        for p in dotData.points {
-            let v = SphericalProjection.unitVector(latitudeDegrees: p.x, longitudeDegrees: p.y)
+        // Phase 6E #9 — Iterate pre-projected unit vectors; only the
+        // rotation matrix multiply runs per frame, not sin/cos.
+        for v in dotData.unitVectors {
             let r = SphericalProjection.rotate(v, yaw: yaw, pitch: pitch)
             if r.z <= 0 { continue }  // backface cull
             let screen = SphericalProjection.project(rotated: r, center: center, radius: Double(radius))
@@ -168,7 +195,7 @@ struct GlobeRendererView: View {
 
     private func paintMarkers(into gc: inout GraphicsContext,
                               center: CGPoint, radius: CGFloat,
-                              now: Date) {
+                              now: Date, selectionTickAt: Date?) {
         let yaw = viewport.yaw
         let pitch = viewport.pitch
         // Phase 0..1 over 1.6s for pulses.
@@ -190,10 +217,32 @@ struct GlobeRendererView: View {
             visible.append((marker, screen, r.z))
         }
 
+        // Phase 6E #7 — Bounce scale for the freshly-selected marker.
+        // Maps elapsed since selection 0→1 over 280 ms to a scale curve
+        // that peaks at ~1.6× then settles to 1.0.
+        let bounceForId: String?
+        let bounceScale: CGFloat
+        if let id = selectedRaceId, let tick = selectionTickAt {
+            let dt = now.timeIntervalSince(tick)
+            if dt >= 0, dt < 0.28 {
+                let t = dt / 0.28   // 0..1
+                // ease-out overshoot: 1 + 0.6 × (1 − t)^2 × sin(π t × 1.5)
+                bounceScale = CGFloat(1.0 + 0.6 * (1.0 - t) * (1.0 - t) * sin(.pi * t * 1.5))
+                bounceForId = id
+            } else {
+                bounceScale = 1
+                bounceForId = nil
+            }
+        } else {
+            bounceScale = 1
+            bounceForId = nil
+        }
+
         // Pass 1 — dots (in stable order so painter's algorithm is consistent).
         for entry in visible {
+            let scale: CGFloat = (entry.marker.id == bounceForId) ? bounceScale : 1
             paintMarker(into: &gc, marker: entry.marker, at: entry.screen,
-                        depth: entry.depth, phase: phase)
+                        depth: entry.depth, phase: phase, extraScale: scale)
         }
 
         // Pass 2 — round-number labels with priority + overlap rejection.
@@ -277,8 +326,10 @@ struct GlobeRendererView: View {
                             isHero: Bool,
                             canvasCenter: CGPoint,
                             canvasRadius: CGFloat) -> (center: CGPoint, rect: CGRect, leaderFrom: CGPoint?) {
-        let halfW: CGFloat = 14
-        let halfH: CGFloat = 7
+        // Phase 6D #3 — Bumped 14→16 / 7→8 so two non-hero chips don't end
+        // up tangent (R05 + R20 were touching at 5.5" portrait).
+        let halfW: CGFloat = 16
+        let halfH: CGFloat = 8
 
         let cx = canvasCenter.x
         let cy = canvasCenter.y
@@ -401,22 +452,21 @@ struct GlobeRendererView: View {
         /// * If nothing absorbed and this is a *selected* done race with a
         ///   known winner driver code, returns "R03·ANT" (Phase 6A.18 —
         ///   "memory anchor" treatment).
+        /// * Sprint weekends get a ⚡ suffix (Phase 6D #4) so users can
+        ///   distinguish them at a glance without opening the card.
         /// * Otherwise the bare round label ("R06"), the contiguous range
         ///   ("R06–R10") when absorbed rounds are contiguous, or the
         ///   fallback "R06 +N".
         var displayLabel: String {
-            // Phase 6A.18 — Selected done with a winner driver code reads as
-            // "R03·ANT". We only do this when nothing was absorbed because
-            // a cluster chip is already busy expressing "many rounds".
+            let sprintSuffix = (absorbed.isEmpty && marker.isSprint) ? "⚡" : ""
             if absorbed.isEmpty,
                isSelected,
                marker.tier == .done,
                let code = marker.winnerDriverCode {
-                return "\(marker.roundLabel)·\(code)"
+                return "\(marker.roundLabel)·\(code)\(sprintSuffix)"
             }
-            if absorbed.isEmpty { return marker.roundLabel }
+            if absorbed.isEmpty { return marker.roundLabel + sprintSuffix }
             let rounds = ([marker.round] + absorbed.map(\.round)).sorted()
-            // Contiguous iff first..last is exactly the set size.
             if let first = rounds.first, let last = rounds.last,
                last - first + 1 == rounds.count {
                 return "R\(String(format: "%02d", first))–R\(String(format: "%02d", last))"
@@ -437,13 +487,37 @@ struct GlobeRendererView: View {
     /// hemisphere; partial arcs that cross the limb fade out naturally
     /// because their visible segments shrink.
     private func paintRouteArcs(into gc: inout GraphicsContext,
-                                center: CGPoint, radius: CGFloat) {
+                                center: CGPoint, radius: CGFloat,
+                                now: Date, traceStart: Date?) {
         let sorted = markers.sorted { $0.round < $1.round }
         guard sorted.count >= 2 else { return }
         let liftedRadius = Double(radius) * 1.04
         let segments = 28
+        let total = sorted.count - 1
 
-        for i in 0..<(sorted.count - 1) {
+        // Phase 6E #8 — Trace each arc in sequence over 1.7 s total. Each
+        // arc gets total/N seconds; within its window the segments draw
+        // proportionally. After the full duration, every arc paints in full.
+        let traceDuration: Double = 1.7
+        let elapsed: Double
+        if let traceStart {
+            elapsed = max(0, now.timeIntervalSince(traceStart))
+        } else {
+            elapsed = .infinity
+        }
+        let traceProgress = min(1.0, elapsed / traceDuration)  // 0..1
+
+        for i in 0..<total {
+            // Each arc owns the window [i/total, (i+1)/total] in 0..1.
+            let arcStart = Double(i) / Double(total)
+            let arcEnd = Double(i + 1) / Double(total)
+            if traceProgress < arcStart { continue }  // not yet
+            let local: Double
+            if traceProgress >= arcEnd {
+                local = 1.0   // fully drawn
+            } else {
+                local = (traceProgress - arcStart) / (arcEnd - arcStart)
+            }
             let a = sorted[i]
             let b = sorted[i + 1]
             paintGreatCircleArc(into: &gc,
@@ -452,7 +526,8 @@ struct GlobeRendererView: View {
                                 color: arcColor(for: b),
                                 center: center,
                                 liftedRadius: liftedRadius,
-                                segments: segments)
+                                segments: segments,
+                                drawFraction: local)
         }
     }
 
@@ -462,7 +537,8 @@ struct GlobeRendererView: View {
                                      color: Color,
                                      center: CGPoint,
                                      liftedRadius: Double,
-                                     segments: Int) {
+                                     segments: Int,
+                                     drawFraction: Double = 1.0) {
         let yaw = viewport.yaw
         let pitch = viewport.pitch
         let a = SphericalProjection.unitVector(latitudeDegrees: fromLat, longitudeDegrees: fromLng)
@@ -474,10 +550,14 @@ struct GlobeRendererView: View {
         let sinOmega = sin(omega)
 
         // Build screen-space polyline; segment culled if either endpoint is
-        // on the back hemisphere after rotation.
+        // on the back hemisphere after rotation. Phase 6E #8 — only step
+        // up to `drawFraction` of the arc so the trace animation can draw
+        // partial segments during the season-route reveal.
         var prev: (point: CGPoint, depth: Double)?
-        for i in 0...segments {
-            let t = Double(i) / Double(segments)
+        let endIndex = max(1, min(segments, Int((Double(segments) * drawFraction).rounded(.up))))
+        for i in 0...endIndex {
+            let baseT = Double(i) / Double(segments)
+            let t = min(baseT, drawFraction)
             // slerp(a, b, t)
             let wa = sin((1 - t) * omega) / sinOmega
             let wb = sin(t * omega) / sinOmega
@@ -521,8 +601,11 @@ struct GlobeRendererView: View {
                              marker: GlobeRaceMarker,
                              at screen: CGPoint,
                              depth: Double,
-                             phase: Double) {
-        let style = MarkerStyle.style(for: marker)
+                             phase: Double,
+                             extraScale: CGFloat = 1) {
+        let baseStyle = MarkerStyle.style(for: marker)
+        let style = MarkerStyle(color: baseStyle.color,
+                                 size: baseStyle.size * extraScale)
         let depthAlpha = 0.55 + 0.45 * depth
         let inner = style.color.opacity(depthAlpha)
 
@@ -609,6 +692,24 @@ struct GlobeRendererView: View {
                 snapSelectionToFrontCenter(
                     canvasSize: CGSize(width: diameter, height: diameter)
                 )
+            }
+    }
+
+    /// Phase 6F #11 — Pinch to zoom 1.0× → 2.5×. Composes with the drag
+    /// gesture via `.simultaneously` so the user can rotate AND zoom at
+    /// the same time without one stealing the touch.
+    private var zoomGesture: some Gesture {
+        MagnificationGesture(minimumScaleDelta: 0.01)
+            .onChanged { scale in
+                // Treat each gesture as relative — start from current zoom.
+                if !isPinching {
+                    isPinching = true
+                    pinchStartZoom = viewport.zoom
+                }
+                viewport.zoom = pinchStartZoom * Double(scale)
+            }
+            .onEnded { _ in
+                isPinching = false
             }
     }
 
@@ -711,7 +812,10 @@ struct GlobeRendererView: View {
         colorScheme == .dark ? 0.18 : 0.10
     }
     private var landDotColor: Color {
-        colorScheme == .dark ? Color.white.opacity(0.85) : PTColor.primary.opacity(0.55)
+        // Phase 6D #2 — Bumped light-mode opacity 0.55 → 0.72 so the dots
+        // read as solid continents rather than dust against the white
+        // glass backdrop. Dark mode unchanged (already crisp).
+        colorScheme == .dark ? Color.white.opacity(0.85) : PTColor.primary.opacity(0.72)
     }
 
     // MARK: - Accessibility

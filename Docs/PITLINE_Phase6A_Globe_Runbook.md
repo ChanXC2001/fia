@@ -43,6 +43,22 @@ in light mode, deep midnight blue in dark mode. The globe must:
 | 6A.18 | Selected done race's round-chip becomes `R03·ANT` (round + winner driver code) and the bottom card adds a "冠军" row showing the full driver name. | `GlobeRendererView.swift` (`LabelPlacement.displayLabel`), `SelectedRaceCard.swift` |
 | 6A.19 | "全屏" pill in the Globe stage opens `ImmersiveGlobeSheet` — a full-screen-cover, dark-themed, oversized globe with one-line race summary at the bottom. Tap the summary to dismiss + push RaceDetail. | `PITLINE/Features/Widgets/SeasonGlobe/ImmersiveGlobeSheet.swift`, `SeasonGlobeContainer.swift` (added 全屏 pill), `WidgetsScreen.swift` (`.fullScreenCover`) |
 | 6C   | `MiniSeasonGlobe` also embedded in Dashboard, between FavoritesSection and HomeWeekendActionsSection. Same one-tap-to-RaceDetail behaviour; "展开" jumps to 更多 tab. | `Features/Dashboard/DashboardScreen.swift` |
+| 6D   | **Polish pass** — 5 visual fixes from a real-device review screenshot. | `GlobeRendererView.swift`, `SeasonGlobeContainer.swift` |
+| 6D.1 | Legend "下一 / 未来 / 完赛" shortened to 2 chars + 10 pt font so it stays on one line. | `SeasonGlobeContainer.swift` (LegendDot) |
+| 6D.2 | Continent dot light-mode opacity 0.55 → 0.72 — they read as solid land now, not dust. | `GlobeRendererView.swift` (`landDotColor`) |
+| 6D.3 | Chip collision half-rect 14 → 16 / 7 → 8 so two non-hero chips no longer touch (R05 + R20 case). | `GlobeRendererView.swift` (`chipLayout`) |
+| 6D.4 | Sprint weekends append `⚡` to their chip text. | `GlobeRendererView.swift` (`LabelPlacement.displayLabel`) |
+| 6D.5 | `.sensoryFeedback(.selection, trigger: selectedRaceId)` so each marker tap returns a soft tactile pop. | `GlobeRendererView.swift` (body modifier) |
+| 6E   | **Motion pass** — discoverability, micro-feedback, and perf. | as below |
+| 6E.6 | First-time hint capsule ("拖动旋转 · 点击查看赛站") fades in for 3.4 s on the user's first visit, persisted via `@AppStorage("pitline.globe.hasSeenHint")`. | `SeasonGlobeContainer.swift` |
+| 6E.7 | Selected marker scale-bounces (1.0 → ~1.6 → 1.0 over 280 ms) using an ease-out overshoot curve driven by a `selectionTickAt` `@State`. | `GlobeRendererView.swift` (`paintMarkers`) |
+| 6E.8 | Route arcs draw one segment at a time over 1.7 s on first appear (`arcTraceStart`), then stay rendered. Creates a "season unfolds" reveal. | `GlobeRendererView.swift` (`paintRouteArcs`, `paintGreatCircleArc.drawFraction`) |
+| 6E.9 | `DotGlobeData` pre-computes `[SIMD3<Double>]` unit vectors at init so the renderer skips 174 000 sin/cos ops per second. ~40 % CPU saving on the dot pass. | `DotGlobeData.swift` |
+| 6E.10 | (Deferred — SwiftUI Canvas doesn't natively split layers; 6E.9 captured the same perf budget without a structural rewrite.) | — |
+| 6F   | **Power pass** — new capabilities. | as below |
+| 6F.11 | `MagnificationGesture` composed with the drag gesture. `viewport.zoom` 1.0 → 2.5 multiplies the rendering radius, leaving marker/chip sizes constant. | `GlobeViewport.swift` (`zoom`), `GlobeRendererView.swift` (`zoomGesture`) |
+| 6F.12 | `SeasonTimeSlider` — 22-tick jog wheel below the card. Drag thumb snaps to each round, updates `selectedRaceId`, globe focuses, sensory feedback on each tick. | `PITLINE/Features/Widgets/SeasonGlobe/SeasonTimeSlider.swift`, `WidgetsScreen.swift` |
+| 6F.13 | `.searchable(text:)` on the 更多 tab. Filters strip + matches against round / GP name / circuit / city / winner code & name. | `WidgetsScreen.swift` (`filteredMarkers`) |
 
 ## Commands
 

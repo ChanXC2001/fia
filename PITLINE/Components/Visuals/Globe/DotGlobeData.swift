@@ -12,8 +12,23 @@ import Foundation
 struct DotGlobeData: Sendable {
     /// Each entry is `(latitude, longitude)` in degrees.
     let points: [SIMD2<Double>]
+    /// Phase 6E #9 — Pre-projected unit vectors so the renderer doesn't
+    /// recompute `sin`/`cos` for ~2 900 points × 60 fps = 174 000 trig ops
+    /// per second. Computed once at init; cost: one extra `[SIMD3]` (~67 KB).
+    let unitVectors: [SIMD3<Double>]
 
-    init(points: [SIMD2<Double>]) { self.points = points }
+    init(points: [SIMD2<Double>]) {
+        self.points = points
+        self.unitVectors = points.map { p in
+            let lat = p.x * .pi / 180.0
+            let lng = p.y * .pi / 180.0
+            return SIMD3(
+                cos(lat) * sin(lng),
+                sin(lat),
+                cos(lat) * cos(lng)
+            )
+        }
+    }
 }
 
 extension DotGlobeData {

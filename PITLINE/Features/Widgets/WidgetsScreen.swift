@@ -18,6 +18,9 @@ struct WidgetsScreen: View {
     @State private var selectedRaceId: String?
     @State private var viewport = GlobeViewport()
     @State private var presentImmersive = false
+    /// Phase 6F #13 — `.searchable` text. Empty = no filter; non-empty
+    /// filters the strip and surfaces a top-of-list result panel.
+    @State private var searchText: String = ""
 
     private var markers: [GlobeRaceMarker] {
         GlobeRaceMarker.build(
@@ -56,8 +59,24 @@ struct WidgetsScreen: View {
                     .transition(.opacity.combined(with: .move(edge: .bottom)))
                 }
 
-                SeasonRaceStrip(
+                // Phase 6F #12 — Round-axis jog wheel below the card.
+                SeasonTimeSlider(
                     markers: markers,
+                    selectedRaceId: $selectedRaceId
+                )
+                .padding(.horizontal, PTSpacing.screenEdge)
+                .onChange(of: selectedRaceId) { _, newId in
+                    guard let id = newId,
+                          let marker = markers.first(where: { $0.id == id }) else { return }
+                    focusOnRace(marker)
+                }
+
+                // Phase 6F #13 — Filtered strip via `.searchable`. When the
+                // search text matches nothing, fall back to all markers so
+                // the user always sees the season.
+                let filtered = filteredMarkers
+                SeasonRaceStrip(
+                    markers: filtered.isEmpty ? markers : filtered,
                     selectedRaceId: $selectedRaceId,
                     onFocus: focusOnRace
                 )
@@ -71,6 +90,30 @@ struct WidgetsScreen: View {
         .onAppear(perform: applyInitialSelectionIfNeeded)
         .fullScreenCover(isPresented: $presentImmersive) {
             ImmersiveGlobeSheet(markers: markers, isPresented: $presentImmersive)
+        }
+        .searchable(text: $searchText, prompt: "搜索赛站 / 车手 / 国家")
+    }
+
+    /// Phase 6F #13 — Case-insensitive substring match across the marker
+    /// metadata users are likely to type: round label (R05 / R5 / 05),
+    /// short name (Canadian / 加拿大), city (Montreal / 蒙特利尔), winner
+    /// driver code or name (ANT / 安东内利).
+    private var filteredMarkers: [GlobeRaceMarker] {
+        let needle = searchText.trimmingCharacters(in: .whitespaces).lowercased()
+        guard !needle.isEmpty else { return [] }
+        return markers.filter { marker in
+            let hay = [
+                marker.roundLabel,
+                String(marker.round),
+                String(format: "%02d", marker.round),
+                marker.grandPrixShortEn,
+                marker.grandPrixNameZh,
+                marker.circuitDisplayName,
+                marker.locationDisplay,
+                marker.winnerDriverCode ?? "",
+                marker.winnerDriverNameZh ?? "",
+            ]
+            return hay.contains { $0.lowercased().contains(needle) }
         }
     }
 

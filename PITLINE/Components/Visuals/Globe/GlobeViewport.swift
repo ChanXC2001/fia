@@ -37,14 +37,30 @@ final class GlobeViewport {
     /// Auto-spin speed in radians per second. ~0.06 ≈ a full turn every 105s.
     var spinSpeed: Double = 0.06
 
+    /// Phase 6F #11 — Pinch zoom factor. 1.0 = unit globe; 2.5 = max pinch-in.
+    /// Multiplies the rendering radius (not the geometry), so markers and
+    /// chips stay at constant pt size while the sphere appears larger.
+    /// Clamped to [1.0, 2.5] so users can't lose the globe off-screen.
+    var zoom: Double {
+        didSet {
+            let lim = (GlobeViewport.minZoom, GlobeViewport.maxZoom)
+            let clamped = zoom > lim.1 ? lim.1 : (zoom < lim.0 ? lim.0 : zoom)
+            if zoom != clamped { zoom = clamped }
+        }
+    }
+    static let minZoom: Double = 1.0
+    static let maxZoom: Double = 2.5
+
     /// Last clock tick the viewport advanced its yaw, in `Date.now` seconds.
     /// `nil` means "next frame is the first". Used to compute dt.
     private(set) var lastAdvance: Date?
 
-    init(initialYaw: Double = 0, initialPitch: Double = -0.18, autoSpin: Bool = true) {
+    init(initialYaw: Double = 0, initialPitch: Double = -0.18, autoSpin: Bool = true,
+         zoom: Double = 1.0) {
         self.yaw = initialYaw
         self.pitch = initialPitch
         self.autoSpin = autoSpin
+        self.zoom = zoom
     }
 
     static let maxPitch: Double = .pi / 180 * 70

@@ -19,6 +19,11 @@ struct SeasonGlobeContainer: View {
     @Environment(\.colorScheme) private var colorScheme
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
+    /// Phase 6E #6 — Persist whether the user has seen the first-time hint.
+    /// `@AppStorage` means it survives app restarts and only ever shows once.
+    @AppStorage("pitline.globe.hasSeenHint") private var hasSeenHint: Bool = false
+    @State private var hintVisible: Bool = false
+
     init(markers: [GlobeRaceMarker],
          selectedRaceId: Binding<String?>,
          viewport: GlobeViewport,
@@ -53,9 +58,49 @@ struct SeasonGlobeContainer: View {
                 bottomControlRow
                     .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottom)
                     .padding(.bottom, 14)
+                if hintVisible {
+                    firstTimeHint
+                        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
+                        .padding(.top, 16)
+                        .transition(.opacity.combined(with: .move(edge: .top)))
+                }
             }
         }
         .aspectRatio(1, contentMode: .fit)
+        .onAppear(perform: scheduleHintIfNeeded)
+    }
+
+    /// Phase 6E #6 — Floating one-liner that fades in for ~3s on first visit
+    /// to teach the basic gesture vocabulary.
+    private var firstTimeHint: some View {
+        HStack(spacing: 6) {
+            Image(systemName: "hand.draw")
+                .font(.system(size: 11, weight: .semibold))
+            Text("拖动旋转 · 点击查看赛站")
+                .font(.system(size: 12, weight: .semibold))
+        }
+        .foregroundStyle(.white)
+        .padding(.horizontal, 12)
+        .padding(.vertical, 7)
+        .background(Color.black.opacity(0.55), in: Capsule())
+        .overlay(Capsule().strokeBorder(.white.opacity(0.15), lineWidth: 0.5))
+        .accessibilityHidden(true)
+    }
+
+    private func scheduleHintIfNeeded() {
+        guard !hasSeenHint else { return }
+        // Fire after a small delay so it doesn't fight the appear animation.
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) {
+            withAnimation(.easeOut(duration: 0.25)) {
+                hintVisible = true
+            }
+        }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 4.0) {
+            withAnimation(.easeIn(duration: 0.45)) {
+                hintVisible = false
+            }
+            hasSeenHint = true
+        }
     }
 
     // MARK: - Stage
@@ -143,8 +188,8 @@ struct SeasonGlobeContainer: View {
             ) {
                 viewport.autoSpin.toggle()
             }
-            ControlPill(systemImage: "arrow.up.left.and.arrow.down.right",
-                        label: "全屏") {
+            // Phase 6D — use a clearer "viewfinder" glyph for immersive mode.
+            ControlPill(systemImage: "viewfinder", label: "全屏") {
                 presentImmersive = true
             }
             Spacer(minLength: 0)
@@ -249,10 +294,12 @@ private struct ControlPill: View {
 
 private struct LegendChips: View {
     var body: some View {
-        HStack(spacing: 8) {
-            LegendDot(color: PTColor.primary, label: "下一站")
-            LegendDot(color: PTColor.amber, label: "未来")
-            LegendDot(color: PTColor.textTertiary, label: "已完赛")
+        // Phase 6D #1 — Shortened labels (下一/未来/完赛) + 10pt font.
+        // Was wrapping to two lines on 6.1" widths; this fits cleanly.
+        HStack(spacing: 6) {
+            LegendDot(color: PTColor.primary,       label: "下一")
+            LegendDot(color: PTColor.amber,         label: "未来")
+            LegendDot(color: PTColor.textTertiary,  label: "完赛")
         }
     }
 }
@@ -262,11 +309,12 @@ private struct LegendDot: View {
     var label: String
 
     var body: some View {
-        HStack(spacing: 4) {
-            Circle().fill(color).frame(width: 6, height: 6)
+        HStack(spacing: 3) {
+            Circle().fill(color).frame(width: 5, height: 5)
             Text(label)
-                .font(.system(size: 11, weight: .medium))
+                .font(.system(size: 10, weight: .medium))
                 .foregroundStyle(.secondary)
+                .fixedSize()
         }
     }
 }
