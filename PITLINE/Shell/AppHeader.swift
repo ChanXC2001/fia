@@ -10,12 +10,12 @@ struct AppHeader: View {
         HStack(alignment: collapsed ? .center : .bottom, spacing: PTSpacing.md) {
             VStack(alignment: .leading, spacing: collapsed ? 0 : 3) {
                 Text(title)
-                    .font(collapsed ? .system(.title2, design: .default).weight(.bold) : PTFont.heroTitle)
+                    .font(collapsed ? .system(.title2, design: .default).weight(.bold) : PTFont.pageTitle)
                     .foregroundStyle(PTColor.textPrimary)
                     .lineLimit(1)
                 if !collapsed {
                     Text(tagline)
-                        .font(PTFont.caption)
+                        .font(PTFont.footnote)
                         .foregroundStyle(PTColor.textSecondary)
                         .transition(.opacity.combined(with: .move(edge: .top)))
                 }
@@ -33,9 +33,9 @@ struct AppHeader: View {
             }
         }
         .padding(.horizontal, PTSpacing.screenEdge)
-        .padding(.top, collapsed ? 8 : 18)
-        .padding(.bottom, collapsed ? 8 : 14)
-        .frame(minHeight: collapsed ? 54 : 92)
+        .padding(.top, collapsed ? 8 : 20)
+        .padding(.bottom, collapsed ? 8 : 16)
+        .frame(minHeight: collapsed ? 54 : 98)
         .background(
             PTColor.background
                 .opacity(collapsed ? 0.96 : 1.0)
@@ -51,20 +51,20 @@ struct AppHeader: View {
 
     private var title: String {
         switch tab {
-        case .home: return "Today"
+        case .home: return "今日"
         case .schedule: return "赛程"
         case .standings: return "榜单"
-        case .widgets: return "小组件"
+        case .widgets: return "更多"
         case .profile: return "我的"
         }
     }
 
     private var tagline: String {
         switch tab {
-        case .home: return "精选赛事、关注车手与实时入口"
-        case .schedule: return "按阶段浏览整个赛季"
-        case .standings: return "车手与车队排名"
-        case .widgets: return "为主屏、锁屏和实时活动做准备"
+        case .home: return "下一站、关注与赛周行动"
+        case .schedule: return "浏览当前赛季的分站安排"
+        case .standings: return "查看当前赛季的车手与车队竞争格局"
+        case .widgets: return "2026 赛季 22 站环球路线"
         case .profile: return "关注偏好与设备设置"
         }
     }

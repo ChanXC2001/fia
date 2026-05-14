@@ -14,8 +14,20 @@ import SwiftUI
 ///   pushed detail views show theirs (with the LogoMark in the principal slot).
 struct RootShell: View {
     @State private var store = AppStore()
-    @State private var selection: PitlineTab = .home
+    @State private var liveStore = PitlineLiveStore()
+    @State private var selection: PitlineTab = RootShell.initialTabFromEnvironment()
     @State private var paths: [PitlineTab: [PitlineDestination]] = [:]
+
+    /// Phase 6A.8 — development-only hook (mirrors Phase 2E `TZ` and Phase 3C
+    /// `PITLINE_INITIAL_SEASON`). Lets the screenshot matrix capture any tab
+    /// directly. Honours `PITLINE_INITIAL_TAB=home|schedule|standings|widgets|profile`.
+    private static func initialTabFromEnvironment() -> PitlineTab {
+        guard let raw = ProcessInfo.processInfo.environment["PITLINE_INITIAL_TAB"],
+              let tab = PitlineTab(rawValue: raw) else {
+            return .home
+        }
+        return tab
+    }
 
     var body: some View {
         TabView(selection: $selection) {
@@ -28,7 +40,7 @@ struct RootShell: View {
             Tab("榜单", systemImage: "trophy.fill", value: .standings) {
                 rootStack(for: .standings) { StandingsScreen() }
             }
-            Tab("小组件", systemImage: "square.grid.2x2.fill", value: .widgets) {
+            Tab("更多", systemImage: "square.grid.2x2.fill", value: .widgets) {
                 rootStack(for: .widgets) { WidgetsScreen() }
             }
             Tab("我的", systemImage: "person.fill", value: .profile) {
@@ -37,8 +49,9 @@ struct RootShell: View {
         }
         .tabBarMinimizeBehavior(.onScrollDown)
         .environment(store)
-        .environment(\.openLiveRace, OpenLiveRaceAction {
-            paths[selection, default: []].append(.liveRace)
+        .environment(liveStore)
+        .environment(\.openLiveRace, OpenLiveRaceAction { raceId in
+            paths[selection, default: []].append(.liveRace(raceId))
         })
         .environment(\.openTab, OpenTabAction { tab in selection = tab })
         .environment(\.openDestination, OpenDestinationAction { destination in
@@ -49,6 +62,9 @@ struct RootShell: View {
         // archive season. A composite identity ensures both signals trigger
         // a fresh evaluation of every time-rendering / data-bound view.
         .id("tz=\(store.timezoneRevision)|season=\(store.selectedSeason)")
+        .task {
+            liveStore.start()
+        }
     }
 
     @ViewBuilder
@@ -65,10 +81,24 @@ struct RootShell: View {
             .toolbar(.hidden, for: .navigationBar)
             .navigationDestination(for: PitlineDestination.self) { destination in
                 switch destination {
-                case .race(let id):    RaceDetailScreen(raceId: id)
-                case .driver(let id):  DriverDetailScreen(driverId: id)
-                case .team(let id):    TeamDetailScreen(teamId: id)
-                case .liveRace:        LiveRaceScreen()
+                case .race(let id):
+                    RaceDetailScreen(raceId: id)
+                case .seasonRace(let year, let raceId):
+                    RaceDetailScreen(raceId: raceId, seasonYear: year)
+                case .driver(let id):
+                    DriverDetailScreen(driverId: id)
+                case .team(let id):
+                    TeamDetailScreen(teamId: id)
+                case .liveRace(let raceId):
+                    LiveRaceScreen(raceId: raceId)
+                case .seasonOverview(let year):
+                    SeasonOverviewScreen(year: year)
+                case .picksPrediction(let year, let raceId):
+                    PicksPredictionScreen(raceId: raceId, seasonYear: year)
+                case .postRaceRating(let year, let raceId):
+                    PostRaceRatingScreen(raceId: raceId, seasonYear: year)
+                case .featurePlaceholder(let feature):
+                    FeaturePlaceholderView(feature: feature)
                 }
             }
         }
@@ -78,8 +108,8 @@ struct RootShell: View {
 // MARK: - Cross-tree actions (navigation)
 
 struct OpenLiveRaceAction {
-    var perform: () -> Void
-    func callAsFunction() { perform() }
+    var perform: (String?) -> Void
+    func callAsFunction(_ raceId: String? = nil) { perform(raceId) }
 }
 
 struct OpenDestinationAction {
@@ -93,7 +123,7 @@ struct OpenTabAction {
 }
 
 private struct OpenLiveRaceKey: EnvironmentKey {
-    static let defaultValue = OpenLiveRaceAction(perform: {})
+    static let defaultValue = OpenLiveRaceAction(perform: { _ in })
 }
 
 private struct OpenTabKey: EnvironmentKey {

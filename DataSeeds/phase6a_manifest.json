@@ -1,0 +1,93 @@
+{
+  "phase": "6A",
+  "name": "Season Globe",
+  "completedAt": "2026-05-14",
+  "summary": "Adaptive Liquid Glass 3D dot globe replaces the placeholder Widgets tab; 22 race markers, auto-spin, drag, focus, Reduce Motion + VoiceOver fallback. Zero new third-party dependencies.",
+  "subPhases": [
+    {"id": "6A.0", "title": "Timezone data fix", "validatorChecks": 22},
+    {"id": "6A.1", "title": "GeoCatalog resource + loader", "validatorChecks": 5},
+    {"id": "6A.2", "title": "Dot globe land points", "validatorChecks": 4},
+    {"id": "6A.3", "title": "Projection math + viewport + tests", "validatorChecks": 6},
+    {"id": "6A.4", "title": "GlobeRendererView Canvas renderer", "validatorChecks": 3},
+    {"id": "6A.5", "title": "WidgetsScreen rewrite", "validatorChecks": 4},
+    {"id": "6A.6", "title": "SelectedRaceCard + Strip", "validatorChecks": 3},
+    {"id": "6A.7", "title": "VoiceOver list + Reduce Motion", "validatorChecks": 2},
+    {"id": "6A.8", "title": "Runbook + manifest + validator", "validatorChecks": 3},
+    {"id": "6A.9", "title": "Marker round-number labels + collision rejection", "validatorChecks": 0},
+    {"id": "6A.10", "title": "Selected .done shows its chip", "validatorChecks": 0},
+    {"id": "6A.11", "title": "Cluster chips (R06–R13 / +N) with absorption", "validatorChecks": 1},
+    {"id": "6A.12", "title": "Leader lines for edge-of-globe markers", "validatorChecks": 0},
+    {"id": "6A.13", "title": "Natural Earth GeoJSON replaces hand-drawn polygons", "validatorChecks": 2},
+    {"id": "6A.14", "title": "Drag-end snaps selection to front-centre marker", "validatorChecks": 0},
+    {"id": "6A.15", "title": "Tap-already-selected = navigate to RaceDetail", "validatorChecks": 0},
+    {"id": "6A.16", "title": "22-station great-circle route arcs (slerp)", "validatorChecks": 1},
+    {"id": "6B",    "title": "Mini Season Globe in Schedule top hero", "validatorChecks": 2},
+    {"id": "6A.17", "title": "Done markers in winning team livery colour", "validatorChecks": 1},
+    {"id": "6A.18", "title": "Selected done shows winner driver code + name", "validatorChecks": 0},
+    {"id": "6A.19", "title": "Immersive full-screen globe sheet", "validatorChecks": 1},
+    {"id": "6C",    "title": "MiniSeasonGlobe embedded in Dashboard", "validatorChecks": 1}
+  ],
+  "files": {
+    "scripts": [
+      "Scripts/fix_phase6a_timezones.py",
+      "Scripts/build_dot_globe_points.py",
+      "Scripts/validate_phase6a_globe.py",
+      "Scripts/assets/ne_50m_land.geojson"
+    ],
+    "resources": [
+      "PITLINE/Resources/PitlineGeoCatalog.json",
+      "PITLINE/Resources/DotGlobePoints.json"
+    ],
+    "swiftSources": [
+      "PITLINE/Models/GeoCatalog.swift",
+      "PITLINE/Components/Visuals/Globe/SphericalProjection.swift",
+      "PITLINE/Components/Visuals/Globe/GlobeViewport.swift",
+      "PITLINE/Components/Visuals/Globe/DotGlobeData.swift",
+      "PITLINE/Components/Visuals/Globe/GlobeRaceMarker.swift",
+      "PITLINE/Components/Visuals/Globe/GlobeRendererView.swift",
+      "PITLINE/Features/Widgets/WidgetsScreen.swift",
+      "PITLINE/Features/Widgets/SeasonGlobe/SeasonGlobeContainer.swift",
+      "PITLINE/Features/Widgets/SeasonGlobe/SelectedRaceCard.swift",
+      "PITLINE/Features/Widgets/SeasonGlobe/SeasonRaceStrip.swift",
+      "PITLINE/Features/Widgets/SeasonGlobe/MiniSeasonGlobe.swift",
+      "PITLINE/Features/Widgets/SeasonGlobe/ImmersiveGlobeSheet.swift",
+      "PITLINE/Components/Visuals/Globe/CanonicalTeamColor.swift"
+    ],
+    "tests": [
+      "PITLINETests/SphericalProjectionTests.swift"
+    ],
+    "shellEdits": [
+      "PITLINE/Shell/RootShell.swift",
+      "PITLINE/Shell/Navigator.swift",
+      "PITLINE/Shell/AppHeader.swift"
+    ],
+    "snapshotEdits": [
+      "PITLINE/Resources/PitlineSnapshot.2026.json"
+    ],
+    "docs": [
+      "Docs/PITLINE_Phase6A_Globe_Runbook.md"
+    ]
+  },
+  "tests": {
+    "newSuites": [
+      "SphericalProjection",
+      "GlobeViewport",
+      "GlobeRaceMarker",
+      "GeoCatalog"
+    ],
+    "newCases": 28,
+    "previousTotal": 90,
+    "currentTotal": 118
+  },
+  "build": {
+    "destination": "generic/platform=iOS",
+    "result": "BUILD SUCCEEDED",
+    "codeSigningAllowed": false
+  },
+  "constraints": {
+    "noNewThirdPartyDeps": true,
+    "noXcodeProjEdits": true,
+    "noRaceModelChanges": true,
+    "phase2DStructuredTimePreserved": true
+  }
+}

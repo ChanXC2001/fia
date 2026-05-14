@@ -3,9 +3,14 @@ import SwiftUI
 /// One destination per detail page. Pushed onto a NavigationStack.
 enum PitlineDestination: Hashable {
     case race(String)     // race id
+    case seasonRace(year: Int, raceId: String)
     case driver(String)   // driver id
     case team(String)     // team id
-    case liveRace         // live race center
+    case liveRace(String?) // optional race-scoped live center
+    case seasonOverview(year: Int)
+    case picksPrediction(year: Int, raceId: String)
+    case postRaceRating(year: Int, raceId: String)
+    case featurePlaceholder(HomeFeaturePlaceholderKind)
 }
 
 /// Active tab on the bottom bar.
@@ -19,7 +24,7 @@ enum PitlineTab: String, CaseIterable, Identifiable {
         case .home: return "首页"
         case .schedule: return "赛程"
         case .standings: return "榜单"
-        case .widgets: return "小组件"
+        case .widgets: return "更多"
         case .profile: return "我的"
         }
     }
