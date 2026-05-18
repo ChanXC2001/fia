@@ -1,0 +1,83 @@
+[
+  {
+    "id": "1972-constructor-standings-1-lotus-ford",
+    "year": 1972,
+    "teamId": "lotus-ford",
+    "position": 1,
+    "points": 61,
+    "sourceId": "f1-official-1972-constructors",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1972-constructor-standings-2-tyrrell-ford",
+    "year": 1972,
+    "teamId": "tyrrell-ford",
+    "position": 2,
+    "points": 51,
+    "sourceId": "f1-official-1972-constructors",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1972-constructor-standings-3-mclaren",
+    "year": 1972,
+    "teamId": "mclaren",
+    "position": 3,
+    "points": 47,
+    "sourceId": "f1-official-1972-constructors",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1972-constructor-standings-4-ferrari",
+    "year": 1972,
+    "teamId": "ferrari",
+    "position": 4,
+    "points": 33,
+    "sourceId": "f1-official-1972-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1972-constructor-standings-5-surtees-ford",
+    "year": 1972,
+    "teamId": "surtees-ford",
+    "position": 5,
+    "points": 18,
+    "sourceId": "f1-official-1972-constructors",
+    "officialTeamName": "Surtees Ford"
+  },
+  {
+    "id": "1972-constructor-standings-6-march-ford",
+    "year": 1972,
+    "teamId": "march-ford",
+    "position": 6,
+    "points": 15,
+    "sourceId": "f1-official-1972-constructors",
+    "officialTeamName": "March Ford"
+  },
+  {
+    "id": "1972-constructor-standings-7-brm",
+    "year": 1972,
+    "teamId": "brm",
+    "position": 7,
+    "points": 14,
+    "sourceId": "f1-official-1972-constructors",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1972-constructor-standings-8-matra",
+    "year": 1972,
+    "teamId": "matra",
+    "position": 8,
+    "points": 12,
+    "sourceId": "f1-official-1972-constructors",
+    "officialTeamName": "Matra"
+  },
+  {
+    "id": "1972-constructor-standings-9-brabham-ford",
+    "year": 1972,
+    "teamId": "brabham-ford",
+    "position": 9,
+    "points": 7,
+    "sourceId": "f1-official-1972-constructors",
+    "officialTeamName": "Brabham Ford"
+  }
+]

@@ -13,12 +13,13 @@ import Testing
 @MainActor
 struct MultiSeasonTests {
 
-    @Test("availableSeasons covers 2020 through 2026 in descending order")
+    @Test("availableSeasons covers 1950 through 2026 in descending order")
     func availableSeasonsRange() {
         let store = AppStore()
-        // The bundled archive carries 2020-2026 (7 entries, newest first).
-        #expect(store.availableSeasons.count >= 7)
+        // The bundled archive carries standings history back to 1950 (newest first).
+        #expect(store.availableSeasons.count >= 77)
         #expect(store.availableSeasons.first == 2026)
+        #expect(store.availableSeasons.contains(1950))
         #expect(store.availableSeasons.contains(2020))
         #expect(store.availableSeasons.contains(2024))
     }
@@ -60,7 +61,7 @@ struct MultiSeasonTests {
     func switchSeasonIgnoresUnknown() {
         let store = AppStore()
         let beforeYear = store.selectedSeason
-        store.switchSeason(1999)  // not in archive
+        store.switchSeason(1949)  // not in archive
         #expect(store.selectedSeason == beforeYear,
                 "unknown years must not change selectedSeason")
     }

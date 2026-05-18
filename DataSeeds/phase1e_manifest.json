@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-04-30T05:58:28Z",
+  "updatedAt": "2026-05-18T03:52:04Z",
   "year": 2026,
   "overall": "pass",
   "outputs": {
@@ -8,7 +8,7 @@
   },
   "issueCounts": {
     "blocker": 0,
-    "warning": 0,
+    "warning": 1,
     "info": 0
   },
   "swiftCodableDecode": {

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "1977-constructor-standings-1-ferrari",
+    "year": 1977,
+    "teamId": "ferrari",
+    "position": 1,
+    "points": 95,
+    "sourceId": "f1-official-1977-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1977-constructor-standings-2-lotus-ford",
+    "year": 1977,
+    "teamId": "lotus-ford",
+    "position": 2,
+    "points": 62,
+    "sourceId": "f1-official-1977-constructors",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1977-constructor-standings-3-mclaren",
+    "year": 1977,
+    "teamId": "mclaren",
+    "position": 3,
+    "points": 60,
+    "sourceId": "f1-official-1977-constructors",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1977-constructor-standings-4-wolf-ford",
+    "year": 1977,
+    "teamId": "wolf-ford",
+    "position": 4,
+    "points": 55,
+    "sourceId": "f1-official-1977-constructors",
+    "officialTeamName": "Wolf Ford"
+  },
+  {
+    "id": "1977-constructor-standings-5-brabham-alfa-romeo",
+    "year": 1977,
+    "teamId": "brabham-alfa-romeo",
+    "position": 5,
+    "points": 27,
+    "sourceId": "f1-official-1977-constructors",
+    "officialTeamName": "Brabham Alfa Romeo"
+  },
+  {
+    "id": "1977-constructor-standings-5-tyrrell-ford",
+    "year": 1977,
+    "teamId": "tyrrell-ford",
+    "position": 5,
+    "points": 27,
+    "sourceId": "f1-official-1977-constructors",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1977-constructor-standings-7-shadow-ford",
+    "year": 1977,
+    "teamId": "shadow-ford",
+    "position": 7,
+    "points": 23,
+    "sourceId": "f1-official-1977-constructors",
+    "officialTeamName": "Shadow Ford"
+  },
+  {
+    "id": "1977-constructor-standings-8-ligier-matra",
+    "year": 1977,
+    "teamId": "ligier-matra",
+    "position": 8,
+    "points": 18,
+    "sourceId": "f1-official-1977-constructors",
+    "officialTeamName": "Ligier Matra"
+  },
+  {
+    "id": "1977-constructor-standings-9-fittipaldi-ford",
+    "year": 1977,
+    "teamId": "fittipaldi-ford",
+    "position": 9,
+    "points": 11,
+    "sourceId": "f1-official-1977-constructors",
+    "officialTeamName": "Fittipaldi Ford"
+  },
+  {
+    "id": "1977-constructor-standings-10-ensign-ford",
+    "year": 1977,
+    "teamId": "ensign-ford",
+    "position": 10,
+    "points": 10,
+    "sourceId": "f1-official-1977-constructors",
+    "officialTeamName": "Ensign Ford"
+  },
+  {
+    "id": "1977-constructor-standings-11-surtees-ford",
+    "year": 1977,
+    "teamId": "surtees-ford",
+    "position": 11,
+    "points": 6,
+    "sourceId": "f1-official-1977-constructors",
+    "officialTeamName": "Surtees Ford"
+  },
+  {
+    "id": "1977-constructor-standings-12-penske-ford",
+    "year": 1977,
+    "teamId": "penske-ford",
+    "position": 12,
+    "points": 1,
+    "sourceId": "f1-official-1977-constructors",
+    "officialTeamName": "Penske Ford"
+  }
+]

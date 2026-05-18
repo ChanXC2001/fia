@@ -1,0 +1,128 @@
+[
+  {
+    "id": "1978-constructor-standings-1-lotus-ford",
+    "year": 1978,
+    "teamId": "lotus-ford",
+    "position": 1,
+    "points": 86,
+    "sourceId": "f1-official-1978-constructors",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1978-constructor-standings-2-ferrari",
+    "year": 1978,
+    "teamId": "ferrari",
+    "position": 2,
+    "points": 58,
+    "sourceId": "f1-official-1978-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1978-constructor-standings-3-brabham-alfa-romeo",
+    "year": 1978,
+    "teamId": "brabham-alfa-romeo",
+    "position": 3,
+    "points": 53,
+    "sourceId": "f1-official-1978-constructors",
+    "officialTeamName": "Brabham Alfa Romeo"
+  },
+  {
+    "id": "1978-constructor-standings-4-tyrrell-ford",
+    "year": 1978,
+    "teamId": "tyrrell-ford",
+    "position": 4,
+    "points": 38,
+    "sourceId": "f1-official-1978-constructors",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1978-constructor-standings-5-wolf-ford",
+    "year": 1978,
+    "teamId": "wolf-ford",
+    "position": 5,
+    "points": 24,
+    "sourceId": "f1-official-1978-constructors",
+    "officialTeamName": "Wolf Ford"
+  },
+  {
+    "id": "1978-constructor-standings-6-ligier-matra",
+    "year": 1978,
+    "teamId": "ligier-matra",
+    "position": 6,
+    "points": 19,
+    "sourceId": "f1-official-1978-constructors",
+    "officialTeamName": "Ligier Matra"
+  },
+  {
+    "id": "1978-constructor-standings-7-fittipaldi-ford",
+    "year": 1978,
+    "teamId": "fittipaldi-ford",
+    "position": 7,
+    "points": 17,
+    "sourceId": "f1-official-1978-constructors",
+    "officialTeamName": "Fittipaldi Ford"
+  },
+  {
+    "id": "1978-constructor-standings-8-mclaren",
+    "year": 1978,
+    "teamId": "mclaren",
+    "position": 8,
+    "points": 15,
+    "sourceId": "f1-official-1978-constructors",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1978-constructor-standings-9-williams",
+    "year": 1978,
+    "teamId": "williams",
+    "position": 9,
+    "points": 11,
+    "sourceId": "f1-official-1978-constructors",
+    "officialTeamName": "Williams Ford"
+  },
+  {
+    "id": "1978-constructor-standings-9-arrows-ford",
+    "year": 1978,
+    "teamId": "arrows-ford",
+    "position": 9,
+    "points": 11,
+    "sourceId": "f1-official-1978-constructors",
+    "officialTeamName": "Arrows Ford"
+  },
+  {
+    "id": "1978-constructor-standings-11-shadow-ford",
+    "year": 1978,
+    "teamId": "shadow-ford",
+    "position": 11,
+    "points": 6,
+    "sourceId": "f1-official-1978-constructors",
+    "officialTeamName": "Shadow Ford"
+  },
+  {
+    "id": "1978-constructor-standings-12-renault",
+    "year": 1978,
+    "teamId": "renault",
+    "position": 12,
+    "points": 3,
+    "sourceId": "f1-official-1978-constructors",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "1978-constructor-standings-13-surtees-ford",
+    "year": 1978,
+    "teamId": "surtees-ford",
+    "position": 13,
+    "points": 1,
+    "sourceId": "f1-official-1978-constructors",
+    "officialTeamName": "Surtees Ford"
+  },
+  {
+    "id": "1978-constructor-standings-13-ensign-ford",
+    "year": 1978,
+    "teamId": "ensign-ford",
+    "position": 13,
+    "points": 1,
+    "sourceId": "f1-official-1978-constructors",
+    "officialTeamName": "Ensign Ford"
+  }
+]

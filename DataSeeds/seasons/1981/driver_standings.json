@@ -1,0 +1,191 @@
+[
+  {
+    "id": "1981-driver-standings-1-nelson-piquet",
+    "year": 1981,
+    "driverId": "nelson-piquet",
+    "position": 1,
+    "points": 50,
+    "sourceId": "f1-official-1981-drivers",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1981-driver-standings-2-carlos-reutemann",
+    "year": 1981,
+    "driverId": "carlos-reutemann",
+    "position": 2,
+    "points": 49,
+    "sourceId": "f1-official-1981-drivers",
+    "officialTeamName": "Williams Ford"
+  },
+  {
+    "id": "1981-driver-standings-3-alan-jones",
+    "year": 1981,
+    "driverId": "alan-jones",
+    "position": 3,
+    "points": 46,
+    "sourceId": "f1-official-1981-drivers",
+    "officialTeamName": "Williams Ford"
+  },
+  {
+    "id": "1981-driver-standings-4-jacques-laffite",
+    "year": 1981,
+    "driverId": "jacques-laffite",
+    "position": 4,
+    "points": 44,
+    "sourceId": "f1-official-1981-drivers",
+    "officialTeamName": "Ligier Matra"
+  },
+  {
+    "id": "1981-driver-standings-5-alain-prost",
+    "year": 1981,
+    "driverId": "alain-prost",
+    "position": 5,
+    "points": 43,
+    "sourceId": "f1-official-1981-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "1981-driver-standings-6-john-watson",
+    "year": 1981,
+    "driverId": "john-watson",
+    "position": 6,
+    "points": 27,
+    "sourceId": "f1-official-1981-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1981-driver-standings-7-gilles-villeneuve",
+    "year": 1981,
+    "driverId": "gilles-villeneuve",
+    "position": 7,
+    "points": 25,
+    "sourceId": "f1-official-1981-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1981-driver-standings-8-elio-de-angelis",
+    "year": 1981,
+    "driverId": "elio-de-angelis",
+    "position": 8,
+    "points": 14,
+    "sourceId": "f1-official-1981-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1981-driver-standings-9-rene-arnoux",
+    "year": 1981,
+    "driverId": "rene-arnoux",
+    "position": 9,
+    "points": 11,
+    "sourceId": "f1-official-1981-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "1981-driver-standings-9-hector-rebaque",
+    "year": 1981,
+    "driverId": "hector-rebaque",
+    "position": 9,
+    "points": 11,
+    "sourceId": "f1-official-1981-drivers",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1981-driver-standings-11-riccardo-patrese",
+    "year": 1981,
+    "driverId": "riccardo-patrese",
+    "position": 11,
+    "points": 10,
+    "sourceId": "f1-official-1981-drivers",
+    "officialTeamName": "Arrows Ford"
+  },
+  {
+    "id": "1981-driver-standings-11-eddie-cheever",
+    "year": 1981,
+    "driverId": "eddie-cheever",
+    "position": 11,
+    "points": 10,
+    "sourceId": "f1-official-1981-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1981-driver-standings-13-didier-pironi",
+    "year": 1981,
+    "driverId": "didier-pironi",
+    "position": 13,
+    "points": 9,
+    "sourceId": "f1-official-1981-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1981-driver-standings-14-nigel-mansell",
+    "year": 1981,
+    "driverId": "nigel-mansell",
+    "position": 14,
+    "points": 8,
+    "sourceId": "f1-official-1981-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1981-driver-standings-15-bruno-giacomelli",
+    "year": 1981,
+    "driverId": "bruno-giacomelli",
+    "position": 15,
+    "points": 7,
+    "sourceId": "f1-official-1981-drivers",
+    "officialTeamName": "Alfa Romeo"
+  },
+  {
+    "id": "1981-driver-standings-16-marc-surer",
+    "year": 1981,
+    "driverId": "marc-surer",
+    "position": 16,
+    "points": 4,
+    "sourceId": "f1-official-1981-drivers",
+    "officialTeamName": "Theodore Ford"
+  },
+  {
+    "id": "1981-driver-standings-17-mario-andretti",
+    "year": 1981,
+    "driverId": "mario-andretti",
+    "position": 17,
+    "points": 3,
+    "sourceId": "f1-official-1981-drivers",
+    "officialTeamName": "Alfa Romeo"
+  },
+  {
+    "id": "1981-driver-standings-18-patrick-tambay",
+    "year": 1981,
+    "driverId": "patrick-tambay",
+    "position": 18,
+    "points": 1,
+    "sourceId": "f1-official-1981-drivers",
+    "officialTeamName": "Ligier Matra"
+  },
+  {
+    "id": "1981-driver-standings-18-andrea-de-cesaris",
+    "year": 1981,
+    "driverId": "andrea-de-cesaris",
+    "position": 18,
+    "points": 1,
+    "sourceId": "f1-official-1981-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1981-driver-standings-18-slim-borgudd",
+    "year": 1981,
+    "driverId": "slim-borgudd",
+    "position": 18,
+    "points": 1,
+    "sourceId": "f1-official-1981-drivers",
+    "officialTeamName": "ATS Ford"
+  },
+  {
+    "id": "1981-driver-standings-18-eliseo-salazar",
+    "year": 1981,
+    "driverId": "eliseo-salazar",
+    "position": 18,
+    "points": 1,
+    "sourceId": "f1-official-1981-drivers",
+    "officialTeamName": "Ensign Ford"
+  }
+]

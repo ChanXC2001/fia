@@ -103,20 +103,6 @@ struct CapsuleCTALabel: View {
     }
 }
 
-struct CapsuleCTAButton: View {
-    var title: String
-    var style: CapsuleCTAStyle = .secondary
-    var action: () -> Void
-
-    var body: some View {
-        Button(action: action) {
-            CapsuleCTALabel(title: title, style: style)
-        }
-        .buttonStyle(.pressable)
-        .accessibilityLabel(title)
-    }
-}
-
 struct FeaturedHeroCard<Visual: View, Footer: View>: View {
     var eyebrow: String
     var title: String
@@ -279,9 +265,9 @@ struct AppDetailHeader<Visual: View>: View {
     var meta: String
     var title: String
     var subtitle: String
-    var actionTitle: String
+    var actionTitle: String?
     var accent: Color = PTColor.primary
-    var action: () -> Void
+    var action: (() -> Void)?
     @ViewBuilder var visual: () -> Visual
 
     var body: some View {
@@ -304,12 +290,14 @@ struct AppDetailHeader<Visual: View>: View {
                     .lineLimit(3)
                     .fixedSize(horizontal: false, vertical: true)
 
-                Button(action: action) {
-                    CapsuleCTALabel(title: actionTitle, style: .primary)
+                if let actionTitle, let action {
+                    Button(action: action) {
+                        CapsuleCTALabel(title: actionTitle, style: .primary)
+                    }
+                    .buttonStyle(.pressable)
+                    .accessibilityLabel(actionTitle)
+                    .padding(.top, 3)
                 }
-                .buttonStyle(.pressable)
-                .accessibilityLabel(actionTitle)
-                .padding(.top, 3)
             }
 
             Spacer(minLength: 0)
@@ -397,5 +385,56 @@ struct DetailInfoRow: View {
             return "\(title)，\(subtitle)，\(trailing)"
         }
         return "\(title)，\(subtitle)"
+    }
+}
+
+struct DetailLinkRow: View {
+    var systemImage: String
+    var title: String
+    var subtitle: String
+    var urlString: String
+    var accent: Color = PTColor.primary
+
+    var body: some View {
+        if let url = URL(string: urlString) {
+            Link(destination: url) {
+                rowContent
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel("\(title)，\(subtitle)，打开链接")
+        } else {
+            rowContent
+                .accessibilityElement(children: .ignore)
+                .accessibilityLabel("\(title)，\(subtitle)")
+        }
+    }
+
+    private var rowContent: some View {
+        HStack(spacing: PTSpacing.sm) {
+            Image(systemName: systemImage)
+                .font(.system(size: 16, weight: .semibold))
+                .foregroundStyle(accent)
+                .frame(width: 38, height: 38)
+                .background(PTColor.controlFill, in: RoundedRectangle(cornerRadius: 12, style: .continuous))
+                .accessibilityHidden(true)
+
+            VStack(alignment: .leading, spacing: 2) {
+                Text(title)
+                    .font(PTFont.bodyMedium)
+                    .foregroundStyle(PTColor.textPrimary)
+                    .lineLimit(1)
+                Text(subtitle)
+                    .font(PTFont.footnote)
+                    .foregroundStyle(PTColor.textSecondary)
+                    .lineLimit(2)
+            }
+
+            Spacer(minLength: PTSpacing.sm)
+
+            Image(systemName: "arrow.up.right")
+                .font(.system(size: 12, weight: .bold))
+                .foregroundStyle(PTColor.textSecondary)
+        }
+        .padding(.vertical, 10)
     }
 }

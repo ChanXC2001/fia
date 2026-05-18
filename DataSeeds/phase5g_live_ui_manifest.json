@@ -1,0 +1,47 @@
+{
+  "phase": "5G-live-ui-consumption",
+  "status": "validated",
+  "implementedAt": "2026-05-03",
+  "goal": "Connect PITLINE's app-facing live API state to the SwiftUI live race surfaces without exposing OpenF1 credentials or direct OpenF1 endpoints inside the iOS app.",
+  "recommendedTransport": {
+    "gatewayIngress": "OpenF1 MQTT remains outside the iOS app in the PITLINE live gateway.",
+    "appTransport": "Server-Sent Events from /live/stream with polling fallback to /live/current.",
+    "reason": "This keeps credentials and OpenF1 protocol details off-device, gives the app realtime updates when available, and preserves a simple polling fallback for development and flaky local networking."
+  },
+  "files": {
+    "swift": [
+      "PITLINE/Data/PitlineLiveAPIRepository.swift",
+      "PITLINE/Data/PitlineLiveStore.swift",
+      "PITLINE/Shell/RootShell.swift",
+      "PITLINE/Features/Dashboard/DashboardScreen.swift",
+      "PITLINE/Features/LiveRace/LiveRaceSheet.swift"
+    ],
+    "tests": [
+      "PITLINETests/PitlineLiveAPITests.swift",
+      "PITLINETests/ViewSmokeTests.swift"
+    ],
+    "scripts": [
+      "Scripts/validate_phase5g_live_ui.py"
+    ],
+    "docs": [
+      "Docs/PITLINE_OpenF1_Phase5G_Runbook.md"
+    ]
+  },
+  "uiSurfaces": {
+    "dashboard": "LiveRaceEntry shows Live API status, lap, and entry styling when live state is available.",
+    "liveRaceScreen": "LiveRaceScreen shows a connection banner, mapped live race hero, top standings, telemetry tiles, and event timeline from PitlineLiveAPIState.",
+    "fallback": "When PITLINE_LIVE_API_BASE_URL is not configured or the live gateway fails, the UI keeps rendering the bundled snapshot liveRace fixture."
+  },
+  "security": {
+    "swiftUICallsOpenF1Directly": false,
+    "credentialsInSwift": false,
+    "credentialsInBundleResources": false,
+    "openF1TopicsInSwift": false,
+    "appFacingBaseURLIsDebugEnvironmentDriven": true
+  },
+  "verification": {
+    "staticValidator": "python3 Scripts/validate_phase5g_live_ui.py",
+    "buildForTesting": "xcodebuild -project PITLINE.xcodeproj -scheme PITLINE -destination 'generic/platform=iOS Simulator' -derivedDataPath /tmp/PITLINE_DerivedData build-for-testing CODE_SIGNING_ALLOWED=NO",
+    "localGatewaySmoke": "python3 Scripts/serve_pitline_live_state.py --state DataSeeds/openf1/live/samples/PitlineLiveState.current.sample.json --host 127.0.0.1 --port 8765"
+  }
+}

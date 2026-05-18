@@ -1,0 +1,209 @@
+[
+  {
+    "id": "2000-driver-standings-1-michael-schumacher",
+    "year": 2000,
+    "driverId": "michael-schumacher",
+    "position": 1,
+    "points": 108,
+    "sourceId": "f1-official-2000-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2000-driver-standings-2-mika-hakkinen",
+    "year": 2000,
+    "driverId": "mika-hakkinen",
+    "position": 2,
+    "points": 89,
+    "sourceId": "f1-official-2000-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2000-driver-standings-3-david-coulthard",
+    "year": 2000,
+    "driverId": "david-coulthard",
+    "position": 3,
+    "points": 73,
+    "sourceId": "f1-official-2000-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2000-driver-standings-4-rubens-barrichello",
+    "year": 2000,
+    "driverId": "rubens-barrichello",
+    "position": 4,
+    "points": 62,
+    "sourceId": "f1-official-2000-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2000-driver-standings-5-ralf-schumacher",
+    "year": 2000,
+    "driverId": "ralf-schumacher",
+    "position": 5,
+    "points": 24,
+    "sourceId": "f1-official-2000-drivers",
+    "officialTeamName": "Williams BMW"
+  },
+  {
+    "id": "2000-driver-standings-6-giancarlo-fisichella",
+    "year": 2000,
+    "driverId": "giancarlo-fisichella",
+    "position": 6,
+    "points": 18,
+    "sourceId": "f1-official-2000-drivers",
+    "officialTeamName": "Benetton Playlife"
+  },
+  {
+    "id": "2000-driver-standings-7-jacques-villeneuve",
+    "year": 2000,
+    "driverId": "jacques-villeneuve",
+    "position": 7,
+    "points": 17,
+    "sourceId": "f1-official-2000-drivers",
+    "officialTeamName": "BAR Honda"
+  },
+  {
+    "id": "2000-driver-standings-8-jenson-button",
+    "year": 2000,
+    "driverId": "jenson-button",
+    "position": 8,
+    "points": 12,
+    "sourceId": "f1-official-2000-drivers",
+    "officialTeamName": "Williams BMW"
+  },
+  {
+    "id": "2000-driver-standings-9-heinz-harald-frentzen",
+    "year": 2000,
+    "driverId": "heinz-harald-frentzen",
+    "position": 9,
+    "points": 11,
+    "sourceId": "f1-official-2000-drivers",
+    "officialTeamName": "Jordan Mugen Honda"
+  },
+  {
+    "id": "2000-driver-standings-10-jarno-trulli",
+    "year": 2000,
+    "driverId": "jarno-trulli",
+    "position": 10,
+    "points": 6,
+    "sourceId": "f1-official-2000-drivers",
+    "officialTeamName": "Jordan Mugen Honda"
+  },
+  {
+    "id": "2000-driver-standings-11-mika-salo",
+    "year": 2000,
+    "driverId": "mika-salo",
+    "position": 11,
+    "points": 6,
+    "sourceId": "f1-official-2000-drivers",
+    "officialTeamName": "Sauber Petronas"
+  },
+  {
+    "id": "2000-driver-standings-12-jos-verstappen",
+    "year": 2000,
+    "driverId": "jos-verstappen",
+    "position": 12,
+    "points": 5,
+    "sourceId": "f1-official-2000-drivers",
+    "officialTeamName": "Arrows Supertec"
+  },
+  {
+    "id": "2000-driver-standings-13-eddie-irvine",
+    "year": 2000,
+    "driverId": "eddie-irvine",
+    "position": 13,
+    "points": 4,
+    "sourceId": "f1-official-2000-drivers",
+    "officialTeamName": "Jaguar Cosworth"
+  },
+  {
+    "id": "2000-driver-standings-14-ricardo-zonta",
+    "year": 2000,
+    "driverId": "ricardo-zonta",
+    "position": 14,
+    "points": 3,
+    "sourceId": "f1-official-2000-drivers",
+    "officialTeamName": "BAR Honda"
+  },
+  {
+    "id": "2000-driver-standings-15-alexander-wurz",
+    "year": 2000,
+    "driverId": "alexander-wurz",
+    "position": 15,
+    "points": 2,
+    "sourceId": "f1-official-2000-drivers",
+    "officialTeamName": "Benetton Playlife"
+  },
+  {
+    "id": "2000-driver-standings-16-pedro-de-la-rosa",
+    "year": 2000,
+    "driverId": "pedro-de-la-rosa",
+    "position": 16,
+    "points": 2,
+    "sourceId": "f1-official-2000-drivers",
+    "officialTeamName": "Arrows Supertec"
+  },
+  {
+    "id": "2000-driver-standings-17-pedro-diniz",
+    "year": 2000,
+    "driverId": "pedro-diniz",
+    "position": 17,
+    "points": 0,
+    "sourceId": "f1-official-2000-drivers",
+    "officialTeamName": "Sauber Petronas"
+  },
+  {
+    "id": "2000-driver-standings-18-johnny-herbert",
+    "year": 2000,
+    "driverId": "johnny-herbert",
+    "position": 18,
+    "points": 0,
+    "sourceId": "f1-official-2000-drivers",
+    "officialTeamName": "Jaguar Cosworth"
+  },
+  {
+    "id": "2000-driver-standings-19-marc-gene",
+    "year": 2000,
+    "driverId": "marc-gene",
+    "position": 19,
+    "points": 0,
+    "sourceId": "f1-official-2000-drivers",
+    "officialTeamName": "Minardi Fondmetal"
+  },
+  {
+    "id": "2000-driver-standings-20-gaston-mazzacane",
+    "year": 2000,
+    "driverId": "gaston-mazzacane",
+    "position": 20,
+    "points": 0,
+    "sourceId": "f1-official-2000-drivers",
+    "officialTeamName": "Minardi Fondmetal"
+  },
+  {
+    "id": "2000-driver-standings-21-nick-heidfeld",
+    "year": 2000,
+    "driverId": "nick-heidfeld",
+    "position": 21,
+    "points": 0,
+    "sourceId": "f1-official-2000-drivers",
+    "officialTeamName": "Prost Peugeot"
+  },
+  {
+    "id": "2000-driver-standings-22-jean-alesi",
+    "year": 2000,
+    "driverId": "jean-alesi",
+    "position": 22,
+    "points": 0,
+    "sourceId": "f1-official-2000-drivers",
+    "officialTeamName": "Prost Peugeot"
+  },
+  {
+    "id": "2000-driver-standings-23-luciano-burti",
+    "year": 2000,
+    "driverId": "luciano-burti",
+    "position": 23,
+    "points": 0,
+    "sourceId": "f1-official-2000-drivers",
+    "officialTeamName": "Jaguar Cosworth"
+  }
+]

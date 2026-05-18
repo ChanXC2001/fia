@@ -1,0 +1,934 @@
+{
+  "phase": "5J-5-race-day-drill",
+  "generatedAt": "2026-05-15T07:15:09Z",
+  "startedAt": "2026-05-15T07:15:07Z",
+  "durationSeconds": 2.0,
+  "year": 2026,
+  "target": {
+    "raceId": "canada",
+    "sessionType": "RACE",
+    "sessionKey": "11291",
+    "meetingKey": 1285,
+    "host": "127.0.0.1",
+    "port": 8765
+  },
+  "overall": "pass",
+  "issueCounts": {
+    "blocker": 0,
+    "warning": 0,
+    "info": 4
+  },
+  "options": {
+    "skipRuntimeHealth": true
+  },
+  "steps": [
+    {
+      "name": "ops_window_idle_t_minus_11",
+      "command": [
+        "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+        "Scripts/validate_phase5j_race_weekend_ops.py",
+        "--year",
+        "2026",
+        "--session-type",
+        "RACE",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8765",
+        "--now",
+        "2026-05-24T19:49:00Z",
+        "--report",
+        "/private/tmp/pitline_phase5j_race_day_drill/phase5j_ops_idle_t_minus_11.json",
+        "--manifest",
+        "/private/tmp/pitline_phase5j_race_day_drill/phase5j_ops_idle_t_minus_11.manifest.json",
+        "--race-id",
+        "canada"
+      ],
+      "returncode": 0,
+      "durationSeconds": 0.26,
+      "stdoutTail": "tderrTail\": \"\"\n        },\n        \"verificationMode\": \"listener-fallback\"\n      }\n    },\n    {\n      \"name\": \"liveApi.health\",\n      \"status\": \"pass\",\n      \"severity\": \"warning\",\n      \"detail\": {\n        \"healthProbe\": {\n          \"ok\": false,\n          \"permissionDenied\": true,\n          \"error\": \"<urlopen error [Errno 1] Operation not permitted>\"\n        },\n        \"statusServer\": {\n          \"host\": \"127.0.0.1\",\n          \"port\": 8765,\n          \"reachable\": false,\n          \"permissionDenied\": true,\n          \"error\": \"[Errno 1] Operation not permitted\"\n        },\n        \"runtimeState\": {\n          \"exists\": true,\n          \"generatedAt\": \"2026-05-05T15:06:07.849246Z\",\n          \"raceId\": \"miami\",\n          \"lap\": 57,\n          \"status\": \"liveReplay\"\n        },\n        \"verificationMode\": \"sandbox-listener-runtime-fallback\"\n      }\n    },\n    {\n      \"name\": \"seed.command\",\n      \"status\": \"pass\",\n      \"severity\": \"blocker\",\n      \"detail\": {\n        \"command\": [\n          \"/Applications/Xcode.app/Contents/Developer/usr/bin/python3\",\n          \"Scripts/pitline_live_auto.py\",\n          \"--host\",\n          \"127.0.0.1\",\n          \"--port\",\n          \"8765\",\n          \"seed\",\n          \"11291\",\n          \"--status\",\n          \"live\",\n          \"--output\",\n          \"/private/tmp/pitline_phase5j_ops/phase5j_ops_idle_t_minus_11.87597/PitlineLiveState.seed_11291.json\"\n        ],\n        \"returncode\": 0,\n        \"stdoutTail\": \"{\\n  \\\"seed\\\": \\\"/private/tmp/pitline_phase5j_ops/phase5j_ops_idle_t_minus_11.87597/PitlineLiveState.seed_11291.json\\\",\\n  \\\"race\\\": {\\n    \\\"year\\\": 2026,\\n    \\\"round\\\": 5,\\n    \\\"raceId\\\": \\\"canada\\\",\\n    \\\"rawRaceId\\\": \\\"2026-canada\\\",\\n    \\\"name\\\": \\\"加拿大大奖赛\\\",\\n    \\\"circuitId\\\": \\\"circuit-gilles-villeneuve\\\",\\n    \\\"sessionName\\\": \\\"Race\\\",\\n    \\\"status\\\": \\\"live\\\"\\n  },\\n  \\\"source\\\": {\\n    \\\"kind\\\": \\\"pitline-dynamic-live-seed\\\",\\n    \\\"transport\\\": \\\"local-openf1-metadata\\\",\\n    \\\"meetingKey\\\": 1285,\\n    \\\"sessionKey\\\": 11291,\\n    \\\"raceSessionId\\\": \\\"2026-canada-race\\\",\\n    \\\"identitySeed\\\": \\\"DataSeeds/openf1/live/archive/11280/PitlineLiveState.seed_11280.json\\\"\\n  },\\n  \\\"standings\\\": 22\\n}\\n\",\n        \"stderrTail\": \"\"\n      }\n    },\n    {\n      \"name\": \"seed.raceScoped\",\n      \"status\": \"pass\",\n      \"severity\": \"blocker\",\n      \"detail\": {\n        \"seed\": \"/private/tmp/pitline_phase5j_ops/phase5j_ops_idle_t_minus_11.87597/PitlineLiveState.seed_11291.json\",\n        \"race\": {\n          \"year\": 2026,\n          \"round\": 5,\n          \"raceId\": \"canada\",\n          \"rawRaceId\": \"2026-canada\",\n          \"name\": \"加拿大大奖赛\",\n          \"circuitId\": \"circuit-gilles-villeneuve\",\n          \"sessionName\": \"Race\",\n          \"status\": \"live\"\n        },\n        \"source\": {\n          \"kind\": \"pitline-dynamic-live-seed\",\n          \"transport\": \"local-openf1-metadata\",\n          \"meetingKey\": 1285,\n          \"sessionKey\": 11291,\n          \"raceSessionId\": \"2026-canada-race\",\n          \"identitySeed\": \"DataSeeds/openf1/live/archive/11280/PitlineLiveState.seed_11280.json\"\n        },\n        \"standings\": 22\n      }\n    },\n    {\n      \"name\": \"seed.openf1SessionKey\",\n      \"status\": \"pass\",\n      \"severity\": \"blocker\",\n      \"detail\": {\n        \"kind\": \"pitline-dynamic-live-seed\",\n        \"transport\": \"local-openf1-metadata\",\n        \"meetingKey\": 1285,\n        \"sessionKey\": 11291,\n        \"raceSessionId\": \"2026-canada-race\",\n        \"identitySeed\": \"DataSeeds/openf1/live/archive/11280/PitlineLiveState.seed_11280.json\"\n      }\n    },\n    {\n      \"name\": \"orchestrator.networkProbeSkipped\",\n      \"status\": \"pass\",\n      \"severity\": \"info\",\n      \"detail\": \"Use --run-network-probe on a networked Mac to test OpenF1 latest-session probing.\"\n    },\n    {\n      \"name\": \"phase5j2.reportPass\",\n      \"status\": \"pass\",\n      \"severity\": \"blocker\",\n      \"detail\": {\n        \"path\": \"DataSeeds/openf1/phase5j_readiness.2026.json\",\n        \"overall\": \"pass\",\n        \"generatedAt\": \"2026-05-06T05:59:23Z\"\n      }\n    }\n  ]\n}\n",
+      "stderrTail": "",
+      "ok": true
+    },
+    {
+      "name": "ops_window_pre_live_open_t_minus_10",
+      "command": [
+        "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+        "Scripts/validate_phase5j_race_weekend_ops.py",
+        "--year",
+        "2026",
+        "--session-type",
+        "RACE",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8765",
+        "--now",
+        "2026-05-24T19:50:00Z",
+        "--report",
+        "/private/tmp/pitline_phase5j_race_day_drill/phase5j_ops_pre_live_open_t_minus_10.json",
+        "--manifest",
+        "/private/tmp/pitline_phase5j_race_day_drill/phase5j_ops_pre_live_open_t_minus_10.manifest.json",
+        "--race-id",
+        "canada"
+      ],
+      "returncode": 0,
+      "durationSeconds": 0.218,
+      "stdoutTail": "       \"verificationMode\": \"listener-fallback\"\n      }\n    },\n    {\n      \"name\": \"liveApi.health\",\n      \"status\": \"pass\",\n      \"severity\": \"warning\",\n      \"detail\": {\n        \"healthProbe\": {\n          \"ok\": false,\n          \"permissionDenied\": true,\n          \"error\": \"<urlopen error [Errno 1] Operation not permitted>\"\n        },\n        \"statusServer\": {\n          \"host\": \"127.0.0.1\",\n          \"port\": 8765,\n          \"reachable\": false,\n          \"permissionDenied\": true,\n          \"error\": \"[Errno 1] Operation not permitted\"\n        },\n        \"runtimeState\": {\n          \"exists\": true,\n          \"generatedAt\": \"2026-05-05T15:06:07.849246Z\",\n          \"raceId\": \"miami\",\n          \"lap\": 57,\n          \"status\": \"liveReplay\"\n        },\n        \"verificationMode\": \"sandbox-listener-runtime-fallback\"\n      }\n    },\n    {\n      \"name\": \"seed.command\",\n      \"status\": \"pass\",\n      \"severity\": \"blocker\",\n      \"detail\": {\n        \"command\": [\n          \"/Applications/Xcode.app/Contents/Developer/usr/bin/python3\",\n          \"Scripts/pitline_live_auto.py\",\n          \"--host\",\n          \"127.0.0.1\",\n          \"--port\",\n          \"8765\",\n          \"seed\",\n          \"11291\",\n          \"--status\",\n          \"live\",\n          \"--output\",\n          \"/private/tmp/pitline_phase5j_ops/phase5j_ops_pre_live_open_t_minus_10.87619/PitlineLiveState.seed_11291.json\"\n        ],\n        \"returncode\": 0,\n        \"stdoutTail\": \"{\\n  \\\"seed\\\": \\\"/private/tmp/pitline_phase5j_ops/phase5j_ops_pre_live_open_t_minus_10.87619/PitlineLiveState.seed_11291.json\\\",\\n  \\\"race\\\": {\\n    \\\"year\\\": 2026,\\n    \\\"round\\\": 5,\\n    \\\"raceId\\\": \\\"canada\\\",\\n    \\\"rawRaceId\\\": \\\"2026-canada\\\",\\n    \\\"name\\\": \\\"加拿大大奖赛\\\",\\n    \\\"circuitId\\\": \\\"circuit-gilles-villeneuve\\\",\\n    \\\"sessionName\\\": \\\"Race\\\",\\n    \\\"status\\\": \\\"live\\\"\\n  },\\n  \\\"source\\\": {\\n    \\\"kind\\\": \\\"pitline-dynamic-live-seed\\\",\\n    \\\"transport\\\": \\\"local-openf1-metadata\\\",\\n    \\\"meetingKey\\\": 1285,\\n    \\\"sessionKey\\\": 11291,\\n    \\\"raceSessionId\\\": \\\"2026-canada-race\\\",\\n    \\\"identitySeed\\\": \\\"DataSeeds/openf1/live/archive/11280/PitlineLiveState.seed_11280.json\\\"\\n  },\\n  \\\"standings\\\": 22\\n}\\n\",\n        \"stderrTail\": \"\"\n      }\n    },\n    {\n      \"name\": \"seed.raceScoped\",\n      \"status\": \"pass\",\n      \"severity\": \"blocker\",\n      \"detail\": {\n        \"seed\": \"/private/tmp/pitline_phase5j_ops/phase5j_ops_pre_live_open_t_minus_10.87619/PitlineLiveState.seed_11291.json\",\n        \"race\": {\n          \"year\": 2026,\n          \"round\": 5,\n          \"raceId\": \"canada\",\n          \"rawRaceId\": \"2026-canada\",\n          \"name\": \"加拿大大奖赛\",\n          \"circuitId\": \"circuit-gilles-villeneuve\",\n          \"sessionName\": \"Race\",\n          \"status\": \"live\"\n        },\n        \"source\": {\n          \"kind\": \"pitline-dynamic-live-seed\",\n          \"transport\": \"local-openf1-metadata\",\n          \"meetingKey\": 1285,\n          \"sessionKey\": 11291,\n          \"raceSessionId\": \"2026-canada-race\",\n          \"identitySeed\": \"DataSeeds/openf1/live/archive/11280/PitlineLiveState.seed_11280.json\"\n        },\n        \"standings\": 22\n      }\n    },\n    {\n      \"name\": \"seed.openf1SessionKey\",\n      \"status\": \"pass\",\n      \"severity\": \"blocker\",\n      \"detail\": {\n        \"kind\": \"pitline-dynamic-live-seed\",\n        \"transport\": \"local-openf1-metadata\",\n        \"meetingKey\": 1285,\n        \"sessionKey\": 11291,\n        \"raceSessionId\": \"2026-canada-race\",\n        \"identitySeed\": \"DataSeeds/openf1/live/archive/11280/PitlineLiveState.seed_11280.json\"\n      }\n    },\n    {\n      \"name\": \"orchestrator.networkProbeSkipped\",\n      \"status\": \"pass\",\n      \"severity\": \"info\",\n      \"detail\": \"Use --run-network-probe on a networked Mac to test OpenF1 latest-session probing.\"\n    },\n    {\n      \"name\": \"phase5j2.reportPass\",\n      \"status\": \"pass\",\n      \"severity\": \"blocker\",\n      \"detail\": {\n        \"path\": \"DataSeeds/openf1/phase5j_readiness.2026.json\",\n        \"overall\": \"pass\",\n        \"generatedAt\": \"2026-05-06T05:59:23Z\"\n      }\n    }\n  ]\n}\n",
+      "stderrTail": "",
+      "ok": true
+    },
+    {
+      "name": "ops_window_pre_live_t_minus_5",
+      "command": [
+        "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+        "Scripts/validate_phase5j_race_weekend_ops.py",
+        "--year",
+        "2026",
+        "--session-type",
+        "RACE",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8765",
+        "--now",
+        "2026-05-24T19:55:00Z",
+        "--report",
+        "/private/tmp/pitline_phase5j_race_day_drill/phase5j_ops_pre_live_t_minus_5.json",
+        "--manifest",
+        "/private/tmp/pitline_phase5j_race_day_drill/phase5j_ops_pre_live_t_minus_5.manifest.json",
+        "--race-id",
+        "canada"
+      ],
+      "returncode": 0,
+      "durationSeconds": 0.189,
+      "stdoutTail": "\": \"\"\n        },\n        \"verificationMode\": \"listener-fallback\"\n      }\n    },\n    {\n      \"name\": \"liveApi.health\",\n      \"status\": \"pass\",\n      \"severity\": \"warning\",\n      \"detail\": {\n        \"healthProbe\": {\n          \"ok\": false,\n          \"permissionDenied\": true,\n          \"error\": \"<urlopen error [Errno 1] Operation not permitted>\"\n        },\n        \"statusServer\": {\n          \"host\": \"127.0.0.1\",\n          \"port\": 8765,\n          \"reachable\": false,\n          \"permissionDenied\": true,\n          \"error\": \"[Errno 1] Operation not permitted\"\n        },\n        \"runtimeState\": {\n          \"exists\": true,\n          \"generatedAt\": \"2026-05-05T15:06:07.849246Z\",\n          \"raceId\": \"miami\",\n          \"lap\": 57,\n          \"status\": \"liveReplay\"\n        },\n        \"verificationMode\": \"sandbox-listener-runtime-fallback\"\n      }\n    },\n    {\n      \"name\": \"seed.command\",\n      \"status\": \"pass\",\n      \"severity\": \"blocker\",\n      \"detail\": {\n        \"command\": [\n          \"/Applications/Xcode.app/Contents/Developer/usr/bin/python3\",\n          \"Scripts/pitline_live_auto.py\",\n          \"--host\",\n          \"127.0.0.1\",\n          \"--port\",\n          \"8765\",\n          \"seed\",\n          \"11291\",\n          \"--status\",\n          \"live\",\n          \"--output\",\n          \"/private/tmp/pitline_phase5j_ops/phase5j_ops_pre_live_t_minus_5.87626/PitlineLiveState.seed_11291.json\"\n        ],\n        \"returncode\": 0,\n        \"stdoutTail\": \"{\\n  \\\"seed\\\": \\\"/private/tmp/pitline_phase5j_ops/phase5j_ops_pre_live_t_minus_5.87626/PitlineLiveState.seed_11291.json\\\",\\n  \\\"race\\\": {\\n    \\\"year\\\": 2026,\\n    \\\"round\\\": 5,\\n    \\\"raceId\\\": \\\"canada\\\",\\n    \\\"rawRaceId\\\": \\\"2026-canada\\\",\\n    \\\"name\\\": \\\"加拿大大奖赛\\\",\\n    \\\"circuitId\\\": \\\"circuit-gilles-villeneuve\\\",\\n    \\\"sessionName\\\": \\\"Race\\\",\\n    \\\"status\\\": \\\"live\\\"\\n  },\\n  \\\"source\\\": {\\n    \\\"kind\\\": \\\"pitline-dynamic-live-seed\\\",\\n    \\\"transport\\\": \\\"local-openf1-metadata\\\",\\n    \\\"meetingKey\\\": 1285,\\n    \\\"sessionKey\\\": 11291,\\n    \\\"raceSessionId\\\": \\\"2026-canada-race\\\",\\n    \\\"identitySeed\\\": \\\"DataSeeds/openf1/live/archive/11280/PitlineLiveState.seed_11280.json\\\"\\n  },\\n  \\\"standings\\\": 22\\n}\\n\",\n        \"stderrTail\": \"\"\n      }\n    },\n    {\n      \"name\": \"seed.raceScoped\",\n      \"status\": \"pass\",\n      \"severity\": \"blocker\",\n      \"detail\": {\n        \"seed\": \"/private/tmp/pitline_phase5j_ops/phase5j_ops_pre_live_t_minus_5.87626/PitlineLiveState.seed_11291.json\",\n        \"race\": {\n          \"year\": 2026,\n          \"round\": 5,\n          \"raceId\": \"canada\",\n          \"rawRaceId\": \"2026-canada\",\n          \"name\": \"加拿大大奖赛\",\n          \"circuitId\": \"circuit-gilles-villeneuve\",\n          \"sessionName\": \"Race\",\n          \"status\": \"live\"\n        },\n        \"source\": {\n          \"kind\": \"pitline-dynamic-live-seed\",\n          \"transport\": \"local-openf1-metadata\",\n          \"meetingKey\": 1285,\n          \"sessionKey\": 11291,\n          \"raceSessionId\": \"2026-canada-race\",\n          \"identitySeed\": \"DataSeeds/openf1/live/archive/11280/PitlineLiveState.seed_11280.json\"\n        },\n        \"standings\": 22\n      }\n    },\n    {\n      \"name\": \"seed.openf1SessionKey\",\n      \"status\": \"pass\",\n      \"severity\": \"blocker\",\n      \"detail\": {\n        \"kind\": \"pitline-dynamic-live-seed\",\n        \"transport\": \"local-openf1-metadata\",\n        \"meetingKey\": 1285,\n        \"sessionKey\": 11291,\n        \"raceSessionId\": \"2026-canada-race\",\n        \"identitySeed\": \"DataSeeds/openf1/live/archive/11280/PitlineLiveState.seed_11280.json\"\n      }\n    },\n    {\n      \"name\": \"orchestrator.networkProbeSkipped\",\n      \"status\": \"pass\",\n      \"severity\": \"info\",\n      \"detail\": \"Use --run-network-probe on a networked Mac to test OpenF1 latest-session probing.\"\n    },\n    {\n      \"name\": \"phase5j2.reportPass\",\n      \"status\": \"pass\",\n      \"severity\": \"blocker\",\n      \"detail\": {\n        \"path\": \"DataSeeds/openf1/phase5j_readiness.2026.json\",\n        \"overall\": \"pass\",\n        \"generatedAt\": \"2026-05-06T05:59:23Z\"\n      }\n    }\n  ]\n}\n",
+      "stderrTail": "",
+      "ok": true
+    },
+    {
+      "name": "ops_window_live_start_exact",
+      "command": [
+        "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+        "Scripts/validate_phase5j_race_weekend_ops.py",
+        "--year",
+        "2026",
+        "--session-type",
+        "RACE",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8765",
+        "--now",
+        "2026-05-24T20:00:00Z",
+        "--report",
+        "/private/tmp/pitline_phase5j_race_day_drill/phase5j_ops_live_start_exact.json",
+        "--manifest",
+        "/private/tmp/pitline_phase5j_race_day_drill/phase5j_ops_live_start_exact.manifest.json",
+        "--race-id",
+        "canada"
+      ],
+      "returncode": 0,
+      "durationSeconds": 0.186,
+      "stdoutTail": "rrTail\": \"\"\n        },\n        \"verificationMode\": \"listener-fallback\"\n      }\n    },\n    {\n      \"name\": \"liveApi.health\",\n      \"status\": \"pass\",\n      \"severity\": \"warning\",\n      \"detail\": {\n        \"healthProbe\": {\n          \"ok\": false,\n          \"permissionDenied\": true,\n          \"error\": \"<urlopen error [Errno 1] Operation not permitted>\"\n        },\n        \"statusServer\": {\n          \"host\": \"127.0.0.1\",\n          \"port\": 8765,\n          \"reachable\": false,\n          \"permissionDenied\": true,\n          \"error\": \"[Errno 1] Operation not permitted\"\n        },\n        \"runtimeState\": {\n          \"exists\": true,\n          \"generatedAt\": \"2026-05-05T15:06:07.849246Z\",\n          \"raceId\": \"miami\",\n          \"lap\": 57,\n          \"status\": \"liveReplay\"\n        },\n        \"verificationMode\": \"sandbox-listener-runtime-fallback\"\n      }\n    },\n    {\n      \"name\": \"seed.command\",\n      \"status\": \"pass\",\n      \"severity\": \"blocker\",\n      \"detail\": {\n        \"command\": [\n          \"/Applications/Xcode.app/Contents/Developer/usr/bin/python3\",\n          \"Scripts/pitline_live_auto.py\",\n          \"--host\",\n          \"127.0.0.1\",\n          \"--port\",\n          \"8765\",\n          \"seed\",\n          \"11291\",\n          \"--status\",\n          \"live\",\n          \"--output\",\n          \"/private/tmp/pitline_phase5j_ops/phase5j_ops_live_start_exact.87633/PitlineLiveState.seed_11291.json\"\n        ],\n        \"returncode\": 0,\n        \"stdoutTail\": \"{\\n  \\\"seed\\\": \\\"/private/tmp/pitline_phase5j_ops/phase5j_ops_live_start_exact.87633/PitlineLiveState.seed_11291.json\\\",\\n  \\\"race\\\": {\\n    \\\"year\\\": 2026,\\n    \\\"round\\\": 5,\\n    \\\"raceId\\\": \\\"canada\\\",\\n    \\\"rawRaceId\\\": \\\"2026-canada\\\",\\n    \\\"name\\\": \\\"加拿大大奖赛\\\",\\n    \\\"circuitId\\\": \\\"circuit-gilles-villeneuve\\\",\\n    \\\"sessionName\\\": \\\"Race\\\",\\n    \\\"status\\\": \\\"live\\\"\\n  },\\n  \\\"source\\\": {\\n    \\\"kind\\\": \\\"pitline-dynamic-live-seed\\\",\\n    \\\"transport\\\": \\\"local-openf1-metadata\\\",\\n    \\\"meetingKey\\\": 1285,\\n    \\\"sessionKey\\\": 11291,\\n    \\\"raceSessionId\\\": \\\"2026-canada-race\\\",\\n    \\\"identitySeed\\\": \\\"DataSeeds/openf1/live/archive/11280/PitlineLiveState.seed_11280.json\\\"\\n  },\\n  \\\"standings\\\": 22\\n}\\n\",\n        \"stderrTail\": \"\"\n      }\n    },\n    {\n      \"name\": \"seed.raceScoped\",\n      \"status\": \"pass\",\n      \"severity\": \"blocker\",\n      \"detail\": {\n        \"seed\": \"/private/tmp/pitline_phase5j_ops/phase5j_ops_live_start_exact.87633/PitlineLiveState.seed_11291.json\",\n        \"race\": {\n          \"year\": 2026,\n          \"round\": 5,\n          \"raceId\": \"canada\",\n          \"rawRaceId\": \"2026-canada\",\n          \"name\": \"加拿大大奖赛\",\n          \"circuitId\": \"circuit-gilles-villeneuve\",\n          \"sessionName\": \"Race\",\n          \"status\": \"live\"\n        },\n        \"source\": {\n          \"kind\": \"pitline-dynamic-live-seed\",\n          \"transport\": \"local-openf1-metadata\",\n          \"meetingKey\": 1285,\n          \"sessionKey\": 11291,\n          \"raceSessionId\": \"2026-canada-race\",\n          \"identitySeed\": \"DataSeeds/openf1/live/archive/11280/PitlineLiveState.seed_11280.json\"\n        },\n        \"standings\": 22\n      }\n    },\n    {\n      \"name\": \"seed.openf1SessionKey\",\n      \"status\": \"pass\",\n      \"severity\": \"blocker\",\n      \"detail\": {\n        \"kind\": \"pitline-dynamic-live-seed\",\n        \"transport\": \"local-openf1-metadata\",\n        \"meetingKey\": 1285,\n        \"sessionKey\": 11291,\n        \"raceSessionId\": \"2026-canada-race\",\n        \"identitySeed\": \"DataSeeds/openf1/live/archive/11280/PitlineLiveState.seed_11280.json\"\n      }\n    },\n    {\n      \"name\": \"orchestrator.networkProbeSkipped\",\n      \"status\": \"pass\",\n      \"severity\": \"info\",\n      \"detail\": \"Use --run-network-probe on a networked Mac to test OpenF1 latest-session probing.\"\n    },\n    {\n      \"name\": \"phase5j2.reportPass\",\n      \"status\": \"pass\",\n      \"severity\": \"blocker\",\n      \"detail\": {\n        \"path\": \"DataSeeds/openf1/phase5j_readiness.2026.json\",\n        \"overall\": \"pass\",\n        \"generatedAt\": \"2026-05-06T05:59:23Z\"\n      }\n    }\n  ]\n}\n",
+      "stderrTail": "",
+      "ok": true
+    },
+    {
+      "name": "ops_window_live_t_plus_3",
+      "command": [
+        "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+        "Scripts/validate_phase5j_race_weekend_ops.py",
+        "--year",
+        "2026",
+        "--session-type",
+        "RACE",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8765",
+        "--now",
+        "2026-05-24T20:03:00Z",
+        "--report",
+        "/private/tmp/pitline_phase5j_race_day_drill/phase5j_ops_live_t_plus_3.json",
+        "--manifest",
+        "/private/tmp/pitline_phase5j_race_day_drill/phase5j_ops_live_t_plus_3.manifest.json",
+        "--race-id",
+        "canada"
+      ],
+      "returncode": 0,
+      "durationSeconds": 0.185,
+      "stdoutTail": "    \"stderrTail\": \"\"\n        },\n        \"verificationMode\": \"listener-fallback\"\n      }\n    },\n    {\n      \"name\": \"liveApi.health\",\n      \"status\": \"pass\",\n      \"severity\": \"warning\",\n      \"detail\": {\n        \"healthProbe\": {\n          \"ok\": false,\n          \"permissionDenied\": true,\n          \"error\": \"<urlopen error [Errno 1] Operation not permitted>\"\n        },\n        \"statusServer\": {\n          \"host\": \"127.0.0.1\",\n          \"port\": 8765,\n          \"reachable\": false,\n          \"permissionDenied\": true,\n          \"error\": \"[Errno 1] Operation not permitted\"\n        },\n        \"runtimeState\": {\n          \"exists\": true,\n          \"generatedAt\": \"2026-05-05T15:06:07.849246Z\",\n          \"raceId\": \"miami\",\n          \"lap\": 57,\n          \"status\": \"liveReplay\"\n        },\n        \"verificationMode\": \"sandbox-listener-runtime-fallback\"\n      }\n    },\n    {\n      \"name\": \"seed.command\",\n      \"status\": \"pass\",\n      \"severity\": \"blocker\",\n      \"detail\": {\n        \"command\": [\n          \"/Applications/Xcode.app/Contents/Developer/usr/bin/python3\",\n          \"Scripts/pitline_live_auto.py\",\n          \"--host\",\n          \"127.0.0.1\",\n          \"--port\",\n          \"8765\",\n          \"seed\",\n          \"11291\",\n          \"--status\",\n          \"live\",\n          \"--output\",\n          \"/private/tmp/pitline_phase5j_ops/phase5j_ops_live_t_plus_3.87640/PitlineLiveState.seed_11291.json\"\n        ],\n        \"returncode\": 0,\n        \"stdoutTail\": \"{\\n  \\\"seed\\\": \\\"/private/tmp/pitline_phase5j_ops/phase5j_ops_live_t_plus_3.87640/PitlineLiveState.seed_11291.json\\\",\\n  \\\"race\\\": {\\n    \\\"year\\\": 2026,\\n    \\\"round\\\": 5,\\n    \\\"raceId\\\": \\\"canada\\\",\\n    \\\"rawRaceId\\\": \\\"2026-canada\\\",\\n    \\\"name\\\": \\\"加拿大大奖赛\\\",\\n    \\\"circuitId\\\": \\\"circuit-gilles-villeneuve\\\",\\n    \\\"sessionName\\\": \\\"Race\\\",\\n    \\\"status\\\": \\\"live\\\"\\n  },\\n  \\\"source\\\": {\\n    \\\"kind\\\": \\\"pitline-dynamic-live-seed\\\",\\n    \\\"transport\\\": \\\"local-openf1-metadata\\\",\\n    \\\"meetingKey\\\": 1285,\\n    \\\"sessionKey\\\": 11291,\\n    \\\"raceSessionId\\\": \\\"2026-canada-race\\\",\\n    \\\"identitySeed\\\": \\\"DataSeeds/openf1/live/archive/11280/PitlineLiveState.seed_11280.json\\\"\\n  },\\n  \\\"standings\\\": 22\\n}\\n\",\n        \"stderrTail\": \"\"\n      }\n    },\n    {\n      \"name\": \"seed.raceScoped\",\n      \"status\": \"pass\",\n      \"severity\": \"blocker\",\n      \"detail\": {\n        \"seed\": \"/private/tmp/pitline_phase5j_ops/phase5j_ops_live_t_plus_3.87640/PitlineLiveState.seed_11291.json\",\n        \"race\": {\n          \"year\": 2026,\n          \"round\": 5,\n          \"raceId\": \"canada\",\n          \"rawRaceId\": \"2026-canada\",\n          \"name\": \"加拿大大奖赛\",\n          \"circuitId\": \"circuit-gilles-villeneuve\",\n          \"sessionName\": \"Race\",\n          \"status\": \"live\"\n        },\n        \"source\": {\n          \"kind\": \"pitline-dynamic-live-seed\",\n          \"transport\": \"local-openf1-metadata\",\n          \"meetingKey\": 1285,\n          \"sessionKey\": 11291,\n          \"raceSessionId\": \"2026-canada-race\",\n          \"identitySeed\": \"DataSeeds/openf1/live/archive/11280/PitlineLiveState.seed_11280.json\"\n        },\n        \"standings\": 22\n      }\n    },\n    {\n      \"name\": \"seed.openf1SessionKey\",\n      \"status\": \"pass\",\n      \"severity\": \"blocker\",\n      \"detail\": {\n        \"kind\": \"pitline-dynamic-live-seed\",\n        \"transport\": \"local-openf1-metadata\",\n        \"meetingKey\": 1285,\n        \"sessionKey\": 11291,\n        \"raceSessionId\": \"2026-canada-race\",\n        \"identitySeed\": \"DataSeeds/openf1/live/archive/11280/PitlineLiveState.seed_11280.json\"\n      }\n    },\n    {\n      \"name\": \"orchestrator.networkProbeSkipped\",\n      \"status\": \"pass\",\n      \"severity\": \"info\",\n      \"detail\": \"Use --run-network-probe on a networked Mac to test OpenF1 latest-session probing.\"\n    },\n    {\n      \"name\": \"phase5j2.reportPass\",\n      \"status\": \"pass\",\n      \"severity\": \"blocker\",\n      \"detail\": {\n        \"path\": \"DataSeeds/openf1/phase5j_readiness.2026.json\",\n        \"overall\": \"pass\",\n        \"generatedAt\": \"2026-05-06T05:59:23Z\"\n      }\n    }\n  ]\n}\n",
+      "stderrTail": "",
+      "ok": true
+    },
+    {
+      "name": "ops_window_end_plus_30_close",
+      "command": [
+        "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+        "Scripts/validate_phase5j_race_weekend_ops.py",
+        "--year",
+        "2026",
+        "--session-type",
+        "RACE",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8765",
+        "--now",
+        "2026-05-24T22:30:00Z",
+        "--report",
+        "/private/tmp/pitline_phase5j_race_day_drill/phase5j_ops_end_plus_30_close.json",
+        "--manifest",
+        "/private/tmp/pitline_phase5j_race_day_drill/phase5j_ops_end_plus_30_close.manifest.json",
+        "--race-id",
+        "canada"
+      ],
+      "returncode": 0,
+      "durationSeconds": 0.201,
+      "stdoutTail": "ail\": \"\"\n        },\n        \"verificationMode\": \"listener-fallback\"\n      }\n    },\n    {\n      \"name\": \"liveApi.health\",\n      \"status\": \"pass\",\n      \"severity\": \"warning\",\n      \"detail\": {\n        \"healthProbe\": {\n          \"ok\": false,\n          \"permissionDenied\": true,\n          \"error\": \"<urlopen error [Errno 1] Operation not permitted>\"\n        },\n        \"statusServer\": {\n          \"host\": \"127.0.0.1\",\n          \"port\": 8765,\n          \"reachable\": false,\n          \"permissionDenied\": true,\n          \"error\": \"[Errno 1] Operation not permitted\"\n        },\n        \"runtimeState\": {\n          \"exists\": true,\n          \"generatedAt\": \"2026-05-05T15:06:07.849246Z\",\n          \"raceId\": \"miami\",\n          \"lap\": 57,\n          \"status\": \"liveReplay\"\n        },\n        \"verificationMode\": \"sandbox-listener-runtime-fallback\"\n      }\n    },\n    {\n      \"name\": \"seed.command\",\n      \"status\": \"pass\",\n      \"severity\": \"blocker\",\n      \"detail\": {\n        \"command\": [\n          \"/Applications/Xcode.app/Contents/Developer/usr/bin/python3\",\n          \"Scripts/pitline_live_auto.py\",\n          \"--host\",\n          \"127.0.0.1\",\n          \"--port\",\n          \"8765\",\n          \"seed\",\n          \"11291\",\n          \"--status\",\n          \"live\",\n          \"--output\",\n          \"/private/tmp/pitline_phase5j_ops/phase5j_ops_end_plus_30_close.87647/PitlineLiveState.seed_11291.json\"\n        ],\n        \"returncode\": 0,\n        \"stdoutTail\": \"{\\n  \\\"seed\\\": \\\"/private/tmp/pitline_phase5j_ops/phase5j_ops_end_plus_30_close.87647/PitlineLiveState.seed_11291.json\\\",\\n  \\\"race\\\": {\\n    \\\"year\\\": 2026,\\n    \\\"round\\\": 5,\\n    \\\"raceId\\\": \\\"canada\\\",\\n    \\\"rawRaceId\\\": \\\"2026-canada\\\",\\n    \\\"name\\\": \\\"加拿大大奖赛\\\",\\n    \\\"circuitId\\\": \\\"circuit-gilles-villeneuve\\\",\\n    \\\"sessionName\\\": \\\"Race\\\",\\n    \\\"status\\\": \\\"live\\\"\\n  },\\n  \\\"source\\\": {\\n    \\\"kind\\\": \\\"pitline-dynamic-live-seed\\\",\\n    \\\"transport\\\": \\\"local-openf1-metadata\\\",\\n    \\\"meetingKey\\\": 1285,\\n    \\\"sessionKey\\\": 11291,\\n    \\\"raceSessionId\\\": \\\"2026-canada-race\\\",\\n    \\\"identitySeed\\\": \\\"DataSeeds/openf1/live/archive/11280/PitlineLiveState.seed_11280.json\\\"\\n  },\\n  \\\"standings\\\": 22\\n}\\n\",\n        \"stderrTail\": \"\"\n      }\n    },\n    {\n      \"name\": \"seed.raceScoped\",\n      \"status\": \"pass\",\n      \"severity\": \"blocker\",\n      \"detail\": {\n        \"seed\": \"/private/tmp/pitline_phase5j_ops/phase5j_ops_end_plus_30_close.87647/PitlineLiveState.seed_11291.json\",\n        \"race\": {\n          \"year\": 2026,\n          \"round\": 5,\n          \"raceId\": \"canada\",\n          \"rawRaceId\": \"2026-canada\",\n          \"name\": \"加拿大大奖赛\",\n          \"circuitId\": \"circuit-gilles-villeneuve\",\n          \"sessionName\": \"Race\",\n          \"status\": \"live\"\n        },\n        \"source\": {\n          \"kind\": \"pitline-dynamic-live-seed\",\n          \"transport\": \"local-openf1-metadata\",\n          \"meetingKey\": 1285,\n          \"sessionKey\": 11291,\n          \"raceSessionId\": \"2026-canada-race\",\n          \"identitySeed\": \"DataSeeds/openf1/live/archive/11280/PitlineLiveState.seed_11280.json\"\n        },\n        \"standings\": 22\n      }\n    },\n    {\n      \"name\": \"seed.openf1SessionKey\",\n      \"status\": \"pass\",\n      \"severity\": \"blocker\",\n      \"detail\": {\n        \"kind\": \"pitline-dynamic-live-seed\",\n        \"transport\": \"local-openf1-metadata\",\n        \"meetingKey\": 1285,\n        \"sessionKey\": 11291,\n        \"raceSessionId\": \"2026-canada-race\",\n        \"identitySeed\": \"DataSeeds/openf1/live/archive/11280/PitlineLiveState.seed_11280.json\"\n      }\n    },\n    {\n      \"name\": \"orchestrator.networkProbeSkipped\",\n      \"status\": \"pass\",\n      \"severity\": \"info\",\n      \"detail\": \"Use --run-network-probe on a networked Mac to test OpenF1 latest-session probing.\"\n    },\n    {\n      \"name\": \"phase5j2.reportPass\",\n      \"status\": \"pass\",\n      \"severity\": \"blocker\",\n      \"detail\": {\n        \"path\": \"DataSeeds/openf1/phase5j_readiness.2026.json\",\n        \"overall\": \"pass\",\n        \"generatedAt\": \"2026-05-06T05:59:23Z\"\n      }\n    }\n  ]\n}\n",
+      "stderrTail": "",
+      "ok": true
+    },
+    {
+      "name": "ops_window_post_close",
+      "command": [
+        "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+        "Scripts/validate_phase5j_race_weekend_ops.py",
+        "--year",
+        "2026",
+        "--session-type",
+        "RACE",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8765",
+        "--now",
+        "2026-05-24T22:31:00Z",
+        "--report",
+        "/private/tmp/pitline_phase5j_race_day_drill/phase5j_ops_post_close.json",
+        "--manifest",
+        "/private/tmp/pitline_phase5j_race_day_drill/phase5j_ops_post_close.manifest.json",
+        "--race-id",
+        "canada"
+      ],
+      "returncode": 0,
+      "durationSeconds": 0.187,
+      "stdoutTail": "],\n          \"stderrTail\": \"\"\n        },\n        \"verificationMode\": \"listener-fallback\"\n      }\n    },\n    {\n      \"name\": \"liveApi.health\",\n      \"status\": \"pass\",\n      \"severity\": \"warning\",\n      \"detail\": {\n        \"healthProbe\": {\n          \"ok\": false,\n          \"permissionDenied\": true,\n          \"error\": \"<urlopen error [Errno 1] Operation not permitted>\"\n        },\n        \"statusServer\": {\n          \"host\": \"127.0.0.1\",\n          \"port\": 8765,\n          \"reachable\": false,\n          \"permissionDenied\": true,\n          \"error\": \"[Errno 1] Operation not permitted\"\n        },\n        \"runtimeState\": {\n          \"exists\": true,\n          \"generatedAt\": \"2026-05-05T15:06:07.849246Z\",\n          \"raceId\": \"miami\",\n          \"lap\": 57,\n          \"status\": \"liveReplay\"\n        },\n        \"verificationMode\": \"sandbox-listener-runtime-fallback\"\n      }\n    },\n    {\n      \"name\": \"seed.command\",\n      \"status\": \"pass\",\n      \"severity\": \"blocker\",\n      \"detail\": {\n        \"command\": [\n          \"/Applications/Xcode.app/Contents/Developer/usr/bin/python3\",\n          \"Scripts/pitline_live_auto.py\",\n          \"--host\",\n          \"127.0.0.1\",\n          \"--port\",\n          \"8765\",\n          \"seed\",\n          \"11291\",\n          \"--status\",\n          \"live\",\n          \"--output\",\n          \"/private/tmp/pitline_phase5j_ops/phase5j_ops_post_close.87654/PitlineLiveState.seed_11291.json\"\n        ],\n        \"returncode\": 0,\n        \"stdoutTail\": \"{\\n  \\\"seed\\\": \\\"/private/tmp/pitline_phase5j_ops/phase5j_ops_post_close.87654/PitlineLiveState.seed_11291.json\\\",\\n  \\\"race\\\": {\\n    \\\"year\\\": 2026,\\n    \\\"round\\\": 5,\\n    \\\"raceId\\\": \\\"canada\\\",\\n    \\\"rawRaceId\\\": \\\"2026-canada\\\",\\n    \\\"name\\\": \\\"加拿大大奖赛\\\",\\n    \\\"circuitId\\\": \\\"circuit-gilles-villeneuve\\\",\\n    \\\"sessionName\\\": \\\"Race\\\",\\n    \\\"status\\\": \\\"live\\\"\\n  },\\n  \\\"source\\\": {\\n    \\\"kind\\\": \\\"pitline-dynamic-live-seed\\\",\\n    \\\"transport\\\": \\\"local-openf1-metadata\\\",\\n    \\\"meetingKey\\\": 1285,\\n    \\\"sessionKey\\\": 11291,\\n    \\\"raceSessionId\\\": \\\"2026-canada-race\\\",\\n    \\\"identitySeed\\\": \\\"DataSeeds/openf1/live/archive/11280/PitlineLiveState.seed_11280.json\\\"\\n  },\\n  \\\"standings\\\": 22\\n}\\n\",\n        \"stderrTail\": \"\"\n      }\n    },\n    {\n      \"name\": \"seed.raceScoped\",\n      \"status\": \"pass\",\n      \"severity\": \"blocker\",\n      \"detail\": {\n        \"seed\": \"/private/tmp/pitline_phase5j_ops/phase5j_ops_post_close.87654/PitlineLiveState.seed_11291.json\",\n        \"race\": {\n          \"year\": 2026,\n          \"round\": 5,\n          \"raceId\": \"canada\",\n          \"rawRaceId\": \"2026-canada\",\n          \"name\": \"加拿大大奖赛\",\n          \"circuitId\": \"circuit-gilles-villeneuve\",\n          \"sessionName\": \"Race\",\n          \"status\": \"live\"\n        },\n        \"source\": {\n          \"kind\": \"pitline-dynamic-live-seed\",\n          \"transport\": \"local-openf1-metadata\",\n          \"meetingKey\": 1285,\n          \"sessionKey\": 11291,\n          \"raceSessionId\": \"2026-canada-race\",\n          \"identitySeed\": \"DataSeeds/openf1/live/archive/11280/PitlineLiveState.seed_11280.json\"\n        },\n        \"standings\": 22\n      }\n    },\n    {\n      \"name\": \"seed.openf1SessionKey\",\n      \"status\": \"pass\",\n      \"severity\": \"blocker\",\n      \"detail\": {\n        \"kind\": \"pitline-dynamic-live-seed\",\n        \"transport\": \"local-openf1-metadata\",\n        \"meetingKey\": 1285,\n        \"sessionKey\": 11291,\n        \"raceSessionId\": \"2026-canada-race\",\n        \"identitySeed\": \"DataSeeds/openf1/live/archive/11280/PitlineLiveState.seed_11280.json\"\n      }\n    },\n    {\n      \"name\": \"orchestrator.networkProbeSkipped\",\n      \"status\": \"pass\",\n      \"severity\": \"info\",\n      \"detail\": \"Use --run-network-probe on a networked Mac to test OpenF1 latest-session probing.\"\n    },\n    {\n      \"name\": \"phase5j2.reportPass\",\n      \"status\": \"pass\",\n      \"severity\": \"blocker\",\n      \"detail\": {\n        \"path\": \"DataSeeds/openf1/phase5j_readiness.2026.json\",\n        \"overall\": \"pass\",\n        \"generatedAt\": \"2026-05-06T05:59:23Z\"\n      }\n    }\n  ]\n}\n",
+      "stderrTail": "",
+      "ok": true
+    },
+    {
+      "name": "seed_target_session",
+      "command": [
+        "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+        "Scripts/pitline_live_auto.py",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8765",
+        "seed",
+        "11291",
+        "--status",
+        "live",
+        "--output",
+        "/private/tmp/pitline_phase5j_race_day_drill/PitlineLiveState.seed_11291.json"
+      ],
+      "returncode": 0,
+      "durationSeconds": 0.052,
+      "stdoutTail": "{\n  \"seed\": \"/private/tmp/pitline_phase5j_race_day_drill/PitlineLiveState.seed_11291.json\",\n  \"race\": {\n    \"year\": 2026,\n    \"round\": 5,\n    \"raceId\": \"canada\",\n    \"rawRaceId\": \"2026-canada\",\n    \"name\": \"加拿大大奖赛\",\n    \"circuitId\": \"circuit-gilles-villeneuve\",\n    \"sessionName\": \"Race\",\n    \"status\": \"live\"\n  },\n  \"source\": {\n    \"kind\": \"pitline-dynamic-live-seed\",\n    \"transport\": \"local-openf1-metadata\",\n    \"meetingKey\": 1285,\n    \"sessionKey\": 11291,\n    \"raceSessionId\": \"2026-canada-race\",\n    \"identitySeed\": \"DataSeeds/openf1/live/archive/11280/PitlineLiveState.seed_11280.json\"\n  },\n  \"standings\": 22\n}\n",
+      "stderrTail": "",
+      "ok": true
+    },
+    {
+      "name": "accumulate_drill_ndjson",
+      "command": [
+        "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+        "Scripts/accumulate_openf1_live_state.py",
+        "--input",
+        "/private/tmp/pitline_phase5j_race_day_drill/openf1_canada_11291.drill.ndjson",
+        "--seed-state",
+        "/private/tmp/pitline_phase5j_race_day_drill/PitlineLiveState.seed_11291.json",
+        "--output",
+        "/private/tmp/pitline_phase5j_race_day_drill/PitlineLiveState.current.drill.json",
+        "--generated-at",
+        "2026-05-24T20:03:00Z",
+        "--now",
+        "2026-05-24T20:03:00Z"
+      ],
+      "returncode": 0,
+      "durationSeconds": 0.027,
+      "stdoutTail": "{\n  \"output\": \"/private/tmp/pitline_phase5j_race_day_drill/PitlineLiveState.current.drill.json\",\n  \"acceptedMessages\": 6,\n  \"ignoredMessages\": 1,\n  \"standings\": 1,\n  \"latestLap\": 1,\n  \"flagState\": \"GREEN\"\n}\n",
+      "stderrTail": "",
+      "ok": true
+    },
+    {
+      "name": "emit_app_facing_payload",
+      "command": [
+        "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+        "Scripts/serve_pitline_live_state.py",
+        "--state",
+        "/private/tmp/pitline_phase5j_race_day_drill/PitlineLiveState.current.drill.json",
+        "--emit-sample",
+        "--output",
+        "/private/tmp/pitline_phase5j_race_day_drill/PitlineLiveApi.current.drill.json",
+        "--generated-at",
+        "2026-05-24T20:03:10Z"
+      ],
+      "returncode": 0,
+      "durationSeconds": 0.039,
+      "stdoutTail": "{\n  \"output\": \"/private/tmp/pitline_phase5j_race_day_drill/PitlineLiveApi.current.drill.json\",\n  \"schemaVersion\": \"pitline-live-api-v0\",\n  \"race\": {\n    \"year\": 2026,\n    \"round\": 5,\n    \"raceId\": \"canada\",\n    \"name\": \"加拿大大奖赛\",\n    \"circuitId\": \"circuit-gilles-villeneuve\",\n    \"sessionName\": \"Race\",\n    \"status\": \"live\"\n  },\n  \"topStandings\": 1,\n  \"latestEvent\": {\n    \"id\": \"11291001\",\n    \"at\": \"2026-05-24T20:02:30Z\",\n    \"type\": \"greenFlag\",\n    \"category\": \"Flag\",\n    \"message\": \"GREEN LIGHT - PIT EXIT OPEN\",\n    \"flag\": \"GREEN\",\n    \"scope\": null,\n    \"driverNumber\": null,\n    \"driverName\": null,\n    \"teamName\": null,\n    \"lap\": null,\n    \"sector\": null,\n    \"tone\": \"success\"\n  }\n}\n",
+      "stderrTail": "",
+      "ok": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "snapshot.exists",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": "DataSeeds/build/PitlineSnapshot.2026.json"
+    },
+    {
+      "name": "snapshot.targetRace.exists",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": "status=next"
+    },
+    {
+      "name": "target.race",
+      "status": "pass",
+      "severity": "info",
+      "detail": {
+        "id": "canada",
+        "rawId": null,
+        "name": "加拿大大奖赛",
+        "status": "next",
+        "raceStartAt": "2026-05-24T20:00:00Z"
+      }
+    },
+    {
+      "name": "localRaceSession.exists",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": "RACE"
+    },
+    {
+      "name": "localRaceSession.sessionKey",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": "11291"
+    },
+    {
+      "name": "localRaceSession.startAt",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": "2026-05-24T20:00:00Z"
+    },
+    {
+      "name": "localRaceSession.endAt",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": "2026-05-24T22:00:00Z"
+    },
+    {
+      "name": "openf1.session.exists",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": "11291"
+    },
+    {
+      "name": "openf1.session.startMatchesLocal",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "local": "2026-05-24T20:00:00Z",
+        "openf1": "2026-05-24T20:00:00Z"
+      }
+    },
+    {
+      "name": "openf1.session.endMatchesLocal",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "local": "2026-05-24T22:00:00Z",
+        "openf1": "2026-05-24T22:00:00Z"
+      }
+    },
+    {
+      "name": "planned.raceDayWindow",
+      "status": "pass",
+      "severity": "info",
+      "detail": {
+        "preLiveAt": "2026-05-24T19:50:00Z",
+        "startAt": "2026-05-24T20:00:00Z",
+        "endAt": "2026-05-24T22:00:00Z",
+        "closeAt": "2026-05-24T22:30:00Z",
+        "instants": [
+          {
+            "name": "idle_t_minus_11",
+            "now": "2026-05-24T19:49:00Z",
+            "expectedState": "IDLE"
+          },
+          {
+            "name": "pre_live_open_t_minus_10",
+            "now": "2026-05-24T19:50:00Z",
+            "expectedState": "PRE_LIVE"
+          },
+          {
+            "name": "pre_live_t_minus_5",
+            "now": "2026-05-24T19:55:00Z",
+            "expectedState": "PRE_LIVE"
+          },
+          {
+            "name": "live_start_exact",
+            "now": "2026-05-24T20:00:00Z",
+            "expectedState": "LIVE"
+          },
+          {
+            "name": "live_t_plus_3",
+            "now": "2026-05-24T20:03:00Z",
+            "expectedState": "LIVE"
+          },
+          {
+            "name": "end_plus_30_close",
+            "now": "2026-05-24T22:30:00Z",
+            "expectedState": "LIVE"
+          },
+          {
+            "name": "post_close",
+            "now": "2026-05-24T22:31:00Z",
+            "expectedState": "IDLE"
+          }
+        ]
+      }
+    },
+    {
+      "name": "opsWindow.idle_t_minus_11.command",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "returncode": 0,
+        "report": "/private/tmp/pitline_phase5j_race_day_drill/phase5j_ops_idle_t_minus_11.json",
+        "stderrTail": ""
+      }
+    },
+    {
+      "name": "raceDayWindow.idle_t_minus_11",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "expected": "IDLE",
+        "actual": "IDLE",
+        "now": "2026-05-24T19:49:00Z",
+        "report": "/private/tmp/pitline_phase5j_race_day_drill/phase5j_ops_idle_t_minus_11.json"
+      }
+    },
+    {
+      "name": "opsWindow.pre_live_open_t_minus_10.command",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "returncode": 0,
+        "report": "/private/tmp/pitline_phase5j_race_day_drill/phase5j_ops_pre_live_open_t_minus_10.json",
+        "stderrTail": ""
+      }
+    },
+    {
+      "name": "raceDayWindow.pre_live_open_t_minus_10",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "expected": "PRE_LIVE",
+        "actual": "PRE_LIVE",
+        "now": "2026-05-24T19:50:00Z",
+        "report": "/private/tmp/pitline_phase5j_race_day_drill/phase5j_ops_pre_live_open_t_minus_10.json"
+      }
+    },
+    {
+      "name": "opsWindow.pre_live_t_minus_5.command",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "returncode": 0,
+        "report": "/private/tmp/pitline_phase5j_race_day_drill/phase5j_ops_pre_live_t_minus_5.json",
+        "stderrTail": ""
+      }
+    },
+    {
+      "name": "raceDayWindow.pre_live_t_minus_5",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "expected": "PRE_LIVE",
+        "actual": "PRE_LIVE",
+        "now": "2026-05-24T19:55:00Z",
+        "report": "/private/tmp/pitline_phase5j_race_day_drill/phase5j_ops_pre_live_t_minus_5.json"
+      }
+    },
+    {
+      "name": "opsWindow.live_start_exact.command",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "returncode": 0,
+        "report": "/private/tmp/pitline_phase5j_race_day_drill/phase5j_ops_live_start_exact.json",
+        "stderrTail": ""
+      }
+    },
+    {
+      "name": "raceDayWindow.live_start_exact",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "expected": "LIVE",
+        "actual": "LIVE",
+        "now": "2026-05-24T20:00:00Z",
+        "report": "/private/tmp/pitline_phase5j_race_day_drill/phase5j_ops_live_start_exact.json"
+      }
+    },
+    {
+      "name": "opsWindow.live_t_plus_3.command",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "returncode": 0,
+        "report": "/private/tmp/pitline_phase5j_race_day_drill/phase5j_ops_live_t_plus_3.json",
+        "stderrTail": ""
+      }
+    },
+    {
+      "name": "raceDayWindow.live_t_plus_3",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "expected": "LIVE",
+        "actual": "LIVE",
+        "now": "2026-05-24T20:03:00Z",
+        "report": "/private/tmp/pitline_phase5j_race_day_drill/phase5j_ops_live_t_plus_3.json"
+      }
+    },
+    {
+      "name": "opsWindow.end_plus_30_close.command",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "returncode": 0,
+        "report": "/private/tmp/pitline_phase5j_race_day_drill/phase5j_ops_end_plus_30_close.json",
+        "stderrTail": ""
+      }
+    },
+    {
+      "name": "raceDayWindow.end_plus_30_close",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "expected": "LIVE",
+        "actual": "LIVE",
+        "now": "2026-05-24T22:30:00Z",
+        "report": "/private/tmp/pitline_phase5j_race_day_drill/phase5j_ops_end_plus_30_close.json"
+      }
+    },
+    {
+      "name": "opsWindow.post_close.command",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "returncode": 0,
+        "report": "/private/tmp/pitline_phase5j_race_day_drill/phase5j_ops_post_close.json",
+        "stderrTail": ""
+      }
+    },
+    {
+      "name": "raceDayWindow.post_close",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "expected": "IDLE",
+        "actual": "IDLE",
+        "now": "2026-05-24T22:31:00Z",
+        "report": "/private/tmp/pitline_phase5j_race_day_drill/phase5j_ops_post_close.json"
+      }
+    },
+    {
+      "name": "capturePolicy.localScheduleDefault",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": "auto/probe default uses local metadata instead of OpenF1 network schedule"
+    },
+    {
+      "name": "capturePolicy.raceSessionNameOnly",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": "default Race capture excludes Sprint rows whose OpenF1 session_type is also Race"
+    },
+    {
+      "name": "capturePolicy.preLivePulseEveryTwoMinutes",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": "PRE_LIVE starts short capture pulses every two minutes"
+    },
+    {
+      "name": "capturePolicy.liveContinuous",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": "LIVE replaces PRE_LIVE pulse mode with continuous gateway mode"
+    },
+    {
+      "name": "capturePolicy.networkScheduleManualOnly",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": "OpenF1 network schedule probe is explicit, not the default auto path"
+    },
+    {
+      "name": "phase5j4.runtimeHealthSkipped",
+      "status": "pass",
+      "severity": "info",
+      "detail": "Run without --skip-runtime-health before race day."
+    },
+    {
+      "name": "seed.command",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "name": "seed_target_session",
+        "command": [
+          "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+          "Scripts/pitline_live_auto.py",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "8765",
+          "seed",
+          "11291",
+          "--status",
+          "live",
+          "--output",
+          "/private/tmp/pitline_phase5j_race_day_drill/PitlineLiveState.seed_11291.json"
+        ],
+        "returncode": 0,
+        "durationSeconds": 0.052,
+        "stdoutTail": "{\n  \"seed\": \"/private/tmp/pitline_phase5j_race_day_drill/PitlineLiveState.seed_11291.json\",\n  \"race\": {\n    \"year\": 2026,\n    \"round\": 5,\n    \"raceId\": \"canada\",\n    \"rawRaceId\": \"2026-canada\",\n    \"name\": \"加拿大大奖赛\",\n    \"circuitId\": \"circuit-gilles-villeneuve\",\n    \"sessionName\": \"Race\",\n    \"status\": \"live\"\n  },\n  \"source\": {\n    \"kind\": \"pitline-dynamic-live-seed\",\n    \"transport\": \"local-openf1-metadata\",\n    \"meetingKey\": 1285,\n    \"sessionKey\": 11291,\n    \"raceSessionId\": \"2026-canada-race\",\n    \"identitySeed\": \"DataSeeds/openf1/live/archive/11280/PitlineLiveState.seed_11280.json\"\n  },\n  \"standings\": 22\n}\n",
+        "stderrTail": "",
+        "ok": true
+      }
+    },
+    {
+      "name": "seed.raceScoped",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "year": 2026,
+        "round": 5,
+        "raceId": "canada",
+        "rawRaceId": "2026-canada",
+        "name": "加拿大大奖赛",
+        "circuitId": "circuit-gilles-villeneuve",
+        "sessionName": "Race",
+        "status": "live"
+      }
+    },
+    {
+      "name": "seed.sessionKey",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "kind": "pitline-dynamic-live-seed",
+        "transport": "local-openf1-metadata",
+        "meetingKey": 1285,
+        "sessionKey": 11291,
+        "raceSessionId": "2026-canada-race",
+        "identitySeed": "DataSeeds/openf1/live/archive/11280/PitlineLiveState.seed_11280.json"
+      }
+    },
+    {
+      "name": "drillState.command",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "name": "accumulate_drill_ndjson",
+        "command": [
+          "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+          "Scripts/accumulate_openf1_live_state.py",
+          "--input",
+          "/private/tmp/pitline_phase5j_race_day_drill/openf1_canada_11291.drill.ndjson",
+          "--seed-state",
+          "/private/tmp/pitline_phase5j_race_day_drill/PitlineLiveState.seed_11291.json",
+          "--output",
+          "/private/tmp/pitline_phase5j_race_day_drill/PitlineLiveState.current.drill.json",
+          "--generated-at",
+          "2026-05-24T20:03:00Z",
+          "--now",
+          "2026-05-24T20:03:00Z"
+        ],
+        "returncode": 0,
+        "durationSeconds": 0.027,
+        "stdoutTail": "{\n  \"output\": \"/private/tmp/pitline_phase5j_race_day_drill/PitlineLiveState.current.drill.json\",\n  \"acceptedMessages\": 6,\n  \"ignoredMessages\": 1,\n  \"standings\": 1,\n  \"latestLap\": 1,\n  \"flagState\": \"GREEN\"\n}\n",
+        "stderrTail": "",
+        "ok": true
+      }
+    },
+    {
+      "name": "drillState.raceScoped",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "year": 2026,
+        "round": 5,
+        "raceId": "canada",
+        "rawRaceId": "2026-canada",
+        "name": "加拿大大奖赛",
+        "circuitId": "circuit-gilles-villeneuve",
+        "sessionName": "Race",
+        "status": "live"
+      }
+    },
+    {
+      "name": "drillState.acceptedMessages",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "kind": "openf1-live-accumulator",
+        "transport": "mqtt-runtime-ndjson",
+        "input": "/private/tmp/pitline_phase5j_race_day_drill/openf1_canada_11291.drill.ndjson",
+        "seedState": "/private/tmp/pitline_phase5j_race_day_drill/PitlineLiveState.seed_11291.json",
+        "meetingKey": "1285",
+        "sessionKey": "11291",
+        "raceSessionId": "2026-canada-race",
+        "topics": [
+          "v1/sessions",
+          "v1/position",
+          "v1/intervals",
+          "v1/laps",
+          "v1/weather",
+          "v1/race_control"
+        ],
+        "lastMessageId": 11291001,
+        "processedMessages": 7,
+        "acceptedMessages": 6,
+        "ignoredMessages": 1
+      }
+    },
+    {
+      "name": "drillState.ignoredWrongSession",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "kind": "openf1-live-accumulator",
+        "transport": "mqtt-runtime-ndjson",
+        "input": "/private/tmp/pitline_phase5j_race_day_drill/openf1_canada_11291.drill.ndjson",
+        "seedState": "/private/tmp/pitline_phase5j_race_day_drill/PitlineLiveState.seed_11291.json",
+        "meetingKey": "1285",
+        "sessionKey": "11291",
+        "raceSessionId": "2026-canada-race",
+        "topics": [
+          "v1/sessions",
+          "v1/position",
+          "v1/intervals",
+          "v1/laps",
+          "v1/weather",
+          "v1/race_control"
+        ],
+        "lastMessageId": 11291001,
+        "processedMessages": 7,
+        "acceptedMessages": 6,
+        "ignoredMessages": 1
+      }
+    },
+    {
+      "name": "drillState.sessionKey",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "kind": "openf1-live-accumulator",
+        "transport": "mqtt-runtime-ndjson",
+        "input": "/private/tmp/pitline_phase5j_race_day_drill/openf1_canada_11291.drill.ndjson",
+        "seedState": "/private/tmp/pitline_phase5j_race_day_drill/PitlineLiveState.seed_11291.json",
+        "meetingKey": "1285",
+        "sessionKey": "11291",
+        "raceSessionId": "2026-canada-race",
+        "topics": [
+          "v1/sessions",
+          "v1/position",
+          "v1/intervals",
+          "v1/laps",
+          "v1/weather",
+          "v1/race_control"
+        ],
+        "lastMessageId": 11291001,
+        "processedMessages": 7,
+        "acceptedMessages": 6,
+        "ignoredMessages": 1
+      }
+    },
+    {
+      "name": "drillState.clock",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "state": "running",
+        "lap": 1,
+        "totalLaps": 69,
+        "flagState": "GREEN",
+        "lastUpdatedAt": "2026-05-24T20:02:30Z",
+        "freshnessSeconds": 30
+      }
+    },
+    {
+      "name": "drillState.wrongSessionDidNotWin",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "id": "11291001",
+        "at": "2026-05-24T20:02:30Z",
+        "type": "greenFlag",
+        "category": "Flag",
+        "message": "GREEN LIGHT - PIT EXIT OPEN",
+        "flag": "GREEN",
+        "scope": null,
+        "driverNumber": null,
+        "lap": null,
+        "sector": null,
+        "tone": "success"
+      }
+    },
+    {
+      "name": "appPayload.command",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "name": "emit_app_facing_payload",
+        "command": [
+          "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+          "Scripts/serve_pitline_live_state.py",
+          "--state",
+          "/private/tmp/pitline_phase5j_race_day_drill/PitlineLiveState.current.drill.json",
+          "--emit-sample",
+          "--output",
+          "/private/tmp/pitline_phase5j_race_day_drill/PitlineLiveApi.current.drill.json",
+          "--generated-at",
+          "2026-05-24T20:03:10Z"
+        ],
+        "returncode": 0,
+        "durationSeconds": 0.039,
+        "stdoutTail": "{\n  \"output\": \"/private/tmp/pitline_phase5j_race_day_drill/PitlineLiveApi.current.drill.json\",\n  \"schemaVersion\": \"pitline-live-api-v0\",\n  \"race\": {\n    \"year\": 2026,\n    \"round\": 5,\n    \"raceId\": \"canada\",\n    \"name\": \"加拿大大奖赛\",\n    \"circuitId\": \"circuit-gilles-villeneuve\",\n    \"sessionName\": \"Race\",\n    \"status\": \"live\"\n  },\n  \"topStandings\": 1,\n  \"latestEvent\": {\n    \"id\": \"11291001\",\n    \"at\": \"2026-05-24T20:02:30Z\",\n    \"type\": \"greenFlag\",\n    \"category\": \"Flag\",\n    \"message\": \"GREEN LIGHT - PIT EXIT OPEN\",\n    \"flag\": \"GREEN\",\n    \"scope\": null,\n    \"driverNumber\": null,\n    \"driverName\": null,\n    \"teamName\": null,\n    \"lap\": null,\n    \"sector\": null,\n    \"tone\": \"success\"\n  }\n}\n",
+        "stderrTail": "",
+        "ok": true
+      }
+    },
+    {
+      "name": "appPayload.schema",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": "pitline-live-api-v0"
+    },
+    {
+      "name": "appPayload.openF1DirectFalse",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "kind": "pitline-live-api-adapter",
+        "stateSchemaVersion": "pitline-live-state-v0",
+        "stateGeneratedAt": "2026-05-24T20:03:00Z",
+        "stateAgeSeconds": 10,
+        "stateFreshnessSeconds": 30,
+        "stateLastMessageId": 11291001,
+        "openF1Direct": false
+      }
+    },
+    {
+      "name": "appPayload.raceScoped",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "year": 2026,
+        "round": 5,
+        "raceId": "canada",
+        "name": "加拿大大奖赛",
+        "circuitId": "circuit-gilles-villeneuve",
+        "sessionName": "Race",
+        "status": "live"
+      }
+    },
+    {
+      "name": "appPayload.statusLive",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "year": 2026,
+        "round": 5,
+        "raceId": "canada",
+        "name": "加拿大大奖赛",
+        "circuitId": "circuit-gilles-villeneuve",
+        "sessionName": "Race",
+        "status": "live"
+      }
+    },
+    {
+      "name": "appPayload.topStandings",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": [
+        {
+          "position": 1,
+          "driverNumber": 12,
+          "driverName": "Kimi ANTONELLI",
+          "teamName": "Mercedes",
+          "gapToLeader": "0.000",
+          "interval": null,
+          "lapsCompleted": 1,
+          "status": "running",
+          "tyreCompound": null,
+          "pitStops": null,
+          "stintNumber": null,
+          "stintLapStart": null,
+          "stintLapEnd": null,
+          "tyreAgeAtStart": null,
+          "tyreAgeLaps": null,
+          "lastPitLap": null,
+          "lastPitLaneDuration": null,
+          "lastPitStopDuration": null,
+          "lastPitDuration": null,
+          "lastUpdatedAt": "2026-05-24T20:02:00Z"
+        }
+      ]
+    },
+    {
+      "name": "appPayload.latestEventGreen",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "id": "11291001",
+        "at": "2026-05-24T20:02:30Z",
+        "type": "greenFlag",
+        "category": "Flag",
+        "message": "GREEN LIGHT - PIT EXIT OPEN",
+        "flag": "GREEN",
+        "scope": null,
+        "driverNumber": null,
+        "driverName": null,
+        "teamName": null,
+        "lap": null,
+        "sector": null,
+        "tone": "success"
+      }
+    },
+    {
+      "name": "appPayload.noRawOpenF1Topics",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": "app payload hides OpenF1 MQTT topics"
+    },
+    {
+      "name": "drill.artifacts",
+      "status": "pass",
+      "severity": "info",
+      "detail": {
+        "seed": "/private/tmp/pitline_phase5j_race_day_drill/PitlineLiveState.seed_11291.json",
+        "ndjson": "/private/tmp/pitline_phase5j_race_day_drill/openf1_canada_11291.drill.ndjson",
+        "state": "/private/tmp/pitline_phase5j_race_day_drill/PitlineLiveState.current.drill.json",
+        "appPayload": "/private/tmp/pitline_phase5j_race_day_drill/PitlineLiveApi.current.drill.json"
+      }
+    }
+  ]
+}

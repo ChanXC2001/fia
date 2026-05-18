@@ -1,0 +1,200 @@
+[
+  {
+    "id": "1957-driver-standings-1-juan-manuel-fangio",
+    "year": 1957,
+    "driverId": "juan-manuel-fangio",
+    "position": 1,
+    "points": 40,
+    "sourceId": "f1-official-1957-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1957-driver-standings-2-stirling-moss",
+    "year": 1957,
+    "driverId": "stirling-moss",
+    "position": 2,
+    "points": 25,
+    "sourceId": "f1-official-1957-drivers",
+    "officialTeamName": "Vanwall"
+  },
+  {
+    "id": "1957-driver-standings-3-luigi-musso",
+    "year": 1957,
+    "driverId": "luigi-musso",
+    "position": 3,
+    "points": 16,
+    "sourceId": "f1-official-1957-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1957-driver-standings-4-mike-hawthorn",
+    "year": 1957,
+    "driverId": "mike-hawthorn",
+    "position": 4,
+    "points": 13,
+    "sourceId": "f1-official-1957-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1957-driver-standings-5-tony-brooks",
+    "year": 1957,
+    "driverId": "tony-brooks",
+    "position": 5,
+    "points": 11,
+    "sourceId": "f1-official-1957-drivers",
+    "officialTeamName": "Vanwall"
+  },
+  {
+    "id": "1957-driver-standings-6-masten-gregory",
+    "year": 1957,
+    "driverId": "masten-gregory",
+    "position": 6,
+    "points": 10,
+    "sourceId": "f1-official-1957-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1957-driver-standings-6-harry-schell",
+    "year": 1957,
+    "driverId": "harry-schell",
+    "position": 6,
+    "points": 10,
+    "sourceId": "f1-official-1957-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1957-driver-standings-8-sam-hanks",
+    "year": 1957,
+    "driverId": "sam-hanks",
+    "position": 8,
+    "points": 8,
+    "sourceId": "f1-official-1957-drivers",
+    "officialTeamName": "Epperly Offenhauser"
+  },
+  {
+    "id": "1957-driver-standings-8-peter-collins",
+    "year": 1957,
+    "driverId": "peter-collins",
+    "position": 8,
+    "points": 8,
+    "sourceId": "f1-official-1957-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1957-driver-standings-10-jim-rathmann",
+    "year": 1957,
+    "driverId": "jim-rathmann",
+    "position": 10,
+    "points": 7,
+    "sourceId": "f1-official-1957-drivers",
+    "officialTeamName": "Epperly Offenhauser"
+  },
+  {
+    "id": "1957-driver-standings-11-jean-behra",
+    "year": 1957,
+    "driverId": "jean-behra",
+    "position": 11,
+    "points": 6,
+    "sourceId": "f1-official-1957-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1957-driver-standings-12-stuart-lewis-evans",
+    "year": 1957,
+    "driverId": "stuart-lewis-evans",
+    "position": 12,
+    "points": 5,
+    "sourceId": "f1-official-1957-drivers",
+    "officialTeamName": "Vanwall"
+  },
+  {
+    "id": "1957-driver-standings-12-maurice-trintignant",
+    "year": 1957,
+    "driverId": "maurice-trintignant",
+    "position": 12,
+    "points": 5,
+    "sourceId": "f1-official-1957-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1957-driver-standings-14-carlos-menditeguy",
+    "year": 1957,
+    "driverId": "carlos-menditeguy",
+    "position": 14,
+    "points": 4,
+    "sourceId": "f1-official-1957-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1957-driver-standings-14-jimmy-bryan",
+    "year": 1957,
+    "driverId": "jimmy-bryan",
+    "position": 14,
+    "points": 4,
+    "sourceId": "f1-official-1957-drivers",
+    "officialTeamName": "Kuzma Offenhauser"
+  },
+  {
+    "id": "1957-driver-standings-14-wolfgang-von-trips",
+    "year": 1957,
+    "driverId": "wolfgang-von-trips",
+    "position": 14,
+    "points": 4,
+    "sourceId": "f1-official-1957-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1957-driver-standings-17-paul-russo",
+    "year": 1957,
+    "driverId": "paul-russo",
+    "position": 17,
+    "points": 3,
+    "sourceId": "f1-official-1957-drivers",
+    "officialTeamName": "Kurtis Kraft Novi"
+  },
+  {
+    "id": "1957-driver-standings-18-andy-linden",
+    "year": 1957,
+    "driverId": "andy-linden",
+    "position": 18,
+    "points": 2,
+    "sourceId": "f1-official-1957-drivers",
+    "officialTeamName": "Kurtis Kraft Offenhauser"
+  },
+  {
+    "id": "1957-driver-standings-18-roy-salvadori",
+    "year": 1957,
+    "driverId": "roy-salvadori",
+    "position": 18,
+    "points": 2,
+    "sourceId": "f1-official-1957-drivers",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1957-driver-standings-20-alfonso-de-portago",
+    "year": 1957,
+    "driverId": "alfonso-de-portago",
+    "position": 20,
+    "points": 1,
+    "sourceId": "f1-official-1957-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1957-driver-standings-20-jose-froilan-gonzalez",
+    "year": 1957,
+    "driverId": "jose-froilan-gonzalez",
+    "position": 20,
+    "points": 1,
+    "sourceId": "f1-official-1957-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1957-driver-standings-20-giorgio-scarlatti",
+    "year": 1957,
+    "driverId": "giorgio-scarlatti",
+    "position": 20,
+    "points": 1,
+    "sourceId": "f1-official-1957-drivers",
+    "officialTeamName": "Maserati"
+  }
+]

@@ -1,0 +1,200 @@
+[
+  {
+    "id": "1971-driver-standings-1-jackie-stewart",
+    "year": 1971,
+    "driverId": "jackie-stewart",
+    "position": 1,
+    "points": 62,
+    "sourceId": "f1-official-1971-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1971-driver-standings-2-ronnie-peterson",
+    "year": 1971,
+    "driverId": "ronnie-peterson",
+    "position": 2,
+    "points": 33,
+    "sourceId": "f1-official-1971-drivers",
+    "officialTeamName": "March Ford"
+  },
+  {
+    "id": "1971-driver-standings-3-francois-cevert",
+    "year": 1971,
+    "driverId": "francois-cevert",
+    "position": 3,
+    "points": 26,
+    "sourceId": "f1-official-1971-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1971-driver-standings-4-jacky-ickx",
+    "year": 1971,
+    "driverId": "jacky-ickx",
+    "position": 4,
+    "points": 19,
+    "sourceId": "f1-official-1971-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1971-driver-standings-4-jo-siffert",
+    "year": 1971,
+    "driverId": "jo-siffert",
+    "position": 4,
+    "points": 19,
+    "sourceId": "f1-official-1971-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1971-driver-standings-6-emerson-fittipaldi",
+    "year": 1971,
+    "driverId": "emerson-fittipaldi",
+    "position": 6,
+    "points": 16,
+    "sourceId": "f1-official-1971-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1971-driver-standings-7-clay-regazzoni",
+    "year": 1971,
+    "driverId": "clay-regazzoni",
+    "position": 7,
+    "points": 13,
+    "sourceId": "f1-official-1971-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1971-driver-standings-8-mario-andretti",
+    "year": 1971,
+    "driverId": "mario-andretti",
+    "position": 8,
+    "points": 12,
+    "sourceId": "f1-official-1971-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1971-driver-standings-9-peter-gethin",
+    "year": 1971,
+    "driverId": "peter-gethin",
+    "position": 9,
+    "points": 9,
+    "sourceId": "f1-official-1971-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1971-driver-standings-9-pedro-rodriguez",
+    "year": 1971,
+    "driverId": "pedro-rodriguez",
+    "position": 9,
+    "points": 9,
+    "sourceId": "f1-official-1971-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1971-driver-standings-9-chris-amon",
+    "year": 1971,
+    "driverId": "chris-amon",
+    "position": 9,
+    "points": 9,
+    "sourceId": "f1-official-1971-drivers",
+    "officialTeamName": "Matra"
+  },
+  {
+    "id": "1971-driver-standings-9-reine-wisell",
+    "year": 1971,
+    "driverId": "reine-wisell",
+    "position": 9,
+    "points": 9,
+    "sourceId": "f1-official-1971-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1971-driver-standings-9-denny-hulme",
+    "year": 1971,
+    "driverId": "denny-hulme",
+    "position": 9,
+    "points": 9,
+    "sourceId": "f1-official-1971-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1971-driver-standings-14-tim-schenken",
+    "year": 1971,
+    "driverId": "tim-schenken",
+    "position": 14,
+    "points": 5,
+    "sourceId": "f1-official-1971-drivers",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1971-driver-standings-14-howden-ganley",
+    "year": 1971,
+    "driverId": "howden-ganley",
+    "position": 14,
+    "points": 5,
+    "sourceId": "f1-official-1971-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1971-driver-standings-16-mark-donohue",
+    "year": 1971,
+    "driverId": "mark-donohue",
+    "position": 16,
+    "points": 4,
+    "sourceId": "f1-official-1971-drivers",
+    "officialTeamName": ""
+  },
+  {
+    "id": "1971-driver-standings-16-henri-pescarolo",
+    "year": 1971,
+    "driverId": "henri-pescarolo",
+    "position": 16,
+    "points": 4,
+    "sourceId": "f1-official-1971-drivers",
+    "officialTeamName": "March Ford"
+  },
+  {
+    "id": "1971-driver-standings-18-mike-hailwood",
+    "year": 1971,
+    "driverId": "mike-hailwood",
+    "position": 18,
+    "points": 3,
+    "sourceId": "f1-official-1971-drivers",
+    "officialTeamName": "Surtees Ford"
+  },
+  {
+    "id": "1971-driver-standings-18-john-surtees",
+    "year": 1971,
+    "driverId": "john-surtees",
+    "position": 18,
+    "points": 3,
+    "sourceId": "f1-official-1971-drivers",
+    "officialTeamName": "Surtees Ford"
+  },
+  {
+    "id": "1971-driver-standings-18-rolf-stommelen",
+    "year": 1971,
+    "driverId": "rolf-stommelen",
+    "position": 18,
+    "points": 3,
+    "sourceId": "f1-official-1971-drivers",
+    "officialTeamName": "Surtees Ford"
+  },
+  {
+    "id": "1971-driver-standings-21-graham-hill",
+    "year": 1971,
+    "driverId": "graham-hill",
+    "position": 21,
+    "points": 2,
+    "sourceId": "f1-official-1971-drivers",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1971-driver-standings-22-jean-pierre-beltoise",
+    "year": 1971,
+    "driverId": "jean-pierre-beltoise",
+    "position": 22,
+    "points": 1,
+    "sourceId": "f1-official-1971-drivers",
+    "officialTeamName": "Matra"
+  }
+]

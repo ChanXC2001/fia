@@ -1,0 +1,178 @@
+{
+  "phase": "7A",
+  "kind": "screenshot-matrix",
+  "simulatorId": "C12DB45B-F4D1-4E34-B924-F37BF7226819",
+  "bundleId": "com.xc.PITLINE",
+  "cases": "smoke",
+  "ok": true,
+  "results": [
+    {
+      "scenario": {
+        "name": "01_home_light",
+        "initialTab": "home",
+        "appearance": "light"
+      },
+      "screenshot": "/Users/xc/Desktop/PITLINE/PITLINE/DataSeeds/phase7a/screenshots/01_home_light.png",
+      "ok": true,
+      "commands": {
+        "appearance": {
+          "command": [
+            "xcrun",
+            "simctl",
+            "ui",
+            "C12DB45B-F4D1-4E34-B924-F37BF7226819",
+            "appearance",
+            "light"
+          ],
+          "environment": {},
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        "contentSize": null,
+        "launch": {
+          "command": [
+            "xcrun",
+            "simctl",
+            "launch",
+            "--terminate-running-process",
+            "C12DB45B-F4D1-4E34-B924-F37BF7226819",
+            "com.xc.PITLINE"
+          ],
+          "environment": {
+            "SIMCTL_CHILD_PITLINE_INITIAL_TAB": "home"
+          },
+          "returncode": 0,
+          "stdout": "com.xc.PITLINE: 14512",
+          "stderr": ""
+        },
+        "screenshot": {
+          "command": [
+            "xcrun",
+            "simctl",
+            "io",
+            "C12DB45B-F4D1-4E34-B924-F37BF7226819",
+            "screenshot",
+            "/Users/xc/Desktop/PITLINE/PITLINE/DataSeeds/phase7a/screenshots/01_home_light.png"
+          ],
+          "environment": {},
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "Detected file type from extension: PNG\nNote: No display specified. Defaulting to display: E1DE19F7-2566-4D7A-86A5-E3A0F67A0A2C (screenID: 1, name: LCD)\nWrote screenshot to: /Users/xc/Desktop/PITLINE/PITLINE/DataSeeds/phase7a/screenshots/01_home_light.png"
+        }
+      }
+    },
+    {
+      "scenario": {
+        "name": "02_widgets_light",
+        "initialTab": "widgets",
+        "appearance": "light"
+      },
+      "screenshot": "/Users/xc/Desktop/PITLINE/PITLINE/DataSeeds/phase7a/screenshots/02_widgets_light.png",
+      "ok": true,
+      "commands": {
+        "appearance": {
+          "command": [
+            "xcrun",
+            "simctl",
+            "ui",
+            "C12DB45B-F4D1-4E34-B924-F37BF7226819",
+            "appearance",
+            "light"
+          ],
+          "environment": {},
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        "contentSize": null,
+        "launch": {
+          "command": [
+            "xcrun",
+            "simctl",
+            "launch",
+            "--terminate-running-process",
+            "C12DB45B-F4D1-4E34-B924-F37BF7226819",
+            "com.xc.PITLINE"
+          ],
+          "environment": {
+            "SIMCTL_CHILD_PITLINE_INITIAL_TAB": "widgets"
+          },
+          "returncode": 0,
+          "stdout": "com.xc.PITLINE: 14532",
+          "stderr": ""
+        },
+        "screenshot": {
+          "command": [
+            "xcrun",
+            "simctl",
+            "io",
+            "C12DB45B-F4D1-4E34-B924-F37BF7226819",
+            "screenshot",
+            "/Users/xc/Desktop/PITLINE/PITLINE/DataSeeds/phase7a/screenshots/02_widgets_light.png"
+          ],
+          "environment": {},
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "Detected file type from extension: PNG\nNote: No display specified. Defaulting to display: E1DE19F7-2566-4D7A-86A5-E3A0F67A0A2C (screenID: 1, name: LCD)\nWrote screenshot to: /Users/xc/Desktop/PITLINE/PITLINE/DataSeeds/phase7a/screenshots/02_widgets_light.png"
+        }
+      }
+    },
+    {
+      "scenario": {
+        "name": "03_widgets_dark",
+        "initialTab": "widgets",
+        "appearance": "dark"
+      },
+      "screenshot": "/Users/xc/Desktop/PITLINE/PITLINE/DataSeeds/phase7a/screenshots/03_widgets_dark.png",
+      "ok": true,
+      "commands": {
+        "appearance": {
+          "command": [
+            "xcrun",
+            "simctl",
+            "ui",
+            "C12DB45B-F4D1-4E34-B924-F37BF7226819",
+            "appearance",
+            "dark"
+          ],
+          "environment": {},
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        "contentSize": null,
+        "launch": {
+          "command": [
+            "xcrun",
+            "simctl",
+            "launch",
+            "--terminate-running-process",
+            "C12DB45B-F4D1-4E34-B924-F37BF7226819",
+            "com.xc.PITLINE"
+          ],
+          "environment": {
+            "SIMCTL_CHILD_PITLINE_INITIAL_TAB": "widgets"
+          },
+          "returncode": 0,
+          "stdout": "com.xc.PITLINE: 14545",
+          "stderr": ""
+        },
+        "screenshot": {
+          "command": [
+            "xcrun",
+            "simctl",
+            "io",
+            "C12DB45B-F4D1-4E34-B924-F37BF7226819",
+            "screenshot",
+            "/Users/xc/Desktop/PITLINE/PITLINE/DataSeeds/phase7a/screenshots/03_widgets_dark.png"
+          ],
+          "environment": {},
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "Detected file type from extension: PNG\nNote: No display specified. Defaulting to display: E1DE19F7-2566-4D7A-86A5-E3A0F67A0A2C (screenID: 1, name: LCD)\nWrote screenshot to: /Users/xc/Desktop/PITLINE/PITLINE/DataSeeds/phase7a/screenshots/03_widgets_dark.png"
+        }
+      }
+    }
+  ]
+}

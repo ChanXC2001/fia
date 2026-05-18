@@ -1,0 +1,19 @@
+{
+  "phase": "5J-3-race-weekend-ops-readiness",
+  "generatedAt": "2026-05-15T07:15:07Z",
+  "year": 2026,
+  "overall": "fail",
+  "target": {
+    "raceId": "canada",
+    "sessionType": "RACE",
+    "sessionKey": "11291",
+    "host": "127.0.0.1",
+    "port": 8765
+  },
+  "issueCounts": {
+    "blocker": 1,
+    "warning": 0,
+    "info": 4
+  },
+  "report": "DataSeeds/openf1/phase5j_runtime_health.2026.ops-inner.json"
+}

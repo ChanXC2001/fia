@@ -1,0 +1,454 @@
+{
+  "phase": "5J-3-race-weekend-ops-readiness",
+  "generatedAt": "2026-05-15T07:15:07Z",
+  "year": 2026,
+  "target": {
+    "raceId": "canada",
+    "sessionType": "RACE",
+    "sessionKey": "11291",
+    "host": "127.0.0.1",
+    "port": 8765
+  },
+  "overall": "pass",
+  "issueCounts": {
+    "blocker": 0,
+    "warning": 1,
+    "info": 4
+  },
+  "options": {
+    "runNetworkProbe": false,
+    "requireLaunchAgent": false,
+    "requireLiveApi": false
+  },
+  "actions": [],
+  "checks": [
+    {
+      "name": "snapshot.exists",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": "DataSeeds/build/PitlineSnapshot.2026.json"
+    },
+    {
+      "name": "snapshot.targetRace.exists",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": "status=next"
+    },
+    {
+      "name": "target.race",
+      "status": "pass",
+      "severity": "info",
+      "detail": {
+        "id": "canada",
+        "rawId": null,
+        "name": "加拿大大奖赛",
+        "status": "next",
+        "raceStartAt": "2026-05-24T20:00:00Z"
+      }
+    },
+    {
+      "name": "localRaceSession.exists",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": "RACE"
+    },
+    {
+      "name": "localRaceSession.sessionKey",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": "11291"
+    },
+    {
+      "name": "localRaceSession.status",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": "soon"
+    },
+    {
+      "name": "openf1.session.exists",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": "11291"
+    },
+    {
+      "name": "openf1.session.startMatchesLocal",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "local": "2026-05-24T20:00:00Z",
+        "openf1": "2026-05-24T20:00:00Z"
+      }
+    },
+    {
+      "name": "openf1.session.endMatchesLocal",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "local": "2026-05-24T22:00:00Z",
+        "openf1": "2026-05-24T22:00:00Z"
+      }
+    },
+    {
+      "name": "planned.liveWindow",
+      "status": "pass",
+      "severity": "info",
+      "detail": {
+        "state": "IDLE",
+        "now": "2026-05-15T07:15:07Z",
+        "preLiveAt": "2026-05-24T19:50:00Z",
+        "startAt": "2026-05-24T20:00:00Z",
+        "endAt": "2026-05-24T22:00:00Z",
+        "closeAt": "2026-05-24T22:30:00Z",
+        "secondsUntilPreLive": 822893,
+        "secondsUntilStart": 823493
+      }
+    },
+    {
+      "name": "security.envIgnored",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": ".env.openf1 must stay ignored"
+    },
+    {
+      "name": "security.envNotTracked",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": ".env.openf1 must not be tracked"
+    },
+    {
+      "name": "credentials.localOpenF1Available",
+      "status": "pass",
+      "severity": "warning",
+      "detail": {
+        "envFileExists": true,
+        "hasAccessToken": false,
+        "hasUsernamePassword": true,
+        "downgrade": null
+      }
+    },
+    {
+      "name": "launchd.sourcePlist.exists",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": "Scripts/launchd/com.xc.pitline.live.plist"
+    },
+    {
+      "name": "launchd.installScript.exists",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": "Scripts/launchd/install_pitline_live.sh"
+    },
+    {
+      "name": "launchd.installScript.executable",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": "Scripts/launchd/install_pitline_live.sh"
+    },
+    {
+      "name": "launchd.reloadWaitsForUnload",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": "reload waits for launchd to finish removing the old service before bootstrap"
+    },
+    {
+      "name": "launchd.bootstrapRetries",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": "reload retries bootstrap after transient launchd settle races"
+    },
+    {
+      "name": "launchd.targetPlist.installed",
+      "status": "pass",
+      "severity": "warning",
+      "detail": "/Users/xc/Library/LaunchAgents/com.xc.pitline.live.plist"
+    },
+    {
+      "name": "launchd.agent.loaded",
+      "status": "pass",
+      "severity": "warning",
+      "detail": {
+        "target": "gui/501/com.xc.pitline.live",
+        "stderrTail": ""
+      }
+    },
+    {
+      "name": "orchestrator.statusCommand",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "command": [
+          "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+          "Scripts/pitline_live_auto.py",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "8765",
+          "status"
+        ],
+        "returncode": 0,
+        "stdoutTail": "{\n  \"orchestrator\": {\n    \"pid\": 543,\n    \"alive\": false,\n    \"pidFile\": \"DataSeeds/openf1/live/runtime/pitline_live_auto.pid\",\n    \"pidFileStale\": true,\n    \"signalPermissionDenied\": false\n  },\n  \"server\": {\n    \"host\": \"127.0.0.1\",\n    \"port\": 8765,\n    \"reachable\": false,\n    \"permissionDenied\": true,\n    \"error\": \"[Errno 1] Operation not permitted\"\n  },\n  \"runtime_state\": {\n    \"exists\": true,\n    \"generatedAt\": \"2026-05-05T15:06:07.849246Z\",\n    \"raceId\": \"miami\",\n    \"lap\": 57,\n    \"status\": \"liveReplay\"\n  },\n  \"log\": {\n    \"exists\": true,\n    \"currentRun\": {\n      \"runId\": \"543-1778284922\",\n      \"startedAt\": \"2026-05-09T00:02:02.212357Z\"\n    },\n    \"lastEvent\": {\n      \"ts\": \"2026-05-12T02:12:35.622655Z\",\n      \"event\": \"heartbeat\",\n      \"runId\": \"543-1778284922\",\n      \"startedAt\": \"2026-05-09T00:02:02.212357Z\",\n      \"state\": \"IDLE\",\n      \"gateway\": false,\n      \"gateway_mode\": null,\n      \"server\": true,\n      \"state_file_exists\": true\n    },\n    \"lastHeartbeat\": {\n      \"ts\": \"2026-05-12T02:12:35.622655Z\",\n      \"event\": \"heartbeat\",\n      \"runId\": \"543-1778284922\",\n      \"startedAt\": \"2026-05-09T00:02:02.212357Z\",\n      \"state\": \"IDLE\",\n      \"gateway\": false,\n      \"gateway_mode\": null,\n      \"server\": true,\n      \"state_file_exists\": true\n    }\n  },\n  \"ndjson_size\": 6372589\n}\n",
+        "stderrTail": ""
+      }
+    },
+    {
+      "name": "orchestrator.status",
+      "status": "pass",
+      "severity": "info",
+      "detail": {
+        "orchestrator": {
+          "pid": 543,
+          "alive": false,
+          "pidFile": "DataSeeds/openf1/live/runtime/pitline_live_auto.pid",
+          "pidFileStale": true,
+          "signalPermissionDenied": false
+        },
+        "server": {
+          "host": "127.0.0.1",
+          "port": 8765,
+          "reachable": false,
+          "permissionDenied": true,
+          "error": "[Errno 1] Operation not permitted"
+        },
+        "runtime_state": {
+          "exists": true,
+          "generatedAt": "2026-05-05T15:06:07.849246Z",
+          "raceId": "miami",
+          "lap": 57,
+          "status": "liveReplay"
+        },
+        "log": {
+          "exists": true,
+          "currentRun": {
+            "runId": "543-1778284922",
+            "startedAt": "2026-05-09T00:02:02.212357Z"
+          },
+          "lastEvent": {
+            "ts": "2026-05-12T02:12:35.622655Z",
+            "event": "heartbeat",
+            "runId": "543-1778284922",
+            "startedAt": "2026-05-09T00:02:02.212357Z",
+            "state": "IDLE",
+            "gateway": false,
+            "gateway_mode": null,
+            "server": true,
+            "state_file_exists": true
+          },
+          "lastHeartbeat": {
+            "ts": "2026-05-12T02:12:35.622655Z",
+            "event": "heartbeat",
+            "runId": "543-1778284922",
+            "startedAt": "2026-05-09T00:02:02.212357Z",
+            "state": "IDLE",
+            "gateway": false,
+            "gateway_mode": null,
+            "server": true,
+            "state_file_exists": true
+          }
+        },
+        "ndjson_size": 6372589
+      }
+    },
+    {
+      "name": "orchestrator.aliveWhenLaunchAgentLoaded",
+      "status": "fail",
+      "severity": "warning",
+      "detail": {
+        "pid": 543,
+        "alive": false,
+        "pidFile": "DataSeeds/openf1/live/runtime/pitline_live_auto.pid",
+        "pidFileStale": true,
+        "signalPermissionDenied": false
+      }
+    },
+    {
+      "name": "orchestrator.statusCurrentRun",
+      "status": "pass",
+      "severity": "warning",
+      "detail": {
+        "runId": "543-1778284922",
+        "startedAt": "2026-05-09T00:02:02.212357Z"
+      }
+    },
+    {
+      "name": "orchestrator.statusLastEventCurrentRun",
+      "status": "pass",
+      "severity": "warning",
+      "detail": {
+        "currentRun": {
+          "runId": "543-1778284922",
+          "startedAt": "2026-05-09T00:02:02.212357Z"
+        },
+        "lastEvent": {
+          "ts": "2026-05-12T02:12:35.622655Z",
+          "event": "heartbeat",
+          "runId": "543-1778284922",
+          "startedAt": "2026-05-09T00:02:02.212357Z",
+          "state": "IDLE",
+          "gateway": false,
+          "gateway_mode": null,
+          "server": true,
+          "state_file_exists": true
+        }
+      }
+    },
+    {
+      "name": "orchestrator.statusHeartbeatScopedToCurrentRun",
+      "status": "pass",
+      "severity": "warning",
+      "detail": {
+        "currentRun": {
+          "runId": "543-1778284922",
+          "startedAt": "2026-05-09T00:02:02.212357Z"
+        },
+        "lastHeartbeat": {
+          "ts": "2026-05-12T02:12:35.622655Z",
+          "event": "heartbeat",
+          "runId": "543-1778284922",
+          "startedAt": "2026-05-09T00:02:02.212357Z",
+          "state": "IDLE",
+          "gateway": false,
+          "gateway_mode": null,
+          "server": true,
+          "state_file_exists": true
+        },
+        "pending": null
+      }
+    },
+    {
+      "name": "liveApi.portReachable",
+      "status": "pass",
+      "severity": "warning",
+      "detail": {
+        "host": "127.0.0.1",
+        "port": 8765,
+        "socketProbe": {
+          "reachable": false,
+          "permissionDenied": true,
+          "error": "[Errno 1] Operation not permitted"
+        },
+        "listener": {
+          "command": [
+            "lsof",
+            "-nP",
+            "-iTCP:8765",
+            "-sTCP:LISTEN"
+          ],
+          "returncode": 0,
+          "listening": true,
+          "rows": [
+            "Python  771   xc    4u  IPv4 0xe98aed8bf7204a38      0t0  TCP 127.0.0.1:8765 (LISTEN)"
+          ],
+          "stderrTail": ""
+        },
+        "verificationMode": "listener-fallback"
+      }
+    },
+    {
+      "name": "liveApi.health",
+      "status": "pass",
+      "severity": "warning",
+      "detail": {
+        "healthProbe": {
+          "ok": false,
+          "permissionDenied": true,
+          "error": "<urlopen error [Errno 1] Operation not permitted>"
+        },
+        "statusServer": {
+          "host": "127.0.0.1",
+          "port": 8765,
+          "reachable": false,
+          "permissionDenied": true,
+          "error": "[Errno 1] Operation not permitted"
+        },
+        "runtimeState": {
+          "exists": true,
+          "generatedAt": "2026-05-05T15:06:07.849246Z",
+          "raceId": "miami",
+          "lap": 57,
+          "status": "liveReplay"
+        },
+        "verificationMode": "sandbox-listener-runtime-fallback"
+      }
+    },
+    {
+      "name": "seed.command",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "command": [
+          "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+          "Scripts/pitline_live_auto.py",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "8765",
+          "seed",
+          "11291",
+          "--status",
+          "live",
+          "--output",
+          "/private/tmp/pitline_phase5j_ops/phase5j_ops_readiness.2026.87560/PitlineLiveState.seed_11291.json"
+        ],
+        "returncode": 0,
+        "stdoutTail": "{\n  \"seed\": \"/private/tmp/pitline_phase5j_ops/phase5j_ops_readiness.2026.87560/PitlineLiveState.seed_11291.json\",\n  \"race\": {\n    \"year\": 2026,\n    \"round\": 5,\n    \"raceId\": \"canada\",\n    \"rawRaceId\": \"2026-canada\",\n    \"name\": \"加拿大大奖赛\",\n    \"circuitId\": \"circuit-gilles-villeneuve\",\n    \"sessionName\": \"Race\",\n    \"status\": \"live\"\n  },\n  \"source\": {\n    \"kind\": \"pitline-dynamic-live-seed\",\n    \"transport\": \"local-openf1-metadata\",\n    \"meetingKey\": 1285,\n    \"sessionKey\": 11291,\n    \"raceSessionId\": \"2026-canada-race\",\n    \"identitySeed\": \"DataSeeds/openf1/live/archive/11280/PitlineLiveState.seed_11280.json\"\n  },\n  \"standings\": 22\n}\n",
+        "stderrTail": ""
+      }
+    },
+    {
+      "name": "seed.raceScoped",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "seed": "/private/tmp/pitline_phase5j_ops/phase5j_ops_readiness.2026.87560/PitlineLiveState.seed_11291.json",
+        "race": {
+          "year": 2026,
+          "round": 5,
+          "raceId": "canada",
+          "rawRaceId": "2026-canada",
+          "name": "加拿大大奖赛",
+          "circuitId": "circuit-gilles-villeneuve",
+          "sessionName": "Race",
+          "status": "live"
+        },
+        "source": {
+          "kind": "pitline-dynamic-live-seed",
+          "transport": "local-openf1-metadata",
+          "meetingKey": 1285,
+          "sessionKey": 11291,
+          "raceSessionId": "2026-canada-race",
+          "identitySeed": "DataSeeds/openf1/live/archive/11280/PitlineLiveState.seed_11280.json"
+        },
+        "standings": 22
+      }
+    },
+    {
+      "name": "seed.openf1SessionKey",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "kind": "pitline-dynamic-live-seed",
+        "transport": "local-openf1-metadata",
+        "meetingKey": 1285,
+        "sessionKey": 11291,
+        "raceSessionId": "2026-canada-race",
+        "identitySeed": "DataSeeds/openf1/live/archive/11280/PitlineLiveState.seed_11280.json"
+      }
+    },
+    {
+      "name": "orchestrator.networkProbeSkipped",
+      "status": "pass",
+      "severity": "info",
+      "detail": "Use --run-network-probe on a networked Mac to test OpenF1 latest-session probing."
+    },
+    {
+      "name": "phase5j2.reportPass",
+      "status": "pass",
+      "severity": "blocker",
+      "detail": {
+        "path": "DataSeeds/openf1/phase5j_readiness.2026.json",
+        "overall": "pass",
+        "generatedAt": "2026-05-06T05:59:23Z"
+      }
+    }
+  ]
+}

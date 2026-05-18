@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1999-constructor-standings-1-ferrari",
+    "year": 1999,
+    "teamId": "ferrari",
+    "position": 1,
+    "points": 128,
+    "sourceId": "f1-official-1999-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1999-constructor-standings-2-mclaren",
+    "year": 1999,
+    "teamId": "mclaren",
+    "position": 2,
+    "points": 124,
+    "sourceId": "f1-official-1999-constructors",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "1999-constructor-standings-3-jordan-mugen",
+    "year": 1999,
+    "teamId": "jordan-mugen",
+    "position": 3,
+    "points": 61,
+    "sourceId": "f1-official-1999-constructors",
+    "officialTeamName": "Jordan Mugen Honda"
+  },
+  {
+    "id": "1999-constructor-standings-4-stewart-ford",
+    "year": 1999,
+    "teamId": "stewart-ford",
+    "position": 4,
+    "points": 36,
+    "sourceId": "f1-official-1999-constructors",
+    "officialTeamName": "Stewart Ford"
+  },
+  {
+    "id": "1999-constructor-standings-5-williams",
+    "year": 1999,
+    "teamId": "williams",
+    "position": 5,
+    "points": 35,
+    "sourceId": "f1-official-1999-constructors",
+    "officialTeamName": "Williams Supertec"
+  },
+  {
+    "id": "1999-constructor-standings-6-benetton-playlife",
+    "year": 1999,
+    "teamId": "benetton-playlife",
+    "position": 6,
+    "points": 16,
+    "sourceId": "f1-official-1999-constructors",
+    "officialTeamName": "Benetton Playlife"
+  },
+  {
+    "id": "1999-constructor-standings-7-prost-peugeot",
+    "year": 1999,
+    "teamId": "prost-peugeot",
+    "position": 7,
+    "points": 9,
+    "sourceId": "f1-official-1999-constructors",
+    "officialTeamName": "Prost Peugeot"
+  },
+  {
+    "id": "1999-constructor-standings-8-sauber",
+    "year": 1999,
+    "teamId": "sauber",
+    "position": 8,
+    "points": 5,
+    "sourceId": "f1-official-1999-constructors",
+    "officialTeamName": "Sauber Petronas"
+  },
+  {
+    "id": "1999-constructor-standings-9-minardi-ford",
+    "year": 1999,
+    "teamId": "minardi-ford",
+    "position": 9,
+    "points": 1,
+    "sourceId": "f1-official-1999-constructors",
+    "officialTeamName": "Minardi Ford"
+  },
+  {
+    "id": "1999-constructor-standings-10-arrows",
+    "year": 1999,
+    "teamId": "arrows",
+    "position": 10,
+    "points": 1,
+    "sourceId": "f1-official-1999-constructors",
+    "officialTeamName": "Arrows"
+  }
+]

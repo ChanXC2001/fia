@@ -1,0 +1,119 @@
+[
+  {
+    "id": "1992-constructor-standings-1-williams",
+    "year": 1992,
+    "teamId": "williams",
+    "position": 1,
+    "points": 164,
+    "sourceId": "f1-official-1992-constructors",
+    "officialTeamName": "Williams Renault"
+  },
+  {
+    "id": "1992-constructor-standings-2-mclaren",
+    "year": 1992,
+    "teamId": "mclaren",
+    "position": 2,
+    "points": 99,
+    "sourceId": "f1-official-1992-constructors",
+    "officialTeamName": "McLaren Honda"
+  },
+  {
+    "id": "1992-constructor-standings-3-benetton-ford",
+    "year": 1992,
+    "teamId": "benetton-ford",
+    "position": 3,
+    "points": 91,
+    "sourceId": "f1-official-1992-constructors",
+    "officialTeamName": "Benetton Ford"
+  },
+  {
+    "id": "1992-constructor-standings-4-ferrari",
+    "year": 1992,
+    "teamId": "ferrari",
+    "position": 4,
+    "points": 21,
+    "sourceId": "f1-official-1992-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1992-constructor-standings-5-lotus-ford",
+    "year": 1992,
+    "teamId": "lotus-ford",
+    "position": 5,
+    "points": 13,
+    "sourceId": "f1-official-1992-constructors",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1992-constructor-standings-6-tyrrell-ilmor",
+    "year": 1992,
+    "teamId": "tyrrell-ilmor",
+    "position": 6,
+    "points": 8,
+    "sourceId": "f1-official-1992-constructors",
+    "officialTeamName": "Tyrrell Ilmor"
+  },
+  {
+    "id": "1992-constructor-standings-7-footwork-mugen",
+    "year": 1992,
+    "teamId": "footwork-mugen",
+    "position": 7,
+    "points": 6,
+    "sourceId": "f1-official-1992-constructors",
+    "officialTeamName": "Footwork Mugen Honda"
+  },
+  {
+    "id": "1992-constructor-standings-8-ligier",
+    "year": 1992,
+    "teamId": "ligier",
+    "position": 8,
+    "points": 6,
+    "sourceId": "f1-official-1992-constructors",
+    "officialTeamName": "Ligier Renault"
+  },
+  {
+    "id": "1992-constructor-standings-9-march-ilmor",
+    "year": 1992,
+    "teamId": "march-ilmor",
+    "position": 9,
+    "points": 3,
+    "sourceId": "f1-official-1992-constructors",
+    "officialTeamName": "March Ilmor"
+  },
+  {
+    "id": "1992-constructor-standings-10-dallara",
+    "year": 1992,
+    "teamId": "dallara",
+    "position": 10,
+    "points": 2,
+    "sourceId": "f1-official-1992-constructors",
+    "officialTeamName": "Dallara Ferrari"
+  },
+  {
+    "id": "1992-constructor-standings-11-jordan-yamaha",
+    "year": 1992,
+    "teamId": "jordan-yamaha",
+    "position": 11,
+    "points": 1,
+    "sourceId": "f1-official-1992-constructors",
+    "officialTeamName": "Jordan Yamaha"
+  },
+  {
+    "id": "1992-constructor-standings-12-minardi-lamborghini",
+    "year": 1992,
+    "teamId": "minardi-lamborghini",
+    "position": 12,
+    "points": 1,
+    "sourceId": "f1-official-1992-constructors",
+    "officialTeamName": "Minardi Lamborghini"
+  },
+  {
+    "id": "1992-constructor-standings-13-venturi-lamborghini",
+    "year": 1992,
+    "teamId": "venturi-lamborghini",
+    "position": 13,
+    "points": 1,
+    "sourceId": "f1-official-1992-constructors",
+    "officialTeamName": "Venturi Lamborghini"
+  }
+]

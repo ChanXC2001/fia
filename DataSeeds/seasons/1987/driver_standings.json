@@ -1,0 +1,191 @@
+[
+  {
+    "id": "1987-driver-standings-1-nelson-piquet",
+    "year": 1987,
+    "driverId": "nelson-piquet",
+    "position": 1,
+    "points": 73,
+    "sourceId": "f1-official-1987-drivers",
+    "officialTeamName": "Williams Honda"
+  },
+  {
+    "id": "1987-driver-standings-2-nigel-mansell",
+    "year": 1987,
+    "driverId": "nigel-mansell",
+    "position": 2,
+    "points": 61,
+    "sourceId": "f1-official-1987-drivers",
+    "officialTeamName": "Williams Honda"
+  },
+  {
+    "id": "1987-driver-standings-3-ayrton-senna",
+    "year": 1987,
+    "driverId": "ayrton-senna",
+    "position": 3,
+    "points": 57,
+    "sourceId": "f1-official-1987-drivers",
+    "officialTeamName": "Lotus Honda"
+  },
+  {
+    "id": "1987-driver-standings-4-alain-prost",
+    "year": 1987,
+    "driverId": "alain-prost",
+    "position": 4,
+    "points": 46,
+    "sourceId": "f1-official-1987-drivers",
+    "officialTeamName": "McLaren TAG"
+  },
+  {
+    "id": "1987-driver-standings-5-gerhard-berger",
+    "year": 1987,
+    "driverId": "gerhard-berger",
+    "position": 5,
+    "points": 36,
+    "sourceId": "f1-official-1987-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1987-driver-standings-6-stefan-johansson",
+    "year": 1987,
+    "driverId": "stefan-johansson",
+    "position": 6,
+    "points": 30,
+    "sourceId": "f1-official-1987-drivers",
+    "officialTeamName": "McLaren TAG"
+  },
+  {
+    "id": "1987-driver-standings-7-michele-alboreto",
+    "year": 1987,
+    "driverId": "michele-alboreto",
+    "position": 7,
+    "points": 17,
+    "sourceId": "f1-official-1987-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1987-driver-standings-8-thierry-boutsen",
+    "year": 1987,
+    "driverId": "thierry-boutsen",
+    "position": 8,
+    "points": 16,
+    "sourceId": "f1-official-1987-drivers",
+    "officialTeamName": "Benetton Ford"
+  },
+  {
+    "id": "1987-driver-standings-9-teo-fabi",
+    "year": 1987,
+    "driverId": "teo-fabi",
+    "position": 9,
+    "points": 12,
+    "sourceId": "f1-official-1987-drivers",
+    "officialTeamName": "Benetton Ford"
+  },
+  {
+    "id": "1987-driver-standings-10-eddie-cheever",
+    "year": 1987,
+    "driverId": "eddie-cheever",
+    "position": 10,
+    "points": 8,
+    "sourceId": "f1-official-1987-drivers",
+    "officialTeamName": "Arrows Megatron"
+  },
+  {
+    "id": "1987-driver-standings-11-jonathan-palmer",
+    "year": 1987,
+    "driverId": "jonathan-palmer",
+    "position": 11,
+    "points": 7,
+    "sourceId": "f1-official-1987-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1987-driver-standings-12-satoru-nakajima",
+    "year": 1987,
+    "driverId": "satoru-nakajima",
+    "position": 12,
+    "points": 7,
+    "sourceId": "f1-official-1987-drivers",
+    "officialTeamName": "Lotus Honda"
+  },
+  {
+    "id": "1987-driver-standings-13-riccardo-patrese",
+    "year": 1987,
+    "driverId": "riccardo-patrese",
+    "position": 13,
+    "points": 6,
+    "sourceId": "f1-official-1987-drivers",
+    "officialTeamName": "Williams Honda"
+  },
+  {
+    "id": "1987-driver-standings-14-andrea-de-cesaris",
+    "year": 1987,
+    "driverId": "andrea-de-cesaris",
+    "position": 14,
+    "points": 4,
+    "sourceId": "f1-official-1987-drivers",
+    "officialTeamName": "Brabham BMW"
+  },
+  {
+    "id": "1987-driver-standings-15-philippe-streiff",
+    "year": 1987,
+    "driverId": "philippe-streiff",
+    "position": 15,
+    "points": 4,
+    "sourceId": "f1-official-1987-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1987-driver-standings-16-derek-warwick",
+    "year": 1987,
+    "driverId": "derek-warwick",
+    "position": 16,
+    "points": 3,
+    "sourceId": "f1-official-1987-drivers",
+    "officialTeamName": "Arrows Megatron"
+  },
+  {
+    "id": "1987-driver-standings-17-philippe-alliot",
+    "year": 1987,
+    "driverId": "philippe-alliot",
+    "position": 17,
+    "points": 3,
+    "sourceId": "f1-official-1987-drivers",
+    "officialTeamName": "Lola Ford"
+  },
+  {
+    "id": "1987-driver-standings-18-martin-brundle",
+    "year": 1987,
+    "driverId": "martin-brundle",
+    "position": 18,
+    "points": 2,
+    "sourceId": "f1-official-1987-drivers",
+    "officialTeamName": "Zakspeed"
+  },
+  {
+    "id": "1987-driver-standings-19-rene-arnoux",
+    "year": 1987,
+    "driverId": "rene-arnoux",
+    "position": 19,
+    "points": 1,
+    "sourceId": "f1-official-1987-drivers",
+    "officialTeamName": "Ligier Megatron"
+  },
+  {
+    "id": "1987-driver-standings-20-ivan-capelli",
+    "year": 1987,
+    "driverId": "ivan-capelli",
+    "position": 20,
+    "points": 1,
+    "sourceId": "f1-official-1987-drivers",
+    "officialTeamName": "March Ford"
+  },
+  {
+    "id": "1987-driver-standings-21-roberto-moreno",
+    "year": 1987,
+    "driverId": "roberto-moreno",
+    "position": 21,
+    "points": 1,
+    "sourceId": "f1-official-1987-drivers",
+    "officialTeamName": "AGS Ford"
+  }
+]

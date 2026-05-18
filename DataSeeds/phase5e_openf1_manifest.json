@@ -1,0 +1,55 @@
+{
+  "updatedAt": "2026-05-03T00:00:00Z",
+  "phase": "5E-openf1-live-gateway",
+  "status": "validated",
+  "scope": "Add a backend/local OpenF1 MQTT gateway scaffold, deterministic PITLINE live-state sample, current-state accumulator, and app-facing live API adapter without making the iOS app call OpenF1 directly.",
+  "officialOpenF1Boundary": {
+    "tokenEndpoint": "https://api.openf1.org/token",
+    "mqttHost": "mqtt.openf1.org",
+    "mqttPort": 8883,
+    "websocketUrl": "wss://mqtt.openf1.org:8084/mqtt",
+    "recommendedUpstreamTransport": "mqtt"
+  },
+  "securityPolicy": {
+    "swiftUICallsOpenF1Directly": false,
+    "credentialsInSwift": false,
+    "credentialsInBundleResources": false,
+    "credentialsInSQLite": false,
+    "runtimeCaptureTracked": false
+  },
+  "outputs": {
+    "liveStateSample": "DataSeeds/openf1/live/samples/PitlineLiveState.sample.json",
+    "liveMessageReplayFixture": "DataSeeds/openf1/live/samples/openf1_live_messages.sample.ndjson",
+    "currentStateSample": "DataSeeds/openf1/live/samples/PitlineLiveState.current.sample.json",
+    "appFacingCurrentSample": "DataSeeds/openf1/live/samples/PitlineLiveApi.current.sample.json",
+    "runtimeCurrentStatePath": "DataSeeds/openf1/live/runtime/PitlineLiveState.current.json",
+    "runtimeCapturePath": "DataSeeds/openf1/live/runtime/openf1_live_messages.ndjson"
+  },
+  "appFacingBoundary": {
+    "localBaseUrl": "http://127.0.0.1:8765",
+    "endpoints": [
+      "/health",
+      "/live/current",
+      "/live/events",
+      "/live/stream"
+    ],
+    "schemaVersion": "pitline-live-api-v0",
+    "exposesOpenF1Topics": false,
+    "exposesOpenF1Credentials": false
+  },
+  "files": {
+    "scripts": [
+      "Scripts/openf1_live_gateway.py",
+      "Scripts/build_openf1_live_state_sample.py",
+      "Scripts/accumulate_openf1_live_state.py",
+      "Scripts/serve_pitline_live_state.py",
+      "Scripts/validate_openf1_live_gateway.py",
+      "Scripts/validate_openf1_live_accumulator.py",
+      "Scripts/validate_openf1_live_api_boundary.py"
+    ],
+    "docs": [
+      "Docs/PITLINE_OpenF1_Phase5E_Runbook.md"
+    ]
+  },
+  "nextPhase": "Phase 5F should add Swift-side decoding and a repository adapter for pitline-live-api-v0 behind a local/dev configuration boundary."
+}

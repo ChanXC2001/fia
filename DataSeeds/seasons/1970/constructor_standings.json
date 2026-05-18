@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1970-constructor-standings-1-lotus-ford",
+    "year": 1970,
+    "teamId": "lotus-ford",
+    "position": 1,
+    "points": 59,
+    "sourceId": "f1-official-1970-constructors",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1970-constructor-standings-2-ferrari",
+    "year": 1970,
+    "teamId": "ferrari",
+    "position": 2,
+    "points": 52,
+    "sourceId": "f1-official-1970-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1970-constructor-standings-3-march-ford",
+    "year": 1970,
+    "teamId": "march-ford",
+    "position": 3,
+    "points": 48,
+    "sourceId": "f1-official-1970-constructors",
+    "officialTeamName": "March Ford"
+  },
+  {
+    "id": "1970-constructor-standings-4-brabham-ford",
+    "year": 1970,
+    "teamId": "brabham-ford",
+    "position": 4,
+    "points": 35,
+    "sourceId": "f1-official-1970-constructors",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1970-constructor-standings-4-mclaren",
+    "year": 1970,
+    "teamId": "mclaren",
+    "position": 4,
+    "points": 35,
+    "sourceId": "f1-official-1970-constructors",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1970-constructor-standings-6-brm",
+    "year": 1970,
+    "teamId": "brm",
+    "position": 6,
+    "points": 23,
+    "sourceId": "f1-official-1970-constructors",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1970-constructor-standings-6-matra",
+    "year": 1970,
+    "teamId": "matra",
+    "position": 6,
+    "points": 23,
+    "sourceId": "f1-official-1970-constructors",
+    "officialTeamName": "Matra"
+  },
+  {
+    "id": "1970-constructor-standings-8-surtees-ford",
+    "year": 1970,
+    "teamId": "surtees-ford",
+    "position": 8,
+    "points": 3,
+    "sourceId": "f1-official-1970-constructors",
+    "officialTeamName": "Surtees Ford"
+  }
+]

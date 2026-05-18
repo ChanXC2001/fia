@@ -1,0 +1,245 @@
+[
+  {
+    "id": "2010-driver-standings-1",
+    "year": 2010,
+    "driverId": "sebastian-vettel",
+    "position": 1,
+    "points": 256,
+    "sourceId": "f1-official-2010-drivers",
+    "officialTeamName": "RBR Renault"
+  },
+  {
+    "id": "2010-driver-standings-2",
+    "year": 2010,
+    "driverId": "fernando-alonso",
+    "position": 2,
+    "points": 252,
+    "sourceId": "f1-official-2010-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2010-driver-standings-3",
+    "year": 2010,
+    "driverId": "mark-webber",
+    "position": 3,
+    "points": 242,
+    "sourceId": "f1-official-2010-drivers",
+    "officialTeamName": "RBR Renault"
+  },
+  {
+    "id": "2010-driver-standings-4",
+    "year": 2010,
+    "driverId": "lewis-hamilton",
+    "position": 4,
+    "points": 240,
+    "sourceId": "f1-official-2010-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2010-driver-standings-5",
+    "year": 2010,
+    "driverId": "jenson-button",
+    "position": 5,
+    "points": 214,
+    "sourceId": "f1-official-2010-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2010-driver-standings-6",
+    "year": 2010,
+    "driverId": "felipe-massa",
+    "position": 6,
+    "points": 144,
+    "sourceId": "f1-official-2010-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2010-driver-standings-7",
+    "year": 2010,
+    "driverId": "nico-rosberg",
+    "position": 7,
+    "points": 142,
+    "sourceId": "f1-official-2010-drivers",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2010-driver-standings-8",
+    "year": 2010,
+    "driverId": "robert-kubica",
+    "position": 8,
+    "points": 136,
+    "sourceId": "f1-official-2010-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2010-driver-standings-9",
+    "year": 2010,
+    "driverId": "michael-schumacher",
+    "position": 9,
+    "points": 72,
+    "sourceId": "f1-official-2010-drivers",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2010-driver-standings-10",
+    "year": 2010,
+    "driverId": "rubens-barrichello",
+    "position": 10,
+    "points": 47,
+    "sourceId": "f1-official-2010-drivers",
+    "officialTeamName": "Williams Cosworth"
+  },
+  {
+    "id": "2010-driver-standings-11",
+    "year": 2010,
+    "driverId": "adrian-sutil",
+    "position": 11,
+    "points": 47,
+    "sourceId": "f1-official-2010-drivers",
+    "officialTeamName": "Force India Mercedes"
+  },
+  {
+    "id": "2010-driver-standings-12",
+    "year": 2010,
+    "driverId": "kamui-kobayashi",
+    "position": 12,
+    "points": 32,
+    "sourceId": "f1-official-2010-drivers",
+    "officialTeamName": "Sauber Ferrari"
+  },
+  {
+    "id": "2010-driver-standings-13",
+    "year": 2010,
+    "driverId": "vitaly-petrov",
+    "position": 13,
+    "points": 27,
+    "sourceId": "f1-official-2010-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2010-driver-standings-14",
+    "year": 2010,
+    "driverId": "nico-hulkenberg",
+    "position": 14,
+    "points": 22,
+    "sourceId": "f1-official-2010-drivers",
+    "officialTeamName": "Williams Cosworth"
+  },
+  {
+    "id": "2010-driver-standings-15",
+    "year": 2010,
+    "driverId": "vitantonio-liuzzi",
+    "position": 15,
+    "points": 21,
+    "sourceId": "f1-official-2010-drivers",
+    "officialTeamName": "Force India Mercedes"
+  },
+  {
+    "id": "2010-driver-standings-16",
+    "year": 2010,
+    "driverId": "sebastien-buemi",
+    "position": 16,
+    "points": 8,
+    "sourceId": "f1-official-2010-drivers",
+    "officialTeamName": "STR Ferrari"
+  },
+  {
+    "id": "2010-driver-standings-17",
+    "year": 2010,
+    "driverId": "pedro-de-la-rosa",
+    "position": 17,
+    "points": 6,
+    "sourceId": "f1-official-2010-drivers",
+    "officialTeamName": "Sauber Ferrari"
+  },
+  {
+    "id": "2010-driver-standings-18",
+    "year": 2010,
+    "driverId": "nick-heidfeld",
+    "position": 18,
+    "points": 6,
+    "sourceId": "f1-official-2010-drivers",
+    "officialTeamName": "Sauber Ferrari"
+  },
+  {
+    "id": "2010-driver-standings-19",
+    "year": 2010,
+    "driverId": "jaime-alguersuari",
+    "position": 19,
+    "points": 5,
+    "sourceId": "f1-official-2010-drivers",
+    "officialTeamName": "STR Ferrari"
+  },
+  {
+    "id": "2010-driver-standings-20",
+    "year": 2010,
+    "driverId": "heikki-kovalainen",
+    "position": 20,
+    "points": 0,
+    "sourceId": "f1-official-2010-drivers",
+    "officialTeamName": "Lotus Cosworth"
+  },
+  {
+    "id": "2010-driver-standings-21",
+    "year": 2010,
+    "driverId": "jarno-trulli",
+    "position": 21,
+    "points": 0,
+    "sourceId": "f1-official-2010-drivers",
+    "officialTeamName": "Lotus Cosworth"
+  },
+  {
+    "id": "2010-driver-standings-22",
+    "year": 2010,
+    "driverId": "karun-chandhok",
+    "position": 22,
+    "points": 0,
+    "sourceId": "f1-official-2010-drivers",
+    "officialTeamName": "HRT Cosworth"
+  },
+  {
+    "id": "2010-driver-standings-23",
+    "year": 2010,
+    "driverId": "bruno-senna",
+    "position": 23,
+    "points": 0,
+    "sourceId": "f1-official-2010-drivers",
+    "officialTeamName": "HRT Cosworth"
+  },
+  {
+    "id": "2010-driver-standings-24",
+    "year": 2010,
+    "driverId": "lucas-di-grassi",
+    "position": 24,
+    "points": 0,
+    "sourceId": "f1-official-2010-drivers",
+    "officialTeamName": "Virgin Cosworth"
+  },
+  {
+    "id": "2010-driver-standings-25",
+    "year": 2010,
+    "driverId": "timo-glock",
+    "position": 25,
+    "points": 0,
+    "sourceId": "f1-official-2010-drivers",
+    "officialTeamName": "Virgin Cosworth"
+  },
+  {
+    "id": "2010-driver-standings-26",
+    "year": 2010,
+    "driverId": "sakon-yamamoto",
+    "position": 26,
+    "points": 0,
+    "sourceId": "f1-official-2010-drivers",
+    "officialTeamName": "HRT Cosworth"
+  },
+  {
+    "id": "2010-driver-standings-27",
+    "year": 2010,
+    "driverId": "christian-klien",
+    "position": 27,
+    "points": 0,
+    "sourceId": "f1-official-2010-drivers",
+    "officialTeamName": "HRT Cosworth"
+  }
+]

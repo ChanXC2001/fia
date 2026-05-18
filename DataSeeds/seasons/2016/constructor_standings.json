@@ -1,0 +1,101 @@
+[
+  {
+    "id": "2016-constructor-standings-1",
+    "year": 2016,
+    "teamId": "mercedes",
+    "position": 1,
+    "points": 765,
+    "sourceId": "f1-official-2016-constructors",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2016-constructor-standings-2",
+    "year": 2016,
+    "teamId": "red-bull",
+    "position": 2,
+    "points": 468,
+    "sourceId": "f1-official-2016-constructors",
+    "officialTeamName": "Red Bull Racing TAG Heuer"
+  },
+  {
+    "id": "2016-constructor-standings-3",
+    "year": 2016,
+    "teamId": "ferrari",
+    "position": 3,
+    "points": 398,
+    "sourceId": "f1-official-2016-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2016-constructor-standings-4",
+    "year": 2016,
+    "teamId": "force-india",
+    "position": 4,
+    "points": 173,
+    "sourceId": "f1-official-2016-constructors",
+    "officialTeamName": "Force India Mercedes"
+  },
+  {
+    "id": "2016-constructor-standings-5",
+    "year": 2016,
+    "teamId": "williams",
+    "position": 5,
+    "points": 138,
+    "sourceId": "f1-official-2016-constructors",
+    "officialTeamName": "Williams Mercedes"
+  },
+  {
+    "id": "2016-constructor-standings-6",
+    "year": 2016,
+    "teamId": "mclaren",
+    "position": 6,
+    "points": 76,
+    "sourceId": "f1-official-2016-constructors",
+    "officialTeamName": "McLaren Honda"
+  },
+  {
+    "id": "2016-constructor-standings-7",
+    "year": 2016,
+    "teamId": "toro-rosso",
+    "position": 7,
+    "points": 63,
+    "sourceId": "f1-official-2016-constructors",
+    "officialTeamName": "Toro Rosso Ferrari"
+  },
+  {
+    "id": "2016-constructor-standings-8",
+    "year": 2016,
+    "teamId": "haas",
+    "position": 8,
+    "points": 29,
+    "sourceId": "f1-official-2016-constructors",
+    "officialTeamName": "Haas Ferrari"
+  },
+  {
+    "id": "2016-constructor-standings-9",
+    "year": 2016,
+    "teamId": "renault",
+    "position": 9,
+    "points": 8,
+    "sourceId": "f1-official-2016-constructors",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2016-constructor-standings-10",
+    "year": 2016,
+    "teamId": "sauber",
+    "position": 10,
+    "points": 2,
+    "sourceId": "f1-official-2016-constructors",
+    "officialTeamName": "Sauber Ferrari"
+  },
+  {
+    "id": "2016-constructor-standings-11",
+    "year": 2016,
+    "teamId": "mrt",
+    "position": 11,
+    "points": 1,
+    "sourceId": "f1-official-2016-constructors",
+    "officialTeamName": "MRT Mercedes"
+  }
+]

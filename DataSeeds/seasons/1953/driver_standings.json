@@ -1,0 +1,173 @@
+[
+  {
+    "id": "1953-driver-standings-1-alberto-ascari",
+    "year": 1953,
+    "driverId": "alberto-ascari",
+    "position": 1,
+    "points": 34.5,
+    "sourceId": "f1-official-1953-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1953-driver-standings-2-juan-manuel-fangio",
+    "year": 1953,
+    "driverId": "juan-manuel-fangio",
+    "position": 2,
+    "points": 27.5,
+    "sourceId": "f1-official-1953-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1953-driver-standings-3-nino-farina",
+    "year": 1953,
+    "driverId": "nino-farina",
+    "position": 3,
+    "points": 26,
+    "sourceId": "f1-official-1953-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1953-driver-standings-4-mike-hawthorn",
+    "year": 1953,
+    "driverId": "mike-hawthorn",
+    "position": 4,
+    "points": 19,
+    "sourceId": "f1-official-1953-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1953-driver-standings-5-luigi-villoresi",
+    "year": 1953,
+    "driverId": "luigi-villoresi",
+    "position": 5,
+    "points": 17,
+    "sourceId": "f1-official-1953-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1953-driver-standings-6-jose-froilan-gonzalez",
+    "year": 1953,
+    "driverId": "jose-froilan-gonzalez",
+    "position": 6,
+    "points": 13.5,
+    "sourceId": "f1-official-1953-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1953-driver-standings-7-bill-vukovich",
+    "year": 1953,
+    "driverId": "bill-vukovich",
+    "position": 7,
+    "points": 9,
+    "sourceId": "f1-official-1953-drivers",
+    "officialTeamName": "Kurtis Kraft Offenhauser"
+  },
+  {
+    "id": "1953-driver-standings-8-toulo-de-graffenried",
+    "year": 1953,
+    "driverId": "toulo-de-graffenried",
+    "position": 8,
+    "points": 7,
+    "sourceId": "f1-official-1953-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1953-driver-standings-9-felice-bonetto",
+    "year": 1953,
+    "driverId": "felice-bonetto",
+    "position": 9,
+    "points": 6.5,
+    "sourceId": "f1-official-1953-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1953-driver-standings-10-art-cross",
+    "year": 1953,
+    "driverId": "art-cross",
+    "position": 10,
+    "points": 6,
+    "sourceId": "f1-official-1953-drivers",
+    "officialTeamName": "Kurtis Kraft Offenhauser"
+  },
+  {
+    "id": "1953-driver-standings-11-onofre-marimon",
+    "year": 1953,
+    "driverId": "onofre-marimon",
+    "position": 11,
+    "points": 4,
+    "sourceId": "f1-official-1953-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1953-driver-standings-11-maurice-trintignant",
+    "year": 1953,
+    "driverId": "maurice-trintignant",
+    "position": 11,
+    "points": 4,
+    "sourceId": "f1-official-1953-drivers",
+    "officialTeamName": "Gordini"
+  },
+  {
+    "id": "1953-driver-standings-13-oscar-alfredo-galvez",
+    "year": 1953,
+    "driverId": "oscar-alfredo-galvez",
+    "position": 13,
+    "points": 2,
+    "sourceId": "f1-official-1953-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1953-driver-standings-13-sam-hanks",
+    "year": 1953,
+    "driverId": "sam-hanks",
+    "position": 13,
+    "points": 2,
+    "sourceId": "f1-official-1953-drivers",
+    "officialTeamName": "Kurtis Kraft Offenhauser"
+  },
+  {
+    "id": "1953-driver-standings-13-duane-carter",
+    "year": 1953,
+    "driverId": "duane-carter",
+    "position": 13,
+    "points": 2,
+    "sourceId": "f1-official-1953-drivers",
+    "officialTeamName": "Kurtis Kraft Offenhauser"
+  },
+  {
+    "id": "1953-driver-standings-13-jack-mcgrath",
+    "year": 1953,
+    "driverId": "jack-mcgrath",
+    "position": 13,
+    "points": 2,
+    "sourceId": "f1-official-1953-drivers",
+    "officialTeamName": "Kurtis Kraft Offenhauser"
+  },
+  {
+    "id": "1953-driver-standings-13-hermann-lang",
+    "year": 1953,
+    "driverId": "hermann-lang",
+    "position": 13,
+    "points": 2,
+    "sourceId": "f1-official-1953-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1953-driver-standings-18-fred-agabashian",
+    "year": 1953,
+    "driverId": "fred-agabashian",
+    "position": 18,
+    "points": 1.5,
+    "sourceId": "f1-official-1953-drivers",
+    "officialTeamName": "Kurtis Kraft Offenhauser"
+  },
+  {
+    "id": "1953-driver-standings-18-paul-russo",
+    "year": 1953,
+    "driverId": "paul-russo",
+    "position": 18,
+    "points": 1.5,
+    "sourceId": "f1-official-1953-drivers",
+    "officialTeamName": "Kurtis Kraft Offenhauser"
+  }
+]

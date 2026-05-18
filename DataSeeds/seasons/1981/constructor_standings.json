@@ -1,0 +1,119 @@
+[
+  {
+    "id": "1981-constructor-standings-1-williams",
+    "year": 1981,
+    "teamId": "williams",
+    "position": 1,
+    "points": 95,
+    "sourceId": "f1-official-1981-constructors",
+    "officialTeamName": "Williams Ford"
+  },
+  {
+    "id": "1981-constructor-standings-2-brabham-ford",
+    "year": 1981,
+    "teamId": "brabham-ford",
+    "position": 2,
+    "points": 61,
+    "sourceId": "f1-official-1981-constructors",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1981-constructor-standings-3-renault",
+    "year": 1981,
+    "teamId": "renault",
+    "position": 3,
+    "points": 54,
+    "sourceId": "f1-official-1981-constructors",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "1981-constructor-standings-4-ligier-matra",
+    "year": 1981,
+    "teamId": "ligier-matra",
+    "position": 4,
+    "points": 44,
+    "sourceId": "f1-official-1981-constructors",
+    "officialTeamName": "Ligier Matra"
+  },
+  {
+    "id": "1981-constructor-standings-5-ferrari",
+    "year": 1981,
+    "teamId": "ferrari",
+    "position": 5,
+    "points": 34,
+    "sourceId": "f1-official-1981-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1981-constructor-standings-6-mclaren",
+    "year": 1981,
+    "teamId": "mclaren",
+    "position": 6,
+    "points": 28,
+    "sourceId": "f1-official-1981-constructors",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1981-constructor-standings-7-lotus-ford",
+    "year": 1981,
+    "teamId": "lotus-ford",
+    "position": 7,
+    "points": 22,
+    "sourceId": "f1-official-1981-constructors",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1981-constructor-standings-8-arrows-ford",
+    "year": 1981,
+    "teamId": "arrows-ford",
+    "position": 8,
+    "points": 10,
+    "sourceId": "f1-official-1981-constructors",
+    "officialTeamName": "Arrows Ford"
+  },
+  {
+    "id": "1981-constructor-standings-8-alfa-romeo",
+    "year": 1981,
+    "teamId": "alfa-romeo",
+    "position": 8,
+    "points": 10,
+    "sourceId": "f1-official-1981-constructors",
+    "officialTeamName": "Alfa Romeo"
+  },
+  {
+    "id": "1981-constructor-standings-8-tyrrell-ford",
+    "year": 1981,
+    "teamId": "tyrrell-ford",
+    "position": 8,
+    "points": 10,
+    "sourceId": "f1-official-1981-constructors",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1981-constructor-standings-11-ensign-ford",
+    "year": 1981,
+    "teamId": "ensign-ford",
+    "position": 11,
+    "points": 5,
+    "sourceId": "f1-official-1981-constructors",
+    "officialTeamName": "Ensign Ford"
+  },
+  {
+    "id": "1981-constructor-standings-12-theodore-ford",
+    "year": 1981,
+    "teamId": "theodore-ford",
+    "position": 12,
+    "points": 1,
+    "sourceId": "f1-official-1981-constructors",
+    "officialTeamName": "Theodore Ford"
+  },
+  {
+    "id": "1981-constructor-standings-12-ats-ford",
+    "year": 1981,
+    "teamId": "ats-ford",
+    "position": 12,
+    "points": 1,
+    "sourceId": "f1-official-1981-constructors",
+    "officialTeamName": "ATS Ford"
+  }
+]

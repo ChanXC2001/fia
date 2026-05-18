@@ -1,0 +1,146 @@
+[
+  {
+    "id": "1989-constructor-standings-1-mclaren",
+    "year": 1989,
+    "teamId": "mclaren",
+    "position": 1,
+    "points": 141,
+    "sourceId": "f1-official-1989-constructors",
+    "officialTeamName": "McLaren Honda"
+  },
+  {
+    "id": "1989-constructor-standings-2-williams",
+    "year": 1989,
+    "teamId": "williams",
+    "position": 2,
+    "points": 77,
+    "sourceId": "f1-official-1989-constructors",
+    "officialTeamName": "Williams Renault"
+  },
+  {
+    "id": "1989-constructor-standings-3-ferrari",
+    "year": 1989,
+    "teamId": "ferrari",
+    "position": 3,
+    "points": 59,
+    "sourceId": "f1-official-1989-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1989-constructor-standings-4-benetton-ford",
+    "year": 1989,
+    "teamId": "benetton-ford",
+    "position": 4,
+    "points": 39,
+    "sourceId": "f1-official-1989-constructors",
+    "officialTeamName": "Benetton Ford"
+  },
+  {
+    "id": "1989-constructor-standings-5-tyrrell-ford",
+    "year": 1989,
+    "teamId": "tyrrell-ford",
+    "position": 5,
+    "points": 16,
+    "sourceId": "f1-official-1989-constructors",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1989-constructor-standings-6-lotus-judd",
+    "year": 1989,
+    "teamId": "lotus-judd",
+    "position": 6,
+    "points": 15,
+    "sourceId": "f1-official-1989-constructors",
+    "officialTeamName": "Lotus Judd"
+  },
+  {
+    "id": "1989-constructor-standings-7-arrows-ford",
+    "year": 1989,
+    "teamId": "arrows-ford",
+    "position": 7,
+    "points": 13,
+    "sourceId": "f1-official-1989-constructors",
+    "officialTeamName": "Arrows Ford"
+  },
+  {
+    "id": "1989-constructor-standings-8-dallara-ford",
+    "year": 1989,
+    "teamId": "dallara-ford",
+    "position": 8,
+    "points": 8,
+    "sourceId": "f1-official-1989-constructors",
+    "officialTeamName": "Dallara Ford"
+  },
+  {
+    "id": "1989-constructor-standings-8-brabham-judd",
+    "year": 1989,
+    "teamId": "brabham-judd",
+    "position": 8,
+    "points": 8,
+    "sourceId": "f1-official-1989-constructors",
+    "officialTeamName": "Brabham Judd"
+  },
+  {
+    "id": "1989-constructor-standings-10-onyx-ford",
+    "year": 1989,
+    "teamId": "onyx-ford",
+    "position": 10,
+    "points": 6,
+    "sourceId": "f1-official-1989-constructors",
+    "officialTeamName": "Onyx Ford"
+  },
+  {
+    "id": "1989-constructor-standings-10-minardi-ford",
+    "year": 1989,
+    "teamId": "minardi-ford",
+    "position": 10,
+    "points": 6,
+    "sourceId": "f1-official-1989-constructors",
+    "officialTeamName": "Minardi Ford"
+  },
+  {
+    "id": "1989-constructor-standings-12-march-judd",
+    "year": 1989,
+    "teamId": "march-judd",
+    "position": 12,
+    "points": 4,
+    "sourceId": "f1-official-1989-constructors",
+    "officialTeamName": "March Judd"
+  },
+  {
+    "id": "1989-constructor-standings-13-rial-ford",
+    "year": 1989,
+    "teamId": "rial-ford",
+    "position": 13,
+    "points": 3,
+    "sourceId": "f1-official-1989-constructors",
+    "officialTeamName": "Rial Ford"
+  },
+  {
+    "id": "1989-constructor-standings-13-ligier-ford",
+    "year": 1989,
+    "teamId": "ligier-ford",
+    "position": 13,
+    "points": 3,
+    "sourceId": "f1-official-1989-constructors",
+    "officialTeamName": "Ligier Ford"
+  },
+  {
+    "id": "1989-constructor-standings-15-ags-ford",
+    "year": 1989,
+    "teamId": "ags-ford",
+    "position": 15,
+    "points": 1,
+    "sourceId": "f1-official-1989-constructors",
+    "officialTeamName": "AGS Ford"
+  },
+  {
+    "id": "1989-constructor-standings-15-lola-lamborghini",
+    "year": 1989,
+    "teamId": "lola-lamborghini",
+    "position": 15,
+    "points": 1,
+    "sourceId": "f1-official-1989-constructors",
+    "officialTeamName": "Lola Lamborghini"
+  }
+]

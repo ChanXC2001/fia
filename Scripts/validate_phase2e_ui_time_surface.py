@@ -4,9 +4,9 @@
 Phase 2E asserts that user-facing SwiftUI surfaces consume the structured
 display wrappers (`displayLocalStart`, `displayTimeReference`,
 `session.displayDate`, `session.displayTime`) instead of raw legacy fields,
-and that the CountdownView is wired to every surface that shows a race
-countdown. It also flags hardcoded timezone strings (e.g. "北京时间",
-"GMT+8") that would defeat device-local time rendering.
+and that each countdown surface is wired to a `targetDate` + `TimelineView`
+path. It also flags hardcoded timezone strings (e.g. "北京时间", "GMT+8")
+that would defeat device-local time rendering.
 """
 
 from __future__ import annotations
@@ -21,11 +21,24 @@ from typing import Iterable
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 APP_DIR = ROOT / "PITLINE"
 
-# Files that present time to the user.
+# Files that present time to the user. Some surfaces were split into
+# dedicated section/state files after the original Phase 2E validator was cut,
+# so each logical surface can be represented by multiple source files.
 TIME_SURFACES = {
-    "Dashboard": APP_DIR / "Features" / "Dashboard" / "DashboardScreen.swift",
-    "Schedule": APP_DIR / "Features" / "Schedule" / "ScheduleScreen.swift",
-    "RaceDetail": APP_DIR / "Features" / "RaceDetail" / "RaceDetailScreen.swift",
+    "Dashboard": [
+        APP_DIR / "Features" / "Dashboard" / "DashboardScreen.swift",
+        APP_DIR / "Features" / "Dashboard" / "HomeHeroSections.swift",
+    ],
+    "Schedule": [
+        APP_DIR / "Features" / "Schedule" / "ScheduleScreen.swift",
+        APP_DIR / "Features" / "Schedule" / "ScheduleHeroSections.swift",
+        APP_DIR / "Features" / "Schedule" / "ScheduleTimelineData.swift",
+    ],
+    "RaceDetail": [
+        APP_DIR / "Features" / "RaceDetail" / "RaceDetailScreen.swift",
+        APP_DIR / "Features" / "RaceDetail" / "RaceDetailHeroCards.swift",
+        APP_DIR / "Features" / "RaceDetail" / "RaceDetailState.swift",
+    ],
     "RaceRow": APP_DIR / "Components" / "Organisms" / "RaceRow.swift",
     "Countdown": APP_DIR / "Components" / "Molecules" / "Countdown.swift",
 }
@@ -43,10 +56,6 @@ FORBIDDEN_LITERALS = [
     "UTC+08",
 ]
 
-# UI surfaces that show a race must use the CountdownView component.
-COUNTDOWN_USERS = ["Dashboard", "Schedule", "RaceRow"]
-
-
 def read(path: pathlib.Path) -> str:
     try:
         return path.read_text(encoding="utf-8")
@@ -54,8 +63,23 @@ def read(path: pathlib.Path) -> str:
         return ""
 
 
-def find_in_file(path: pathlib.Path, needles: Iterable[str]) -> list[str]:
-    body = read(path)
+def paths_for(surface: object) -> list[pathlib.Path]:
+    if isinstance(surface, list):
+        return surface
+    return [surface]  # type: ignore[list-item]
+
+
+def read_surface(label: str) -> str:
+    return "\n".join(read(path) for path in paths_for(TIME_SURFACES[label]))
+
+
+def display_path(surface: object) -> str:
+    paths = paths_for(surface)
+    return ",".join(str(path.relative_to(ROOT)) for path in paths)
+
+
+def find_in_surface(label: str, needles: Iterable[str]) -> list[str]:
+    body = read_surface(label)
     return [n for n in needles if n in body]
 
 
@@ -71,11 +95,12 @@ def main() -> int:
         })
 
     # 1. Source files exist
-    for label, path in TIME_SURFACES.items():
+    for label, surface in TIME_SURFACES.items():
+        paths = paths_for(surface)
         add(
             f"{label}.fileExists",
-            path.is_file(),
-            f"path={path.relative_to(ROOT)}",
+            all(path.is_file() for path in paths),
+            f"path={display_path(surface)}",
         )
 
     add(
@@ -102,21 +127,33 @@ def main() -> int:
 
     # 3. Surfaces must consume the structured wrappers, not raw legacy fields
     consumer_rules = {
-        "Dashboard": {"must": ["CountdownView"], "must_not": []},
-        "Schedule": {"must": ["CountdownView"], "must_not": []},
+        "Dashboard": {
+            "must": ["displayLocalStart", "HomeLargeCountdownView", "TimelineView", "targetDate"],
+            "must_not": [],
+        },
+        "Schedule": {
+            "must": ["race.displayLocalStart", "session.displayTime", "ScheduleCountdownStrip", "TimelineView", "targetDate"],
+            "must_not": [],
+        },
         "RaceRow": {
             "must": ["CountdownView", "session.displayDate", "session.displayTime"],
             "must_not": [],
         },
         "RaceDetail": {
-            "must": ["displayTimeReference", "session.displayDate", "session.displayTime"],
+            "must": [
+                "displayTimeReference",
+                "session.displayDate",
+                "session.displayTime",
+                "RaceDetailCountdownCard",
+                "TimelineView",
+                "targetDate",
+            ],
             "must_not": [],
         },
     }
 
     for label, rules in consumer_rules.items():
-        path = TIME_SURFACES[label]
-        body = read(path)
+        body = read_surface(label)
         for needle in rules["must"]:
             add(
                 f"{label}.uses.{needle}",
@@ -132,7 +169,7 @@ def main() -> int:
             )
 
     # 4. CountdownView must reach for targetDate before falling back
-    countdown_body = read(TIME_SURFACES["Countdown"])
+    countdown_body = read_surface("Countdown")
     add(
         "Countdown.prefersTargetDate",
         "fixture.targetDate" in countdown_body or "targetDate" in countdown_body,
@@ -145,8 +182,8 @@ def main() -> int:
     )
 
     # 5. No surface may hardcode a fixed-zone literal in UI strings.
-    for label, path in TIME_SURFACES.items():
-        hits = find_in_file(path, FORBIDDEN_LITERALS)
+    for label in TIME_SURFACES:
+        hits = find_in_surface(label, FORBIDDEN_LITERALS)
         add(
             f"{label}.noHardcodedZoneLiteral",
             not hits,
@@ -179,18 +216,20 @@ def main() -> int:
         f"violations={formatter_violations}" if formatter_violations else "clean",
     )
 
-    # 7. Reference race must exist in snapshot for the screenshot evidence
+    # 7. Reference race must exist in snapshot for the screenshot evidence.
+    # Phase 5J-1 makes the specific Miami instant data-driven because OpenF1
+    # can revise session clocks after the original Phase 2E matrix was cut.
     snapshot_path = ROOT / "PITLINE" / "Resources" / "PitlineSnapshot.2026.json"
     if snapshot_path.is_file():
         snap = json.loads(snapshot_path.read_text(encoding="utf-8"))
-        miami = next((r for r in snap.get("races", [])
-                      if r.get("raceStartAt") in
-                      ("2026-05-03T20:00:00Z",
-                       {"iso8601": "2026-05-03T20:00:00Z"})), None)
+        miami = next((r for r in snap.get("races", []) if r.get("id") == "miami"), None)
+        race_start = miami.get("raceStartAt") if isinstance(miami, dict) else None
+        if isinstance(race_start, dict):
+            race_start = race_start.get("iso8601")
         add(
             "snapshot.containsReferenceRace",
-            miami is not None,
-            "miami-2026 raceStartAt=2026-05-03T20:00:00Z",
+            isinstance(race_start, str) and race_start.endswith("Z"),
+            f"miami-2026 raceStartAt={race_start}",
         )
     else:
         add(
@@ -238,7 +277,8 @@ def main() -> int:
             "structuredDisplayWrappers": (
                 "Surfaces must consume Race.displayLocalStart, "
                 "Race.displayTimeReference, Session.displayDate, "
-                "Session.displayTime, and CountdownView's TimelineView path."
+                "Session.displayTime, and a TimelineView countdown path "
+                "fed by CountdownFixture.targetDate."
             ),
             "noHardcodedZoneLiterals": (
                 "UI text must not embed a fixed time-zone string like "

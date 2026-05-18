@@ -3,6 +3,20 @@
 
 # Xcode user-specific state
 xcuserdata/
+.derivedData/
 
 # Project file backups (created by Phase 3A pbxproj rewrite)
 *.pbxproj.backup-*
+
+# Local disabled Git metadata used by this working copy.
+.git.disabled/
+
+# Local OpenF1 credentials. Keep the tracked .env.openf1.example only.
+.env.openf1
+
+# Raw OpenF1 live captures are local/backend runtime output, not app data.
+DataSeeds/openf1/live/runtime/
+DataSeeds/openf1/live/archive/
+
+# Local screenshots from Phase 5I+ live UI verification.
+DataSeeds/openf1/screenshots/

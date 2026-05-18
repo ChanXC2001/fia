@@ -12,6 +12,8 @@ struct ScrollAwareScreen<Content: View>: View {
     @Environment(\.openTab) private var openTab
 
     var tab: PitlineTab
+    var taglineOverride: String? = nil
+    var bottomPadding: CGFloat = PTSpacing.safeBottom + PTSpacing.xxxl
     @ViewBuilder var content: () -> Content
 
     @State private var collapsed = false
@@ -19,13 +21,13 @@ struct ScrollAwareScreen<Content: View>: View {
 
     var body: some View {
         VStack(spacing: 0) {
-            AppHeader(tab: tab, collapsed: collapsed) {
+            AppHeader(tab: tab, collapsed: collapsed, taglineOverride: taglineOverride) {
                 openTab(.profile)
             }
 
             ScrollView {
                 content()
-                    .padding(.bottom, PTSpacing.lg)
+                    .padding(.bottom, bottomPadding)
             }
             .scrollIndicators(.hidden)
             .onScrollGeometryChange(for: Bool.self,

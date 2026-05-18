@@ -1,0 +1,182 @@
+[
+  {
+    "id": "1966-driver-standings-1-jack-brabham",
+    "year": 1966,
+    "driverId": "jack-brabham",
+    "position": 1,
+    "points": 42,
+    "sourceId": "f1-official-1966-drivers",
+    "officialTeamName": "Brabham Repco"
+  },
+  {
+    "id": "1966-driver-standings-2-john-surtees",
+    "year": 1966,
+    "driverId": "john-surtees",
+    "position": 2,
+    "points": 28,
+    "sourceId": "f1-official-1966-drivers",
+    "officialTeamName": "Cooper Maserati"
+  },
+  {
+    "id": "1966-driver-standings-3-jochen-rindt",
+    "year": 1966,
+    "driverId": "jochen-rindt",
+    "position": 3,
+    "points": 22,
+    "sourceId": "f1-official-1966-drivers",
+    "officialTeamName": "Cooper Maserati"
+  },
+  {
+    "id": "1966-driver-standings-4-denny-hulme",
+    "year": 1966,
+    "driverId": "denny-hulme",
+    "position": 4,
+    "points": 18,
+    "sourceId": "f1-official-1966-drivers",
+    "officialTeamName": "Brabham Repco"
+  },
+  {
+    "id": "1966-driver-standings-5-graham-hill",
+    "year": 1966,
+    "driverId": "graham-hill",
+    "position": 5,
+    "points": 17,
+    "sourceId": "f1-official-1966-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1966-driver-standings-6-jim-clark",
+    "year": 1966,
+    "driverId": "jim-clark",
+    "position": 6,
+    "points": 16,
+    "sourceId": "f1-official-1966-drivers",
+    "officialTeamName": "Lotus BRM"
+  },
+  {
+    "id": "1966-driver-standings-7-jackie-stewart",
+    "year": 1966,
+    "driverId": "jackie-stewart",
+    "position": 7,
+    "points": 14,
+    "sourceId": "f1-official-1966-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1966-driver-standings-8-mike-parkes",
+    "year": 1966,
+    "driverId": "mike-parkes",
+    "position": 8,
+    "points": 12,
+    "sourceId": "f1-official-1966-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1966-driver-standings-8-lorenzo-bandini",
+    "year": 1966,
+    "driverId": "lorenzo-bandini",
+    "position": 8,
+    "points": 12,
+    "sourceId": "f1-official-1966-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1966-driver-standings-10-ludovico-scarfiotti",
+    "year": 1966,
+    "driverId": "ludovico-scarfiotti",
+    "position": 10,
+    "points": 9,
+    "sourceId": "f1-official-1966-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1966-driver-standings-11-richie-ginther",
+    "year": 1966,
+    "driverId": "richie-ginther",
+    "position": 11,
+    "points": 5,
+    "sourceId": "f1-official-1966-drivers",
+    "officialTeamName": "Honda"
+  },
+  {
+    "id": "1966-driver-standings-12-dan-gurney",
+    "year": 1966,
+    "driverId": "dan-gurney",
+    "position": 12,
+    "points": 4,
+    "sourceId": "f1-official-1966-drivers",
+    "officialTeamName": "Eagle Climax"
+  },
+  {
+    "id": "1966-driver-standings-12-mike-spence",
+    "year": 1966,
+    "driverId": "mike-spence",
+    "position": 12,
+    "points": 4,
+    "sourceId": "f1-official-1966-drivers",
+    "officialTeamName": "Lotus BRM"
+  },
+  {
+    "id": "1966-driver-standings-14-bob-bondurant",
+    "year": 1966,
+    "driverId": "bob-bondurant",
+    "position": 14,
+    "points": 3,
+    "sourceId": "f1-official-1966-drivers",
+    "officialTeamName": "Eagle Weslake"
+  },
+  {
+    "id": "1966-driver-standings-14-jo-siffert",
+    "year": 1966,
+    "driverId": "jo-siffert",
+    "position": 14,
+    "points": 3,
+    "sourceId": "f1-official-1966-drivers",
+    "officialTeamName": "Cooper Maserati"
+  },
+  {
+    "id": "1966-driver-standings-14-bruce-mclaren",
+    "year": 1966,
+    "driverId": "bruce-mclaren",
+    "position": 14,
+    "points": 3,
+    "sourceId": "f1-official-1966-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1966-driver-standings-17-john-taylor",
+    "year": 1966,
+    "driverId": "john-taylor",
+    "position": 17,
+    "points": 1,
+    "sourceId": "f1-official-1966-drivers",
+    "officialTeamName": "Brabham BRM"
+  },
+  {
+    "id": "1966-driver-standings-17-bob-anderson",
+    "year": 1966,
+    "driverId": "bob-anderson",
+    "position": 17,
+    "points": 1,
+    "sourceId": "f1-official-1966-drivers",
+    "officialTeamName": "Brabham Climax"
+  },
+  {
+    "id": "1966-driver-standings-17-peter-arundell",
+    "year": 1966,
+    "driverId": "peter-arundell",
+    "position": 17,
+    "points": 1,
+    "sourceId": "f1-official-1966-drivers",
+    "officialTeamName": "Lotus BRM"
+  },
+  {
+    "id": "1966-driver-standings-17-jo-bonnier",
+    "year": 1966,
+    "driverId": "jo-bonnier",
+    "position": 17,
+    "points": 1,
+    "sourceId": "f1-official-1966-drivers",
+    "officialTeamName": "Cooper Maserati"
+  }
+]

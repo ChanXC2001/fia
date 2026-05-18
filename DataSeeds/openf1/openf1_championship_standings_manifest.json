@@ -1,0 +1,17 @@
+{
+  "retrievedAt": "2026-05-08T08:00:35Z",
+  "year": 2026,
+  "sessionKey": "11280",
+  "meetingKey": "1284",
+  "sessionName": "Race",
+  "sessionType": "Race",
+  "sessionStart": "2026-05-03T17:00:00+00:00",
+  "driverRows": 22,
+  "teamRows": 11,
+  "driverSourceId": "openf1-2026-championship-drivers-11280",
+  "teamSourceId": "openf1-2026-championship-teams-11280",
+  "sourceUrls": [
+    "https://api.openf1.org/v1/championship_drivers?session_key=11280",
+    "https://api.openf1.org/v1/championship_teams?session_key=11280"
+  ]
+}

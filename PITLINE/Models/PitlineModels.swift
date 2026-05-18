@@ -101,9 +101,20 @@ struct Team: Identifiable, Codable, Hashable, Sendable {
     var id: String
     var rank: Int
     var name: String
+    var fullName: String? = nil
     var shortName: String
     var code: String
     var country: String
+    var baseLocation: String? = nil
+    var logoUrl: String? = nil
+    var logoAsset: String? = nil
+    var profileUrl: String? = nil
+    var wikipediaUrl: String? = nil
+    var chassisName: String? = nil
+    var engineName: String? = nil
+    var teamPrincipal: String? = nil
+    var technicalChief: String? = nil
+    var firstTeamEntry: Int? = nil
     var color: String
     var accent: String
     var points: Int
@@ -111,6 +122,17 @@ struct Team: Identifiable, Codable, Hashable, Sendable {
     var podiums: Int
     var trend: Int
     var recent: [String]
+
+    var displayCountry: String {
+        PitlineDisplayLocalizer.teamCountry(team: self) ?? country
+    }
+
+    var displayCountryAndCode: String {
+        [displayCountry, code]
+            .map { $0.trimmingCharacters(in: .whitespacesAndNewlines) }
+            .filter { !$0.isEmpty }
+            .joined(separator: " · ")
+    }
 }
 
 struct Driver: Identifiable, Codable, Hashable, Sendable {
@@ -122,6 +144,12 @@ struct Driver: Identifiable, Codable, Hashable, Sendable {
     var code: String
     var nationality: String
     var teamId: String
+    var dateOfBirth: String? = nil
+    var birthPlace: String? = nil
+    var headshotUrl: String? = nil
+    var headshotAsset: String? = nil
+    var profileUrl: String? = nil
+    var wikipediaUrl: String? = nil
     var points: Int
     var wins: Int
     var podiums: Int
@@ -177,9 +205,18 @@ struct Race: Identifiable, Codable, Hashable, Sendable {
     var countryFlag: String
     var name: String
     var englishName: String
+    var circuitId: String? = nil
+    var circuitEnglishName: String? = nil
     var circuit: String
     var city: String
     var country: String
+    var circuitLatitude: Double? = nil
+    var circuitLongitude: Double? = nil
+    var circuitCorners: Int? = nil
+    var circuitFirstGrandPrixYear: Int? = nil
+    var circuitRaceDistanceKm: Double? = nil
+    var circuitLapRecord: String? = nil
+    var circuitWikipediaUrl: String? = nil
     var dateRange: String
     var localStart: String
     var timezone: String
@@ -201,6 +238,46 @@ struct Race: Identifiable, Codable, Hashable, Sendable {
     }
     var displayTimeReference: String {
         raceStartDate == nil ? timezone : "设备本地时间"
+    }
+    var displayLocation: String {
+        PitlineDisplayLocalizer.raceLocation(city: city, country: country, countryCode: countryFlag)
+    }
+    var displayCity: String {
+        PitlineDisplayLocalizer.raceCity(city: city, country: country, countryCode: countryFlag)
+    }
+
+    /// Status corrected for the current wall-clock time.
+    ///
+    /// The bundled snapshot is built ahead of the season and stamps each
+    /// race with a static `status` (`.next` for the upcoming round,
+    /// `.upcoming` for later rounds). After a race weekend ends, the
+    /// snapshot grows stale until the next ETL pass — so the UI would
+    /// keep saying "下一站" for races that already finished.
+    ///
+    /// This property reads the same fields but layers in clock-driven
+    /// rules: if the race weekend is over, return `.done`; if we are
+    /// inside the race's broadcast window (T-1h to T+3h), return
+    /// `.live`. Otherwise fall back to whatever the snapshot recorded.
+    var effectiveStatus: RaceStatus {
+        let now = Date()
+        // Prefer raceStartAt+3h as the "race over" threshold. weekendEndAt
+        // is sometimes encoded as a bare date (`2026-05-03`) which parses
+        // as midnight UTC — earlier than the race itself — so trusting
+        // it directly would mark a race as done before it even starts.
+        if let raceStart = raceStartDate {
+            let raceWindowClose = raceStart.addingTimeInterval(3 * 3600)
+            if raceWindowClose < now {
+                return .done
+            }
+            let raceWindowOpen = raceStart.addingTimeInterval(-3600)
+            if raceWindowOpen <= now, now <= raceWindowClose {
+                return .live
+            }
+        } else if let weekendEnd = weekendEndDate,
+                  weekendEnd.addingTimeInterval(86400) < now {
+            return .done
+        }
+        return status
     }
 }
 
@@ -268,6 +345,19 @@ struct Session: Codable, Hashable, Sendable {
 
     var startDate: Date? { startAt?.date }
     var endDate: Date? { endAt?.date }
+    var effectiveStatus: RaceSessionStatus {
+        let now = Date()
+        guard let startDate else { return status }
+
+        let effectiveEndDate = endDate ?? startDate.addingTimeInterval(2 * 3600)
+        if effectiveEndDate < now {
+            return .done
+        }
+        if startDate <= now, now <= effectiveEndDate {
+            return .live
+        }
+        return status
+    }
     var displayDate: String {
         PitlineTimeDisplay.dateLabel(from: startDate) ?? date
     }
@@ -371,6 +461,52 @@ struct LiveEventType: Identifiable, Codable, Hashable, Sendable {
     var label: String
 }
 
+enum LiveEventTypeCatalog {
+    private static let preferredTypes: [(id: String, label: String)] = [
+        ("all", "全部"),
+        ("overtake", "超车"),
+        ("pit", "进站"),
+        ("yellow", "黄旗"),
+        ("black-white", "黑白旗"),
+        ("safety-car", "安全车"),
+        ("blue", "蓝旗"),
+        ("red", "红旗"),
+        ("finish", "冲线"),
+        ("green", "绿旗"),
+        ("stewards", "赛会调查"),
+        ("track-limits", "赛道限制"),
+        ("session-status", "赛段状态"),
+        ("drs", "DRS"),
+        ("penalty", "罚时"),
+        ("pit-lane", "维修区通告"),
+        ("weather", "天气"),
+        ("system", "系统"),
+        ("race-control", "赛控通告"),
+        ("car-event", "车辆事件")
+    ]
+
+    static func makeTypes(for events: [LiveEvent]) -> [LiveEventType] {
+        let presentTypes = Set(events.map(\.type))
+        var types = [LiveEventType(id: "all", label: "全部")]
+        types.append(contentsOf: preferredTypes
+            .dropFirst()
+            .filter { presentTypes.contains($0.id) }
+            .map { LiveEventType(id: $0.id, label: $0.label) })
+
+        let knownIds = Set(preferredTypes.map(\.id))
+        let additionalTypes = presentTypes
+            .subtracting(knownIds)
+            .sorted()
+            .map { LiveEventType(id: $0, label: label(for: $0)) }
+        types.append(contentsOf: additionalTypes)
+        return types
+    }
+
+    static func label(for type: String) -> String {
+        preferredTypes.first { $0.id == type }?.label ?? type.uppercased()
+    }
+}
+
 struct LiveEvent: Identifiable, Codable, Hashable, Sendable {
     var id: String
     var type: String
@@ -385,4 +521,21 @@ struct LiveStanding: Codable, Hashable, Sendable {
     var position: Int
     var driverId: String
     var gap: String
+    /// Gap to the car directly ahead (e.g. "+0.456"). Race + Sprint only.
+    /// Nil for Practice/Qualifying or fallback fixtures. Synthesized Codable
+    /// uses decodeIfPresent for Optional, so legacy JSON without the key
+    /// continues to decode unchanged.
+    var interval: String? = nil
+    /// Laps completed by this driver in the active session.
+    var lapsCompleted: Int? = nil
+    /// OpenF1 `/v1/stints.compound` for the current/final stint.
+    var tyreCompound: String? = nil
+    /// Derived count from OpenF1 `/v1/pit` rows for this driver.
+    var pitStops: Int? = nil
+    /// Latest OpenF1 `/v1/pit.lap_number` for this driver.
+    var lastPitLap: Int? = nil
+    /// Latest OpenF1 `/v1/pit.lane_duration` for this driver.
+    var lastPitLaneDuration: Double? = nil
+    /// Latest OpenF1 `/v1/pit.stop_duration` for this driver.
+    var lastPitStopDuration: Double? = nil
 }

@@ -1,0 +1,10 @@
+{
+  "year": 1975,
+  "name": "1975 Formula 1 Season",
+  "currentRound": 14,
+  "completedRounds": 14,
+  "totalRounds": 14,
+  "phase": "completed",
+  "sourceId": "f1-official-1975-races",
+  "notes": "Round count is based on Formula1.com race-results rows, not the full future schedule for an in-progress season."
+}

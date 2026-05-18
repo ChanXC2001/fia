@@ -1,0 +1,200 @@
+[
+  {
+    "id": "1950-driver-standings-1-nino-farina",
+    "year": 1950,
+    "driverId": "nino-farina",
+    "position": 1,
+    "points": 30,
+    "sourceId": "f1-official-1950-drivers",
+    "officialTeamName": "Alfa Romeo"
+  },
+  {
+    "id": "1950-driver-standings-2-juan-manuel-fangio",
+    "year": 1950,
+    "driverId": "juan-manuel-fangio",
+    "position": 2,
+    "points": 27,
+    "sourceId": "f1-official-1950-drivers",
+    "officialTeamName": "Alfa Romeo"
+  },
+  {
+    "id": "1950-driver-standings-3-luigi-fagioli",
+    "year": 1950,
+    "driverId": "luigi-fagioli",
+    "position": 3,
+    "points": 24,
+    "sourceId": "f1-official-1950-drivers",
+    "officialTeamName": "Alfa Romeo"
+  },
+  {
+    "id": "1950-driver-standings-4-louis-rosier",
+    "year": 1950,
+    "driverId": "louis-rosier",
+    "position": 4,
+    "points": 13,
+    "sourceId": "f1-official-1950-drivers",
+    "officialTeamName": "Talbot-Lago"
+  },
+  {
+    "id": "1950-driver-standings-5-alberto-ascari",
+    "year": 1950,
+    "driverId": "alberto-ascari",
+    "position": 5,
+    "points": 11,
+    "sourceId": "f1-official-1950-drivers",
+    "officialTeamName": ""
+  },
+  {
+    "id": "1950-driver-standings-6-johnnie-parsons",
+    "year": 1950,
+    "driverId": "johnnie-parsons",
+    "position": 6,
+    "points": 9,
+    "sourceId": "f1-official-1950-drivers",
+    "officialTeamName": "Kurtis Kraft Offenhauser"
+  },
+  {
+    "id": "1950-driver-standings-7-bill-holland",
+    "year": 1950,
+    "driverId": "bill-holland",
+    "position": 7,
+    "points": 6,
+    "sourceId": "f1-official-1950-drivers",
+    "officialTeamName": "Deidt Offenhauser"
+  },
+  {
+    "id": "1950-driver-standings-8-prince-bira",
+    "year": 1950,
+    "driverId": "prince-bira",
+    "position": 8,
+    "points": 5,
+    "sourceId": "f1-official-1950-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1950-driver-standings-9-reg-parnell",
+    "year": 1950,
+    "driverId": "reg-parnell",
+    "position": 9,
+    "points": 4,
+    "sourceId": "f1-official-1950-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1950-driver-standings-9-louis-chiron",
+    "year": 1950,
+    "driverId": "louis-chiron",
+    "position": 9,
+    "points": 4,
+    "sourceId": "f1-official-1950-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1950-driver-standings-9-mauri-rose",
+    "year": 1950,
+    "driverId": "mauri-rose",
+    "position": 9,
+    "points": 4,
+    "sourceId": "f1-official-1950-drivers",
+    "officialTeamName": "Deidt Offenhauser"
+  },
+  {
+    "id": "1950-driver-standings-9-peter-whitehead",
+    "year": 1950,
+    "driverId": "peter-whitehead",
+    "position": 9,
+    "points": 4,
+    "sourceId": "f1-official-1950-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1950-driver-standings-13-yves-giraud-cabantous",
+    "year": 1950,
+    "driverId": "yves-giraud-cabantous",
+    "position": 13,
+    "points": 3,
+    "sourceId": "f1-official-1950-drivers",
+    "officialTeamName": "Talbot-Lago"
+  },
+  {
+    "id": "1950-driver-standings-13-raymond-sommer",
+    "year": 1950,
+    "driverId": "raymond-sommer",
+    "position": 13,
+    "points": 3,
+    "sourceId": "f1-official-1950-drivers",
+    "officialTeamName": "Talbot-Lago"
+  },
+  {
+    "id": "1950-driver-standings-13-cecil-green",
+    "year": 1950,
+    "driverId": "cecil-green",
+    "position": 13,
+    "points": 3,
+    "sourceId": "f1-official-1950-drivers",
+    "officialTeamName": "Kurtis Kraft Offenhauser"
+  },
+  {
+    "id": "1950-driver-standings-13-robert-manzon",
+    "year": 1950,
+    "driverId": "robert-manzon",
+    "position": 13,
+    "points": 3,
+    "sourceId": "f1-official-1950-drivers",
+    "officialTeamName": "Simca-Gordini"
+  },
+  {
+    "id": "1950-driver-standings-13-dorino-serafini",
+    "year": 1950,
+    "driverId": "dorino-serafini",
+    "position": 13,
+    "points": 3,
+    "sourceId": "f1-official-1950-drivers",
+    "officialTeamName": ""
+  },
+  {
+    "id": "1950-driver-standings-13-philippe-etancelin",
+    "year": 1950,
+    "driverId": "philippe-etancelin",
+    "position": 13,
+    "points": 3,
+    "sourceId": "f1-official-1950-drivers",
+    "officialTeamName": ""
+  },
+  {
+    "id": "1950-driver-standings-19-felice-bonetto",
+    "year": 1950,
+    "driverId": "felice-bonetto",
+    "position": 19,
+    "points": 2,
+    "sourceId": "f1-official-1950-drivers",
+    "officialTeamName": "Milano Speluzzi"
+  },
+  {
+    "id": "1950-driver-standings-20-tony-bettenhausen",
+    "year": 1950,
+    "driverId": "tony-bettenhausen",
+    "position": 20,
+    "points": 1,
+    "sourceId": "f1-official-1950-drivers",
+    "officialTeamName": "Deidt Offenhauser"
+  },
+  {
+    "id": "1950-driver-standings-20-joie-chitwood",
+    "year": 1950,
+    "driverId": "joie-chitwood",
+    "position": 20,
+    "points": 1,
+    "sourceId": "f1-official-1950-drivers",
+    "officialTeamName": "Kurtis Kraft Offenhauser"
+  },
+  {
+    "id": "1950-driver-standings-20-eugene-chaboud",
+    "year": 1950,
+    "driverId": "eugene-chaboud",
+    "position": 20,
+    "points": 1,
+    "sourceId": "f1-official-1950-drivers",
+    "officialTeamName": ""
+  }
+]

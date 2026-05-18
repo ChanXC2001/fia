@@ -1,0 +1,101 @@
+[
+  {
+    "id": "1993-constructor-standings-1-williams",
+    "year": 1993,
+    "teamId": "williams",
+    "position": 1,
+    "points": 168,
+    "sourceId": "f1-official-1993-constructors",
+    "officialTeamName": "Williams Renault"
+  },
+  {
+    "id": "1993-constructor-standings-2-mclaren",
+    "year": 1993,
+    "teamId": "mclaren",
+    "position": 2,
+    "points": 84,
+    "sourceId": "f1-official-1993-constructors",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1993-constructor-standings-3-benetton-ford",
+    "year": 1993,
+    "teamId": "benetton-ford",
+    "position": 3,
+    "points": 72,
+    "sourceId": "f1-official-1993-constructors",
+    "officialTeamName": "Benetton Ford"
+  },
+  {
+    "id": "1993-constructor-standings-4-ferrari",
+    "year": 1993,
+    "teamId": "ferrari",
+    "position": 4,
+    "points": 28,
+    "sourceId": "f1-official-1993-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1993-constructor-standings-5-ligier",
+    "year": 1993,
+    "teamId": "ligier",
+    "position": 5,
+    "points": 23,
+    "sourceId": "f1-official-1993-constructors",
+    "officialTeamName": "Ligier Renault"
+  },
+  {
+    "id": "1993-constructor-standings-6-lotus-ford",
+    "year": 1993,
+    "teamId": "lotus-ford",
+    "position": 6,
+    "points": 12,
+    "sourceId": "f1-official-1993-constructors",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1993-constructor-standings-6-sauber",
+    "year": 1993,
+    "teamId": "sauber",
+    "position": 6,
+    "points": 12,
+    "sourceId": "f1-official-1993-constructors",
+    "officialTeamName": "Sauber"
+  },
+  {
+    "id": "1993-constructor-standings-8-minardi-ford",
+    "year": 1993,
+    "teamId": "minardi-ford",
+    "position": 8,
+    "points": 7,
+    "sourceId": "f1-official-1993-constructors",
+    "officialTeamName": "Minardi Ford"
+  },
+  {
+    "id": "1993-constructor-standings-9-footwork-mugen",
+    "year": 1993,
+    "teamId": "footwork-mugen",
+    "position": 9,
+    "points": 4,
+    "sourceId": "f1-official-1993-constructors",
+    "officialTeamName": "Footwork Mugen Honda"
+  },
+  {
+    "id": "1993-constructor-standings-10-larrousse-lamborghini",
+    "year": 1993,
+    "teamId": "larrousse-lamborghini",
+    "position": 10,
+    "points": 3,
+    "sourceId": "f1-official-1993-constructors",
+    "officialTeamName": "Larrousse Lamborghini"
+  },
+  {
+    "id": "1993-constructor-standings-10-jordan-hart",
+    "year": 1993,
+    "teamId": "jordan-hart",
+    "position": 10,
+    "points": 3,
+    "sourceId": "f1-official-1993-constructors",
+    "officialTeamName": "Jordan Hart"
+  }
+]

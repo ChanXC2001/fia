@@ -1,0 +1,191 @@
+[
+  {
+    "id": "1972-driver-standings-1-emerson-fittipaldi",
+    "year": 1972,
+    "driverId": "emerson-fittipaldi",
+    "position": 1,
+    "points": 61,
+    "sourceId": "f1-official-1972-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1972-driver-standings-2-jackie-stewart",
+    "year": 1972,
+    "driverId": "jackie-stewart",
+    "position": 2,
+    "points": 45,
+    "sourceId": "f1-official-1972-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1972-driver-standings-3-denny-hulme",
+    "year": 1972,
+    "driverId": "denny-hulme",
+    "position": 3,
+    "points": 39,
+    "sourceId": "f1-official-1972-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1972-driver-standings-4-jacky-ickx",
+    "year": 1972,
+    "driverId": "jacky-ickx",
+    "position": 4,
+    "points": 27,
+    "sourceId": "f1-official-1972-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1972-driver-standings-5-peter-revson",
+    "year": 1972,
+    "driverId": "peter-revson",
+    "position": 5,
+    "points": 23,
+    "sourceId": "f1-official-1972-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1972-driver-standings-6-francois-cevert",
+    "year": 1972,
+    "driverId": "francois-cevert",
+    "position": 6,
+    "points": 15,
+    "sourceId": "f1-official-1972-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1972-driver-standings-6-clay-regazzoni",
+    "year": 1972,
+    "driverId": "clay-regazzoni",
+    "position": 6,
+    "points": 15,
+    "sourceId": "f1-official-1972-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1972-driver-standings-8-mike-hailwood",
+    "year": 1972,
+    "driverId": "mike-hailwood",
+    "position": 8,
+    "points": 13,
+    "sourceId": "f1-official-1972-drivers",
+    "officialTeamName": "Surtees Ford"
+  },
+  {
+    "id": "1972-driver-standings-9-ronnie-peterson",
+    "year": 1972,
+    "driverId": "ronnie-peterson",
+    "position": 9,
+    "points": 12,
+    "sourceId": "f1-official-1972-drivers",
+    "officialTeamName": "March Ford"
+  },
+  {
+    "id": "1972-driver-standings-9-chris-amon",
+    "year": 1972,
+    "driverId": "chris-amon",
+    "position": 9,
+    "points": 12,
+    "sourceId": "f1-official-1972-drivers",
+    "officialTeamName": "Matra"
+  },
+  {
+    "id": "1972-driver-standings-11-jean-pierre-beltoise",
+    "year": 1972,
+    "driverId": "jean-pierre-beltoise",
+    "position": 11,
+    "points": 9,
+    "sourceId": "f1-official-1972-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1972-driver-standings-12-mario-andretti",
+    "year": 1972,
+    "driverId": "mario-andretti",
+    "position": 12,
+    "points": 4,
+    "sourceId": "f1-official-1972-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1972-driver-standings-12-howden-ganley",
+    "year": 1972,
+    "driverId": "howden-ganley",
+    "position": 12,
+    "points": 4,
+    "sourceId": "f1-official-1972-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1972-driver-standings-12-brian-redman",
+    "year": 1972,
+    "driverId": "brian-redman",
+    "position": 12,
+    "points": 4,
+    "sourceId": "f1-official-1972-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1972-driver-standings-12-graham-hill",
+    "year": 1972,
+    "driverId": "graham-hill",
+    "position": 12,
+    "points": 4,
+    "sourceId": "f1-official-1972-drivers",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1972-driver-standings-16-andrea-de-adamich",
+    "year": 1972,
+    "driverId": "andrea-de-adamich",
+    "position": 16,
+    "points": 3,
+    "sourceId": "f1-official-1972-drivers",
+    "officialTeamName": "Surtees Ford"
+  },
+  {
+    "id": "1972-driver-standings-16-carlos-reutemann",
+    "year": 1972,
+    "driverId": "carlos-reutemann",
+    "position": 16,
+    "points": 3,
+    "sourceId": "f1-official-1972-drivers",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1972-driver-standings-16-carlos-pace",
+    "year": 1972,
+    "driverId": "carlos-pace",
+    "position": 16,
+    "points": 3,
+    "sourceId": "f1-official-1972-drivers",
+    "officialTeamName": "March Ford"
+  },
+  {
+    "id": "1972-driver-standings-19-tim-schenken",
+    "year": 1972,
+    "driverId": "tim-schenken",
+    "position": 19,
+    "points": 2,
+    "sourceId": "f1-official-1972-drivers",
+    "officialTeamName": "Surtees Ford"
+  },
+  {
+    "id": "1972-driver-standings-20-arturo-merzario",
+    "year": 1972,
+    "driverId": "arturo-merzario",
+    "position": 20,
+    "points": 1,
+    "sourceId": "f1-official-1972-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1972-driver-standings-20-peter-gethin",
+    "year": 1972,
+    "driverId": "peter-gethin",
+    "position": 20,
+    "points": 1,
+    "sourceId": "f1-official-1972-drivers",
+    "officialTeamName": "BRM"
+  }
+]

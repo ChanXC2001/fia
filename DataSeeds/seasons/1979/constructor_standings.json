@@ -1,0 +1,110 @@
+[
+  {
+    "id": "1979-constructor-standings-1-ferrari",
+    "year": 1979,
+    "teamId": "ferrari",
+    "position": 1,
+    "points": 113,
+    "sourceId": "f1-official-1979-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1979-constructor-standings-2-williams",
+    "year": 1979,
+    "teamId": "williams",
+    "position": 2,
+    "points": 75,
+    "sourceId": "f1-official-1979-constructors",
+    "officialTeamName": "Williams Ford"
+  },
+  {
+    "id": "1979-constructor-standings-3-ligier-ford",
+    "year": 1979,
+    "teamId": "ligier-ford",
+    "position": 3,
+    "points": 61,
+    "sourceId": "f1-official-1979-constructors",
+    "officialTeamName": "Ligier Ford"
+  },
+  {
+    "id": "1979-constructor-standings-4-lotus-ford",
+    "year": 1979,
+    "teamId": "lotus-ford",
+    "position": 4,
+    "points": 39,
+    "sourceId": "f1-official-1979-constructors",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1979-constructor-standings-5-tyrrell-ford",
+    "year": 1979,
+    "teamId": "tyrrell-ford",
+    "position": 5,
+    "points": 28,
+    "sourceId": "f1-official-1979-constructors",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1979-constructor-standings-6-renault",
+    "year": 1979,
+    "teamId": "renault",
+    "position": 6,
+    "points": 26,
+    "sourceId": "f1-official-1979-constructors",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "1979-constructor-standings-7-mclaren",
+    "year": 1979,
+    "teamId": "mclaren",
+    "position": 7,
+    "points": 15,
+    "sourceId": "f1-official-1979-constructors",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1979-constructor-standings-8-brabham-ford",
+    "year": 1979,
+    "teamId": "brabham-ford",
+    "position": 8,
+    "points": 7,
+    "sourceId": "f1-official-1979-constructors",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1979-constructor-standings-9-arrows-ford",
+    "year": 1979,
+    "teamId": "arrows-ford",
+    "position": 9,
+    "points": 5,
+    "sourceId": "f1-official-1979-constructors",
+    "officialTeamName": "Arrows Ford"
+  },
+  {
+    "id": "1979-constructor-standings-10-shadow-ford",
+    "year": 1979,
+    "teamId": "shadow-ford",
+    "position": 10,
+    "points": 3,
+    "sourceId": "f1-official-1979-constructors",
+    "officialTeamName": "Shadow Ford"
+  },
+  {
+    "id": "1979-constructor-standings-11-ats-ford",
+    "year": 1979,
+    "teamId": "ats-ford",
+    "position": 11,
+    "points": 2,
+    "sourceId": "f1-official-1979-constructors",
+    "officialTeamName": "ATS Ford"
+  },
+  {
+    "id": "1979-constructor-standings-12-fittipaldi-ford",
+    "year": 1979,
+    "teamId": "fittipaldi-ford",
+    "position": 12,
+    "points": 1,
+    "sourceId": "f1-official-1979-constructors",
+    "officialTeamName": "Fittipaldi Ford"
+  }
+]

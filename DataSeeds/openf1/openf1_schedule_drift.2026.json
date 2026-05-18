@@ -1,0 +1,16 @@
+{
+  "phase": "5J-1-openf1-schedule-truth",
+  "generatedAt": "2026-05-15T07:14:45Z",
+  "source": "DataSeeds/openf1/metadata/sessions.2026.json",
+  "year": 2026,
+  "completedBefore": "2026-05-06T00:00:00Z",
+  "toleranceSeconds": 60,
+  "overall": "pass",
+  "changeCounts": {
+    "total": 0,
+    "time": 0,
+    "status": 0
+  },
+  "changes": [],
+  "applied": false
+}

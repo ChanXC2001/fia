@@ -1,0 +1,101 @@
+[
+  {
+    "id": "2002-constructor-standings-1",
+    "year": 2002,
+    "teamId": "ferrari",
+    "position": 1,
+    "points": 221,
+    "sourceId": "f1-official-2002-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2002-constructor-standings-2",
+    "year": 2002,
+    "teamId": "williams",
+    "position": 2,
+    "points": 92,
+    "sourceId": "f1-official-2002-constructors",
+    "officialTeamName": "Williams BMW"
+  },
+  {
+    "id": "2002-constructor-standings-3",
+    "year": 2002,
+    "teamId": "mclaren",
+    "position": 3,
+    "points": 65,
+    "sourceId": "f1-official-2002-constructors",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2002-constructor-standings-4",
+    "year": 2002,
+    "teamId": "renault",
+    "position": 4,
+    "points": 23,
+    "sourceId": "f1-official-2002-constructors",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2002-constructor-standings-5",
+    "year": 2002,
+    "teamId": "sauber",
+    "position": 5,
+    "points": 11,
+    "sourceId": "f1-official-2002-constructors",
+    "officialTeamName": "Sauber Petronas"
+  },
+  {
+    "id": "2002-constructor-standings-6",
+    "year": 2002,
+    "teamId": "jordan",
+    "position": 6,
+    "points": 9,
+    "sourceId": "f1-official-2002-constructors",
+    "officialTeamName": "Jordan Honda"
+  },
+  {
+    "id": "2002-constructor-standings-7",
+    "year": 2002,
+    "teamId": "jaguar-cosworth",
+    "position": 7,
+    "points": 8,
+    "sourceId": "f1-official-2002-constructors",
+    "officialTeamName": "Jaguar Cosworth"
+  },
+  {
+    "id": "2002-constructor-standings-8",
+    "year": 2002,
+    "teamId": "bar",
+    "position": 8,
+    "points": 7,
+    "sourceId": "f1-official-2002-constructors",
+    "officialTeamName": "BAR Honda"
+  },
+  {
+    "id": "2002-constructor-standings-9",
+    "year": 2002,
+    "teamId": "minardi-asiatech",
+    "position": 9,
+    "points": 2,
+    "sourceId": "f1-official-2002-constructors",
+    "officialTeamName": "Minardi Asiatech"
+  },
+  {
+    "id": "2002-constructor-standings-10",
+    "year": 2002,
+    "teamId": "toyota",
+    "position": 10,
+    "points": 2,
+    "sourceId": "f1-official-2002-constructors",
+    "officialTeamName": "Toyota"
+  },
+  {
+    "id": "2002-constructor-standings-11",
+    "year": 2002,
+    "teamId": "arrows-cosworth",
+    "position": 11,
+    "points": 2,
+    "sourceId": "f1-official-2002-constructors",
+    "officialTeamName": "Arrows Cosworth"
+  }
+]

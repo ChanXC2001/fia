@@ -1,0 +1,92 @@
+[
+  {
+    "id": "2005-constructor-standings-1",
+    "year": 2005,
+    "teamId": "renault",
+    "position": 1,
+    "points": 191,
+    "sourceId": "f1-official-2005-constructors",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2005-constructor-standings-2",
+    "year": 2005,
+    "teamId": "mclaren",
+    "position": 2,
+    "points": 182,
+    "sourceId": "f1-official-2005-constructors",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2005-constructor-standings-3",
+    "year": 2005,
+    "teamId": "ferrari",
+    "position": 3,
+    "points": 100,
+    "sourceId": "f1-official-2005-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2005-constructor-standings-4",
+    "year": 2005,
+    "teamId": "toyota",
+    "position": 4,
+    "points": 88,
+    "sourceId": "f1-official-2005-constructors",
+    "officialTeamName": "Toyota"
+  },
+  {
+    "id": "2005-constructor-standings-5",
+    "year": 2005,
+    "teamId": "williams",
+    "position": 5,
+    "points": 66,
+    "sourceId": "f1-official-2005-constructors",
+    "officialTeamName": "Williams BMW"
+  },
+  {
+    "id": "2005-constructor-standings-6",
+    "year": 2005,
+    "teamId": "bar",
+    "position": 6,
+    "points": 38,
+    "sourceId": "f1-official-2005-constructors",
+    "officialTeamName": "BAR Honda"
+  },
+  {
+    "id": "2005-constructor-standings-7",
+    "year": 2005,
+    "teamId": "rbr-cosworth",
+    "position": 7,
+    "points": 34,
+    "sourceId": "f1-official-2005-constructors",
+    "officialTeamName": "RBR Cosworth"
+  },
+  {
+    "id": "2005-constructor-standings-8",
+    "year": 2005,
+    "teamId": "sauber",
+    "position": 8,
+    "points": 20,
+    "sourceId": "f1-official-2005-constructors",
+    "officialTeamName": "Sauber Petronas"
+  },
+  {
+    "id": "2005-constructor-standings-9",
+    "year": 2005,
+    "teamId": "jordan-toyota",
+    "position": 9,
+    "points": 12,
+    "sourceId": "f1-official-2005-constructors",
+    "officialTeamName": "Jordan Toyota"
+  },
+  {
+    "id": "2005-constructor-standings-10",
+    "year": 2005,
+    "teamId": "minardi-cosworth",
+    "position": 10,
+    "points": 7,
+    "sourceId": "f1-official-2005-constructors",
+    "officialTeamName": "Minardi Cosworth"
+  }
+]

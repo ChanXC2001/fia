@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-05-12T14:53:45Z",
+  "phase": "5C-openf1-session-intelligence-import",
+  "years": [
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "selectedSessionKeys": 370,
+  "outputs": {
+    "session_results": "DataSeeds/openf1/normalized/session_results.json",
+    "stints": "DataSeeds/openf1/normalized/stints.json",
+    "starting_grids": "DataSeeds/openf1/normalized/starting_grids.json",
+    "pit_stops": "DataSeeds/openf1/normalized/pit_stops.json",
+    "overtakes": "DataSeeds/openf1/normalized/overtakes.json",
+    "race_control_events": "DataSeeds/openf1/normalized/race_control_events.json",
+    "weather_samples": "DataSeeds/openf1/normalized/weather_samples.json",
+    "session_driver_rosters": "DataSeeds/openf1/normalized/session_driver_rosters.json"
+  },
+  "counts": {
+    "session_results": 7386,
+    "stints": 27984,
+    "starting_grids": 1484,
+    "pit_stops": 1341,
+    "overtakes": 1063,
+    "race_control_events": 7688,
+    "weather_samples": 12989,
+    "session_driver_rosters": 7141
+  }
+}

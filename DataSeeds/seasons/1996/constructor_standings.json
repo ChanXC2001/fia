@@ -1,0 +1,83 @@
+[
+  {
+    "id": "1996-constructor-standings-1-williams",
+    "year": 1996,
+    "teamId": "williams",
+    "position": 1,
+    "points": 175,
+    "sourceId": "f1-official-1996-constructors",
+    "officialTeamName": "Williams Renault"
+  },
+  {
+    "id": "1996-constructor-standings-2-ferrari",
+    "year": 1996,
+    "teamId": "ferrari",
+    "position": 2,
+    "points": 70,
+    "sourceId": "f1-official-1996-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1996-constructor-standings-3-benetton",
+    "year": 1996,
+    "teamId": "benetton",
+    "position": 3,
+    "points": 68,
+    "sourceId": "f1-official-1996-constructors",
+    "officialTeamName": "Benetton Renault"
+  },
+  {
+    "id": "1996-constructor-standings-4-mclaren",
+    "year": 1996,
+    "teamId": "mclaren",
+    "position": 4,
+    "points": 49,
+    "sourceId": "f1-official-1996-constructors",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "1996-constructor-standings-5-jordan-peugeot",
+    "year": 1996,
+    "teamId": "jordan-peugeot",
+    "position": 5,
+    "points": 22,
+    "sourceId": "f1-official-1996-constructors",
+    "officialTeamName": "Jordan Peugeot"
+  },
+  {
+    "id": "1996-constructor-standings-6-ligier-mugen",
+    "year": 1996,
+    "teamId": "ligier-mugen",
+    "position": 6,
+    "points": 15,
+    "sourceId": "f1-official-1996-constructors",
+    "officialTeamName": "Ligier Mugen Honda"
+  },
+  {
+    "id": "1996-constructor-standings-7-sauber",
+    "year": 1996,
+    "teamId": "sauber",
+    "position": 7,
+    "points": 11,
+    "sourceId": "f1-official-1996-constructors",
+    "officialTeamName": "Sauber Ford"
+  },
+  {
+    "id": "1996-constructor-standings-8-tyrrell-yamaha",
+    "year": 1996,
+    "teamId": "tyrrell-yamaha",
+    "position": 8,
+    "points": 5,
+    "sourceId": "f1-official-1996-constructors",
+    "officialTeamName": "Tyrrell Yamaha"
+  },
+  {
+    "id": "1996-constructor-standings-9-footwork-hart",
+    "year": 1996,
+    "teamId": "footwork-hart",
+    "position": 9,
+    "points": 1,
+    "sourceId": "f1-official-1996-constructors",
+    "officialTeamName": "Footwork Hart"
+  }
+]

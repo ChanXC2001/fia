@@ -1,0 +1,56 @@
+[
+  {
+    "id": "1960-constructor-standings-1-cooper-climax",
+    "year": 1960,
+    "teamId": "cooper-climax",
+    "position": 1,
+    "points": 48,
+    "sourceId": "f1-official-1960-constructors",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1960-constructor-standings-2-lotus-climax",
+    "year": 1960,
+    "teamId": "lotus-climax",
+    "position": 2,
+    "points": 34,
+    "sourceId": "f1-official-1960-constructors",
+    "officialTeamName": "Lotus Climax"
+  },
+  {
+    "id": "1960-constructor-standings-3-ferrari",
+    "year": 1960,
+    "teamId": "ferrari",
+    "position": 3,
+    "points": 26,
+    "sourceId": "f1-official-1960-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1960-constructor-standings-4-brm",
+    "year": 1960,
+    "teamId": "brm",
+    "position": 4,
+    "points": 8,
+    "sourceId": "f1-official-1960-constructors",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1960-constructor-standings-5-cooper-maserati",
+    "year": 1960,
+    "teamId": "cooper-maserati",
+    "position": 5,
+    "points": 3,
+    "sourceId": "f1-official-1960-constructors",
+    "officialTeamName": "Cooper Maserati"
+  },
+  {
+    "id": "1960-constructor-standings-5-cooper-castellotti",
+    "year": 1960,
+    "teamId": "cooper-castellotti",
+    "position": 5,
+    "points": 3,
+    "sourceId": "f1-official-1960-constructors",
+    "officialTeamName": "Cooper Castellotti"
+  }
+]

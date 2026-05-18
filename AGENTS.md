@@ -5,7 +5,7 @@
 The Xcode project root is:
 
 ```text
-/Users/xc/Desktop/PITLINE2/PITLINE
+/Users/xc/Desktop/PITLINE/PITLINE
 ```
 
 The app project is:
@@ -31,6 +31,9 @@ Project-local skills live in:
 
 Available PITLINE project skills:
 
+- `pitline-skill-router`: Pick the correct project-local skills for a task and map external skill names to PITLINE equivalents.
+- `pitline-skill-creator`: Create, update, review, or prune project-local skills under `.agents/skills/`.
+- `pitline-development-superpowers`: Deep-analysis-first implementation, task decomposition, tests-first discipline, and build/test/simulator proof.
 - `swiftui-pro`: SwiftUI implementation, review, layout, accessibility, and component guidance.
 - `ios-refactor-architect`: iOS architecture, model, repository, navigation, WidgetKit, ActivityKit, and refactor planning guidance.
 - `xcode-debug-workflow`: Xcode build, simulator, signing, resource, preview, and runtime diagnosis workflow.
@@ -42,6 +45,51 @@ Available PITLINE project skills:
 - `pitline-live-activity-planner`: Live Race UI planning, LiveRaceState, LiveRaceEvent, Dynamic Island and Lock Screen mapping, and current-phase no ActivityKit extension guardrails.
 - `pitline-accessibility-audit`: Dynamic Type, VoiceOver, Reduce Motion, Safe Area, tap targets, accessibility labels, semantic color, and contrast audits.
 - `pitline-build-verification`: Xcode build verification, Preview planning, added-file checks, target membership triage, xcodebuild usage, failure classification, and rollback guidance.
+
+Imported Matt Pocock stable skills:
+
+- `setup-matt-pocock-skills`: Configure the imported engineering skills with this repo's issue tracker, triage labels, and domain docs. Run this before first use of the imported issue, PRD, triage, diagnosis, TDD, architecture, or zoom-out workflows.
+- `diagnose`: Reproduce, minimise, hypothesise, instrument, fix, and regression-test hard bugs or performance regressions.
+- `grill-with-docs`: Stress-test a plan against documented domain language and ADRs.
+- `improve-codebase-architecture`: Find architecture and testability improvements using `CONTEXT.md` and ADRs.
+- `prototype`: Build disposable prototypes for state, data-model, or UI direction checks.
+- `tdd`: Run a red-green-refactor workflow for feature or bug work.
+- `to-issues`: Break a plan, spec, or PRD into independently executable issues.
+- `to-prd`: Convert current context into a PRD for the configured issue tracker.
+- `triage`: Triage issues through a label-driven issue workflow.
+- `zoom-out`: Explain how an unfamiliar code area fits into the larger system.
+- `caveman`: Switch to an ultra-terse communication mode when explicitly requested.
+- `grill-me`: Interview the user deeply to resolve plan or design decisions.
+- `handoff`: Compact current context into a handoff document for another agent.
+- `write-a-skill`: Create generic agent skills. Prefer `pitline-skill-creator` for PITLINE-local skills.
+- `git-guardrails-claude-code`: Configure Claude Code hooks to block destructive git commands.
+- `migrate-to-shoehorn`: Migrate TypeScript test assertions to `@total-typescript/shoehorn`; usually not relevant to this SwiftUI app unless TypeScript tooling is introduced.
+- `scaffold-exercises`: Create course exercise structures; not part of normal PITLINE app work.
+- `setup-pre-commit`: Set up Husky/lint-staged pre-commit hooks; not part of normal PITLINE iOS validation unless the repo adds Node tooling.
+
+Skill-name mapping for common external prompts:
+
+- `Skill Creator` -> `pitline-skill-creator`.
+- `Find Skills` -> `pitline-skill-router`.
+- `Superpowers` / test-driven development -> `pitline-development-superpowers`.
+- `Matt Pocock Skills` / `setup Matt Pocock skills` -> `setup-matt-pocock-skills`.
+- `diagnose`, `tdd`, `triage`, `to-issues`, `to-prd`, `zoom-out` -> use the imported Matt Pocock skill, plus PITLINE-local skills when the work touches SwiftUI, F1 domain, data phases, or build verification.
+- `J Stack`, `frontend master`, `Frontend Design` -> use `swiftui-pro`, `pitline-design-system`, and `f1-app-product-designer` together when the task is PITLINE UI work.
+- Content publishing skills such as `xhs-images`, `markdown-to-html`, social posting, or generic translation are not installed by default. Add them only when the user explicitly asks for PITLINE content-production workflows.
+
+## Agent skills
+
+### Issue tracker
+
+Issues and PRDs are tracked as local Markdown files under `.scratch/<feature-slug>/`. See `Docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Use the default Matt Pocock five-label vocabulary for local Markdown issue status. See `Docs/agents/triage-labels.md`.
+
+### Domain docs
+
+PITLINE is a single-context SwiftUI iOS app; domain docs live at the repo root and under `Docs/`. See `Docs/agents/domain.md`.
 
 ## Build Check
 

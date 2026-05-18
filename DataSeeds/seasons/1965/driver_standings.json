@@ -1,0 +1,146 @@
+[
+  {
+    "id": "1965-driver-standings-1-jim-clark",
+    "year": 1965,
+    "driverId": "jim-clark",
+    "position": 1,
+    "points": 54,
+    "sourceId": "f1-official-1965-drivers",
+    "officialTeamName": "Lotus Climax"
+  },
+  {
+    "id": "1965-driver-standings-2-graham-hill",
+    "year": 1965,
+    "driverId": "graham-hill",
+    "position": 2,
+    "points": 40,
+    "sourceId": "f1-official-1965-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1965-driver-standings-3-jackie-stewart",
+    "year": 1965,
+    "driverId": "jackie-stewart",
+    "position": 3,
+    "points": 33,
+    "sourceId": "f1-official-1965-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1965-driver-standings-4-dan-gurney",
+    "year": 1965,
+    "driverId": "dan-gurney",
+    "position": 4,
+    "points": 25,
+    "sourceId": "f1-official-1965-drivers",
+    "officialTeamName": "Brabham Climax"
+  },
+  {
+    "id": "1965-driver-standings-5-john-surtees",
+    "year": 1965,
+    "driverId": "john-surtees",
+    "position": 5,
+    "points": 17,
+    "sourceId": "f1-official-1965-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1965-driver-standings-6-lorenzo-bandini",
+    "year": 1965,
+    "driverId": "lorenzo-bandini",
+    "position": 6,
+    "points": 13,
+    "sourceId": "f1-official-1965-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1965-driver-standings-7-richie-ginther",
+    "year": 1965,
+    "driverId": "richie-ginther",
+    "position": 7,
+    "points": 11,
+    "sourceId": "f1-official-1965-drivers",
+    "officialTeamName": "Honda"
+  },
+  {
+    "id": "1965-driver-standings-8-mike-spence",
+    "year": 1965,
+    "driverId": "mike-spence",
+    "position": 8,
+    "points": 10,
+    "sourceId": "f1-official-1965-drivers",
+    "officialTeamName": "Lotus Climax"
+  },
+  {
+    "id": "1965-driver-standings-8-bruce-mclaren",
+    "year": 1965,
+    "driverId": "bruce-mclaren",
+    "position": 8,
+    "points": 10,
+    "sourceId": "f1-official-1965-drivers",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1965-driver-standings-10-jack-brabham",
+    "year": 1965,
+    "driverId": "jack-brabham",
+    "position": 10,
+    "points": 9,
+    "sourceId": "f1-official-1965-drivers",
+    "officialTeamName": "Brabham Climax"
+  },
+  {
+    "id": "1965-driver-standings-11-denny-hulme",
+    "year": 1965,
+    "driverId": "denny-hulme",
+    "position": 11,
+    "points": 5,
+    "sourceId": "f1-official-1965-drivers",
+    "officialTeamName": "Brabham Climax"
+  },
+  {
+    "id": "1965-driver-standings-11-jo-siffert",
+    "year": 1965,
+    "driverId": "jo-siffert",
+    "position": 11,
+    "points": 5,
+    "sourceId": "f1-official-1965-drivers",
+    "officialTeamName": "Brabham BRM"
+  },
+  {
+    "id": "1965-driver-standings-13-jochen-rindt",
+    "year": 1965,
+    "driverId": "jochen-rindt",
+    "position": 13,
+    "points": 4,
+    "sourceId": "f1-official-1965-drivers",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1965-driver-standings-14-pedro-rodriguez",
+    "year": 1965,
+    "driverId": "pedro-rodriguez",
+    "position": 14,
+    "points": 2,
+    "sourceId": "f1-official-1965-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1965-driver-standings-14-ronnie-bucknum",
+    "year": 1965,
+    "driverId": "ronnie-bucknum",
+    "position": 14,
+    "points": 2,
+    "sourceId": "f1-official-1965-drivers",
+    "officialTeamName": "Honda"
+  },
+  {
+    "id": "1965-driver-standings-14-richard-attwood",
+    "year": 1965,
+    "driverId": "richard-attwood",
+    "position": 14,
+    "points": 2,
+    "sourceId": "f1-official-1965-drivers",
+    "officialTeamName": "Lotus BRM"
+  }
+]

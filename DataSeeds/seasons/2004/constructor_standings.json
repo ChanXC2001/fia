@@ -1,0 +1,92 @@
+[
+  {
+    "id": "2004-constructor-standings-1",
+    "year": 2004,
+    "teamId": "ferrari",
+    "position": 1,
+    "points": 262,
+    "sourceId": "f1-official-2004-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2004-constructor-standings-2",
+    "year": 2004,
+    "teamId": "bar",
+    "position": 2,
+    "points": 119,
+    "sourceId": "f1-official-2004-constructors",
+    "officialTeamName": "BAR Honda"
+  },
+  {
+    "id": "2004-constructor-standings-3",
+    "year": 2004,
+    "teamId": "renault",
+    "position": 3,
+    "points": 105,
+    "sourceId": "f1-official-2004-constructors",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2004-constructor-standings-4",
+    "year": 2004,
+    "teamId": "williams",
+    "position": 4,
+    "points": 88,
+    "sourceId": "f1-official-2004-constructors",
+    "officialTeamName": "Williams BMW"
+  },
+  {
+    "id": "2004-constructor-standings-5",
+    "year": 2004,
+    "teamId": "mclaren",
+    "position": 5,
+    "points": 69,
+    "sourceId": "f1-official-2004-constructors",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2004-constructor-standings-6",
+    "year": 2004,
+    "teamId": "sauber",
+    "position": 6,
+    "points": 34,
+    "sourceId": "f1-official-2004-constructors",
+    "officialTeamName": "Sauber Petronas"
+  },
+  {
+    "id": "2004-constructor-standings-7",
+    "year": 2004,
+    "teamId": "jaguar-cosworth",
+    "position": 7,
+    "points": 10,
+    "sourceId": "f1-official-2004-constructors",
+    "officialTeamName": "Jaguar Cosworth"
+  },
+  {
+    "id": "2004-constructor-standings-8",
+    "year": 2004,
+    "teamId": "toyota",
+    "position": 8,
+    "points": 9,
+    "sourceId": "f1-official-2004-constructors",
+    "officialTeamName": "Toyota"
+  },
+  {
+    "id": "2004-constructor-standings-9",
+    "year": 2004,
+    "teamId": "jordan-ford",
+    "position": 9,
+    "points": 5,
+    "sourceId": "f1-official-2004-constructors",
+    "officialTeamName": "Jordan Ford"
+  },
+  {
+    "id": "2004-constructor-standings-10",
+    "year": 2004,
+    "teamId": "minardi-cosworth",
+    "position": 10,
+    "points": 1,
+    "sourceId": "f1-official-2004-constructors",
+    "officialTeamName": "Minardi Cosworth"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "output": "DataSeeds/build/PitlineArchive.seed.sqlite",
+  "counts": {
+    "data_sources": 1853,
+    "drivers": 137,
+    "teams": 50,
+    "circuits": 40,
+    "seasons": 26,
+    "team_season_identities": 273,
+    "driver_team_seasons": 602,
+    "race_weekends": 508,
+    "race_sessions": 758,
+    "race_results": 10226,
+    "openf1_race_results_backfill": 0,
+    "qualifying_results": 8424,
+    "sprint_results": 523,
+    "driver_season_standings": 602,
+    "constructor_season_standings": 273,
+    "circuit_lap_records_backfilled": 31,
+    "openf1_session_driver_rosters": 13086,
+    "openf1_session_results": 13351,
+    "openf1_stints": 27963,
+    "openf1_starting_grids": 1484,
+    "openf1_race_control_events": 6770,
+    "openf1_weather_samples": 11691
+  },
+  "foreignKeyErrors": []
+}

@@ -1,0 +1,200 @@
+[
+  {
+    "id": "1993-driver-standings-1-alain-prost",
+    "year": 1993,
+    "driverId": "alain-prost",
+    "position": 1,
+    "points": 99,
+    "sourceId": "f1-official-1993-drivers",
+    "officialTeamName": "Williams Renault"
+  },
+  {
+    "id": "1993-driver-standings-2-ayrton-senna",
+    "year": 1993,
+    "driverId": "ayrton-senna",
+    "position": 2,
+    "points": 73,
+    "sourceId": "f1-official-1993-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1993-driver-standings-3-damon-hill",
+    "year": 1993,
+    "driverId": "damon-hill",
+    "position": 3,
+    "points": 69,
+    "sourceId": "f1-official-1993-drivers",
+    "officialTeamName": "Williams Renault"
+  },
+  {
+    "id": "1993-driver-standings-4-michael-schumacher",
+    "year": 1993,
+    "driverId": "michael-schumacher",
+    "position": 4,
+    "points": 52,
+    "sourceId": "f1-official-1993-drivers",
+    "officialTeamName": "Benetton Ford"
+  },
+  {
+    "id": "1993-driver-standings-5-riccardo-patrese",
+    "year": 1993,
+    "driverId": "riccardo-patrese",
+    "position": 5,
+    "points": 20,
+    "sourceId": "f1-official-1993-drivers",
+    "officialTeamName": "Benetton Ford"
+  },
+  {
+    "id": "1993-driver-standings-6-jean-alesi",
+    "year": 1993,
+    "driverId": "jean-alesi",
+    "position": 6,
+    "points": 16,
+    "sourceId": "f1-official-1993-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1993-driver-standings-7-martin-brundle",
+    "year": 1993,
+    "driverId": "martin-brundle",
+    "position": 7,
+    "points": 13,
+    "sourceId": "f1-official-1993-drivers",
+    "officialTeamName": "Ligier Renault"
+  },
+  {
+    "id": "1993-driver-standings-8-gerhard-berger",
+    "year": 1993,
+    "driverId": "gerhard-berger",
+    "position": 8,
+    "points": 12,
+    "sourceId": "f1-official-1993-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1993-driver-standings-9-johnny-herbert",
+    "year": 1993,
+    "driverId": "johnny-herbert",
+    "position": 9,
+    "points": 11,
+    "sourceId": "f1-official-1993-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1993-driver-standings-10-mark-blundell",
+    "year": 1993,
+    "driverId": "mark-blundell",
+    "position": 10,
+    "points": 10,
+    "sourceId": "f1-official-1993-drivers",
+    "officialTeamName": "Ligier Renault"
+  },
+  {
+    "id": "1993-driver-standings-11-michael-andretti",
+    "year": 1993,
+    "driverId": "michael-andretti",
+    "position": 11,
+    "points": 7,
+    "sourceId": "f1-official-1993-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1993-driver-standings-12-karl-wendlinger",
+    "year": 1993,
+    "driverId": "karl-wendlinger",
+    "position": 12,
+    "points": 7,
+    "sourceId": "f1-official-1993-drivers",
+    "officialTeamName": "Sauber"
+  },
+  {
+    "id": "1993-driver-standings-13-christian-fittipaldi",
+    "year": 1993,
+    "driverId": "christian-fittipaldi",
+    "position": 13,
+    "points": 5,
+    "sourceId": "f1-official-1993-drivers",
+    "officialTeamName": "Minardi Ford"
+  },
+  {
+    "id": "1993-driver-standings-13-jyrki-jarvilehto",
+    "year": 1993,
+    "driverId": "jyrki-jarvilehto",
+    "position": 13,
+    "points": 5,
+    "sourceId": "f1-official-1993-drivers",
+    "officialTeamName": "Sauber"
+  },
+  {
+    "id": "1993-driver-standings-15-mika-hakkinen",
+    "year": 1993,
+    "driverId": "mika-hakkinen",
+    "position": 15,
+    "points": 4,
+    "sourceId": "f1-official-1993-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1993-driver-standings-16-derek-warwick",
+    "year": 1993,
+    "driverId": "derek-warwick",
+    "position": 16,
+    "points": 4,
+    "sourceId": "f1-official-1993-drivers",
+    "officialTeamName": "Footwork Mugen Honda"
+  },
+  {
+    "id": "1993-driver-standings-17-philippe-alliot",
+    "year": 1993,
+    "driverId": "philippe-alliot",
+    "position": 17,
+    "points": 2,
+    "sourceId": "f1-official-1993-drivers",
+    "officialTeamName": "Larrousse Lamborghini"
+  },
+  {
+    "id": "1993-driver-standings-17-rubens-barrichello",
+    "year": 1993,
+    "driverId": "rubens-barrichello",
+    "position": 17,
+    "points": 2,
+    "sourceId": "f1-official-1993-drivers",
+    "officialTeamName": "Jordan Hart"
+  },
+  {
+    "id": "1993-driver-standings-19-fabrizio-barbazza",
+    "year": 1993,
+    "driverId": "fabrizio-barbazza",
+    "position": 19,
+    "points": 2,
+    "sourceId": "f1-official-1993-drivers",
+    "officialTeamName": "Minardi Ford"
+  },
+  {
+    "id": "1993-driver-standings-20-alessandro-zanardi",
+    "year": 1993,
+    "driverId": "alessandro-zanardi",
+    "position": 20,
+    "points": 1,
+    "sourceId": "f1-official-1993-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1993-driver-standings-20-erik-comas",
+    "year": 1993,
+    "driverId": "erik-comas",
+    "position": 20,
+    "points": 1,
+    "sourceId": "f1-official-1993-drivers",
+    "officialTeamName": "Larrousse Lamborghini"
+  },
+  {
+    "id": "1993-driver-standings-20-eddie-irvine",
+    "year": 1993,
+    "driverId": "eddie-irvine",
+    "position": 20,
+    "points": 1,
+    "sourceId": "f1-official-1993-drivers",
+    "officialTeamName": "Jordan Hart"
+  }
+]

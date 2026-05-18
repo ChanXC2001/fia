@@ -1,0 +1,191 @@
+[
+  {
+    "id": "1958-driver-standings-1-mike-hawthorn",
+    "year": 1958,
+    "driverId": "mike-hawthorn",
+    "position": 1,
+    "points": 42,
+    "sourceId": "f1-official-1958-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1958-driver-standings-2-stirling-moss",
+    "year": 1958,
+    "driverId": "stirling-moss",
+    "position": 2,
+    "points": 41,
+    "sourceId": "f1-official-1958-drivers",
+    "officialTeamName": "Vanwall"
+  },
+  {
+    "id": "1958-driver-standings-3-tony-brooks",
+    "year": 1958,
+    "driverId": "tony-brooks",
+    "position": 3,
+    "points": 24,
+    "sourceId": "f1-official-1958-drivers",
+    "officialTeamName": "Vanwall"
+  },
+  {
+    "id": "1958-driver-standings-4-roy-salvadori",
+    "year": 1958,
+    "driverId": "roy-salvadori",
+    "position": 4,
+    "points": 15,
+    "sourceId": "f1-official-1958-drivers",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1958-driver-standings-5-peter-collins",
+    "year": 1958,
+    "driverId": "peter-collins",
+    "position": 5,
+    "points": 14,
+    "sourceId": "f1-official-1958-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1958-driver-standings-5-harry-schell",
+    "year": 1958,
+    "driverId": "harry-schell",
+    "position": 5,
+    "points": 14,
+    "sourceId": "f1-official-1958-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1958-driver-standings-7-maurice-trintignant",
+    "year": 1958,
+    "driverId": "maurice-trintignant",
+    "position": 7,
+    "points": 12,
+    "sourceId": "f1-official-1958-drivers",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1958-driver-standings-7-luigi-musso",
+    "year": 1958,
+    "driverId": "luigi-musso",
+    "position": 7,
+    "points": 12,
+    "sourceId": "f1-official-1958-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1958-driver-standings-9-stuart-lewis-evans",
+    "year": 1958,
+    "driverId": "stuart-lewis-evans",
+    "position": 9,
+    "points": 11,
+    "sourceId": "f1-official-1958-drivers",
+    "officialTeamName": "Vanwall"
+  },
+  {
+    "id": "1958-driver-standings-10-phil-hill",
+    "year": 1958,
+    "driverId": "phil-hill",
+    "position": 10,
+    "points": 9,
+    "sourceId": "f1-official-1958-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1958-driver-standings-10-jean-behra",
+    "year": 1958,
+    "driverId": "jean-behra",
+    "position": 10,
+    "points": 9,
+    "sourceId": "f1-official-1958-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1958-driver-standings-10-wolfgang-von-trips",
+    "year": 1958,
+    "driverId": "wolfgang-von-trips",
+    "position": 10,
+    "points": 9,
+    "sourceId": "f1-official-1958-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1958-driver-standings-13-jimmy-bryan",
+    "year": 1958,
+    "driverId": "jimmy-bryan",
+    "position": 13,
+    "points": 8,
+    "sourceId": "f1-official-1958-drivers",
+    "officialTeamName": "Epperly Offenhauser"
+  },
+  {
+    "id": "1958-driver-standings-14-juan-manuel-fangio",
+    "year": 1958,
+    "driverId": "juan-manuel-fangio",
+    "position": 14,
+    "points": 7,
+    "sourceId": "f1-official-1958-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1958-driver-standings-15-george-amick",
+    "year": 1958,
+    "driverId": "george-amick",
+    "position": 15,
+    "points": 6,
+    "sourceId": "f1-official-1958-drivers",
+    "officialTeamName": "Epperly Offenhauser"
+  },
+  {
+    "id": "1958-driver-standings-16-tony-bettenhausen",
+    "year": 1958,
+    "driverId": "tony-bettenhausen",
+    "position": 16,
+    "points": 4,
+    "sourceId": "f1-official-1958-drivers",
+    "officialTeamName": "Epperly Offenhauser"
+  },
+  {
+    "id": "1958-driver-standings-16-johnny-boyd",
+    "year": 1958,
+    "driverId": "johnny-boyd",
+    "position": 16,
+    "points": 4,
+    "sourceId": "f1-official-1958-drivers",
+    "officialTeamName": "Kurtis Kraft Offenhauser"
+  },
+  {
+    "id": "1958-driver-standings-18-jack-brabham",
+    "year": 1958,
+    "driverId": "jack-brabham",
+    "position": 18,
+    "points": 3,
+    "sourceId": "f1-official-1958-drivers",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1958-driver-standings-18-cliff-allison",
+    "year": 1958,
+    "driverId": "cliff-allison",
+    "position": 18,
+    "points": 3,
+    "sourceId": "f1-official-1958-drivers",
+    "officialTeamName": "Lotus Climax"
+  },
+  {
+    "id": "1958-driver-standings-18-jo-bonnier",
+    "year": 1958,
+    "driverId": "jo-bonnier",
+    "position": 18,
+    "points": 3,
+    "sourceId": "f1-official-1958-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1958-driver-standings-21-jim-rathmann",
+    "year": 1958,
+    "driverId": "jim-rathmann",
+    "position": 21,
+    "points": 2,
+    "sourceId": "f1-official-1958-drivers",
+    "officialTeamName": "Epperly Offenhauser"
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "1966-constructor-standings-1-brabham-repco",
+    "year": 1966,
+    "teamId": "brabham-repco",
+    "position": 1,
+    "points": 42,
+    "sourceId": "f1-official-1966-constructors",
+    "officialTeamName": "Brabham Repco"
+  },
+  {
+    "id": "1966-constructor-standings-2-ferrari",
+    "year": 1966,
+    "teamId": "ferrari",
+    "position": 2,
+    "points": 31,
+    "sourceId": "f1-official-1966-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1966-constructor-standings-3-cooper-maserati",
+    "year": 1966,
+    "teamId": "cooper-maserati",
+    "position": 3,
+    "points": 30,
+    "sourceId": "f1-official-1966-constructors",
+    "officialTeamName": "Cooper Maserati"
+  },
+  {
+    "id": "1966-constructor-standings-4-brm",
+    "year": 1966,
+    "teamId": "brm",
+    "position": 4,
+    "points": 22,
+    "sourceId": "f1-official-1966-constructors",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1966-constructor-standings-5-lotus-brm",
+    "year": 1966,
+    "teamId": "lotus-brm",
+    "position": 5,
+    "points": 13,
+    "sourceId": "f1-official-1966-constructors",
+    "officialTeamName": "Lotus BRM"
+  },
+  {
+    "id": "1966-constructor-standings-6-lotus-climax",
+    "year": 1966,
+    "teamId": "lotus-climax",
+    "position": 6,
+    "points": 8,
+    "sourceId": "f1-official-1966-constructors",
+    "officialTeamName": "Lotus Climax"
+  },
+  {
+    "id": "1966-constructor-standings-7-eagle-climax",
+    "year": 1966,
+    "teamId": "eagle-climax",
+    "position": 7,
+    "points": 4,
+    "sourceId": "f1-official-1966-constructors",
+    "officialTeamName": "Eagle Climax"
+  },
+  {
+    "id": "1966-constructor-standings-8-honda",
+    "year": 1966,
+    "teamId": "honda",
+    "position": 8,
+    "points": 3,
+    "sourceId": "f1-official-1966-constructors",
+    "officialTeamName": "Honda"
+  },
+  {
+    "id": "1966-constructor-standings-9-mclaren",
+    "year": 1966,
+    "teamId": "mclaren",
+    "position": 9,
+    "points": 2,
+    "sourceId": "f1-official-1966-constructors",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1966-constructor-standings-10-brabham-brm",
+    "year": 1966,
+    "teamId": "brabham-brm",
+    "position": 10,
+    "points": 1,
+    "sourceId": "f1-official-1966-constructors",
+    "officialTeamName": "Brabham BRM"
+  },
+  {
+    "id": "1966-constructor-standings-10-mclaren",
+    "year": 1966,
+    "teamId": "mclaren",
+    "position": 10,
+    "points": 1,
+    "sourceId": "f1-official-1966-constructors",
+    "officialTeamName": "McLaren Serenissima"
+  },
+  {
+    "id": "1966-constructor-standings-10-brabham-climax",
+    "year": 1966,
+    "teamId": "brabham-climax",
+    "position": 10,
+    "points": 1,
+    "sourceId": "f1-official-1966-constructors",
+    "officialTeamName": "Brabham Climax"
+  }
+]

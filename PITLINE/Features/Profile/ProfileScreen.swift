@@ -9,6 +9,8 @@ struct ProfileScreen: View {
     @State private var raceReminder = true
     @State private var liveActivityPreview = true
     @State private var showSeasonPicker = false
+    @State private var picksStore = PicksLocalStore()
+    @State private var ratingsStore = PostRaceRatingLocalStore()
 
     var body: some View {
         ScrollAwareScreen(tab: .profile) {
@@ -41,6 +43,21 @@ struct ProfileScreen: View {
                     .padding(.horizontal, PTSpacing.screenEdge)
                 }
 
+                ProfilePicksSection(
+                    participatedCount: picksStore.participatedRaceCount,
+                    latestTitle: latestPredictionTitle,
+                    nextRace: store.nextRace,
+                    onOpen: openPicks
+                )
+                .padding(.horizontal, PTSpacing.screenEdge)
+
+                ProfilePostRaceRatingsSection(
+                    ratedCount: ratingsStore.ratedRaceCount,
+                    latestTitle: latestRatingTitle,
+                    onOpen: openLatestRating
+                )
+                .padding(.horizontal, PTSpacing.screenEdge)
+
                 PreferenceListSection(
                     nextRace: store.nextRace,
                     favoriteDriver: store.favoriteDriver,
@@ -61,6 +78,39 @@ struct ProfileScreen: View {
             SeasonPickerSheet()
                 .environment(store)
         }
+        .onAppear {
+            picksStore.reload()
+            ratingsStore.reload()
+        }
+    }
+
+    private var latestPredictionTitle: String {
+        guard let latest = picksStore.latestPrediction else { return "暂无提交" }
+        return store.repository.findRace(latest.raceId)?.name ?? "最近预测"
+    }
+
+    private func openPicks() {
+        guard let race = store.nextRace else {
+            openDestination(.featurePlaceholder(.predictions))
+            return
+        }
+        openDestination(.picksPrediction(year: store.selectedSeason, raceId: race.id))
+    }
+
+    private var latestRatingTitle: String {
+        guard let latest = ratingsStore.latestRating else { return "暂无提交" }
+        let repository: PitlineRepositoryProtocol = latest.seasonYear == store.snapshot.season.year
+            ? store.repository
+            : LocalRepository(targetYear: latest.seasonYear)
+        return repository.findRace(latest.raceId)?.name ?? "最近评分"
+    }
+
+    private func openLatestRating() {
+        guard let latest = ratingsStore.latestRating else {
+            openDestination(.featurePlaceholder(.postRaceRatings))
+            return
+        }
+        openDestination(.postRaceRating(year: latest.seasonYear, raceId: latest.raceId))
     }
 }
 
@@ -70,12 +120,55 @@ private struct SeasonArchiveSection: View {
     var onOpen: () -> Void
 
     var body: some View {
-        DetailSectionCard(title: "归档赛季", meta: "Archive") {
+        DetailSectionCard(title: "归档赛季", meta: "本地档案") {
             ProfileActionRow(
                 systemImage: "books.vertical.fill",
                 title: "切换归档赛季",
-                subtitle: "当前 \(currentYear) · 共 \(availableYears) 个赛季可用",
+                    subtitle: "当前 \(PitlineDisplayLocalizer.year(currentYear)) · 共 \(availableYears) 个赛季可用",
                 trailing: "选择",
+                action: onOpen
+            )
+        }
+    }
+}
+
+private struct ProfilePicksSection: View {
+    var participatedCount: Int
+    var latestTitle: String
+    var nextRace: Race?
+    var onOpen: () -> Void
+
+    var body: some View {
+        DetailSectionCard(title: "我的预测", meta: "本地模式") {
+            ProfileActionRow(
+                systemImage: "checkmark.seal.fill",
+                title: "PITLINE Picks",
+                subtitle: subtitle,
+                trailing: nextRace == nil ? "暂无" : "打开",
+                action: onOpen
+            )
+        }
+    }
+
+    private var subtitle: String {
+        let base = "本地模式 · 已参与 \(participatedCount) 场 · 最近 \(latestTitle)"
+        guard let nextRace else { return base }
+        return "\(base) · 下一站 \(nextRace.name)"
+    }
+}
+
+private struct ProfilePostRaceRatingsSection: View {
+    var ratedCount: Int
+    var latestTitle: String
+    var onOpen: () -> Void
+
+    var body: some View {
+        DetailSectionCard(title: "赛后评分", meta: "本地模式") {
+            ProfileActionRow(
+                systemImage: "star.bubble.fill",
+                title: "Fan Review",
+                subtitle: "本地模式 · 已评价 \(ratedCount) 场 · 最近 \(latestTitle)",
+                trailing: ratedCount == 0 ? "暂无" : "打开",
                 action: onOpen
             )
         }
@@ -108,7 +201,7 @@ private struct ProfileIdentityHeader: View {
                     .font(PTFont.footnote)
                     .foregroundStyle(PTColor.textSecondary)
                     .lineLimit(1)
-                Text("\(season.year) 赛季 · 第 \(season.currentRound) 轮")
+                Text(verbatim: "\(PitlineDisplayLocalizer.seasonLabel(season.year)) · 第 \(season.currentRound) 轮")
                     .font(PTFont.caption)
                     .foregroundStyle(PTColor.primary)
                     .padding(.horizontal, 10)
@@ -119,7 +212,7 @@ private struct ProfileIdentityHeader: View {
             Spacer(minLength: 0)
         }
         .accessibilityElement(children: .combine)
-        .accessibilityLabel("\(user.name)，\(user.handle)，\(season.year) 赛季第 \(season.currentRound) 轮")
+        .accessibilityLabel(Text(verbatim: "\(user.name)，\(user.handle)，\(PitlineDisplayLocalizer.seasonLabel(season.year))第 \(season.currentRound) 轮"))
     }
 }
 
@@ -130,7 +223,7 @@ private struct FavoriteFocusSection: View {
     var onTeamOpen: () -> Void
 
     var body: some View {
-        DetailSectionCard(title: "当前关注", meta: "Favorite") {
+        DetailSectionCard(title: "当前关注", meta: "已收藏") {
             VStack(spacing: 0) {
                 StoreListRow(
                     title: driver.name,
@@ -139,14 +232,14 @@ private struct FavoriteFocusSection: View {
                     trailingTitle: "查看",
                     action: onDriverOpen
                 ) {
-                    DriverAsset(team: team, size: .medium)
+                    DriverAsset(team: team, driver: driver, size: .medium)
                 }
 
                 Divider().padding(.leading, 70)
 
                 StoreListRow(
                     title: team.name,
-                    subtitle: "\(team.country) · \(team.code)",
+                    subtitle: team.displayCountryAndCode,
                     meta: "车队榜 P\(team.rank) · \(team.points) 分",
                     trailingTitle: "车队",
                     action: onTeamOpen
@@ -169,7 +262,7 @@ private struct PreferenceListSection: View {
     var openStandings: () -> Void
 
     var body: some View {
-        DetailSectionCard(title: "偏好与设备", meta: "Local") {
+        DetailSectionCard(title: "偏好与设备", meta: "本机设置") {
             VStack(spacing: 0) {
                 ProfileActionRow(
                     systemImage: "square.grid.2x2.fill",

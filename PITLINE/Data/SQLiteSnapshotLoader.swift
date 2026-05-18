@@ -77,9 +77,20 @@ struct SQLiteSnapshotLoader {
             SELECT t.id,
                    c.position,
                    t.display_name_zh,
+                   t.full_name,
                    t.short_name,
                    t.code,
                    t.country,
+                   t.base_location,
+                   t.logo_url,
+                   t.logo_asset,
+                   t.profile_url,
+                   t.wikipedia_url,
+                   tsi.chassis_name,
+                   tsi.engine_name,
+                   tsi.team_principal,
+                   tsi.technical_chief,
+                   tsi.first_team_entry,
                    COALESCE(tsi.primary_color, t.primary_color) AS color,
                    COALESCE(tsi.accent_color, t.accent_color) AS accent,
                    c.points,
@@ -101,14 +112,25 @@ struct SQLiteSnapshotLoader {
                 id: id,
                 rank: rank,
                 name: name,
-                shortName: row.text(3) ?? name,
-                code: row.text(4) ?? "",
-                country: row.text(5) ?? "",
-                color: row.text(6) ?? "#000000",
-                accent: row.text(7) ?? "#000000",
-                points: Int(row.double(8) ?? 0),
-                wins: row.int(9) ?? 0,
-                podiums: row.int(10) ?? 0,
+                fullName: row.text(3),
+                shortName: row.text(4) ?? name,
+                code: row.text(5) ?? "",
+                country: row.text(6) ?? "",
+                baseLocation: row.text(7),
+                logoUrl: row.text(8),
+                logoAsset: row.text(9),
+                profileUrl: row.text(10),
+                wikipediaUrl: row.text(11),
+                chassisName: row.text(12),
+                engineName: row.text(13),
+                teamPrincipal: row.text(14),
+                technicalChief: row.text(15),
+                firstTeamEntry: row.int(16),
+                color: row.text(17) ?? "#000000",
+                accent: row.text(18) ?? "#000000",
+                points: Int(row.double(19) ?? 0),
+                wins: row.int(20) ?? 0,
+                podiums: row.int(21) ?? 0,
                 trend: 0,
                 recent: []
             )
@@ -117,8 +139,15 @@ struct SQLiteSnapshotLoader {
 
     // MARK: - Drivers
 
+    private struct DriverTrendData {
+        var seasonPoints: [Int]
+        var recent: [String]
+    }
+
     private func loadDrivers(year: Int, teamLookup: [String: Team]) -> [Driver] {
-        connection.query(
+        let trendData = loadDriverTrendData(year: year)
+
+        return connection.query(
             """
             SELECT d.id,
                    s.position,
@@ -127,6 +156,12 @@ struct SQLiteSnapshotLoader {
                    d.display_name_en,
                    d.code,
                    d.nationality,
+                   d.date_of_birth,
+                   d.birth_place,
+                   d.headshot_url,
+                   d.headshot_asset,
+                   d.profile_url,
+                   d.wikipedia_url,
                    dts.team_id,
                    s.points,
                    s.wins,
@@ -146,7 +181,7 @@ struct SQLiteSnapshotLoader {
                   let rank = row.int(1),
                   let name = row.text(3),
                   let latin = row.text(4) else { return nil }
-            let teamId = row.text(7) ?? teamLookup.values.first?.id ?? ""
+            let teamId = row.text(13) ?? teamLookup.values.first?.id ?? ""
             return Driver(
                 id: id,
                 rank: rank,
@@ -156,16 +191,85 @@ struct SQLiteSnapshotLoader {
                 code: row.text(5) ?? "",
                 nationality: row.text(6) ?? "",
                 teamId: teamId,
-                points: Int(row.double(8) ?? 0),
-                wins: row.int(9) ?? 0,
-                podiums: row.int(10) ?? 0,
-                poles: row.int(11) ?? 0,
-                dnfs: row.int(12) ?? 0,
+                dateOfBirth: row.text(7),
+                birthPlace: row.text(8),
+                headshotUrl: row.text(9),
+                headshotAsset: row.text(10),
+                profileUrl: row.text(11),
+                wikipediaUrl: row.text(12),
+                points: Int(row.double(14) ?? 0),
+                wins: row.int(15) ?? 0,
+                podiums: row.int(16) ?? 0,
+                poles: row.int(17) ?? 0,
+                dnfs: row.int(18) ?? 0,
                 trend: 0,
-                seasonPoints: [],
-                recent: []
+                seasonPoints: trendData[id]?.seasonPoints ?? [],
+                recent: trendData[id]?.recent ?? []
             )
         }.compactMap { $0 }
+    }
+
+    private func loadDriverTrendData(year: Int) -> [String: DriverTrendData] {
+        var cumulativeTotals: [String: Double] = [:]
+        var seasonPoints: [String: [Int]] = [:]
+
+        _ = connection.query(
+            """
+            SELECT rr.driver_id,
+                   rw.round,
+                   COALESCE(rr.points, 0) + COALESCE(sr.points, 0) AS round_points
+            FROM race_weekends rw
+            JOIN race_results rr
+              ON rr.race_weekend_id = rw.id
+            LEFT JOIN sprint_results sr
+              ON sr.race_weekend_id = rw.id AND sr.driver_id = rr.driver_id
+            WHERE rw.year = ? AND rw.status = 'done'
+            ORDER BY rw.round ASC, rr.driver_id ASC
+            """,
+            bind: [.int(year)]
+        ) { row -> Void in
+            guard let driverId = row.text(0) else { return }
+            let total = (cumulativeTotals[driverId] ?? 0) + (row.double(2) ?? 0)
+            cumulativeTotals[driverId] = total
+            seasonPoints[driverId, default: []].append(Int(total.rounded()))
+        }
+
+        var recentByDriver: [String: [String]] = [:]
+        _ = connection.query(
+            """
+            SELECT rr.driver_id,
+                   rr.classified_position,
+                   rr.status
+            FROM race_results rr
+            JOIN race_weekends rw ON rw.id = rr.race_weekend_id
+            WHERE rw.year = ?
+            ORDER BY rr.driver_id ASC, rw.round DESC
+            """,
+            bind: [.int(year)]
+        ) { row -> Void in
+            guard let driverId = row.text(0),
+                  (recentByDriver[driverId]?.count ?? 0) < 5 else {
+                return
+            }
+
+            if let position = row.int(1) {
+                recentByDriver[driverId, default: []].append("P\(position)")
+            } else if let status = row.text(2), !status.isEmpty {
+                recentByDriver[driverId, default: []].append(status)
+            }
+        }
+
+        let driverIds = Set(seasonPoints.keys).union(recentByDriver.keys)
+        return Dictionary(uniqueKeysWithValues: driverIds.map { driverId in
+            let recent = Array((recentByDriver[driverId] ?? []).reversed())
+            return (
+                driverId,
+                DriverTrendData(
+                    seasonPoints: seasonPoints[driverId] ?? [],
+                    recent: recent
+                )
+            )
+        })
     }
 
     // MARK: - Races
@@ -180,7 +284,9 @@ struct SQLiteSnapshotLoader {
                    rw.country_code,
                    rw.grand_prix_name_zh,
                    rw.grand_prix_name_en,
+                   c.id,
                    c.display_name_zh,
+                   c.display_name_en,
                    c.city,
                    c.country,
                    rw.weekend_start_at,
@@ -189,8 +295,16 @@ struct SQLiteSnapshotLoader {
                    rw.time_zone_identifier,
                    c.length_km,
                    c.race_laps,
+                   c.corners,
+                   c.first_grand_prix_year,
+                   c.race_distance_km,
+                   c.lap_record,
+                   c.latitude,
+                   c.longitude,
                    c.track_map_path,
-                   c.track_map_view_box
+                   c.track_map_asset,
+                   c.track_map_view_box,
+                   c.wikipedia_url
             FROM race_weekends rw
             JOIN circuits c ON c.id = rw.circuit_id
             WHERE rw.year = ?
@@ -210,17 +324,27 @@ struct SQLiteSnapshotLoader {
                 countryCode: row.text(3) ?? "",
                 nameZh: nameZh,
                 nameEn: nameEn,
-                circuitName: row.text(6) ?? "",
-                city: row.text(7) ?? "",
-                country: row.text(8) ?? "",
-                weekendStartIso: row.text(9),
-                weekendEndIso: row.text(10),
-                raceStartIso: row.text(11),
-                timeZoneIdentifier: row.text(12),
-                lengthKm: row.double(13),
-                raceLaps: row.int(14),
-                trackMapPath: row.text(15),
-                trackMapViewBox: row.text(16)
+                circuitId: row.text(6),
+                circuitName: row.text(7) ?? "",
+                circuitEnglishName: row.text(8),
+                city: row.text(9) ?? "",
+                country: row.text(10) ?? "",
+                weekendStartIso: row.text(11),
+                weekendEndIso: row.text(12),
+                raceStartIso: row.text(13),
+                timeZoneIdentifier: row.text(14),
+                lengthKm: row.double(15),
+                raceLaps: row.int(16),
+                corners: row.int(17),
+                firstGrandPrixYear: row.int(18),
+                raceDistanceKm: row.double(19),
+                lapRecord: row.text(20),
+                latitude: row.double(21),
+                longitude: row.double(22),
+                trackMapPath: row.text(23),
+                trackMapAsset: row.text(24),
+                trackMapViewBox: row.text(25),
+                wikipediaUrl: row.text(26)
             )
         }.compactMap { $0 }
 
@@ -241,9 +365,18 @@ struct SQLiteSnapshotLoader {
                 countryFlag: row.countryCode.lowercased(),
                 name: row.nameZh,
                 englishName: row.nameEn,
+                circuitId: row.circuitId,
+                circuitEnglishName: row.circuitEnglishName,
                 circuit: row.circuitName,
                 city: row.city,
                 country: row.country,
+                circuitLatitude: row.latitude,
+                circuitLongitude: row.longitude,
+                circuitCorners: row.corners,
+                circuitFirstGrandPrixYear: row.firstGrandPrixYear,
+                circuitRaceDistanceKm: row.raceDistanceKm,
+                circuitLapRecord: row.lapRecord,
+                circuitWikipediaUrl: row.wikipediaUrl,
                 dateRange: derivedDateRange(start: weekendStartAt?.date,
                                             end: weekendEndAt?.date),
                 localStart: "",
@@ -254,9 +387,15 @@ struct SQLiteSnapshotLoader {
                 raceStartAt: raceStartAt,
                 weather: "",
                 countdown: deriveCountdown(target: raceStartAt?.date),
-                stats: deriveStats(lengthKm: row.lengthKm, laps: row.raceLaps),
+                stats: deriveStats(lengthKm: row.lengthKm,
+                                   laps: row.raceLaps,
+                                   corners: row.corners,
+                                   firstGrandPrixYear: row.firstGrandPrixYear,
+                                   raceDistanceKm: row.raceDistanceKm,
+                                   lapRecord: row.lapRecord),
                 sessions: raceSessions.map(\.session),
                 trackMap: deriveTrackMap(path: row.trackMapPath,
+                                          assetName: row.trackMapAsset,
                                           viewBox: row.trackMapViewBox)
             )
         }
@@ -340,24 +479,54 @@ struct SQLiteSnapshotLoader {
         )
     }
 
-    private func deriveStats(lengthKm: Double?, laps: Int?) -> [RaceStat] {
+    private func deriveStats(lengthKm: Double?,
+                             laps: Int?,
+                             corners: Int?,
+                             firstGrandPrixYear: Int?,
+                             raceDistanceKm: Double?,
+                             lapRecord: String?) -> [RaceStat] {
         var stats: [RaceStat] = []
         if let lengthKm {
             stats.append(RaceStat(label: "赛道长度",
                                   value: String(format: "%.3f", lengthKm),
                                   unit: "km"))
         }
+        if let corners {
+            stats.append(RaceStat(label: "弯角数量",
+                                  value: "\(corners)",
+                                  unit: "个"))
+        }
+        if let firstGrandPrixYear {
+            stats.append(RaceStat(label: "首次办赛",
+                                  value: "\(firstGrandPrixYear)",
+                                  unit: ""))
+        }
         if let laps {
             stats.append(RaceStat(label: "比赛圈数",
                                   value: "\(laps)",
                                   unit: "圈"))
         }
+        if let raceDistanceKm {
+            stats.append(RaceStat(label: "比赛距离",
+                                  value: String(format: "%.3f", raceDistanceKm),
+                                  unit: "km"))
+        }
+        if let lapRecord {
+            let parts = lapRecord.split(separator: "·", maxSplits: 1).map { $0.trimmingCharacters(in: .whitespaces) }
+            stats.append(RaceStat(label: "最快圈速",
+                                  value: parts.first ?? lapRecord,
+                                  unit: parts.dropFirst().first ?? ""))
+        }
         return stats
     }
 
-    private func deriveTrackMap(path: String?, viewBox: String?) -> TrackMap? {
-        guard let path else { return nil }
-        return TrackMap(path: path, sourceImage: nil, viewBox: viewBox ?? "0 0 100 100")
+    private func deriveTrackMap(path: String?, assetName: String?, viewBox: String?) -> TrackMap? {
+        guard path != nil || assetName != nil else { return nil }
+        return TrackMap(
+            path: path ?? "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+            sourceImage: assetName,
+            viewBox: viewBox ?? "0 0 120 80"
+        )
     }
 }
 
@@ -370,7 +539,9 @@ private struct RaceWeekendRow {
     let countryCode: String
     let nameZh: String
     let nameEn: String
+    let circuitId: String?
     let circuitName: String
+    let circuitEnglishName: String?
     let city: String
     let country: String
     let weekendStartIso: String?
@@ -379,8 +550,16 @@ private struct RaceWeekendRow {
     let timeZoneIdentifier: String?
     let lengthKm: Double?
     let raceLaps: Int?
+    let corners: Int?
+    let firstGrandPrixYear: Int?
+    let raceDistanceKm: Double?
+    let lapRecord: String?
+    let latitude: Double?
+    let longitude: Double?
     let trackMapPath: String?
+    let trackMapAsset: String?
     let trackMapViewBox: String?
+    let wikipediaUrl: String?
 }
 
 private struct WeekendSession {

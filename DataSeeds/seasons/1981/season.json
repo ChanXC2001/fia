@@ -1,0 +1,10 @@
+{
+  "year": 1981,
+  "name": "1981 Formula 1 Season",
+  "currentRound": 15,
+  "completedRounds": 15,
+  "totalRounds": 15,
+  "phase": "completed",
+  "sourceId": "f1-official-1981-races",
+  "notes": "Round count is based on Formula1.com race-results rows, not the full future schedule for an in-progress season."
+}

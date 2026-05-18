@@ -195,6 +195,7 @@ def check_swift_sources() -> list[str]:
         "PITLINE/Components/Visuals/Globe/DotGlobeData.swift",
         "PITLINE/Components/Visuals/Globe/GlobeRaceMarker.swift",
         "PITLINE/Components/Visuals/Globe/GlobeRendererView.swift",
+        "PITLINE/Components/Visuals/Globe/GlobeInteractionPolicy.swift",
         "PITLINE/Features/Widgets/WidgetsScreen.swift",
         "PITLINE/Features/Widgets/SeasonGlobe/SeasonGlobeContainer.swift",
         "PITLINE/Features/Widgets/SeasonGlobe/SelectedRaceCard.swift",
@@ -256,18 +257,18 @@ def check_tab_label() -> list[str]:
     return errs
 
 
-# Check 6b — Phase 6B Schedule integration -----------------------------------
+# Check 6b — Phase 6B cross-tab integration ----------------------------------
 
 def check_schedule_mini_globe() -> list[str]:
-    heading("Check 6B · Schedule embeds MiniSeasonGlobe")
+    heading("Check 6B · MiniSeasonGlobe routing")
     errs: list[str] = []
     p = REPO_ROOT / "PITLINE" / "Features" / "Schedule" / "ScheduleScreen.swift"
     body = p.read_text(encoding="utf-8")
-    if "MiniSeasonGlobe(" not in body:
-        errs.append("ScheduleScreen.swift does not embed MiniSeasonGlobe")
-        fail("missing MiniSeasonGlobe in ScheduleScreen")
+    if "MiniSeasonGlobe(" in body:
+        errs.append("ScheduleScreen.swift still embeds MiniSeasonGlobe")
+        fail("ScheduleScreen still hosts MiniSeasonGlobe")
     else:
-        ok("ScheduleScreen hosts MiniSeasonGlobe")
+        ok("ScheduleScreen leaves globe navigation to 更多")
 
     p2 = REPO_ROOT / "PITLINE" / "Components" / "Visuals" / "Globe" / "GlobeRendererView.swift"
     body2 = p2.read_text(encoding="utf-8")
@@ -304,7 +305,7 @@ def check_schedule_mini_globe() -> list[str]:
 # Check 7 — Tests presence ----------------------------------------------------
 
 def check_tests() -> list[str]:
-    heading("Check 7 · SphericalProjectionTests.swift")
+    heading("Check 7 · Globe tests")
     errs: list[str] = []
     p = REPO_ROOT / "PITLINETests" / "SphericalProjectionTests.swift"
     if not p.exists():
@@ -319,6 +320,19 @@ def check_tests() -> list[str]:
         else:
             errs.append(f"missing @Suite declaration: {suite}")
             fail(f"missing suite: {suite}")
+
+    p2 = REPO_ROOT / "PITLINETests" / "GlobeInteractionTests.swift"
+    if not p2.exists():
+        errs.append("missing PITLINETests/GlobeInteractionTests.swift")
+        fail("missing GlobeInteractionTests.swift")
+    else:
+        body2 = p2.read_text(encoding="utf-8")
+        for needle in ("selectOnly", "selectAndNavigate", "nearestMarkerId"):
+            if needle in body2:
+                ok(f"interaction test covers {needle}")
+            else:
+                errs.append(f"GlobeInteractionTests.swift lacks {needle}")
+                fail(f"missing {needle} coverage")
     return errs
 
 

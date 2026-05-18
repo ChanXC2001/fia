@@ -1,0 +1,56 @@
+[
+  {
+    "id": "1958-constructor-standings-1-vanwall",
+    "year": 1958,
+    "teamId": "vanwall",
+    "position": 1,
+    "points": 48,
+    "sourceId": "f1-official-1958-constructors",
+    "officialTeamName": "Vanwall"
+  },
+  {
+    "id": "1958-constructor-standings-2-ferrari",
+    "year": 1958,
+    "teamId": "ferrari",
+    "position": 2,
+    "points": 40,
+    "sourceId": "f1-official-1958-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1958-constructor-standings-3-cooper-climax",
+    "year": 1958,
+    "teamId": "cooper-climax",
+    "position": 3,
+    "points": 31,
+    "sourceId": "f1-official-1958-constructors",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1958-constructor-standings-4-brm",
+    "year": 1958,
+    "teamId": "brm",
+    "position": 4,
+    "points": 18,
+    "sourceId": "f1-official-1958-constructors",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1958-constructor-standings-5-maserati",
+    "year": 1958,
+    "teamId": "maserati",
+    "position": 5,
+    "points": 6,
+    "sourceId": "f1-official-1958-constructors",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1958-constructor-standings-6-lotus-climax",
+    "year": 1958,
+    "teamId": "lotus-climax",
+    "position": 6,
+    "points": 3,
+    "sourceId": "f1-official-1958-constructors",
+    "officialTeamName": "Lotus Climax"
+  }
+]

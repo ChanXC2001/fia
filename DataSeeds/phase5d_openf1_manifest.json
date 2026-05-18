@@ -1,0 +1,32 @@
+{
+  "updatedAt": "2026-05-03T00:00:00Z",
+  "phase": "5D-openf1-race-detail-ui",
+  "status": "implemented",
+  "scope": "Expose Phase 5C OpenF1 session intelligence on Race Detail through the local repository and bundled SQLite archive.",
+  "securityPolicy": {
+    "swiftUICallsOpenF1Directly": false,
+    "credentialsInSwift": false,
+    "credentialsInBundleResources": false,
+    "credentialsInSQLite": false
+  },
+  "uiSurfaces": [
+    "Race Detail session-intelligence overview",
+    "Race Detail starting grid",
+    "Race Detail race result classification",
+    "Race Detail race-control timeline",
+    "Race Detail weather summary",
+    "Race Detail pending archive state"
+  ],
+  "files": {
+    "swift": [
+      "PITLINE/Features/RaceDetail/RaceDetailScreen.swift",
+      "PITLINE/Features/RaceDetail/RaceSessionIntelligenceSection.swift",
+      "PITLINETests/ViewSmokeTests.swift"
+    ],
+    "docs": [
+      "Docs/PITLINE_OpenF1_Phase5D_Runbook.md"
+    ]
+  },
+  "repositoryBoundary": "LocalRepository.raceSessionDetail(year:raceId:sessionType:) remains the only UI data entry point for OpenF1 session intelligence.",
+  "nextPhase": "Decide whether Phase 5E should add authenticated live refresh workers or defer live OpenF1 consumption until ActivityKit."
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "2010-constructor-standings-1",
+    "year": 2010,
+    "teamId": "rbr",
+    "position": 1,
+    "points": 498,
+    "sourceId": "f1-official-2010-constructors",
+    "officialTeamName": "RBR Renault"
+  },
+  {
+    "id": "2010-constructor-standings-2",
+    "year": 2010,
+    "teamId": "mclaren",
+    "position": 2,
+    "points": 454,
+    "sourceId": "f1-official-2010-constructors",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2010-constructor-standings-3",
+    "year": 2010,
+    "teamId": "ferrari",
+    "position": 3,
+    "points": 396,
+    "sourceId": "f1-official-2010-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2010-constructor-standings-4",
+    "year": 2010,
+    "teamId": "mercedes",
+    "position": 4,
+    "points": 214,
+    "sourceId": "f1-official-2010-constructors",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2010-constructor-standings-5",
+    "year": 2010,
+    "teamId": "renault",
+    "position": 5,
+    "points": 163,
+    "sourceId": "f1-official-2010-constructors",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2010-constructor-standings-6",
+    "year": 2010,
+    "teamId": "williams",
+    "position": 6,
+    "points": 69,
+    "sourceId": "f1-official-2010-constructors",
+    "officialTeamName": "Williams Cosworth"
+  },
+  {
+    "id": "2010-constructor-standings-7",
+    "year": 2010,
+    "teamId": "force-india",
+    "position": 7,
+    "points": 68,
+    "sourceId": "f1-official-2010-constructors",
+    "officialTeamName": "Force India Mercedes"
+  },
+  {
+    "id": "2010-constructor-standings-8",
+    "year": 2010,
+    "teamId": "sauber",
+    "position": 8,
+    "points": 44,
+    "sourceId": "f1-official-2010-constructors",
+    "officialTeamName": "Sauber Ferrari"
+  },
+  {
+    "id": "2010-constructor-standings-9",
+    "year": 2010,
+    "teamId": "str",
+    "position": 9,
+    "points": 13,
+    "sourceId": "f1-official-2010-constructors",
+    "officialTeamName": "STR Ferrari"
+  },
+  {
+    "id": "2010-constructor-standings-10",
+    "year": 2010,
+    "teamId": "lotus-cosworth",
+    "position": 10,
+    "points": 0,
+    "sourceId": "f1-official-2010-constructors",
+    "officialTeamName": "Lotus Cosworth"
+  },
+  {
+    "id": "2010-constructor-standings-11",
+    "year": 2010,
+    "teamId": "hrt-cosworth",
+    "position": 11,
+    "points": 0,
+    "sourceId": "f1-official-2010-constructors",
+    "officialTeamName": "HRT Cosworth"
+  },
+  {
+    "id": "2010-constructor-standings-12",
+    "year": 2010,
+    "teamId": "virgin-cosworth",
+    "position": 12,
+    "points": 0,
+    "sourceId": "f1-official-2010-constructors",
+    "officialTeamName": "Virgin Cosworth"
+  }
+]

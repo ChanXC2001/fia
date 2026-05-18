@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1962-constructor-standings-1-brm",
+    "year": 1962,
+    "teamId": "brm",
+    "position": 1,
+    "points": 42,
+    "sourceId": "f1-official-1962-constructors",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1962-constructor-standings-2-lotus-climax",
+    "year": 1962,
+    "teamId": "lotus-climax",
+    "position": 2,
+    "points": 36,
+    "sourceId": "f1-official-1962-constructors",
+    "officialTeamName": "Lotus Climax"
+  },
+  {
+    "id": "1962-constructor-standings-3-cooper-climax",
+    "year": 1962,
+    "teamId": "cooper-climax",
+    "position": 3,
+    "points": 29,
+    "sourceId": "f1-official-1962-constructors",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1962-constructor-standings-4-lola-climax",
+    "year": 1962,
+    "teamId": "lola-climax",
+    "position": 4,
+    "points": 19,
+    "sourceId": "f1-official-1962-constructors",
+    "officialTeamName": "Lola Climax"
+  },
+  {
+    "id": "1962-constructor-standings-5-porsche",
+    "year": 1962,
+    "teamId": "porsche",
+    "position": 5,
+    "points": 18,
+    "sourceId": "f1-official-1962-constructors",
+    "officialTeamName": "Porsche"
+  },
+  {
+    "id": "1962-constructor-standings-5-ferrari",
+    "year": 1962,
+    "teamId": "ferrari",
+    "position": 5,
+    "points": 18,
+    "sourceId": "f1-official-1962-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1962-constructor-standings-7-brabham-climax",
+    "year": 1962,
+    "teamId": "brabham-climax",
+    "position": 7,
+    "points": 6,
+    "sourceId": "f1-official-1962-constructors",
+    "officialTeamName": "Brabham Climax"
+  },
+  {
+    "id": "1962-constructor-standings-8-lotus-brm",
+    "year": 1962,
+    "teamId": "lotus-brm",
+    "position": 8,
+    "points": 1,
+    "sourceId": "f1-official-1962-constructors",
+    "officialTeamName": "Lotus BRM"
+  }
+]

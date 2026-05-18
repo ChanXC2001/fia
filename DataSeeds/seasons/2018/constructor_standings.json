@@ -1,0 +1,92 @@
+[
+  {
+    "id": "2018-constructor-standings-1",
+    "year": 2018,
+    "teamId": "mercedes",
+    "position": 1,
+    "points": 655,
+    "sourceId": "f1-official-2018-constructors",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2018-constructor-standings-2",
+    "year": 2018,
+    "teamId": "ferrari",
+    "position": 2,
+    "points": 571,
+    "sourceId": "f1-official-2018-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2018-constructor-standings-3",
+    "year": 2018,
+    "teamId": "red-bull",
+    "position": 3,
+    "points": 419,
+    "sourceId": "f1-official-2018-constructors",
+    "officialTeamName": "Red Bull Racing TAG Heuer"
+  },
+  {
+    "id": "2018-constructor-standings-4",
+    "year": 2018,
+    "teamId": "renault",
+    "position": 4,
+    "points": 122,
+    "sourceId": "f1-official-2018-constructors",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2018-constructor-standings-5",
+    "year": 2018,
+    "teamId": "haas",
+    "position": 5,
+    "points": 93,
+    "sourceId": "f1-official-2018-constructors",
+    "officialTeamName": "Haas Ferrari"
+  },
+  {
+    "id": "2018-constructor-standings-6",
+    "year": 2018,
+    "teamId": "mclaren",
+    "position": 6,
+    "points": 62,
+    "sourceId": "f1-official-2018-constructors",
+    "officialTeamName": "McLaren Renault"
+  },
+  {
+    "id": "2018-constructor-standings-7",
+    "year": 2018,
+    "teamId": "force-india",
+    "position": 7,
+    "points": 52,
+    "sourceId": "f1-official-2018-constructors",
+    "officialTeamName": "Force India Mercedes"
+  },
+  {
+    "id": "2018-constructor-standings-8",
+    "year": 2018,
+    "teamId": "sauber",
+    "position": 8,
+    "points": 48,
+    "sourceId": "f1-official-2018-constructors",
+    "officialTeamName": "Sauber Ferrari"
+  },
+  {
+    "id": "2018-constructor-standings-9",
+    "year": 2018,
+    "teamId": "scuderia-toro-rosso",
+    "position": 9,
+    "points": 33,
+    "sourceId": "f1-official-2018-constructors",
+    "officialTeamName": "Scuderia Toro Rosso Honda"
+  },
+  {
+    "id": "2018-constructor-standings-10",
+    "year": 2018,
+    "teamId": "williams",
+    "position": 10,
+    "points": 7,
+    "sourceId": "f1-official-2018-constructors",
+    "officialTeamName": "Williams Mercedes"
+  }
+]

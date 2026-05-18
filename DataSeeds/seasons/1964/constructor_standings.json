@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1964-constructor-standings-1-ferrari",
+    "year": 1964,
+    "teamId": "ferrari",
+    "position": 1,
+    "points": 45,
+    "sourceId": "f1-official-1964-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1964-constructor-standings-2-brm",
+    "year": 1964,
+    "teamId": "brm",
+    "position": 2,
+    "points": 42,
+    "sourceId": "f1-official-1964-constructors",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1964-constructor-standings-3-lotus-climax",
+    "year": 1964,
+    "teamId": "lotus-climax",
+    "position": 3,
+    "points": 37,
+    "sourceId": "f1-official-1964-constructors",
+    "officialTeamName": "Lotus Climax"
+  },
+  {
+    "id": "1964-constructor-standings-4-brabham-climax",
+    "year": 1964,
+    "teamId": "brabham-climax",
+    "position": 4,
+    "points": 30,
+    "sourceId": "f1-official-1964-constructors",
+    "officialTeamName": "Brabham Climax"
+  },
+  {
+    "id": "1964-constructor-standings-5-cooper-climax",
+    "year": 1964,
+    "teamId": "cooper-climax",
+    "position": 5,
+    "points": 16,
+    "sourceId": "f1-official-1964-constructors",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1964-constructor-standings-6-brabham-brm",
+    "year": 1964,
+    "teamId": "brabham-brm",
+    "position": 6,
+    "points": 7,
+    "sourceId": "f1-official-1964-constructors",
+    "officialTeamName": "Brabham BRM"
+  },
+  {
+    "id": "1964-constructor-standings-7-brp-brm",
+    "year": 1964,
+    "teamId": "brp-brm",
+    "position": 7,
+    "points": 5,
+    "sourceId": "f1-official-1964-constructors",
+    "officialTeamName": "BRP BRM"
+  },
+  {
+    "id": "1964-constructor-standings-8-lotus-brm",
+    "year": 1964,
+    "teamId": "lotus-brm",
+    "position": 8,
+    "points": 3,
+    "sourceId": "f1-official-1964-constructors",
+    "officialTeamName": "Lotus BRM"
+  }
+]

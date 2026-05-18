@@ -1,0 +1,164 @@
+[
+  {
+    "id": "1969-driver-standings-1-jackie-stewart",
+    "year": 1969,
+    "driverId": "jackie-stewart",
+    "position": 1,
+    "points": 63,
+    "sourceId": "f1-official-1969-drivers",
+    "officialTeamName": "Matra Ford"
+  },
+  {
+    "id": "1969-driver-standings-2-jacky-ickx",
+    "year": 1969,
+    "driverId": "jacky-ickx",
+    "position": 2,
+    "points": 37,
+    "sourceId": "f1-official-1969-drivers",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1969-driver-standings-3-bruce-mclaren",
+    "year": 1969,
+    "driverId": "bruce-mclaren",
+    "position": 3,
+    "points": 26,
+    "sourceId": "f1-official-1969-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1969-driver-standings-4-jochen-rindt",
+    "year": 1969,
+    "driverId": "jochen-rindt",
+    "position": 4,
+    "points": 22,
+    "sourceId": "f1-official-1969-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1969-driver-standings-5-jean-pierre-beltoise",
+    "year": 1969,
+    "driverId": "jean-pierre-beltoise",
+    "position": 5,
+    "points": 21,
+    "sourceId": "f1-official-1969-drivers",
+    "officialTeamName": "Matra Ford"
+  },
+  {
+    "id": "1969-driver-standings-6-denny-hulme",
+    "year": 1969,
+    "driverId": "denny-hulme",
+    "position": 6,
+    "points": 20,
+    "sourceId": "f1-official-1969-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1969-driver-standings-7-graham-hill",
+    "year": 1969,
+    "driverId": "graham-hill",
+    "position": 7,
+    "points": 19,
+    "sourceId": "f1-official-1969-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1969-driver-standings-8-piers-courage",
+    "year": 1969,
+    "driverId": "piers-courage",
+    "position": 8,
+    "points": 16,
+    "sourceId": "f1-official-1969-drivers",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1969-driver-standings-9-jo-siffert",
+    "year": 1969,
+    "driverId": "jo-siffert",
+    "position": 9,
+    "points": 15,
+    "sourceId": "f1-official-1969-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1969-driver-standings-10-jack-brabham",
+    "year": 1969,
+    "driverId": "jack-brabham",
+    "position": 10,
+    "points": 14,
+    "sourceId": "f1-official-1969-drivers",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1969-driver-standings-11-john-surtees",
+    "year": 1969,
+    "driverId": "john-surtees",
+    "position": 11,
+    "points": 6,
+    "sourceId": "f1-official-1969-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1969-driver-standings-12-chris-amon",
+    "year": 1969,
+    "driverId": "chris-amon",
+    "position": 12,
+    "points": 4,
+    "sourceId": "f1-official-1969-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1969-driver-standings-13-richard-attwood",
+    "year": 1969,
+    "driverId": "richard-attwood",
+    "position": 13,
+    "points": 3,
+    "sourceId": "f1-official-1969-drivers",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1969-driver-standings-13-vic-elford",
+    "year": 1969,
+    "driverId": "vic-elford",
+    "position": 13,
+    "points": 3,
+    "sourceId": "f1-official-1969-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1969-driver-standings-13-pedro-rodriguez",
+    "year": 1969,
+    "driverId": "pedro-rodriguez",
+    "position": 13,
+    "points": 3,
+    "sourceId": "f1-official-1969-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1969-driver-standings-16-johnny-servoz-gavin",
+    "year": 1969,
+    "driverId": "johnny-servoz-gavin",
+    "position": 16,
+    "points": 1,
+    "sourceId": "f1-official-1969-drivers",
+    "officialTeamName": "Matra Ford"
+  },
+  {
+    "id": "1969-driver-standings-16-silvio-moser",
+    "year": 1969,
+    "driverId": "silvio-moser",
+    "position": 16,
+    "points": 1,
+    "sourceId": "f1-official-1969-drivers",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1969-driver-standings-16-jackie-oliver",
+    "year": 1969,
+    "driverId": "jackie-oliver",
+    "position": 16,
+    "points": 1,
+    "sourceId": "f1-official-1969-drivers",
+    "officialTeamName": "BRM"
+  }
+]

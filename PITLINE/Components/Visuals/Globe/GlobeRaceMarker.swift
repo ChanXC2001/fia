@@ -17,6 +17,8 @@ struct GlobeRaceMarker: Identifiable, Hashable, Sendable {
     let grandPrixShortEn: String      // "Barcelona-Catalunya GP"
     let circuitDisplayName: String    // "Circuit de Barcelona-Catalunya"
     let locationDisplay: String       // "Montmeló, Spain"
+    let countryShortLabel: String     // "西班牙"
+    let cityShortLabel: String        // "马德里"
     let latitude: Double
     let longitude: Double
     let timeZoneIdentifier: String
@@ -32,6 +34,57 @@ struct GlobeRaceMarker: Identifiable, Hashable, Sendable {
     /// Phase 6A.17 — Winner's display name in Chinese, used by accessibility
     /// + the strip chip when the user inspects a done race.
     let winnerDriverNameZh: String?
+}
+
+/// Display state for the globe label layer. The underlying race dots and
+/// route arcs always remain geographic; this only changes how much label
+/// detail is expanded on top of the sphere.
+enum GlobeDisplayMode: Hashable {
+    case global
+    case preview
+    case regionFocus(String)
+    case stationFocus(String)
+
+    var focusedRegionId: String? {
+        if case .regionFocus(let id) = self { return id }
+        return nil
+    }
+}
+
+/// Semantic season segment used to keep dense race regions readable on a
+/// phone-sized 3D globe. Clusters do not move race dots; they only aggregate
+/// labels until the user focuses the segment.
+struct GlobeRegionCluster: Identifiable, Hashable, Sendable {
+    let id: String
+    let title: String
+    let shortTitle: String
+    let markerIds: [String]
+    let firstRound: Int
+    let lastRound: Int
+    let centroidLatitude: Double
+    let centroidLongitude: Double
+
+    var subtitle: String {
+        firstRound == lastRound
+            ? String(format: "R%02d", firstRound)
+            : "R\(String(format: "%02d", firstRound))–R\(String(format: "%02d", lastRound))"
+    }
+
+    var globeLabel: String {
+        "\(title) · \(subtitle)"
+    }
+
+    var cardTitle: String {
+        "\(title) · \(subtitle)"
+    }
+
+    var stationCountLabel: String {
+        "\(markerIds.count)站"
+    }
+
+    func contains(_ marker: GlobeRaceMarker) -> Bool {
+        markerIds.contains(marker.id)
+    }
 }
 
 extension GlobeRaceMarker {
@@ -113,6 +166,8 @@ extension GlobeRaceMarker {
                 grandPrixShortEn: entry?.grandPrixShortEn ?? race.englishName,
                 circuitDisplayName: entry?.circuitNameEn ?? race.circuit,
                 locationDisplay: Self.locationDisplay(entry: entry, race: race),
+                countryShortLabel: Self.countryShortLabel(entry: entry, race: race),
+                cityShortLabel: Self.cityShortLabel(entry: entry, race: race),
                 latitude: lat,
                 longitude: lng,
                 timeZoneIdentifier: entry?.timeZoneIdentifier
@@ -131,6 +186,22 @@ extension GlobeRaceMarker {
         if let entry { return "\(entry.cityEn), \(entry.countryEn)" }
         if !race.city.isEmpty { return "\(race.city), \(race.country)" }
         return race.country
+    }
+
+    private static func countryShortLabel(entry: GeoCatalogEntry?, race: Race) -> String {
+        if let entry { return entry.countryZh }
+        return PitlineDisplayLocalizer.country(race.country)
+            ?? PitlineDisplayLocalizer.country(race.countryFlag)
+            ?? race.country
+    }
+
+    private static func cityShortLabel(entry: GeoCatalogEntry?, race: Race) -> String {
+        if let entry { return entry.cityZh }
+        return PitlineDisplayLocalizer.raceCity(
+            city: race.city,
+            country: race.country,
+            countryCode: race.countryFlag
+        )
     }
 
     /// Convert ISO-3166 alpha-2 code like "AU" to a flag emoji 🇦🇺. Used as
@@ -214,6 +285,64 @@ extension GlobeRaceMarker {
     private static func twoDigits(_ n: Int) -> String { String(format: "%02d", n) }
 }
 
+extension GlobeRegionCluster {
+    private struct Definition {
+        let id: String
+        let title: String
+        let shortTitle: String
+        let rounds: ClosedRange<Int>
+    }
+
+    private static let semanticDefinitions: [Definition] = [
+        .init(id: "europe-leg", title: "欧洲赛段", shortTitle: "欧洲", rounds: 6...14),
+        .init(id: "americas-leg", title: "美洲赛段", shortTitle: "美洲", rounds: 17...20),
+        .init(id: "middle-east-finale", title: "中东收官", shortTitle: "中东", rounds: 21...22),
+    ]
+
+    static func semanticClusters(from markers: [GlobeRaceMarker]) -> [GlobeRegionCluster] {
+        semanticDefinitions.compactMap { definition in
+            let members = markers
+                .filter { definition.rounds.contains($0.round) }
+                .sorted { $0.round < $1.round }
+            guard members.count >= 2 else { return nil }
+            let centroid = sphericalCentroid(for: members)
+            return GlobeRegionCluster(
+                id: definition.id,
+                title: definition.title,
+                shortTitle: definition.shortTitle,
+                markerIds: members.map(\.id),
+                firstRound: members.first?.round ?? definition.rounds.lowerBound,
+                lastRound: members.last?.round ?? definition.rounds.upperBound,
+                centroidLatitude: centroid.latitude,
+                centroidLongitude: centroid.longitude
+            )
+        }
+    }
+
+    private static func sphericalCentroid(
+        for markers: [GlobeRaceMarker]
+    ) -> (latitude: Double, longitude: Double) {
+        let vectors = markers.map {
+            SphericalProjection.unitVector(
+                latitudeDegrees: $0.latitude,
+                longitudeDegrees: $0.longitude
+            )
+        }
+        let sum = vectors.reduce(SIMD3<Double>(0, 0, 0)) { partial, vector in
+            SIMD3<Double>(
+                partial.x + vector.x,
+                partial.y + vector.y,
+                partial.z + vector.z
+            )
+        }
+        let length = max(0.000_001, sqrt(sum.x * sum.x + sum.y * sum.y + sum.z * sum.z))
+        let unit = SIMD3<Double>(sum.x / length, sum.y / length, sum.z / length)
+        let latitude = asin(unit.y) * 180 / .pi
+        let longitude = atan2(unit.x, unit.z) * 180 / .pi
+        return (latitude, longitude)
+    }
+}
+
 extension GlobeRaceMarker {
     var tier: Tier {
         switch status {
@@ -239,6 +368,30 @@ extension GlobeRaceMarker {
     /// Whether this marker should display its round-number chip at all.
     /// Done markers stay label-free to avoid clutter near the live race.
     var carriesLabel: Bool { tier != .done }
+
+    /// Main globe chip for selected/live/next markers. Compact round chips
+    /// alone are ambiguous; this form answers "which place is R05?" inline.
+    var globeHeroLabel: String {
+        "\(compactRoundLabel) · \(countryShortLabel)"
+    }
+
+    var compactRoundLabel: String {
+        roundLabel + (isSprint ? "⚡" : "")
+    }
+
+    static func clusterDisplayLabel(primaryRound: Int, allRounds: [Int]) -> String {
+        let sorted = allRounds.sorted()
+        guard let first = sorted.first, let last = sorted.last else {
+            return String(format: "R%02d", primaryRound)
+        }
+        if sorted.count == 1 {
+            return String(format: "R%02d", first)
+        }
+        if last - first + 1 == sorted.count {
+            return "R\(String(format: "%02d", first))–R\(String(format: "%02d", last))"
+        }
+        return "R\(String(format: "%02d", primaryRound)) 等\(sorted.count)站"
+    }
 }
 
 extension GlobeRaceMarker.Tier {

@@ -215,7 +215,7 @@ def ensure_team(catalog: dict[str, dict[str, Any]], team_id: str, display_name: 
 
 def parse_race_classification(race: dict[str, Any], rows: list[list[Any]], source_id: str, drivers: dict[str, dict[str, Any]], teams: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
     results: list[dict[str, Any]] = []
-    for row in rows[1:]:
+    for row_index, row in enumerate(rows[1:], start=1):
         if row_is_no_result(row) or len(row) < 7:
             continue
         driver_id, driver_name, code = normalized_driver(row[2].text, row[2].href)
@@ -229,7 +229,7 @@ def parse_race_classification(race: dict[str, Any], rows: list[list[Any]], sourc
 
         results.append(
             {
-                "id": f"{race['id']}-race-result-{driver_id}",
+                "id": f"{race['id']}-race-result-{row_index}-{driver_id}",
                 "raceWeekendId": race["id"],
                 "driverId": driver_id,
                 "teamId": team_id,
@@ -252,7 +252,7 @@ def parse_race_classification(race: dict[str, Any], rows: list[list[Any]], sourc
 def parse_qualifying(race: dict[str, Any], rows: list[list[Any]], source_id: str, drivers: dict[str, dict[str, Any]], teams: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
     results: list[dict[str, Any]] = []
     for row in rows[1:]:
-        if row_is_no_result(row) or len(row) < 8:
+        if row_is_no_result(row) or len(row) < 5:
             continue
         driver_id, driver_name, code = normalized_driver(row[2].text, row[2].href)
         team_id, team_display = canonical_team(row[3].text)
@@ -267,8 +267,8 @@ def parse_qualifying(race: dict[str, Any], rows: list[list[Any]], source_id: str
                 "teamId": team_id,
                 "position": int_or_none(row[0].text),
                 "q1": row[4].text or None,
-                "q2": row[5].text or None,
-                "q3": row[6].text or None,
+                "q2": row[5].text if len(row) > 5 and row[5].text else None,
+                "q3": row[6].text if len(row) > 6 and row[6].text else None,
                 "sourceId": source_id,
                 "carNumber": row[1].text,
                 "officialTeamName": row[3].text,
@@ -325,6 +325,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Enrich DataSeeds from Formula1.com race-detail pages.")
     parser.add_argument("--years", nargs="*", type=int, default=list(range(2020, 2027)))
     parser.add_argument("--delay", type=float, default=0.15)
+    parser.add_argument("--race-only", action="store_true", help="Fetch only race classifications and preserve existing qualifying/sprint files.")
     parser.add_argument("--include-sprint", action="store_true", help="Fetch sprint-results pages for known sprint weekends.")
     parser.add_argument("--sprint-all", action="store_true", help="Fetch sprint-results pages for every race, including expected empty pages.")
     args = parser.parse_args()
@@ -335,7 +336,11 @@ def main() -> int:
     teams = load_catalog_map("teams.json")
     circuits = load_catalog_map("circuits.json")
 
-    manifest: dict[str, Any] = {"retrievedAt": retrieved_at, "years": {}}
+    existing_manifest = read_json(DATA_SEEDS / "phase1b_manifest.json", {})
+    manifest: dict[str, Any] = {
+        "retrievedAt": retrieved_at,
+        "years": dict(existing_manifest.get("years", {})),
+    }
 
     for year in args.years:
         season_dir = DATA_SEEDS / "seasons" / str(year)
@@ -345,8 +350,14 @@ def main() -> int:
             continue
 
         race_results: list[dict[str, Any]] = []
-        qualifying_results: list[dict[str, Any]] = []
-        sprint_results: list[dict[str, Any]] = []
+        qualifying_results: list[dict[str, Any]] = read_json(season_dir / "qualifying_results.json", []) if args.race_only else []
+        sprint_results: list[dict[str, Any]] = read_json(season_dir / "sprint_results.json", []) if args.race_only else []
+        existing_race_results_by_weekend: dict[str, list[dict[str, Any]]] = {}
+        if args.race_only:
+            for item in read_json(season_dir / "race_results.json", []):
+                race_weekend_id = item.get("raceWeekendId")
+                if race_weekend_id:
+                    existing_race_results_by_weekend.setdefault(race_weekend_id, []).append(item)
         updated_races: list[dict[str, Any]] = []
 
         for race in races:
@@ -365,6 +376,7 @@ def main() -> int:
                 rows = parse_result_table_html(race_html, race_url)
             except Exception as error:  # noqa: BLE001 - keep seed run resilient.
                 print(f"  race result failed: {error}", file=sys.stderr, flush=True)
+                race_results.extend(existing_race_results_by_weekend.get(race["id"], []))
                 updated_races.append(race)
                 continue
 
@@ -409,26 +421,30 @@ def main() -> int:
             )
             race_results.extend(parse_race_classification(race, rows, race_source, drivers, teams))
 
-            qualifying_url = race_url.replace("/race-result", "/qualifying")
-            try:
-                qualifying_html = fetch_html(qualifying_url)
-                qualifying_rows = parse_result_table_html(qualifying_html, qualifying_url)
-                parsed_qualifying = parse_qualifying(race, qualifying_rows, qualifying_source, drivers, teams)
-                if parsed_qualifying:
-                    qualifying_results.extend(parsed_qualifying)
-                    data_sources.append(
-                        source_record(
-                            qualifying_source,
-                            f"Formula1.com {race['id']} Qualifying",
-                            qualifying_url,
-                            retrieved_at,
-                            "Official F1 qualifying result page parsed into PITLINE seed format.",
+            if not args.race_only:
+                qualifying_url = race_url.replace("/race-result", "/qualifying")
+                try:
+                    qualifying_html = fetch_html(qualifying_url)
+                    qualifying_rows = parse_result_table_html(qualifying_html, qualifying_url)
+                    parsed_qualifying = parse_qualifying(race, qualifying_rows, qualifying_source, drivers, teams)
+                    if parsed_qualifying:
+                        qualifying_results.extend(parsed_qualifying)
+                        data_sources.append(
+                            source_record(
+                                qualifying_source,
+                                f"Formula1.com {race['id']} Qualifying",
+                                qualifying_url,
+                                retrieved_at,
+                                "Official F1 qualifying result page parsed into PITLINE seed format.",
+                            )
                         )
-                    )
-            except Exception as error:  # noqa: BLE001
-                print(f"  qualifying skipped: {error}", file=sys.stderr, flush=True)
+                except Exception as error:  # noqa: BLE001
+                    print(f"  qualifying skipped: {error}", file=sys.stderr, flush=True)
 
-            should_fetch_sprint = args.sprint_all or (args.include_sprint and race["id"] in SPRINT_RACE_IDS)
+            should_fetch_sprint = (
+                not args.race_only
+                and (args.sprint_all or (args.include_sprint and race["id"] in SPRINT_RACE_IDS))
+            )
             if should_fetch_sprint:
                 sprint_url = race_url.replace("/race-result", "/sprint-results")
                 try:

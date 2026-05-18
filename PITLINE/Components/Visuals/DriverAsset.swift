@@ -1,13 +1,15 @@
 import SwiftUI
+import UIKit
 
-/// Stylized helmet asset rendered from team primary + accent colors.
-/// Replaces F11 `DriverAsset` (multi-layer SVG) with a SwiftUI Shape composition.
+/// Driver portrait asset rendered from local headshot artwork when available,
+/// with the original SwiftUI helmet composition as a deterministic fallback.
 ///
 /// Performance: removed the always-on `Circle().blur()` halo — `.blur()` is
 /// re-rasterized every frame and was the single biggest cost on hero cards.
 /// The team color now bleeds through the parent card's gradient instead.
 struct DriverAsset: View {
     var team: Team
+    var driver: Driver? = nil
     var size: Size = .medium
 
     enum Size { case small, medium, large, hero }
@@ -22,10 +24,41 @@ struct DriverAsset: View {
     }
 
     var body: some View {
+        if let assetName = availableHeadshotAsset {
+            portrait(assetName: assetName)
+        } else {
+            helmetFallback
+        }
+    }
+
+    private var availableHeadshotAsset: String? {
+        guard let assetName = driver?.headshotAsset?.trimmingCharacters(in: .whitespacesAndNewlines),
+              !assetName.isEmpty,
+              UIImage(named: assetName) != nil else {
+            return nil
+        }
+        return assetName
+    }
+
+    private func portrait(assetName: String) -> some View {
+        Image(assetName)
+            .resizable()
+            .scaledToFill()
+            .frame(width: dimensions, height: dimensions)
+            .clipShape(Circle())
+            .overlay(
+                Circle()
+                    .strokeBorder(PTColor.line.opacity(0.14), lineWidth: max(0.5, dimensions * 0.01))
+            )
+            .compositingGroup()
+            .accessibilityLabel("\(driver?.name ?? team.shortName) 头像")
+    }
+
+    private var helmetFallback: some View {
         let primary = Color(hexString: team.color) ?? PTColor.primary
         let accent = Color(hexString: team.accent) ?? PTColor.primarySoft
 
-        ZStack {
+        return ZStack {
             // Helmet shell — top dome
             HelmetShell()
                 .fill(primary)

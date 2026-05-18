@@ -1,0 +1,83 @@
+[
+  {
+    "id": "2000-constructor-standings-1-ferrari",
+    "year": 2000,
+    "teamId": "ferrari",
+    "position": 1,
+    "points": 170,
+    "sourceId": "f1-official-2000-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2000-constructor-standings-2-mclaren",
+    "year": 2000,
+    "teamId": "mclaren",
+    "position": 2,
+    "points": 152,
+    "sourceId": "f1-official-2000-constructors",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2000-constructor-standings-3-williams",
+    "year": 2000,
+    "teamId": "williams",
+    "position": 3,
+    "points": 36,
+    "sourceId": "f1-official-2000-constructors",
+    "officialTeamName": "Williams BMW"
+  },
+  {
+    "id": "2000-constructor-standings-4-benetton-playlife",
+    "year": 2000,
+    "teamId": "benetton-playlife",
+    "position": 4,
+    "points": 20,
+    "sourceId": "f1-official-2000-constructors",
+    "officialTeamName": "Benetton Playlife"
+  },
+  {
+    "id": "2000-constructor-standings-5-bar",
+    "year": 2000,
+    "teamId": "bar",
+    "position": 5,
+    "points": 20,
+    "sourceId": "f1-official-2000-constructors",
+    "officialTeamName": "BAR Honda"
+  },
+  {
+    "id": "2000-constructor-standings-6-jordan-mugen",
+    "year": 2000,
+    "teamId": "jordan-mugen",
+    "position": 6,
+    "points": 17,
+    "sourceId": "f1-official-2000-constructors",
+    "officialTeamName": "Jordan Mugen Honda"
+  },
+  {
+    "id": "2000-constructor-standings-7-arrows-supertec",
+    "year": 2000,
+    "teamId": "arrows-supertec",
+    "position": 7,
+    "points": 7,
+    "sourceId": "f1-official-2000-constructors",
+    "officialTeamName": "Arrows Supertec"
+  },
+  {
+    "id": "2000-constructor-standings-8-sauber",
+    "year": 2000,
+    "teamId": "sauber",
+    "position": 8,
+    "points": 6,
+    "sourceId": "f1-official-2000-constructors",
+    "officialTeamName": "Sauber Petronas"
+  },
+  {
+    "id": "2000-constructor-standings-9-jaguar-cosworth",
+    "year": 2000,
+    "teamId": "jaguar-cosworth",
+    "position": 9,
+    "points": 4,
+    "sourceId": "f1-official-2000-constructors",
+    "officialTeamName": "Jaguar Cosworth"
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "retrievedAt": "2026-05-09T02:44:38Z",
+  "years": {
+    "2020": {
+      "sessions": 85,
+      "fetchedSessionsWithRows": 44,
+      "sessionResults": 878,
+      "driverRosters": 878,
+      "failures": [
+        {
+          "sessionId": "2020-70th-anniversary-fp3",
+          "url": "https://www.formula1.com/en/results/2020/races/1049/70th-anniversary/practice/3",
+          "error": "Failed to fetch https://www.formula1.com/en/results/2020/races/1049/70th-anniversary/practice/3 after 3 attempts: Remote end closed connection without response"
+        }
+      ]
+    },
+    "2021": {
+      "sessions": 110,
+      "fetchedSessionsWithRows": 61,
+      "sessionResults": 1218,
+      "driverRosters": 1218,
+      "failures": [
+        {
+          "sessionId": "2021-abu-dhabi-fp2",
+          "url": "https://www.formula1.com/en/results/2021/races/1107/abu-dhabi/practice/2",
+          "error": "Failed to fetch https://www.formula1.com/en/results/2021/races/1107/abu-dhabi/practice/2 after 3 attempts: Remote end closed connection without response"
+        }
+      ]
+    },
+    "2022": {
+      "sessions": 110,
+      "fetchedSessionsWithRows": 64,
+      "sessionResults": 1274,
+      "driverRosters": 1274,
+      "failures": []
+    }
+  }
+}

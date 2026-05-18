@@ -1,0 +1,236 @@
+[
+  {
+    "id": "1982-driver-standings-1-keke-rosberg",
+    "year": 1982,
+    "driverId": "keke-rosberg",
+    "position": 1,
+    "points": 44,
+    "sourceId": "f1-official-1982-drivers",
+    "officialTeamName": "Williams Ford"
+  },
+  {
+    "id": "1982-driver-standings-2-didier-pironi",
+    "year": 1982,
+    "driverId": "didier-pironi",
+    "position": 2,
+    "points": 39,
+    "sourceId": "f1-official-1982-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1982-driver-standings-2-john-watson",
+    "year": 1982,
+    "driverId": "john-watson",
+    "position": 2,
+    "points": 39,
+    "sourceId": "f1-official-1982-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1982-driver-standings-4-alain-prost",
+    "year": 1982,
+    "driverId": "alain-prost",
+    "position": 4,
+    "points": 34,
+    "sourceId": "f1-official-1982-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "1982-driver-standings-5-niki-lauda",
+    "year": 1982,
+    "driverId": "niki-lauda",
+    "position": 5,
+    "points": 30,
+    "sourceId": "f1-official-1982-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1982-driver-standings-6-rene-arnoux",
+    "year": 1982,
+    "driverId": "rene-arnoux",
+    "position": 6,
+    "points": 28,
+    "sourceId": "f1-official-1982-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "1982-driver-standings-7-patrick-tambay",
+    "year": 1982,
+    "driverId": "patrick-tambay",
+    "position": 7,
+    "points": 25,
+    "sourceId": "f1-official-1982-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1982-driver-standings-7-michele-alboreto",
+    "year": 1982,
+    "driverId": "michele-alboreto",
+    "position": 7,
+    "points": 25,
+    "sourceId": "f1-official-1982-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1982-driver-standings-9-elio-de-angelis",
+    "year": 1982,
+    "driverId": "elio-de-angelis",
+    "position": 9,
+    "points": 23,
+    "sourceId": "f1-official-1982-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1982-driver-standings-10-riccardo-patrese",
+    "year": 1982,
+    "driverId": "riccardo-patrese",
+    "position": 10,
+    "points": 21,
+    "sourceId": "f1-official-1982-drivers",
+    "officialTeamName": "Brabham BMW"
+  },
+  {
+    "id": "1982-driver-standings-11-nelson-piquet",
+    "year": 1982,
+    "driverId": "nelson-piquet",
+    "position": 11,
+    "points": 20,
+    "sourceId": "f1-official-1982-drivers",
+    "officialTeamName": "Brabham BMW"
+  },
+  {
+    "id": "1982-driver-standings-12-eddie-cheever",
+    "year": 1982,
+    "driverId": "eddie-cheever",
+    "position": 12,
+    "points": 15,
+    "sourceId": "f1-official-1982-drivers",
+    "officialTeamName": "Ligier Matra"
+  },
+  {
+    "id": "1982-driver-standings-13-derek-daly",
+    "year": 1982,
+    "driverId": "derek-daly",
+    "position": 13,
+    "points": 8,
+    "sourceId": "f1-official-1982-drivers",
+    "officialTeamName": "Williams Ford"
+  },
+  {
+    "id": "1982-driver-standings-14-nigel-mansell",
+    "year": 1982,
+    "driverId": "nigel-mansell",
+    "position": 14,
+    "points": 7,
+    "sourceId": "f1-official-1982-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1982-driver-standings-15-carlos-reutemann",
+    "year": 1982,
+    "driverId": "carlos-reutemann",
+    "position": 15,
+    "points": 6,
+    "sourceId": "f1-official-1982-drivers",
+    "officialTeamName": "Williams Ford"
+  },
+  {
+    "id": "1982-driver-standings-15-gilles-villeneuve",
+    "year": 1982,
+    "driverId": "gilles-villeneuve",
+    "position": 15,
+    "points": 6,
+    "sourceId": "f1-official-1982-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1982-driver-standings-17-andrea-de-cesaris",
+    "year": 1982,
+    "driverId": "andrea-de-cesaris",
+    "position": 17,
+    "points": 5,
+    "sourceId": "f1-official-1982-drivers",
+    "officialTeamName": "Alfa Romeo"
+  },
+  {
+    "id": "1982-driver-standings-17-jacques-laffite",
+    "year": 1982,
+    "driverId": "jacques-laffite",
+    "position": 17,
+    "points": 5,
+    "sourceId": "f1-official-1982-drivers",
+    "officialTeamName": "Ligier Matra"
+  },
+  {
+    "id": "1982-driver-standings-19-mario-andretti",
+    "year": 1982,
+    "driverId": "mario-andretti",
+    "position": 19,
+    "points": 4,
+    "sourceId": "f1-official-1982-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1982-driver-standings-20-jean-pierre-jarier",
+    "year": 1982,
+    "driverId": "jean-pierre-jarier",
+    "position": 20,
+    "points": 3,
+    "sourceId": "f1-official-1982-drivers",
+    "officialTeamName": "Osella Ford"
+  },
+  {
+    "id": "1982-driver-standings-20-marc-surer",
+    "year": 1982,
+    "driverId": "marc-surer",
+    "position": 20,
+    "points": 3,
+    "sourceId": "f1-official-1982-drivers",
+    "officialTeamName": "Arrows Ford"
+  },
+  {
+    "id": "1982-driver-standings-22-manfred-winkelhock",
+    "year": 1982,
+    "driverId": "manfred-winkelhock",
+    "position": 22,
+    "points": 2,
+    "sourceId": "f1-official-1982-drivers",
+    "officialTeamName": "ATS Ford"
+  },
+  {
+    "id": "1982-driver-standings-22-eliseo-salazar",
+    "year": 1982,
+    "driverId": "eliseo-salazar",
+    "position": 22,
+    "points": 2,
+    "sourceId": "f1-official-1982-drivers",
+    "officialTeamName": "ATS Ford"
+  },
+  {
+    "id": "1982-driver-standings-22-bruno-giacomelli",
+    "year": 1982,
+    "driverId": "bruno-giacomelli",
+    "position": 22,
+    "points": 2,
+    "sourceId": "f1-official-1982-drivers",
+    "officialTeamName": "Alfa Romeo"
+  },
+  {
+    "id": "1982-driver-standings-22-mauro-baldi",
+    "year": 1982,
+    "driverId": "mauro-baldi",
+    "position": 22,
+    "points": 2,
+    "sourceId": "f1-official-1982-drivers",
+    "officialTeamName": "Arrows Ford"
+  },
+  {
+    "id": "1982-driver-standings-26-chico-serra",
+    "year": 1982,
+    "driverId": "chico-serra",
+    "position": 26,
+    "points": 1,
+    "sourceId": "f1-official-1982-drivers",
+    "officialTeamName": "Fittipaldi Ford"
+  }
+]

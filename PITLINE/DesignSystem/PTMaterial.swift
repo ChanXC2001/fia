@@ -30,26 +30,3 @@ struct GlassCard<Content: View>: View {
             .elevation(elevation)
     }
 }
-
-/// Hero glass surface — used for Dashboard / Standings leader cards.
-/// Adds a team-color bloom underneath the glass.
-struct HeroGlassCard<Content: View>: View {
-    @Environment(\.teamPalette) private var team
-    var cornerRadius: CGFloat = PTRadius.hero
-    @ViewBuilder var content: () -> Content
-
-    var body: some View {
-        content()
-            .padding(PTSpacing.xl)
-            .background(
-                ZStack {
-                    PTColor.surfaceElevated
-                    team.primary.opacity(0.08)
-                    team.accent.opacity(0.10)
-                }
-                .clipShape(RoundedRectangle(cornerRadius: cornerRadius, style: .continuous))
-            )
-            .specularRim(cornerRadius: cornerRadius)
-            .elevation(2)
-    }
-}

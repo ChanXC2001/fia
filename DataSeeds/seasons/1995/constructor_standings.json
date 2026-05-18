@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1995-constructor-standings-1-benetton",
+    "year": 1995,
+    "teamId": "benetton",
+    "position": 1,
+    "points": 137,
+    "sourceId": "f1-official-1995-constructors",
+    "officialTeamName": "Benetton Renault"
+  },
+  {
+    "id": "1995-constructor-standings-2-williams",
+    "year": 1995,
+    "teamId": "williams",
+    "position": 2,
+    "points": 112,
+    "sourceId": "f1-official-1995-constructors",
+    "officialTeamName": "Williams Renault"
+  },
+  {
+    "id": "1995-constructor-standings-3-ferrari",
+    "year": 1995,
+    "teamId": "ferrari",
+    "position": 3,
+    "points": 73,
+    "sourceId": "f1-official-1995-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1995-constructor-standings-4-mclaren",
+    "year": 1995,
+    "teamId": "mclaren",
+    "position": 4,
+    "points": 30,
+    "sourceId": "f1-official-1995-constructors",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "1995-constructor-standings-5-ligier-mugen",
+    "year": 1995,
+    "teamId": "ligier-mugen",
+    "position": 5,
+    "points": 24,
+    "sourceId": "f1-official-1995-constructors",
+    "officialTeamName": "Ligier Mugen Honda"
+  },
+  {
+    "id": "1995-constructor-standings-6-jordan-peugeot",
+    "year": 1995,
+    "teamId": "jordan-peugeot",
+    "position": 6,
+    "points": 21,
+    "sourceId": "f1-official-1995-constructors",
+    "officialTeamName": "Jordan Peugeot"
+  },
+  {
+    "id": "1995-constructor-standings-7-sauber",
+    "year": 1995,
+    "teamId": "sauber",
+    "position": 7,
+    "points": 18,
+    "sourceId": "f1-official-1995-constructors",
+    "officialTeamName": "Sauber Ford"
+  },
+  {
+    "id": "1995-constructor-standings-8-footwork-hart",
+    "year": 1995,
+    "teamId": "footwork-hart",
+    "position": 8,
+    "points": 5,
+    "sourceId": "f1-official-1995-constructors",
+    "officialTeamName": "Footwork Hart"
+  },
+  {
+    "id": "1995-constructor-standings-9-tyrrell-yamaha",
+    "year": 1995,
+    "teamId": "tyrrell-yamaha",
+    "position": 9,
+    "points": 5,
+    "sourceId": "f1-official-1995-constructors",
+    "officialTeamName": "Tyrrell Yamaha"
+  },
+  {
+    "id": "1995-constructor-standings-10-minardi-ford",
+    "year": 1995,
+    "teamId": "minardi-ford",
+    "position": 10,
+    "points": 1,
+    "sourceId": "f1-official-1995-constructors",
+    "officialTeamName": "Minardi Ford"
+  }
+]

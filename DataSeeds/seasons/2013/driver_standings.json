@@ -1,0 +1,209 @@
+[
+  {
+    "id": "2013-driver-standings-1",
+    "year": 2013,
+    "driverId": "sebastian-vettel",
+    "position": 1,
+    "points": 397,
+    "sourceId": "f1-official-2013-drivers",
+    "officialTeamName": "Red Bull Racing Renault"
+  },
+  {
+    "id": "2013-driver-standings-2",
+    "year": 2013,
+    "driverId": "fernando-alonso",
+    "position": 2,
+    "points": 242,
+    "sourceId": "f1-official-2013-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2013-driver-standings-3",
+    "year": 2013,
+    "driverId": "mark-webber",
+    "position": 3,
+    "points": 199,
+    "sourceId": "f1-official-2013-drivers",
+    "officialTeamName": "Red Bull Racing Renault"
+  },
+  {
+    "id": "2013-driver-standings-4",
+    "year": 2013,
+    "driverId": "lewis-hamilton",
+    "position": 4,
+    "points": 189,
+    "sourceId": "f1-official-2013-drivers",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2013-driver-standings-5",
+    "year": 2013,
+    "driverId": "kimi-r-ikk-nen",
+    "position": 5,
+    "points": 183,
+    "sourceId": "f1-official-2013-drivers",
+    "officialTeamName": "Lotus Renault"
+  },
+  {
+    "id": "2013-driver-standings-6",
+    "year": 2013,
+    "driverId": "nico-rosberg",
+    "position": 6,
+    "points": 171,
+    "sourceId": "f1-official-2013-drivers",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2013-driver-standings-7",
+    "year": 2013,
+    "driverId": "romain-grosjean",
+    "position": 7,
+    "points": 132,
+    "sourceId": "f1-official-2013-drivers",
+    "officialTeamName": "Lotus Renault"
+  },
+  {
+    "id": "2013-driver-standings-8",
+    "year": 2013,
+    "driverId": "felipe-massa",
+    "position": 8,
+    "points": 112,
+    "sourceId": "f1-official-2013-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2013-driver-standings-9",
+    "year": 2013,
+    "driverId": "jenson-button",
+    "position": 9,
+    "points": 73,
+    "sourceId": "f1-official-2013-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2013-driver-standings-10",
+    "year": 2013,
+    "driverId": "nico-hulkenberg",
+    "position": 10,
+    "points": 51,
+    "sourceId": "f1-official-2013-drivers",
+    "officialTeamName": "Sauber Ferrari"
+  },
+  {
+    "id": "2013-driver-standings-11",
+    "year": 2013,
+    "driverId": "sergio-perez",
+    "position": 11,
+    "points": 49,
+    "sourceId": "f1-official-2013-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2013-driver-standings-12",
+    "year": 2013,
+    "driverId": "paul-di-resta",
+    "position": 12,
+    "points": 48,
+    "sourceId": "f1-official-2013-drivers",
+    "officialTeamName": "Force India Mercedes"
+  },
+  {
+    "id": "2013-driver-standings-13",
+    "year": 2013,
+    "driverId": "adrian-sutil",
+    "position": 13,
+    "points": 29,
+    "sourceId": "f1-official-2013-drivers",
+    "officialTeamName": "Force India Mercedes"
+  },
+  {
+    "id": "2013-driver-standings-14",
+    "year": 2013,
+    "driverId": "daniel-ricciardo",
+    "position": 14,
+    "points": 20,
+    "sourceId": "f1-official-2013-drivers",
+    "officialTeamName": "STR Ferrari"
+  },
+  {
+    "id": "2013-driver-standings-15",
+    "year": 2013,
+    "driverId": "jean-eric-vergne",
+    "position": 15,
+    "points": 13,
+    "sourceId": "f1-official-2013-drivers",
+    "officialTeamName": "STR Ferrari"
+  },
+  {
+    "id": "2013-driver-standings-16",
+    "year": 2013,
+    "driverId": "esteban-gutierrez",
+    "position": 16,
+    "points": 6,
+    "sourceId": "f1-official-2013-drivers",
+    "officialTeamName": "Sauber Ferrari"
+  },
+  {
+    "id": "2013-driver-standings-17",
+    "year": 2013,
+    "driverId": "valtteri-bottas",
+    "position": 17,
+    "points": 4,
+    "sourceId": "f1-official-2013-drivers",
+    "officialTeamName": "Williams Renault"
+  },
+  {
+    "id": "2013-driver-standings-18",
+    "year": 2013,
+    "driverId": "pastor-maldonado",
+    "position": 18,
+    "points": 1,
+    "sourceId": "f1-official-2013-drivers",
+    "officialTeamName": "Williams Renault"
+  },
+  {
+    "id": "2013-driver-standings-19",
+    "year": 2013,
+    "driverId": "jules-bianchi",
+    "position": 19,
+    "points": 0,
+    "sourceId": "f1-official-2013-drivers",
+    "officialTeamName": "Marussia Cosworth"
+  },
+  {
+    "id": "2013-driver-standings-20",
+    "year": 2013,
+    "driverId": "charles-pic",
+    "position": 20,
+    "points": 0,
+    "sourceId": "f1-official-2013-drivers",
+    "officialTeamName": "Caterham Renault"
+  },
+  {
+    "id": "2013-driver-standings-21",
+    "year": 2013,
+    "driverId": "heikki-kovalainen",
+    "position": 21,
+    "points": 0,
+    "sourceId": "f1-official-2013-drivers",
+    "officialTeamName": "Lotus Renault"
+  },
+  {
+    "id": "2013-driver-standings-22",
+    "year": 2013,
+    "driverId": "giedo-van-der-garde",
+    "position": 22,
+    "points": 0,
+    "sourceId": "f1-official-2013-drivers",
+    "officialTeamName": "Caterham Renault"
+  },
+  {
+    "id": "2013-driver-standings-23",
+    "year": 2013,
+    "driverId": "max-chilton",
+    "position": 23,
+    "points": 0,
+    "sourceId": "f1-official-2013-drivers",
+    "officialTeamName": "Marussia Cosworth"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "year": 2005,
+  "name": "2005 Formula 1 Season",
+  "currentRound": 19,
+  "completedRounds": 19,
+  "totalRounds": 19,
+  "phase": "completed",
+  "sourceId": "f1-official-2005-races",
+  "notes": "Round count is based on Formula1.com race-results rows, not the full future schedule for an in-progress season."
+}

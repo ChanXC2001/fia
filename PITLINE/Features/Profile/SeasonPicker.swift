@@ -49,7 +49,7 @@ struct SeasonPickerSheet: View {
         let selected = year == store.selectedSeason
         return HStack(spacing: PTSpacing.md) {
             VStack(alignment: .leading, spacing: 3) {
-                Text("\(formattedYear(year)) 赛季")
+                Text(verbatim: "\(formattedYear(year)) 赛季")
                     .font(PTFont.cardTitle.monospacedDigit())
                     .foregroundStyle(PTColor.textPrimary)
                 Text(subtitle(for: year))
@@ -75,8 +75,7 @@ struct SeasonPickerSheet: View {
     }
 
     private func formattedYear(_ year: Int) -> String {
-        // No thousands separators; %d already gives "2026".
-        String(format: "%d", year)
+        PitlineDisplayLocalizer.year(year)
     }
 
     private func subtitle(for year: Int) -> String {

@@ -10,18 +10,18 @@ import SwiftUI
 enum PTFont {
 
     // MARK: Titles (responsive to Dynamic Type)
-    static let heroTitle: Font     = .system(.largeTitle, design: .default).weight(.bold)
-    static let pageTitle: Font     = .system(.title, design: .default).weight(.bold)
-    static let sectionTitle: Font  = .system(.title3, design: .default).weight(.semibold)
-    static let cardTitle: Font     = .system(.headline)
+    static let heroTitle: Font     = .system(.title, design: .default).weight(.bold)
+    static let pageTitle: Font     = .system(.largeTitle, design: .default).weight(.bold)
+    static let sectionTitle: Font  = .system(.title2, design: .default).weight(.bold)
+    static let cardTitle: Font     = .system(.title3, design: .default).weight(.semibold)
 
     // MARK: Body / caption (responsive)
     static let body: Font          = .system(.body)
-    static let bodyMedium: Font    = .system(.body).weight(.medium)
-    static let footnote: Font      = .system(.footnote)
-    static let footnoteMedium: Font = .system(.footnote).weight(.medium)
-    static let caption: Font       = .system(.caption2).weight(.medium)
-    static let label: Font         = .system(.caption2).weight(.semibold)
+    static let bodyMedium: Font    = .system(.body).weight(.semibold)
+    static let footnote: Font      = .system(.callout)
+    static let footnoteMedium: Font = .system(.callout).weight(.medium)
+    static let caption: Font       = .system(.footnote).weight(.medium)
+    static let label: Font         = .system(.caption).weight(.semibold)
 
     // MARK: Numeric / "stat" displays (fixed-size by design)
     /// Used by hero numerals like "P01" or large lap counts.

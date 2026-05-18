@@ -1,0 +1,227 @@
+[
+  {
+    "id": "1970-driver-standings-1-jochen-rindt",
+    "year": 1970,
+    "driverId": "jochen-rindt",
+    "position": 1,
+    "points": 45,
+    "sourceId": "f1-official-1970-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1970-driver-standings-2-jacky-ickx",
+    "year": 1970,
+    "driverId": "jacky-ickx",
+    "position": 2,
+    "points": 40,
+    "sourceId": "f1-official-1970-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1970-driver-standings-3-clay-regazzoni",
+    "year": 1970,
+    "driverId": "clay-regazzoni",
+    "position": 3,
+    "points": 33,
+    "sourceId": "f1-official-1970-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1970-driver-standings-4-denny-hulme",
+    "year": 1970,
+    "driverId": "denny-hulme",
+    "position": 4,
+    "points": 27,
+    "sourceId": "f1-official-1970-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1970-driver-standings-5-jack-brabham",
+    "year": 1970,
+    "driverId": "jack-brabham",
+    "position": 5,
+    "points": 25,
+    "sourceId": "f1-official-1970-drivers",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1970-driver-standings-5-jackie-stewart",
+    "year": 1970,
+    "driverId": "jackie-stewart",
+    "position": 5,
+    "points": 25,
+    "sourceId": "f1-official-1970-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1970-driver-standings-7-pedro-rodriguez",
+    "year": 1970,
+    "driverId": "pedro-rodriguez",
+    "position": 7,
+    "points": 23,
+    "sourceId": "f1-official-1970-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1970-driver-standings-7-chris-amon",
+    "year": 1970,
+    "driverId": "chris-amon",
+    "position": 7,
+    "points": 23,
+    "sourceId": "f1-official-1970-drivers",
+    "officialTeamName": "March Ford"
+  },
+  {
+    "id": "1970-driver-standings-9-jean-pierre-beltoise",
+    "year": 1970,
+    "driverId": "jean-pierre-beltoise",
+    "position": 9,
+    "points": 16,
+    "sourceId": "f1-official-1970-drivers",
+    "officialTeamName": "Matra"
+  },
+  {
+    "id": "1970-driver-standings-10-emerson-fittipaldi",
+    "year": 1970,
+    "driverId": "emerson-fittipaldi",
+    "position": 10,
+    "points": 12,
+    "sourceId": "f1-official-1970-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1970-driver-standings-11-rolf-stommelen",
+    "year": 1970,
+    "driverId": "rolf-stommelen",
+    "position": 11,
+    "points": 10,
+    "sourceId": "f1-official-1970-drivers",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1970-driver-standings-12-henri-pescarolo",
+    "year": 1970,
+    "driverId": "henri-pescarolo",
+    "position": 12,
+    "points": 8,
+    "sourceId": "f1-official-1970-drivers",
+    "officialTeamName": "Matra"
+  },
+  {
+    "id": "1970-driver-standings-13-graham-hill",
+    "year": 1970,
+    "driverId": "graham-hill",
+    "position": 13,
+    "points": 7,
+    "sourceId": "f1-official-1970-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1970-driver-standings-14-bruce-mclaren",
+    "year": 1970,
+    "driverId": "bruce-mclaren",
+    "position": 14,
+    "points": 6,
+    "sourceId": "f1-official-1970-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1970-driver-standings-15-mario-andretti",
+    "year": 1970,
+    "driverId": "mario-andretti",
+    "position": 15,
+    "points": 4,
+    "sourceId": "f1-official-1970-drivers",
+    "officialTeamName": "March Ford"
+  },
+  {
+    "id": "1970-driver-standings-15-reine-wisell",
+    "year": 1970,
+    "driverId": "reine-wisell",
+    "position": 15,
+    "points": 4,
+    "sourceId": "f1-official-1970-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1970-driver-standings-17-ignazio-giunti",
+    "year": 1970,
+    "driverId": "ignazio-giunti",
+    "position": 17,
+    "points": 3,
+    "sourceId": "f1-official-1970-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1970-driver-standings-17-john-surtees",
+    "year": 1970,
+    "driverId": "john-surtees",
+    "position": 17,
+    "points": 3,
+    "sourceId": "f1-official-1970-drivers",
+    "officialTeamName": "Surtees Ford"
+  },
+  {
+    "id": "1970-driver-standings-19-john-miles",
+    "year": 1970,
+    "driverId": "john-miles",
+    "position": 19,
+    "points": 2,
+    "sourceId": "f1-official-1970-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1970-driver-standings-19-johnny-servoz-gavin",
+    "year": 1970,
+    "driverId": "johnny-servoz-gavin",
+    "position": 19,
+    "points": 2,
+    "sourceId": "f1-official-1970-drivers",
+    "officialTeamName": "March Ford"
+  },
+  {
+    "id": "1970-driver-standings-19-jackie-oliver",
+    "year": 1970,
+    "driverId": "jackie-oliver",
+    "position": 19,
+    "points": 2,
+    "sourceId": "f1-official-1970-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1970-driver-standings-22-dan-gurney",
+    "year": 1970,
+    "driverId": "dan-gurney",
+    "position": 22,
+    "points": 1,
+    "sourceId": "f1-official-1970-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1970-driver-standings-22-francois-cevert",
+    "year": 1970,
+    "driverId": "francois-cevert",
+    "position": 22,
+    "points": 1,
+    "sourceId": "f1-official-1970-drivers",
+    "officialTeamName": "March Ford"
+  },
+  {
+    "id": "1970-driver-standings-22-peter-gethin",
+    "year": 1970,
+    "driverId": "peter-gethin",
+    "position": 22,
+    "points": 1,
+    "sourceId": "f1-official-1970-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1970-driver-standings-22-derek-bell",
+    "year": 1970,
+    "driverId": "derek-bell",
+    "position": 22,
+    "points": 1,
+    "sourceId": "f1-official-1970-drivers",
+    "officialTeamName": "Surtees Ford"
+  }
+]

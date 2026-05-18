@@ -1,0 +1,200 @@
+[
+  {
+    "id": "2008-driver-standings-1",
+    "year": 2008,
+    "driverId": "lewis-hamilton",
+    "position": 1,
+    "points": 98,
+    "sourceId": "f1-official-2008-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2008-driver-standings-2",
+    "year": 2008,
+    "driverId": "felipe-massa",
+    "position": 2,
+    "points": 97,
+    "sourceId": "f1-official-2008-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2008-driver-standings-3",
+    "year": 2008,
+    "driverId": "kimi-r-ikk-nen",
+    "position": 3,
+    "points": 75,
+    "sourceId": "f1-official-2008-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2008-driver-standings-4",
+    "year": 2008,
+    "driverId": "robert-kubica",
+    "position": 4,
+    "points": 75,
+    "sourceId": "f1-official-2008-drivers",
+    "officialTeamName": "Sauber BMW"
+  },
+  {
+    "id": "2008-driver-standings-5",
+    "year": 2008,
+    "driverId": "fernando-alonso",
+    "position": 5,
+    "points": 61,
+    "sourceId": "f1-official-2008-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2008-driver-standings-6",
+    "year": 2008,
+    "driverId": "nick-heidfeld",
+    "position": 6,
+    "points": 60,
+    "sourceId": "f1-official-2008-drivers",
+    "officialTeamName": "Sauber BMW"
+  },
+  {
+    "id": "2008-driver-standings-7",
+    "year": 2008,
+    "driverId": "heikki-kovalainen",
+    "position": 7,
+    "points": 53,
+    "sourceId": "f1-official-2008-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2008-driver-standings-8",
+    "year": 2008,
+    "driverId": "sebastian-vettel",
+    "position": 8,
+    "points": 35,
+    "sourceId": "f1-official-2008-drivers",
+    "officialTeamName": "STR Ferrari"
+  },
+  {
+    "id": "2008-driver-standings-9",
+    "year": 2008,
+    "driverId": "jarno-trulli",
+    "position": 9,
+    "points": 31,
+    "sourceId": "f1-official-2008-drivers",
+    "officialTeamName": "Toyota"
+  },
+  {
+    "id": "2008-driver-standings-10",
+    "year": 2008,
+    "driverId": "timo-glock",
+    "position": 10,
+    "points": 25,
+    "sourceId": "f1-official-2008-drivers",
+    "officialTeamName": "Toyota"
+  },
+  {
+    "id": "2008-driver-standings-11",
+    "year": 2008,
+    "driverId": "mark-webber",
+    "position": 11,
+    "points": 21,
+    "sourceId": "f1-official-2008-drivers",
+    "officialTeamName": "Red Bull Renault"
+  },
+  {
+    "id": "2008-driver-standings-12",
+    "year": 2008,
+    "driverId": "nelson-piquet",
+    "position": 12,
+    "points": 19,
+    "sourceId": "f1-official-2008-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2008-driver-standings-13",
+    "year": 2008,
+    "driverId": "nico-rosberg",
+    "position": 13,
+    "points": 17,
+    "sourceId": "f1-official-2008-drivers",
+    "officialTeamName": "Williams Toyota"
+  },
+  {
+    "id": "2008-driver-standings-14",
+    "year": 2008,
+    "driverId": "rubens-barrichello",
+    "position": 14,
+    "points": 11,
+    "sourceId": "f1-official-2008-drivers",
+    "officialTeamName": "Honda"
+  },
+  {
+    "id": "2008-driver-standings-15",
+    "year": 2008,
+    "driverId": "kazuki-nakajima",
+    "position": 15,
+    "points": 9,
+    "sourceId": "f1-official-2008-drivers",
+    "officialTeamName": "Williams Toyota"
+  },
+  {
+    "id": "2008-driver-standings-16",
+    "year": 2008,
+    "driverId": "david-coulthard",
+    "position": 16,
+    "points": 8,
+    "sourceId": "f1-official-2008-drivers",
+    "officialTeamName": "Red Bull Renault"
+  },
+  {
+    "id": "2008-driver-standings-17",
+    "year": 2008,
+    "driverId": "sebastien-bourdais",
+    "position": 17,
+    "points": 4,
+    "sourceId": "f1-official-2008-drivers",
+    "officialTeamName": "STR Ferrari"
+  },
+  {
+    "id": "2008-driver-standings-18",
+    "year": 2008,
+    "driverId": "jenson-button",
+    "position": 18,
+    "points": 3,
+    "sourceId": "f1-official-2008-drivers",
+    "officialTeamName": "Honda"
+  },
+  {
+    "id": "2008-driver-standings-19",
+    "year": 2008,
+    "driverId": "giancarlo-fisichella",
+    "position": 19,
+    "points": 0,
+    "sourceId": "f1-official-2008-drivers",
+    "officialTeamName": "Force India Ferrari"
+  },
+  {
+    "id": "2008-driver-standings-20",
+    "year": 2008,
+    "driverId": "adrian-sutil",
+    "position": 20,
+    "points": 0,
+    "sourceId": "f1-official-2008-drivers",
+    "officialTeamName": "Force India Ferrari"
+  },
+  {
+    "id": "2008-driver-standings-21",
+    "year": 2008,
+    "driverId": "takuma-sato",
+    "position": 21,
+    "points": 0,
+    "sourceId": "f1-official-2008-drivers",
+    "officialTeamName": "Super Aguri Honda"
+  },
+  {
+    "id": "2008-driver-standings-22",
+    "year": 2008,
+    "driverId": "anthony-davidson",
+    "position": 22,
+    "points": 0,
+    "sourceId": "f1-official-2008-drivers",
+    "officialTeamName": "Super Aguri Honda"
+  }
+]

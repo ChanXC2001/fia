@@ -57,6 +57,19 @@ struct RepositoryTests {
         let teamWithDrivers = snap.teams.first { !repo.driversByTeam($0.id).isEmpty }
         #expect(teamWithDrivers != nil, "Expected at least one team to have a driver roster")
     }
+
+    @Test("2026 current drivers carry local portrait metadata")
+    func currentDriversHavePortraitMetadata() {
+        let repo = LocalRepository(targetYear: 2026)
+        let drivers = repo.snapshot().drivers
+        #expect(drivers.count >= 20)
+
+        let missingAsset = drivers.filter { ($0.headshotAsset ?? "").isEmpty }.map(\.id)
+        let missingUrl = drivers.filter { ($0.headshotUrl ?? "").isEmpty }.map(\.id)
+        #expect(missingAsset.isEmpty, "Missing headshotAsset: \(missingAsset.joined(separator: ", "))")
+        #expect(missingUrl.isEmpty, "Missing headshotUrl: \(missingUrl.joined(separator: ", "))")
+        #expect(drivers.allSatisfy { $0.headshotUrl?.contains("media.formula1.com") == true })
+    }
 }
 
 @Suite("AppStore time-zone observation", .serialized)

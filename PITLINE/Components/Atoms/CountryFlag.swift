@@ -13,13 +13,3 @@ enum CountryFlag {
         return s.isEmpty ? code : s
     }
 }
-
-struct FlagText: View {
-    var code: String
-    var size: CGFloat = 28
-
-    var body: some View {
-        Text(CountryFlag.emoji(for: code))
-            .font(.system(size: size))
-    }
-}

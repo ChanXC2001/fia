@@ -1,0 +1,85 @@
+{
+  "generatedAt": "2026-05-12T14:41:24Z",
+  "phase": "5C-openf1-session-intelligence-fetch",
+  "source": "https://api.openf1.org",
+  "authenticated": true,
+  "years": [
+    2026
+  ],
+  "sessionTypes": [
+    "FP1",
+    "FP2",
+    "FP3",
+    "Q",
+    "RACE",
+    "SPR",
+    "SQ"
+  ],
+  "includeUpcoming": false,
+  "completedBefore": "2026-05-12T00:00:00Z",
+  "targetCounts": {
+    "2026": 20
+  },
+  "rateLimitPolicy": {
+    "minIntervalSeconds": 1.05,
+    "maxRequestsPerMinuteTarget": 57
+  },
+  "stats": [
+    {
+      "endpoint": "session_result",
+      "year": 2026,
+      "sessions": 20,
+      "sessionsWithRows": 20,
+      "rows": 433,
+      "warnings": 0
+    },
+    {
+      "endpoint": "stints",
+      "year": 2026,
+      "sessions": 20,
+      "sessionsWithRows": 20,
+      "rows": 1329,
+      "warnings": 0
+    },
+    {
+      "endpoint": "starting_grid",
+      "year": 2026,
+      "sessions": 4,
+      "sessionsWithRows": 4,
+      "rows": 88,
+      "warnings": 0
+    },
+    {
+      "endpoint": "pit",
+      "year": 2026,
+      "sessions": 20,
+      "sessionsWithRows": 20,
+      "rows": 1341,
+      "warnings": 0
+    },
+    {
+      "endpoint": "overtakes",
+      "year": 2026,
+      "sessions": 4,
+      "sessionsWithRows": 4,
+      "rows": 1063,
+      "warnings": 0
+    },
+    {
+      "endpoint": "race_control",
+      "year": 2026,
+      "sessions": 20,
+      "sessionsWithRows": 20,
+      "rows": 1402,
+      "warnings": 0
+    },
+    {
+      "endpoint": "weather",
+      "year": 2026,
+      "sessions": 20,
+      "sessionsWithRows": 20,
+      "rows": 1920,
+      "warnings": 0
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "phase": "5H-runtime-live-ui-smoke",
+  "status": "validated",
+  "implementedAt": "2026-05-03",
+  "goal": "Prove the same live UI path can consume runtime-shaped OpenF1 live state through the PITLINE app-facing API boundary.",
+  "runtimeFlow": {
+    "capture": "Scripts/openf1_live_gateway.py writes ignored OpenF1 MQTT NDJSON into DataSeeds/openf1/live/runtime/openf1_live_messages.ndjson.",
+    "accumulate": "Scripts/accumulate_openf1_live_state.py normalizes runtime NDJSON into PitlineLiveState.current.json.",
+    "serve": "Scripts/serve_pitline_live_state.py exposes /live/current, /live/events, and /live/stream.",
+    "consume": "PITLINE_LIVE_API_BASE_URL points the iOS app at the local/backend API."
+  },
+  "recommendedMode": {
+    "default": "replay",
+    "description": "Use replay mode for deterministic validation; use capture mode only when .env.openf1, paho-mqtt, and network access are available.",
+    "appTransport": "SSE first, polling fallback"
+  },
+  "files": {
+    "scripts": [
+      "Scripts/run_phase5h_live_ui_smoke.py",
+      "Scripts/validate_phase5h_runtime_live_ui.py"
+    ],
+    "docs": [
+      "Docs/PITLINE_OpenF1_Phase5H_Runbook.md"
+    ],
+    "manifests": [
+      "DataSeeds/phase5h_live_ui_manifest.json"
+    ],
+    "existingRuntimePipeline": [
+      "Scripts/openf1_live_gateway.py",
+      "Scripts/accumulate_openf1_live_state.py",
+      "Scripts/serve_pitline_live_state.py"
+    ],
+    "existingSwiftUISurfaces": [
+      "PITLINE/Data/PitlineLiveStore.swift",
+      "PITLINE/Features/Dashboard/DashboardScreen.swift",
+      "PITLINE/Features/LiveRace/LiveRaceSheet.swift"
+    ]
+  },
+  "security": {
+    "swiftUICallsOpenF1Directly": false,
+    "credentialsInSwift": false,
+    "credentialsInBundleResources": false,
+    "runtimeCaptureTracked": false,
+    "smokeReportContainsCredentials": false
+  },
+  "verification": {
+    "phaseValidator": "python3 Scripts/validate_phase5h_runtime_live_ui.py",
+    "deterministicSmoke": "python3 Scripts/run_phase5h_live_ui_smoke.py --mode replay --runtime-dir /private/tmp/pitline_phase5h --report /private/tmp/pitline_phase5h/Phase5HLiveUiSmoke.report.json",
+    "captureSmoke": "python3 Scripts/run_phase5h_live_ui_smoke.py --mode capture --capture-duration 45"
+  }
+}

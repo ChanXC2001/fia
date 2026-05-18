@@ -1,0 +1,110 @@
+[
+  {
+    "id": "1974-constructor-standings-1-mclaren",
+    "year": 1974,
+    "teamId": "mclaren",
+    "position": 1,
+    "points": 73,
+    "sourceId": "f1-official-1974-constructors",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1974-constructor-standings-2-ferrari",
+    "year": 1974,
+    "teamId": "ferrari",
+    "position": 2,
+    "points": 65,
+    "sourceId": "f1-official-1974-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1974-constructor-standings-3-tyrrell-ford",
+    "year": 1974,
+    "teamId": "tyrrell-ford",
+    "position": 3,
+    "points": 52,
+    "sourceId": "f1-official-1974-constructors",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1974-constructor-standings-4-lotus-ford",
+    "year": 1974,
+    "teamId": "lotus-ford",
+    "position": 4,
+    "points": 42,
+    "sourceId": "f1-official-1974-constructors",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1974-constructor-standings-5-brabham-ford",
+    "year": 1974,
+    "teamId": "brabham-ford",
+    "position": 5,
+    "points": 35,
+    "sourceId": "f1-official-1974-constructors",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1974-constructor-standings-6-hesketh-ford",
+    "year": 1974,
+    "teamId": "hesketh-ford",
+    "position": 6,
+    "points": 15,
+    "sourceId": "f1-official-1974-constructors",
+    "officialTeamName": "Hesketh Ford"
+  },
+  {
+    "id": "1974-constructor-standings-7-brm",
+    "year": 1974,
+    "teamId": "brm",
+    "position": 7,
+    "points": 10,
+    "sourceId": "f1-official-1974-constructors",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1974-constructor-standings-8-shadow-ford",
+    "year": 1974,
+    "teamId": "shadow-ford",
+    "position": 8,
+    "points": 7,
+    "sourceId": "f1-official-1974-constructors",
+    "officialTeamName": "Shadow Ford"
+  },
+  {
+    "id": "1974-constructor-standings-9-march-ford",
+    "year": 1974,
+    "teamId": "march-ford",
+    "position": 9,
+    "points": 6,
+    "sourceId": "f1-official-1974-constructors",
+    "officialTeamName": "March Ford"
+  },
+  {
+    "id": "1974-constructor-standings-10-iso-marlboro-ford",
+    "year": 1974,
+    "teamId": "iso-marlboro-ford",
+    "position": 10,
+    "points": 4,
+    "sourceId": "f1-official-1974-constructors",
+    "officialTeamName": "Iso Marlboro Ford"
+  },
+  {
+    "id": "1974-constructor-standings-11-surtees-ford",
+    "year": 1974,
+    "teamId": "surtees-ford",
+    "position": 11,
+    "points": 3,
+    "sourceId": "f1-official-1974-constructors",
+    "officialTeamName": "Surtees Ford"
+  },
+  {
+    "id": "1974-constructor-standings-12-lola-ford",
+    "year": 1974,
+    "teamId": "lola-ford",
+    "position": 12,
+    "points": 1,
+    "sourceId": "f1-official-1974-constructors",
+    "officialTeamName": "Lola Ford"
+  }
+]

@@ -1,25 +1,60 @@
 import SwiftUI
 
-/// Detail page for a single race — App Store-style identity header + stats + sections.
+/// Race detail page, rebuilt as a state-driven race intelligence hub.
 struct RaceDetailScreen: View {
     @Environment(AppStore.self) private var store
-    @Environment(\.openLiveRace) private var openLive
+    @Environment(\.openLiveRace) private var openLiveRace
+    @Environment(\.openDestination) private var openDestination
+
     var raceId: String
+    var seasonYear: Int? = nil
+
+    @State private var selectedResultKind: RaceDetailResultKind = .race
+    @State private var detailData: RaceDetailData?
+    @State private var didLoad = false
+    @State private var loadedKey: String?
+
+    private var loadKey: String {
+        if let seasonYear {
+            return "\(raceId)|season=\(seasonYear)"
+        }
+        return "\(raceId)|season=\(store.selectedSeason)"
+    }
 
     var body: some View {
+        let currentLoadKey = loadKey
+
         Group {
-            if let race = store.repository.findRace(raceId) {
-                content(for: race)
+            if loadedKey == currentLoadKey, let detailData {
+                RaceDetailContentView(
+                    data: detailData,
+                    selectedResultKind: $selectedResultKind,
+                    onRemind: openReminder,
+                    onOpenResults: openLiveResults,
+                    onOpenPrediction: openPrediction,
+                    onOpenRatings: openRatings
+                )
             } else {
-                EmptyStateView(title: "赛站不存在", message: "当前官方数据快照中没有找到这个赛站。")
+                EmptyStateView(
+                    title: loadedKey == currentLoadKey && didLoad ? "赛站不存在" : "正在加载赛站详情",
+                    message: loadedKey == currentLoadKey && didLoad
+                        ? "当前本地数据快照中没有找到这个赛站。"
+                        : "正在读取本地赛季档案与比赛智能数据。"
+                )
                     .padding()
+                    .pitlineBackground()
             }
         }
-        .navigationTitle("")
+        .navigationTitle("赛站详情")
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
-            if let race = store.repository.findRace(raceId) {
-                ToolbarItem(placement: .topBarTrailing) {
+            ToolbarItemGroup(placement: .topBarTrailing) {
+                Button(action: openReminder) {
+                    Image(systemName: "bell")
+                }
+                .accessibilityLabel("设置比赛提醒")
+
+                if loadedKey == currentLoadKey, let race = detailData?.race {
                     ShareLink(item: "PITLINE · \(race.name) · \(race.dateRange)") {
                         Image(systemName: "square.and.arrow.up")
                     }
@@ -29,173 +64,75 @@ struct RaceDetailScreen: View {
         }
         .toolbarBackground(PTColor.background, for: .navigationBar)
         .toolbarBackground(.visible, for: .navigationBar)
+        .task(id: currentLoadKey) {
+            loadDetailData(for: currentLoadKey)
+        }
     }
 
-    @ViewBuilder
-    private func content(for race: Race) -> some View {
-        let meta = store.repository.raceStatusMeta(race.status)
-        let stats = race.stats.isEmpty ? Self.placeholderStats : race.stats
-        let length = stats.first(where: { $0.label == "赛道长度" })
-        let laps = stats.first(where: { $0.label == "比赛圈数" })
-
-        ScrollView {
-            VStack(spacing: PTSpacing.xl) {
-                AppDetailHeader(
-                    meta: "第 \(String(format: "%02d", race.round)) 轮 · \(meta.label)",
-                    title: race.name,
-                    subtitle: "\(race.circuit)\n\(race.city), \(race.country) · \(race.dateRange)",
-                    actionTitle: "实时模拟",
-                    action: { openLive() }
-                ) {
-                    RaceDetailVisual(race: race)
-                }
-                .padding(.horizontal, PTSpacing.screenEdge)
-
-                HorizontalStatsStrip(items: [
-                    .init(label: "状态", value: meta.label, footnote: "Race"),
-                    .init(label: "轮次", value: "R\(race.round)", footnote: "\(store.snapshot.season.year)"),
-                    .init(label: "长度", value: length?.value ?? "--", footnote: length?.unit),
-                    .init(label: "圈数", value: laps?.value ?? "--", footnote: "Laps")
-                ])
-
-                DetailSectionCard(title: "赛站信息", meta: race.displayTimeReference) {
-                    DetailInfoRow(
-                        systemImage: "calendar",
-                        title: race.dateRange,
-                        subtitle: race.displayLocalStart,
-                        trailing: meta.label
-                    )
-                    Divider().padding(.leading, 50)
-                    DetailInfoRow(
-                        systemImage: "mappin.and.ellipse",
-                        title: race.circuit,
-                        subtitle: "\(race.city), \(race.country)",
-                        trailing: CountryFlag.emoji(for: race.countryFlag)
-                    )
-                    Divider().padding(.leading, 50)
-                    DetailInfoRow(
-                        systemImage: "cloud.sun.fill",
-                        title: race.weather,
-                        subtitle: "比赛周末天气参考",
-                        trailing: race.displayTimeReference
-                    )
-                }
-                .padding(.horizontal, PTSpacing.screenEdge)
-
-                DetailSectionCard(title: "比赛周末", meta: "\(race.sessions.count) 场") {
-                    if race.sessions.isEmpty {
-                        EmptyStateView(
-                            title: "周末时间待公布",
-                            message: "该赛站已保留官方赛历、赛道与日期，完整 session 时间会在官方页面更新后接入。"
-                        )
-                    } else {
-                        ForEach(race.sessions, id: \.type) { session in
-                            RaceSessionDetailRow(session: session)
-
-                            if session.type != race.sessions.last?.type {
-                                Divider().padding(.leading, 50)
-                            }
-                        }
-                    }
-                }
-                .padding(.horizontal, PTSpacing.screenEdge)
-
-                if race.stats.isEmpty {
-                    DetailSectionCard(title: "数据说明") {
-                        DetailInfoRow(
-                            systemImage: "info.circle.fill",
-                            title: "赛道统计待补齐",
-                            subtitle: "当前赛站暂未补齐官方赛道统计，界面不会回退到旧模拟赛站数据。"
-                        )
-                    }
-                    .padding(.horizontal, PTSpacing.screenEdge)
-                }
-            }
-            .padding(.top, PTSpacing.md)
-            .padding(.bottom, PTSpacing.xl)
+    private func makeDetailRepository() -> PitlineRepositoryProtocol {
+        guard let seasonYear,
+              seasonYear != store.snapshot.season.year else {
+            return store.repository
         }
-        .pitlineBackground()
-        .scrollIndicators(.hidden)
+        return LocalRepository(targetYear: seasonYear)
     }
 
-    static let placeholderStats: [RaceStat] = [
-        RaceStat(label: "赛道长度", value: "--", unit: "km"),
-        RaceStat(label: "首次办赛", value: "--", unit: ""),
-        RaceStat(label: "比赛圈数", value: "--", unit: "圈"),
-        RaceStat(label: "最快圈速", value: "--", unit: "")
-    ]
-}
-
-private struct RaceDetailVisual: View {
-    var race: Race
-
-    var body: some View {
-        ZStack {
-            RoundedRectangle(cornerRadius: PTRadius.card, style: .continuous)
-                .fill(PTColor.surfaceElevated)
-                .overlay(
-                    RoundedRectangle(cornerRadius: PTRadius.card, style: .continuous)
-                        .strokeBorder(PTColor.cardStroke, lineWidth: 0.7)
-                )
-
-            CircuitAsset(race: race, size: .medium)
+    @MainActor
+    private func loadDetailData(for key: String) {
+        didLoad = false
+        let repository = makeDetailRepository()
+        guard let race = repository.findRace(raceId) else {
+            detailData = nil
+            loadedKey = key
+            didLoad = true
+            return
         }
-        .frame(width: 112, height: 112)
-        .accessibilityLabel("\(race.name) 赛道图")
+
+        detailData = RaceDetailData(
+            race: race,
+            snapshot: repository.snapshot(),
+            repository: repository
+        )
+        loadedKey = key
+        didLoad = true
+    }
+
+    private func openReminder() {
+        openDestination(.featurePlaceholder(.raceReminder))
+    }
+
+    private func openPrediction() {
+        guard let detailData else {
+            openDestination(.featurePlaceholder(.predictions))
+            return
+        }
+        openDestination(.picksPrediction(year: detailData.seasonYear, raceId: detailData.race.id))
+    }
+
+    private func openLiveResults() {
+        guard let detailData else { return }
+        openLiveRace(detailData.race.id)
+    }
+
+    private func openRatings() {
+        guard let detailData else {
+            openDestination(.featurePlaceholder(.postRaceRatings))
+            return
+        }
+        openDestination(.postRaceRating(year: detailData.seasonYear, raceId: detailData.race.id))
     }
 }
 
-private struct RaceSessionDetailRow: View {
-    @Environment(AppStore.self) private var store
-    var session: Session
-
-    var body: some View {
-        let meta = store.repository.sessionStatusMeta(session.status)
-
-        HStack(spacing: PTSpacing.sm) {
-            Text(session.type)
-                .font(.system(size: 11, weight: .black, design: .rounded))
-                .foregroundStyle(.white)
-                .frame(width: 42, height: 30)
-                .background(typeBackground, in: RoundedRectangle(cornerRadius: 9, style: .continuous))
-
-            VStack(alignment: .leading, spacing: 2) {
-                Text(session.name)
-                    .font(PTFont.bodyMedium)
-                    .foregroundStyle(PTColor.textPrimary)
-                    .lineLimit(1)
-                Text(session.displayDate)
-                    .font(PTFont.footnote)
-                    .foregroundStyle(PTColor.textSecondary)
-                    .lineLimit(1)
-            }
-
-            Spacer(minLength: PTSpacing.sm)
-
-            VStack(alignment: .trailing, spacing: 4) {
-                Text(session.displayTime)
-                    .font(PTFont.mono)
-                    .foregroundStyle(PTColor.textPrimary)
-                    .lineLimit(1)
-                StatusBadge(label: meta.label, tone: meta.tone)
-            }
-        }
-        .padding(.vertical, 10)
-    }
-
-    private var typeBackground: Color {
-        switch session.type {
-        case "RACE": return PTColor.danger
-        case "Q": return PTColor.purple
-        case "SPR", "SQ": return PTColor.coral
-        default: return PTColor.primary
-        }
-    }
-}
-
-#Preview("Race Detail") {
+#Preview("Upcoming Race Detail") {
     NavigationStack {
-        RaceDetailScreen(raceId: "miami")
+        RaceDetailScreen(raceId: "canada")
+            .environment(AppStore())
+    }
+}
+
+#Preview("Finished Race Detail") {
+    NavigationStack {
+        RaceDetailScreen(raceId: "australia")
             .environment(AppStore())
     }
 }

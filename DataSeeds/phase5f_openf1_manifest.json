@@ -1,0 +1,38 @@
+{
+  "updatedAt": "2026-05-03T00:00:00Z",
+  "phase": "5F-swift-live-api-adapter",
+  "status": "validated",
+  "scope": "Add Swift-side decoding and local/dev repository adapters for the PITLINE pitline-live-api-v0 payload without making SwiftUI call OpenF1 directly.",
+  "inputContract": {
+    "schemaVersion": "pitline-live-api-v0",
+    "sample": "DataSeeds/openf1/live/samples/PitlineLiveApi.current.sample.json",
+    "sourcePhase": "5E-C-live-api-boundary"
+  },
+  "securityPolicy": {
+    "swiftUICallsOpenF1Directly": false,
+    "credentialsInSwift": false,
+    "credentialsInBundleResources": false,
+    "openF1TopicsInSwift": false,
+    "networkClientRequiresDebugEnvironmentFlag": true
+  },
+  "devConfiguration": {
+    "environmentKey": "PITLINE_LIVE_API_BASE_URL",
+    "exampleBaseURL": "http://127.0.0.1:8765"
+  },
+  "files": {
+    "swift": [
+      "PITLINE/Models/PitlineLiveAPIModels.swift",
+      "PITLINE/Data/PitlineLiveAPIRepository.swift"
+    ],
+    "tests": [
+      "PITLINETests/PitlineLiveAPITests.swift"
+    ],
+    "scripts": [
+      "Scripts/validate_phase5f_live_api_swift.py"
+    ],
+    "docs": [
+      "Docs/PITLINE_OpenF1_Phase5F_Runbook.md"
+    ]
+  },
+  "nextPhase": "Phase 5G can wire a dev-only live state loader into AppStore or LiveRaceSheet behind an explicit local/dev flag."
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "2017-constructor-standings-1",
+    "year": 2017,
+    "teamId": "mercedes",
+    "position": 1,
+    "points": 668,
+    "sourceId": "f1-official-2017-constructors",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2017-constructor-standings-2",
+    "year": 2017,
+    "teamId": "ferrari",
+    "position": 2,
+    "points": 522,
+    "sourceId": "f1-official-2017-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2017-constructor-standings-3",
+    "year": 2017,
+    "teamId": "red-bull",
+    "position": 3,
+    "points": 368,
+    "sourceId": "f1-official-2017-constructors",
+    "officialTeamName": "Red Bull Racing TAG Heuer"
+  },
+  {
+    "id": "2017-constructor-standings-4",
+    "year": 2017,
+    "teamId": "force-india",
+    "position": 4,
+    "points": 187,
+    "sourceId": "f1-official-2017-constructors",
+    "officialTeamName": "Force India Mercedes"
+  },
+  {
+    "id": "2017-constructor-standings-5",
+    "year": 2017,
+    "teamId": "williams",
+    "position": 5,
+    "points": 83,
+    "sourceId": "f1-official-2017-constructors",
+    "officialTeamName": "Williams Mercedes"
+  },
+  {
+    "id": "2017-constructor-standings-6",
+    "year": 2017,
+    "teamId": "renault",
+    "position": 6,
+    "points": 57,
+    "sourceId": "f1-official-2017-constructors",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2017-constructor-standings-7",
+    "year": 2017,
+    "teamId": "toro-rosso",
+    "position": 7,
+    "points": 53,
+    "sourceId": "f1-official-2017-constructors",
+    "officialTeamName": "Toro Rosso"
+  },
+  {
+    "id": "2017-constructor-standings-8",
+    "year": 2017,
+    "teamId": "haas",
+    "position": 8,
+    "points": 47,
+    "sourceId": "f1-official-2017-constructors",
+    "officialTeamName": "Haas Ferrari"
+  },
+  {
+    "id": "2017-constructor-standings-9",
+    "year": 2017,
+    "teamId": "mclaren",
+    "position": 9,
+    "points": 30,
+    "sourceId": "f1-official-2017-constructors",
+    "officialTeamName": "McLaren Honda"
+  },
+  {
+    "id": "2017-constructor-standings-10",
+    "year": 2017,
+    "teamId": "sauber",
+    "position": 10,
+    "points": 5,
+    "sourceId": "f1-official-2017-constructors",
+    "officialTeamName": "Sauber Ferrari"
+  }
+]

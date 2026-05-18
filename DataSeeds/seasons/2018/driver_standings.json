@@ -1,0 +1,182 @@
+[
+  {
+    "id": "2018-driver-standings-1",
+    "year": 2018,
+    "driverId": "lewis-hamilton",
+    "position": 1,
+    "points": 408,
+    "sourceId": "f1-official-2018-drivers",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2018-driver-standings-2",
+    "year": 2018,
+    "driverId": "sebastian-vettel",
+    "position": 2,
+    "points": 320,
+    "sourceId": "f1-official-2018-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2018-driver-standings-3",
+    "year": 2018,
+    "driverId": "kimi-r-ikk-nen",
+    "position": 3,
+    "points": 251,
+    "sourceId": "f1-official-2018-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2018-driver-standings-4",
+    "year": 2018,
+    "driverId": "max-verstappen",
+    "position": 4,
+    "points": 249,
+    "sourceId": "f1-official-2018-drivers",
+    "officialTeamName": "Red Bull Racing TAG Heuer"
+  },
+  {
+    "id": "2018-driver-standings-5",
+    "year": 2018,
+    "driverId": "valtteri-bottas",
+    "position": 5,
+    "points": 247,
+    "sourceId": "f1-official-2018-drivers",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2018-driver-standings-6",
+    "year": 2018,
+    "driverId": "daniel-ricciardo",
+    "position": 6,
+    "points": 170,
+    "sourceId": "f1-official-2018-drivers",
+    "officialTeamName": "Red Bull Racing TAG Heuer"
+  },
+  {
+    "id": "2018-driver-standings-7",
+    "year": 2018,
+    "driverId": "nico-hulkenberg",
+    "position": 7,
+    "points": 69,
+    "sourceId": "f1-official-2018-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2018-driver-standings-8",
+    "year": 2018,
+    "driverId": "sergio-perez",
+    "position": 8,
+    "points": 62,
+    "sourceId": "f1-official-2018-drivers",
+    "officialTeamName": "Force India Mercedes"
+  },
+  {
+    "id": "2018-driver-standings-9",
+    "year": 2018,
+    "driverId": "kevin-magnussen",
+    "position": 9,
+    "points": 56,
+    "sourceId": "f1-official-2018-drivers",
+    "officialTeamName": "Haas Ferrari"
+  },
+  {
+    "id": "2018-driver-standings-10",
+    "year": 2018,
+    "driverId": "carlos-sainz",
+    "position": 10,
+    "points": 53,
+    "sourceId": "f1-official-2018-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2018-driver-standings-11",
+    "year": 2018,
+    "driverId": "fernando-alonso",
+    "position": 11,
+    "points": 50,
+    "sourceId": "f1-official-2018-drivers",
+    "officialTeamName": "McLaren Renault"
+  },
+  {
+    "id": "2018-driver-standings-12",
+    "year": 2018,
+    "driverId": "esteban-ocon",
+    "position": 12,
+    "points": 49,
+    "sourceId": "f1-official-2018-drivers",
+    "officialTeamName": "Force India Mercedes"
+  },
+  {
+    "id": "2018-driver-standings-13",
+    "year": 2018,
+    "driverId": "charles-leclerc",
+    "position": 13,
+    "points": 39,
+    "sourceId": "f1-official-2018-drivers",
+    "officialTeamName": "Sauber Ferrari"
+  },
+  {
+    "id": "2018-driver-standings-14",
+    "year": 2018,
+    "driverId": "romain-grosjean",
+    "position": 14,
+    "points": 37,
+    "sourceId": "f1-official-2018-drivers",
+    "officialTeamName": "Haas Ferrari"
+  },
+  {
+    "id": "2018-driver-standings-15",
+    "year": 2018,
+    "driverId": "pierre-gasly",
+    "position": 15,
+    "points": 29,
+    "sourceId": "f1-official-2018-drivers",
+    "officialTeamName": "Scuderia Toro Rosso Honda"
+  },
+  {
+    "id": "2018-driver-standings-16",
+    "year": 2018,
+    "driverId": "stoffel-vandoorne",
+    "position": 16,
+    "points": 12,
+    "sourceId": "f1-official-2018-drivers",
+    "officialTeamName": "McLaren Renault"
+  },
+  {
+    "id": "2018-driver-standings-17",
+    "year": 2018,
+    "driverId": "marcus-ericsson",
+    "position": 17,
+    "points": 9,
+    "sourceId": "f1-official-2018-drivers",
+    "officialTeamName": "Sauber Ferrari"
+  },
+  {
+    "id": "2018-driver-standings-18",
+    "year": 2018,
+    "driverId": "lance-stroll",
+    "position": 18,
+    "points": 6,
+    "sourceId": "f1-official-2018-drivers",
+    "officialTeamName": "Williams Mercedes"
+  },
+  {
+    "id": "2018-driver-standings-19",
+    "year": 2018,
+    "driverId": "brendon-hartley",
+    "position": 19,
+    "points": 4,
+    "sourceId": "f1-official-2018-drivers",
+    "officialTeamName": "Scuderia Toro Rosso Honda"
+  },
+  {
+    "id": "2018-driver-standings-20",
+    "year": 2018,
+    "driverId": "sergey-sirotkin",
+    "position": 20,
+    "points": 1,
+    "sourceId": "f1-official-2018-drivers",
+    "officialTeamName": "Williams Mercedes"
+  }
+]

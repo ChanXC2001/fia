@@ -13,6 +13,7 @@ import SwiftUI
 struct SeasonTimeSlider: View {
     var markers: [GlobeRaceMarker]
     @Binding var selectedRaceId: String?
+    var onFocus: (GlobeRaceMarker) -> Void = { _ in }
 
     @State private var dragRound: Int?
     @Environment(\.colorScheme) private var colorScheme
@@ -108,6 +109,7 @@ struct SeasonTimeSlider: View {
         guard let target = sortedMarkers.first(where: { $0.round == round }) else { return }
         withAnimation(Motion.spring) {
             selectedRaceId = target.id
+            onFocus(target)
         }
     }
 

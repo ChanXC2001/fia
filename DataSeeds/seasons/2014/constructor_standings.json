@@ -1,0 +1,101 @@
+[
+  {
+    "id": "2014-constructor-standings-1",
+    "year": 2014,
+    "teamId": "mercedes",
+    "position": 1,
+    "points": 701,
+    "sourceId": "f1-official-2014-constructors",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2014-constructor-standings-2",
+    "year": 2014,
+    "teamId": "red-bull",
+    "position": 2,
+    "points": 405,
+    "sourceId": "f1-official-2014-constructors",
+    "officialTeamName": "Red Bull Racing Renault"
+  },
+  {
+    "id": "2014-constructor-standings-3",
+    "year": 2014,
+    "teamId": "williams",
+    "position": 3,
+    "points": 320,
+    "sourceId": "f1-official-2014-constructors",
+    "officialTeamName": "Williams Mercedes"
+  },
+  {
+    "id": "2014-constructor-standings-4",
+    "year": 2014,
+    "teamId": "ferrari",
+    "position": 4,
+    "points": 216,
+    "sourceId": "f1-official-2014-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2014-constructor-standings-5",
+    "year": 2014,
+    "teamId": "mclaren",
+    "position": 5,
+    "points": 181,
+    "sourceId": "f1-official-2014-constructors",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2014-constructor-standings-6",
+    "year": 2014,
+    "teamId": "force-india",
+    "position": 6,
+    "points": 155,
+    "sourceId": "f1-official-2014-constructors",
+    "officialTeamName": "Force India Mercedes"
+  },
+  {
+    "id": "2014-constructor-standings-7",
+    "year": 2014,
+    "teamId": "str",
+    "position": 7,
+    "points": 30,
+    "sourceId": "f1-official-2014-constructors",
+    "officialTeamName": "STR Renault"
+  },
+  {
+    "id": "2014-constructor-standings-8",
+    "year": 2014,
+    "teamId": "lotus",
+    "position": 8,
+    "points": 10,
+    "sourceId": "f1-official-2014-constructors",
+    "officialTeamName": "Lotus Renault"
+  },
+  {
+    "id": "2014-constructor-standings-9",
+    "year": 2014,
+    "teamId": "marussia",
+    "position": 9,
+    "points": 2,
+    "sourceId": "f1-official-2014-constructors",
+    "officialTeamName": "Marussia Ferrari"
+  },
+  {
+    "id": "2014-constructor-standings-10",
+    "year": 2014,
+    "teamId": "sauber",
+    "position": 10,
+    "points": 0,
+    "sourceId": "f1-official-2014-constructors",
+    "officialTeamName": "Sauber Ferrari"
+  },
+  {
+    "id": "2014-constructor-standings-11",
+    "year": 2014,
+    "teamId": "caterham",
+    "position": 11,
+    "points": 0,
+    "sourceId": "f1-official-2014-constructors",
+    "officialTeamName": "Caterham Renault"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1961-constructor-standings-1-ferrari",
+    "year": 1961,
+    "teamId": "ferrari",
+    "position": 1,
+    "points": 40,
+    "sourceId": "f1-official-1961-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1961-constructor-standings-2-lotus-climax",
+    "year": 1961,
+    "teamId": "lotus-climax",
+    "position": 2,
+    "points": 32,
+    "sourceId": "f1-official-1961-constructors",
+    "officialTeamName": "Lotus Climax"
+  },
+  {
+    "id": "1961-constructor-standings-3-porsche",
+    "year": 1961,
+    "teamId": "porsche",
+    "position": 3,
+    "points": 22,
+    "sourceId": "f1-official-1961-constructors",
+    "officialTeamName": "Porsche"
+  },
+  {
+    "id": "1961-constructor-standings-4-cooper-climax",
+    "year": 1961,
+    "teamId": "cooper-climax",
+    "position": 4,
+    "points": 14,
+    "sourceId": "f1-official-1961-constructors",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1961-constructor-standings-5-brm-climax",
+    "year": 1961,
+    "teamId": "brm-climax",
+    "position": 5,
+    "points": 7,
+    "sourceId": "f1-official-1961-constructors",
+    "officialTeamName": "BRM Climax"
+  }
+]

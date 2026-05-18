@@ -1,0 +1,10 @@
+{
+  "year": 2016,
+  "name": "2016 Formula 1 Season",
+  "currentRound": 21,
+  "completedRounds": 21,
+  "totalRounds": 21,
+  "phase": "completed",
+  "sourceId": "f1-official-2016-races",
+  "notes": "Round count is based on Formula1.com race-results rows, not the full future schedule for an in-progress season."
+}

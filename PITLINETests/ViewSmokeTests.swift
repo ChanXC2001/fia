@@ -38,7 +38,9 @@ struct ViewSmokeTests {
     @Test("DashboardScreen lays out for the live current season")
     func dashboardScreen_liveSeason() {
         let store = AppStore()
-        let size = fittedSize(DashboardScreen().environment(store))
+        let size = fittedSize(DashboardScreen()
+            .environment(store)
+            .environment(PitlineLiveStore(client: nil)))
         #expect(size.height > 0, "Dashboard body must produce non-empty content")
     }
 
@@ -46,14 +48,65 @@ struct ViewSmokeTests {
     func dashboardScreen_archiveSeason() {
         let store = AppStore()
         store.switchSeason(2024)
-        let size = fittedSize(DashboardScreen().environment(store))
+        let size = fittedSize(DashboardScreen()
+            .environment(store)
+            .environment(PitlineLiveStore(client: nil)))
         #expect(size.height > 0, "Archive Dashboard must still render shelves even with LiveRaceEntry hidden")
     }
 
     @Test("ScheduleScreen lays out")
     func scheduleScreen() {
         let store = AppStore()
-        let size = fittedSize(ScheduleScreen().environment(store))
+        let size = fittedSize(ScheduleScreen()
+            .environment(store)
+            .environment(PitlineLiveStore(client: nil)))
+        #expect(size.height > 0)
+    }
+
+    @Test("SeasonOverviewScreen lays out for the current season")
+    func seasonOverviewScreen_currentSeason() {
+        let store = AppStore()
+        let size = fittedSize(SeasonOverviewScreen(year: store.selectedSeason)
+            .environment(store))
+        #expect(size.height > 0)
+    }
+
+    @Test("SeasonOverviewScreen lays out for an archive season")
+    func seasonOverviewScreen_archiveSeason() {
+        let store = AppStore()
+        let size = fittedSize(SeasonOverviewScreen(year: 2024)
+            .environment(store))
+        #expect(size.height > 0)
+    }
+
+    @Test("StandingsScreen lays out as championship battle hub")
+    func standingsScreen() {
+        let store = AppStore()
+        let size = fittedSize(StandingsScreen().environment(store))
+        #expect(size.height > 0)
+    }
+
+    @Test("StandingsScreen lays out for an archive season")
+    func standingsScreen_archiveSeason() {
+        let store = AppStore()
+        store.switchSeason(2024)
+        let size = fittedSize(StandingsScreen().environment(store))
+        #expect(size.height > 0)
+    }
+
+    @Test("DriverDetailScreen lays out as a profile center")
+    func driverDetailScreen_profileCenter() {
+        let store = AppStore()
+        let size = fittedSize(DriverDetailScreen(driverId: store.snapshot.user.favoriteDriverId)
+            .environment(store))
+        #expect(size.height > 0)
+    }
+
+    @Test("TeamDetailScreen lays out as a profile center")
+    func teamDetailScreen_profileCenter() {
+        let store = AppStore()
+        let size = fittedSize(TeamDetailScreen(teamId: store.snapshot.user.favoriteTeamId)
+            .environment(store))
         #expect(size.height > 0)
     }
 
@@ -72,10 +125,35 @@ struct ViewSmokeTests {
         #expect(size.height > 0)
     }
 
+    @Test("RaceDetailScreen lays out for an upcoming race intelligence hub")
+    func raceDetailScreen_upcomingRace() {
+        let store = AppStore()
+        let size = fittedSize(RaceDetailScreen(raceId: "canada").environment(store))
+        #expect(size.height > 0)
+    }
+
+    @Test("RaceDetailScreen lays out OpenF1 session intelligence for a completed race")
+    func raceDetailScreen_openF1SessionIntelligence() {
+        let store = AppStore()
+        let size = fittedSize(RaceDetailScreen(raceId: "australia").environment(store))
+        #expect(size.height > 0)
+    }
+
     @Test("LiveRaceScreen lays out for the live current season")
     func liveRaceScreen() {
         let store = AppStore()
-        let size = fittedSize(LiveRaceScreen().environment(store))
+        let size = fittedSize(LiveRaceScreen()
+            .environment(store)
+            .environment(PitlineLiveStore(client: nil)))
+        #expect(size.height > 0)
+    }
+
+    @Test("LiveRaceScreen lays out for a race-scoped completed race")
+    func liveRaceScreen_scopedCompletedRace() {
+        let store = AppStore()
+        let size = fittedSize(LiveRaceScreen(raceId: "australia")
+            .environment(store)
+            .environment(PitlineLiveStore(client: nil)))
         #expect(size.height > 0)
     }
 }

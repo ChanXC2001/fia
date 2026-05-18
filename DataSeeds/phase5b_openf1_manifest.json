@@ -1,0 +1,51 @@
+{
+  "updatedAt": "2026-05-02T12:08:46Z",
+  "phase": "5B-openf1-metadata-import",
+  "status": "validated",
+  "scope": "Fetch OpenF1 historical metadata, map meeting/session keys into PITLINE season seeds, rebuild the SQLite archive, and validate coverage.",
+  "officialDocs": [
+    "https://openf1.org/",
+    "https://openf1.org/docs/",
+    "https://openf1.org/auth.html"
+  ],
+  "securityPolicy": {
+    "historicalFetchRequiresCredentials": false,
+    "credentialsInSwift": false,
+    "credentialsInBundleResources": false,
+    "credentialsInSQLite": false,
+    "localCredentialFile": ".env.openf1",
+    "localCredentialFileIgnoredByGit": true
+  },
+  "files": {
+    "scripts": [
+      "Scripts/fetch_openf1_metadata.py",
+      "Scripts/import_openf1_metadata.py",
+      "Scripts/validate_openf1_metadata_import.py"
+    ],
+    "docs": [
+      "Docs/PITLINE_OpenF1_Phase5B_Runbook.md"
+    ],
+    "outputs": [
+      "DataSeeds/openf1/metadata/meetings.<year>.json",
+      "DataSeeds/openf1/metadata/sessions.<year>.json",
+      "DataSeeds/openf1/metadata/drivers.<year>.json",
+      "DataSeeds/openf1/openf1_fetch_manifest.json",
+      "DataSeeds/openf1/openf1_mappings.json"
+    ]
+  },
+  "validationCommands": [
+    "python3 Scripts/fetch_openf1_metadata.py --years 2023-2026",
+    "python3 Scripts/import_openf1_metadata.py --years 2023-2026",
+    "python3 Scripts/build_pitline_archive.py --overwrite",
+    "python3 Scripts/assemble_pitline_snapshot.py --year 2026",
+    "python3 Scripts/validate_openf1_metadata_import.py",
+    "python3 Scripts/validate_openf1_config.py",
+    "python3 Scripts/validate_phase4b_archive_graph.py",
+    "python3 Scripts/validate_phase3b_archive_read_model.py",
+    "python3 Scripts/validate_phase3c_multi_season.py",
+    "python3 Scripts/validate_pitline_data_quality.py --year 2026",
+    "python3 -m py_compile Scripts/openf1_client.py Scripts/fetch_openf1_metadata.py Scripts/import_openf1_metadata.py Scripts/validate_openf1_metadata_import.py Scripts/verify_openf1_auth.py Scripts/validate_openf1_config.py",
+    "git diff --check"
+  ],
+  "nextPhase": "Use session_key coverage to import OpenF1 race_control, weather, starting_grid, and session_result data into normalized archive tables."
+}

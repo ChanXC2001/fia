@@ -1,0 +1,164 @@
+[
+  {
+    "id": "1990-driver-standings-1-ayrton-senna",
+    "year": 1990,
+    "driverId": "ayrton-senna",
+    "position": 1,
+    "points": 78,
+    "sourceId": "f1-official-1990-drivers",
+    "officialTeamName": "McLaren Honda"
+  },
+  {
+    "id": "1990-driver-standings-2-alain-prost",
+    "year": 1990,
+    "driverId": "alain-prost",
+    "position": 2,
+    "points": 71,
+    "sourceId": "f1-official-1990-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1990-driver-standings-3-nelson-piquet",
+    "year": 1990,
+    "driverId": "nelson-piquet",
+    "position": 3,
+    "points": 43,
+    "sourceId": "f1-official-1990-drivers",
+    "officialTeamName": "Benetton Ford"
+  },
+  {
+    "id": "1990-driver-standings-3-gerhard-berger",
+    "year": 1990,
+    "driverId": "gerhard-berger",
+    "position": 3,
+    "points": 43,
+    "sourceId": "f1-official-1990-drivers",
+    "officialTeamName": "McLaren Honda"
+  },
+  {
+    "id": "1990-driver-standings-5-nigel-mansell",
+    "year": 1990,
+    "driverId": "nigel-mansell",
+    "position": 5,
+    "points": 37,
+    "sourceId": "f1-official-1990-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1990-driver-standings-6-thierry-boutsen",
+    "year": 1990,
+    "driverId": "thierry-boutsen",
+    "position": 6,
+    "points": 34,
+    "sourceId": "f1-official-1990-drivers",
+    "officialTeamName": "Williams Renault"
+  },
+  {
+    "id": "1990-driver-standings-7-riccardo-patrese",
+    "year": 1990,
+    "driverId": "riccardo-patrese",
+    "position": 7,
+    "points": 23,
+    "sourceId": "f1-official-1990-drivers",
+    "officialTeamName": "Williams Renault"
+  },
+  {
+    "id": "1990-driver-standings-8-alessandro-nannini",
+    "year": 1990,
+    "driverId": "alessandro-nannini",
+    "position": 8,
+    "points": 21,
+    "sourceId": "f1-official-1990-drivers",
+    "officialTeamName": "Benetton Ford"
+  },
+  {
+    "id": "1990-driver-standings-9-jean-alesi",
+    "year": 1990,
+    "driverId": "jean-alesi",
+    "position": 9,
+    "points": 13,
+    "sourceId": "f1-official-1990-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1990-driver-standings-10-ivan-capelli",
+    "year": 1990,
+    "driverId": "ivan-capelli",
+    "position": 10,
+    "points": 6,
+    "sourceId": "f1-official-1990-drivers",
+    "officialTeamName": "Leyton House Judd"
+  },
+  {
+    "id": "1990-driver-standings-10-roberto-moreno",
+    "year": 1990,
+    "driverId": "roberto-moreno",
+    "position": 10,
+    "points": 6,
+    "sourceId": "f1-official-1990-drivers",
+    "officialTeamName": "Benetton Ford"
+  },
+  {
+    "id": "1990-driver-standings-12-aguri-suzuki",
+    "year": 1990,
+    "driverId": "aguri-suzuki",
+    "position": 12,
+    "points": 6,
+    "sourceId": "f1-official-1990-drivers",
+    "officialTeamName": "Lola Lamborghini"
+  },
+  {
+    "id": "1990-driver-standings-13-eric-bernard",
+    "year": 1990,
+    "driverId": "eric-bernard",
+    "position": 13,
+    "points": 5,
+    "sourceId": "f1-official-1990-drivers",
+    "officialTeamName": "Lola Lamborghini"
+  },
+  {
+    "id": "1990-driver-standings-14-derek-warwick",
+    "year": 1990,
+    "driverId": "derek-warwick",
+    "position": 14,
+    "points": 3,
+    "sourceId": "f1-official-1990-drivers",
+    "officialTeamName": "Lotus Lamborghini"
+  },
+  {
+    "id": "1990-driver-standings-15-satoru-nakajima",
+    "year": 1990,
+    "driverId": "satoru-nakajima",
+    "position": 15,
+    "points": 3,
+    "sourceId": "f1-official-1990-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1990-driver-standings-16-alex-caffi",
+    "year": 1990,
+    "driverId": "alex-caffi",
+    "position": 16,
+    "points": 2,
+    "sourceId": "f1-official-1990-drivers",
+    "officialTeamName": "Arrows Ford"
+  },
+  {
+    "id": "1990-driver-standings-16-stefano-modena",
+    "year": 1990,
+    "driverId": "stefano-modena",
+    "position": 16,
+    "points": 2,
+    "sourceId": "f1-official-1990-drivers",
+    "officialTeamName": "Brabham Judd"
+  },
+  {
+    "id": "1990-driver-standings-18-mauricio-gugelmin",
+    "year": 1990,
+    "driverId": "mauricio-gugelmin",
+    "position": 18,
+    "points": 1,
+    "sourceId": "f1-official-1990-drivers",
+    "officialTeamName": "Leyton House Judd"
+  }
+]

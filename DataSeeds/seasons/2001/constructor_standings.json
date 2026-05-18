@@ -1,0 +1,92 @@
+[
+  {
+    "id": "2001-constructor-standings-1",
+    "year": 2001,
+    "teamId": "ferrari",
+    "position": 1,
+    "points": 179,
+    "sourceId": "f1-official-2001-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2001-constructor-standings-2",
+    "year": 2001,
+    "teamId": "mclaren",
+    "position": 2,
+    "points": 102,
+    "sourceId": "f1-official-2001-constructors",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2001-constructor-standings-3",
+    "year": 2001,
+    "teamId": "williams",
+    "position": 3,
+    "points": 80,
+    "sourceId": "f1-official-2001-constructors",
+    "officialTeamName": "Williams BMW"
+  },
+  {
+    "id": "2001-constructor-standings-4",
+    "year": 2001,
+    "teamId": "sauber",
+    "position": 4,
+    "points": 21,
+    "sourceId": "f1-official-2001-constructors",
+    "officialTeamName": "Sauber Petronas"
+  },
+  {
+    "id": "2001-constructor-standings-5",
+    "year": 2001,
+    "teamId": "jordan",
+    "position": 5,
+    "points": 19,
+    "sourceId": "f1-official-2001-constructors",
+    "officialTeamName": "Jordan Honda"
+  },
+  {
+    "id": "2001-constructor-standings-6",
+    "year": 2001,
+    "teamId": "bar",
+    "position": 6,
+    "points": 17,
+    "sourceId": "f1-official-2001-constructors",
+    "officialTeamName": "BAR Honda"
+  },
+  {
+    "id": "2001-constructor-standings-7",
+    "year": 2001,
+    "teamId": "benetton",
+    "position": 7,
+    "points": 10,
+    "sourceId": "f1-official-2001-constructors",
+    "officialTeamName": "Benetton Renault"
+  },
+  {
+    "id": "2001-constructor-standings-8",
+    "year": 2001,
+    "teamId": "jaguar-cosworth",
+    "position": 8,
+    "points": 9,
+    "sourceId": "f1-official-2001-constructors",
+    "officialTeamName": "Jaguar Cosworth"
+  },
+  {
+    "id": "2001-constructor-standings-9",
+    "year": 2001,
+    "teamId": "prost-acer",
+    "position": 9,
+    "points": 4,
+    "sourceId": "f1-official-2001-constructors",
+    "officialTeamName": "Prost Acer"
+  },
+  {
+    "id": "2001-constructor-standings-10",
+    "year": 2001,
+    "teamId": "arrows-asiatech",
+    "position": 10,
+    "points": 1,
+    "sourceId": "f1-official-2001-constructors",
+    "officialTeamName": "Arrows Asiatech"
+  }
+]

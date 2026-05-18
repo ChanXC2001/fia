@@ -7,7 +7,7 @@ struct RaceRow: View {
     var onOpen: () -> Void = {}
 
     var body: some View {
-        let meta = store.repository.raceStatusMeta(race.status)
+        let meta = store.repository.raceStatusMeta(race.effectiveStatus)
         let length = race.stats.first(where: { $0.label == "赛道长度" })
         let laps = race.stats.first(where: { $0.label == "比赛圈数" })
 
@@ -70,7 +70,7 @@ struct RaceSnapshotCard: View {
     var onOpen: () -> Void = {}
 
     var body: some View {
-        let meta = store.repository.raceStatusMeta(race.status)
+        let meta = store.repository.raceStatusMeta(race.effectiveStatus)
 
         Button(action: onOpen) {
             HStack(spacing: 14) {
@@ -112,7 +112,7 @@ struct SessionRow: View {
     var session: Session
 
     var body: some View {
-        let meta = store.repository.sessionStatusMeta(session.status)
+        let meta = store.repository.sessionStatusMeta(session.effectiveStatus)
 
         HStack(spacing: 12) {
             Text(session.type)
@@ -143,15 +143,15 @@ struct SessionRow: View {
     private var typeBackground: Color {
         switch session.type {
         case "RACE": return PTColor.danger
-        case "Q":    return PTColor.purple
+        case "Q": return PTColor.purple
         case "SPR", "SQ": return PTColor.coral
-        default:     return PTColor.primary
+        default: return PTColor.primary
         }
     }
 }
 
 struct SettingRow: View {
-    var icon: String   // SF Symbol name
+    var icon: String
     var title: String
     var subtitle: String
     var active: Bool = false

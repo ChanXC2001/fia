@@ -1,0 +1,39 @@
+{
+  "phase": "7A",
+  "name": "Product Hardening",
+  "status": "validated",
+  "date": "2026-05-18",
+  "scope": [
+    "time-surface validator alignment",
+    "targetDate-backed Schedule and Race Detail countdowns",
+    "Season Globe marker interaction policy",
+    "More page globe marker cache",
+    "selected race card accessibility split",
+    "Phase 7A screenshot matrix tooling"
+  ],
+  "routeGraph": {
+    "bottomTabsAdded": false,
+    "seasonGlobeFullSurface": "widgets",
+    "seasonGlobePreviewSurface": "home"
+  },
+  "liveBoundary": {
+    "swiftUICallsOpenF1Directly": false,
+    "swiftUIContainsCredentials": false,
+    "appFacingAPIOnly": true
+  },
+  "verification": {
+    "validators": [
+      "Scripts/validate_phase2e_ui_time_surface.py",
+      "Scripts/validate_phase6a_globe.py",
+      "Scripts/validate_phase5g_live_ui.py",
+      "Scripts/validate_phase5h_runtime_live_ui.py",
+      "Scripts/validate_phase7a_product_hardening.py"
+    ],
+    "xcode": [
+      "build_sim",
+      "test_sim",
+      "build_run_sim"
+    ],
+    "screenshots": "Scripts/capture_phase7a_screenshot_matrix.py --simulator-id booted --cases smoke"
+  }
+}

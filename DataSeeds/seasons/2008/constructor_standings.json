@@ -1,0 +1,101 @@
+[
+  {
+    "id": "2008-constructor-standings-1",
+    "year": 2008,
+    "teamId": "ferrari",
+    "position": 1,
+    "points": 172,
+    "sourceId": "f1-official-2008-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2008-constructor-standings-2",
+    "year": 2008,
+    "teamId": "mclaren",
+    "position": 2,
+    "points": 151,
+    "sourceId": "f1-official-2008-constructors",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2008-constructor-standings-3",
+    "year": 2008,
+    "teamId": "sauber",
+    "position": 3,
+    "points": 135,
+    "sourceId": "f1-official-2008-constructors",
+    "officialTeamName": "Sauber BMW"
+  },
+  {
+    "id": "2008-constructor-standings-4",
+    "year": 2008,
+    "teamId": "renault",
+    "position": 4,
+    "points": 80,
+    "sourceId": "f1-official-2008-constructors",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2008-constructor-standings-5",
+    "year": 2008,
+    "teamId": "toyota",
+    "position": 5,
+    "points": 56,
+    "sourceId": "f1-official-2008-constructors",
+    "officialTeamName": "Toyota"
+  },
+  {
+    "id": "2008-constructor-standings-6",
+    "year": 2008,
+    "teamId": "str",
+    "position": 6,
+    "points": 39,
+    "sourceId": "f1-official-2008-constructors",
+    "officialTeamName": "STR Ferrari"
+  },
+  {
+    "id": "2008-constructor-standings-7",
+    "year": 2008,
+    "teamId": "red-bull",
+    "position": 7,
+    "points": 29,
+    "sourceId": "f1-official-2008-constructors",
+    "officialTeamName": "Red Bull Renault"
+  },
+  {
+    "id": "2008-constructor-standings-8",
+    "year": 2008,
+    "teamId": "williams",
+    "position": 8,
+    "points": 26,
+    "sourceId": "f1-official-2008-constructors",
+    "officialTeamName": "Williams Toyota"
+  },
+  {
+    "id": "2008-constructor-standings-9",
+    "year": 2008,
+    "teamId": "honda",
+    "position": 9,
+    "points": 14,
+    "sourceId": "f1-official-2008-constructors",
+    "officialTeamName": "Honda"
+  },
+  {
+    "id": "2008-constructor-standings-10",
+    "year": 2008,
+    "teamId": "force-india",
+    "position": 10,
+    "points": 0,
+    "sourceId": "f1-official-2008-constructors",
+    "officialTeamName": "Force India Ferrari"
+  },
+  {
+    "id": "2008-constructor-standings-11",
+    "year": 2008,
+    "teamId": "super-aguri",
+    "position": 11,
+    "points": 0,
+    "sourceId": "f1-official-2008-constructors",
+    "officialTeamName": "Super Aguri Honda"
+  }
+]

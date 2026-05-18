@@ -36,9 +36,10 @@ enum PTColor {
     static let line             = Color(uiColor: .separator)
 
     // MARK: App Store-style page foundation — used by ScreenBackground
-    static let wallpaperTop    = Color(uiColor: .systemBackground)
-    static let wallpaperMid    = Color(uiColor: .systemBackground)
-    static let wallpaperBottom = Color(uiColor: .secondarySystemBackground)
+    static let pageBackground  = Color(hex: 0xFBFBFB)
+    static let wallpaperTop    = pageBackground
+    static let wallpaperMid    = pageBackground
+    static let wallpaperBottom = pageBackground
     static let cardStroke      = Color(uiColor: .separator).opacity(0.16)
     static let controlFill     = Color(uiColor: .secondarySystemFill)
 

@@ -1,0 +1,10 @@
+{
+  "year": 2012,
+  "name": "2012 Formula 1 Season",
+  "currentRound": 20,
+  "completedRounds": 20,
+  "totalRounds": 20,
+  "phase": "completed",
+  "sourceId": "f1-official-2012-races",
+  "notes": "Round count is based on Formula1.com race-results rows, not the full future schedule for an in-progress season."
+}

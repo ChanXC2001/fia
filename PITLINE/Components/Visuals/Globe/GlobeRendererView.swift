@@ -24,15 +24,27 @@ struct GlobeRendererView: View {
     /// rounds in chronological order. Disabled in the mini-globe variant
     /// (Phase 6B) to reduce clutter at small diameters.
     var showsRouteArcs: Bool
-    /// Phase 6A.15 — Optional override for the "tap-already-selected →
-    /// navigate" callback. When `nil`, falls back to the environment's
-    /// `openDestination` action with `.race(id)`.
+    /// Optional override for compact surfaces that intentionally navigate
+    /// from the globe instead of showing a separate selected-race card.
     var onNavigate: ((String) -> Void)?
     /// Phase 6B — When `true`, a single tap on any marker selects it AND
-    /// fires `onNavigate` immediately (mini-globe semantics — there's no
-    /// intermediate "selected race card" to read). Defaults to `false`,
-    /// preserving the full-globe two-tap behaviour (Phase 6A.15).
+    /// fires `onNavigate` immediately. Defaults to `false`, preserving the
+    /// full-globe contract: marker taps only update selection; detail
+    /// navigation stays in the selected-race card.
     var singleTapNavigate: Bool
+    /// Main tab views keep the entire sphere visible. Immersive mode can
+    /// still opt into pinch zoom for close inspection.
+    var allowsZoom: Bool
+    /// Controls how dense race labels are grouped. Dots stay geographic;
+    /// the mode only changes the label layer.
+    var displayMode: GlobeDisplayMode
+    /// Semantic season segments such as Europe / Americas / Middle East.
+    var regionClusters: [GlobeRegionCluster]
+    /// Called when the user taps a cluster chip in global mode.
+    var onClusterTap: ((GlobeRegionCluster) -> Void)?
+    /// Called when the user taps a race dot in the globe. Hosts can use this
+    /// to update selection without treating the tap as a viewport navigation.
+    var onMarkerSelect: ((String) -> Void)?
 
     /// External viewport binding. Owned by the host so it can call `focus()`
     /// from the strip card without going through callbacks.
@@ -47,13 +59,17 @@ struct GlobeRendererView: View {
     @State private var isDragging: Bool = false
     @State private var isPinching: Bool = false
     @State private var pinchStartZoom: Double = 1.0
+    @State private var shouldResumeAutoSpinAfterDrag: Bool = false
+    @State private var dragIdleToken: Int = 0
     @State private var lastFrameDate: Date?
     /// Phase 6E #8 — When the renderer first appears we play a 1.7 s
     /// "trace" animation that draws the season's 21 arcs from R01 to R22.
     @State private var arcTraceStart: Date?
+    @State private var arcTraceActive: Bool = false
     /// Phase 6E #7 — Wall-clock time of the most recent selection, used to
     /// drive a brief "bounce" scale on the freshly-selected marker.
     @State private var selectionTickAt: Date?
+    @State private var selectionAnimationActive: Bool = false
 
     init(markers: [GlobeRaceMarker],
          selectedRaceId: Binding<String?>,
@@ -62,7 +78,12 @@ struct GlobeRendererView: View {
          viewport: GlobeViewport,
          showsRouteArcs: Bool = true,
          onNavigate: ((String) -> Void)? = nil,
-         singleTapNavigate: Bool = false) {
+         singleTapNavigate: Bool = false,
+         allowsZoom: Bool = true,
+         displayMode: GlobeDisplayMode = .global,
+         regionClusters: [GlobeRegionCluster] = [],
+         onClusterTap: ((GlobeRegionCluster) -> Void)? = nil,
+         onMarkerSelect: ((String) -> Void)? = nil) {
         self.markers = markers
         self._selectedRaceId = selectedRaceId
         self.diameter = diameter
@@ -71,15 +92,20 @@ struct GlobeRendererView: View {
         self.showsRouteArcs = showsRouteArcs
         self.onNavigate = onNavigate
         self.singleTapNavigate = singleTapNavigate
+        self.allowsZoom = allowsZoom
+        self.displayMode = displayMode
+        self.regionClusters = regionClusters
+        self.onClusterTap = onClusterTap
+        self.onMarkerSelect = onMarkerSelect
     }
 
     var body: some View {
-        TimelineView(.animation(minimumInterval: 1.0 / 60.0, paused: reduceMotion && !isDragging)) { context in
+        TimelineView(.animation(minimumInterval: 1.0 / 60.0, paused: timelinePaused)) { context in
             Canvas { gc, size in
                 let now = context.date
                 let center = CGPoint(x: size.width / 2, y: size.height / 2)
                 // Phase 6F #11 — Apply pinch zoom to the rendering radius.
-                let baseRadius = min(size.width, size.height) / 2 - 2
+                let baseRadius = min(size.width, size.height) / 2 - 10
                 let radius = baseRadius * CGFloat(viewport.zoom)
 
                 paintSphereBackdrop(into: &gc, center: center, radius: radius)
@@ -112,14 +138,30 @@ struct GlobeRendererView: View {
             .accessibilityValue(selectedAccessibilityValue)
             // Phase 6E #8 — Start the arc trace on first appear.
             .onAppear {
-                if arcTraceStart == nil { arcTraceStart = Date() }
+                guard arcTraceStart == nil else { return }
+                arcTraceStart = Date()
+                arcTraceActive = true
+                DispatchQueue.main.asyncAfter(deadline: .now() + 1.85) {
+                    arcTraceActive = false
+                }
             }
             // Phase 6E #7 — Record a selection tick so we can bounce the
             // freshly-selected marker for ~280 ms.
             .onChange(of: selectedRaceId) { _, _ in
                 selectionTickAt = Date()
+                selectionAnimationActive = true
+                DispatchQueue.main.asyncAfter(deadline: .now() + 0.32) {
+                    selectionAnimationActive = false
+                }
             }
         }
+    }
+
+    private var timelinePaused: Bool {
+        if isDragging || isPinching { return false }
+        if arcTraceActive || selectionAnimationActive { return false }
+        if reduceMotion { return true }
+        return !viewport.autoSpin
     }
 
     private func advanceAutoSpinIfNeeded(at now: Date) {
@@ -248,11 +290,17 @@ struct GlobeRendererView: View {
         // Pass 2 — round-number labels with priority + overlap rejection.
         paintMarkerLabels(into: &gc, visible: visible,
                           canvasCenter: center, canvasRadius: radius)
+
+        // Pass 3 — semantic route segments. These sit above ordinary labels
+        // in global mode and disappear when their segment is expanded.
+        paintRegionClusters(into: &gc,
+                            center: center,
+                            radius: radius)
     }
 
     /// Phase 6A.9 — Place "R05" labels above each visible marker.
     /// Phase 6A.11 — Absorb collided non-hero markers into the winning chip
-    /// so the chip text becomes "R06–R10" (contiguous range) or "R06 +3".
+    /// so the chip text becomes "R06–R10" (contiguous range) or "R06 等3站".
     /// Phase 6A.12 — When a marker sits near the limb, shift its chip toward
     /// globe centre and emit a leader line back to the dot.
     ///
@@ -264,9 +312,16 @@ struct GlobeRendererView: View {
                                               depth: Double)],
                                    canvasCenter: CGPoint,
                                    canvasRadius: CGFloat) {
+        let focusedCluster = focusedRegionCluster
+        let focusedMarkerIds = Set(focusedCluster?.markerIds ?? [])
+        let clusteredMarkerIds = Set(regionClusters.flatMap(\.markerIds))
         let prioritised = visible.sorted { lhs, rhs in
-            let lp = lhs.marker.labelPriority(isSelected: lhs.marker.id == selectedRaceId)
-            let rp = rhs.marker.labelPriority(isSelected: rhs.marker.id == selectedRaceId)
+            let lp = labelPriority(for: lhs.marker,
+                                   isSelected: lhs.marker.id == selectedRaceId,
+                                   clusteredMarkerIds: clusteredMarkerIds)
+            let rp = labelPriority(for: rhs.marker,
+                                   isSelected: rhs.marker.id == selectedRaceId,
+                                   clusteredMarkerIds: clusteredMarkerIds)
             return lp > rp
         }
 
@@ -275,27 +330,57 @@ struct GlobeRendererView: View {
         for entry in prioritised {
             let marker = entry.marker
             let isSelected = marker.id == selectedRaceId
-            if !marker.carriesLabel && !isSelected { continue }
+            let isStandalonePlaceLabel = !clusteredMarkerIds.contains(marker.id)
+                && !focusedMarkerIds.contains(marker.id)
+                && displayMode != .preview
+            if displayMode == .preview, !isSelected {
+                continue
+            }
+            if focusedMarkerIds.contains(marker.id) { continue }
+            if clusteredMarkerIds.contains(marker.id),
+               !isSelected,
+               !marker.tier.isLabelHero {
+                continue
+            }
+            if !marker.carriesLabel && !isSelected && !isStandalonePlaceLabel { continue }
             let isHero = isSelected || marker.tier.isLabelHero
-            let layout = chipLayout(for: marker, dot: entry.screen, isHero: isHero,
+            let chipText = labelText(for: marker,
+                                     isSelected: isSelected,
+                                     isStandalonePlaceLabel: isStandalonePlaceLabel,
+                                     absorbed: [])
+            let layout = chipLayout(for: marker,
+                                    labelText: chipText,
+                                    dot: entry.screen,
+                                    isHero: isHero,
                                     canvasCenter: canvasCenter, canvasRadius: canvasRadius)
 
             // Collision pass: non-hero chips that overlap an already-placed
             // chip get absorbed into it. Hero chips always paint.
             if !isHero,
                let absorbingIdx = placements.firstIndex(where: { $0.rect.intersects(layout.rect) }) {
+                if isStandalonePlaceLabel {
+                    continue
+                }
                 placements[absorbingIdx].absorbed.append(marker)
+                placements[absorbingIdx].labelText = labelText(
+                    for: placements[absorbingIdx].marker,
+                    isSelected: placements[absorbingIdx].isSelected,
+                    isStandalonePlaceLabel: placements[absorbingIdx].isStandalonePlaceLabel,
+                    absorbed: placements[absorbingIdx].absorbed
+                )
                 continue
             }
             placements.append(LabelPlacement(
                 marker: marker,
                 isSelected: isSelected,
                 isHero: isHero,
+                isStandalonePlaceLabel: isStandalonePlaceLabel,
                 depth: entry.depth,
                 dot: entry.screen,
                 center: layout.center,
                 rect: layout.rect,
                 leaderFrom: layout.leaderFrom,
+                labelText: chipText,
                 absorbed: []
             ))
         }
@@ -308,13 +393,173 @@ struct GlobeRendererView: View {
                                 depth: p.depth)
             }
             paintLabelChip(into: &gc,
-                           text: p.displayLabel,
+                           text: p.labelText,
                            center: p.center,
                            marker: p.marker,
                            depth: p.depth,
                            isHero: p.isHero,
                            isCluster: !p.absorbed.isEmpty)
         }
+
+        if let focusedCluster {
+            let focusedEntries = visible
+                .filter { focusedMarkerIds.contains($0.marker.id) }
+                .sorted { $0.marker.round < $1.marker.round }
+            paintFocusedRegionLabels(into: &gc,
+                                     cluster: focusedCluster,
+                                     entries: focusedEntries,
+                                     canvasCenter: canvasCenter,
+                                     canvasRadius: canvasRadius)
+        }
+    }
+
+    private func labelPriority(
+        for marker: GlobeRaceMarker,
+        isSelected: Bool,
+        clusteredMarkerIds: Set<String>
+    ) -> Int {
+        if isSelected { return 100 }
+        if marker.tier.isLabelHero { return marker.tier.labelPriority }
+        if displayMode != .preview, !clusteredMarkerIds.contains(marker.id) {
+            return max(marker.tier.labelPriority, 18)
+        }
+        return marker.tier.labelPriority
+    }
+
+    private func paintRegionClusters(into gc: inout GraphicsContext,
+                                     center: CGPoint,
+                                     radius: CGFloat) {
+        guard displayMode != .preview else { return }
+        guard focusedRegionCluster == nil else { return }
+        for cluster in regionClusters {
+            guard let placement = regionClusterPlacement(
+                for: cluster,
+                center: center,
+                radius: radius
+            ) else { continue }
+            paintRegionClusterChip(into: &gc,
+                                   cluster: cluster,
+                                   placement: placement)
+        }
+    }
+
+    private func paintFocusedRegionLabels(
+        into gc: inout GraphicsContext,
+        cluster: GlobeRegionCluster,
+        entries: [(marker: GlobeRaceMarker, screen: CGPoint, depth: Double)],
+        canvasCenter: CGPoint,
+        canvasRadius: CGFloat
+    ) {
+        guard !entries.isEmpty else { return }
+        let count = entries.count
+        let clusterPoint = projectedPoint(
+            latitudeDegrees: cluster.centroidLatitude,
+            longitudeDegrees: cluster.centroidLongitude,
+            center: canvasCenter,
+            radius: canvasRadius,
+            cullBackface: false
+        )?.point ?? canvasCenter
+        let side: CGFloat = clusterPoint.x >= canvasCenter.x ? 1 : -1
+        let span = min(canvasRadius * 1.08, CGFloat(max(count - 1, 1)) * 23)
+        let step = count > 1 ? span / CGFloat(count - 1) : 0
+        let baseY = canvasCenter.y - span / 2
+        let x = canvasCenter.x + side * canvasRadius * 0.62
+
+        for (index, entry) in entries.enumerated() {
+            let center = CGPoint(x: x, y: baseY + CGFloat(index) * step)
+            let text = "\(entry.marker.compactRoundLabel) \(entry.marker.countryShortLabel)"
+            paintLeaderLine(into: &gc,
+                            from: entry.screen,
+                            to: center,
+                            color: MarkerStyle.style(for: entry.marker).color,
+                            depth: entry.depth)
+            paintLabelChip(into: &gc,
+                           text: text,
+                           center: center,
+                           marker: entry.marker,
+                           depth: entry.depth,
+                           isHero: entry.marker.id == selectedRaceId,
+                           isCluster: false)
+        }
+    }
+
+    private func paintRegionClusterChip(into gc: inout GraphicsContext,
+                                        cluster: GlobeRegionCluster,
+                                        placement: RegionClusterPlacement) {
+        let chipPath = Path(roundedRect: placement.rect,
+                            cornerRadius: placement.rect.height / 2)
+        let fill = PTColor.primary.opacity(0.90)
+        gc.fill(chipPath, with: .color(fill))
+        gc.stroke(chipPath,
+                  with: .color(Color.white.opacity(0.62)),
+                  lineWidth: 0.7)
+
+        var title = gc.resolve(
+            Text(cluster.globeLabel)
+                .font(.system(size: 10.5, weight: .heavy, design: .rounded))
+                .foregroundStyle(.white)
+        )
+        title.shading = .color(.white.opacity(0.98))
+        gc.draw(title, at: placement.center, anchor: .center)
+    }
+
+    private func regionClusterPlacement(
+        for cluster: GlobeRegionCluster,
+        center: CGPoint,
+        radius: CGFloat
+    ) -> RegionClusterPlacement? {
+        guard let projected = projectedPoint(
+            latitudeDegrees: cluster.centroidLatitude,
+            longitudeDegrees: cluster.centroidLongitude,
+            center: center,
+            radius: radius,
+            cullBackface: true
+        ) else { return nil }
+
+        let size = estimatedRegionChipSize(for: cluster)
+        let dx = projected.point.x - center.x
+        let dy = projected.point.y - center.y
+        let dist = sqrt(dx * dx + dy * dy)
+        let edgeRatio = radius > 0 ? dist / radius : 0
+        let chipCenter: CGPoint
+        if edgeRatio > 0.70 {
+            let pullback: CGFloat = 22 + (edgeRatio - 0.70) * 104
+            let newDist = max(dist - pullback, dist * 0.52)
+            let scale = newDist / max(dist, 0.001)
+            chipCenter = CGPoint(x: center.x + dx * scale,
+                                 y: center.y + dy * scale)
+        } else {
+            chipCenter = projected.point
+        }
+        let rect = CGRect(
+            x: chipCenter.x - size.width / 2,
+            y: chipCenter.y - size.height / 2,
+            width: size.width,
+            height: size.height
+        )
+        return RegionClusterPlacement(cluster: cluster,
+                                      center: chipCenter,
+                                      rect: rect,
+                                      depth: projected.depth)
+    }
+
+    private func projectedPoint(
+        latitudeDegrees: Double,
+        longitudeDegrees: Double,
+        center: CGPoint,
+        radius: CGFloat,
+        cullBackface: Bool
+    ) -> (point: CGPoint, depth: Double)? {
+        let v = SphericalProjection.unitVector(
+            latitudeDegrees: latitudeDegrees,
+            longitudeDegrees: longitudeDegrees
+        )
+        let r = SphericalProjection.rotate(v, yaw: viewport.yaw, pitch: viewport.pitch)
+        if cullBackface, r.z <= 0 { return nil }
+        let point = SphericalProjection.project(rotated: r,
+                                                center: center,
+                                                radius: Double(radius))
+        return (point, r.z)
     }
 
     /// Phase 6A.12 — Compute where the chip should sit relative to the dot,
@@ -322,14 +567,16 @@ struct GlobeRendererView: View {
     /// chip rect, and an optional `leaderFrom` (the dot, when the chip was
     /// pulled inward).
     private func chipLayout(for marker: GlobeRaceMarker,
+                            labelText: String,
                             dot: CGPoint,
                             isHero: Bool,
                             canvasCenter: CGPoint,
                             canvasRadius: CGFloat) -> (center: CGPoint, rect: CGRect, leaderFrom: CGPoint?) {
-        // Phase 6D #3 — Bumped 14→16 / 7→8 so two non-hero chips don't end
-        // up tangent (R05 + R20 were touching at 5.5" portrait).
-        let halfW: CGFloat = 16
-        let halfH: CGFloat = 8
+        // Reserve a wider slot for hero chips because they now include the
+        // short place name, e.g. "R05⚡ · 加拿大".
+        let estimatedSize = estimatedChipSize(labelText: labelText, isHero: isHero)
+        let halfW = estimatedSize.width / 2
+        let halfH = estimatedSize.height / 2
 
         let cx = canvasCenter.x
         let cy = canvasCenter.y
@@ -358,6 +605,39 @@ struct GlobeRendererView: View {
         let rect = CGRect(x: center.x - halfW, y: center.y - halfH,
                           width: halfW * 2, height: halfH * 2)
         return (center, rect, leaderFrom)
+    }
+
+    private func estimatedChipSize(labelText: String, isHero: Bool) -> CGSize {
+        let characterWidth: CGFloat = isHero ? 7.4 : 6.2
+        let horizontalPadding: CGFloat = isHero ? 14 : 10
+        let minimumWidth: CGFloat = isHero ? 72 : 32
+        let maximumWidth: CGFloat = isHero ? 116 : 64
+        let width = min(maximumWidth, max(minimumWidth, CGFloat(labelText.count) * characterWidth + horizontalPadding))
+        return CGSize(width: width, height: isHero ? 22 : 18)
+    }
+
+    private func labelText(
+        for marker: GlobeRaceMarker,
+        isSelected: Bool,
+        isStandalonePlaceLabel: Bool,
+        absorbed: [GlobeRaceMarker]
+    ) -> String {
+        let sprintSuffix = (absorbed.isEmpty && marker.isSprint) ? "⚡" : ""
+        if isSelected || marker.tier.isLabelHero || isStandalonePlaceLabel {
+            return marker.globeHeroLabel
+        }
+        if !absorbed.isEmpty {
+            return GlobeRaceMarker.clusterDisplayLabel(
+                primaryRound: marker.round,
+                allRounds: ([marker.round] + absorbed.map(\.round))
+            )
+        }
+        return marker.roundLabel + sprintSuffix
+    }
+
+    private func estimatedRegionChipSize(for cluster: GlobeRegionCluster) -> CGSize {
+        let width = min(138, max(96, CGFloat(cluster.globeLabel.count) * 7.2 + 18))
+        return CGSize(width: width, height: 22)
     }
 
     /// Phase 6A.12 — Subtle radial-color line from a marker dot to its chip.
@@ -399,7 +679,7 @@ struct GlobeRendererView: View {
                 .foregroundStyle(chipForeground(isHero: isHero))
         )
         resolved.shading = .color(chipForeground(isHero: isHero))
-        let textSize = resolved.measure(in: CGSize(width: 80, height: 30))
+        let textSize = resolved.measure(in: CGSize(width: isHero || isCluster ? 120 : 80, height: 30))
         let padH: CGFloat = isHero ? 6 : 5
         let padV: CGFloat = isHero ? 2.5 : 2
         let chipRect = CGRect(
@@ -441,38 +721,21 @@ struct GlobeRendererView: View {
         let marker: GlobeRaceMarker
         let isSelected: Bool
         let isHero: Bool
+        let isStandalonePlaceLabel: Bool
         let depth: Double
         let dot: CGPoint
         let center: CGPoint
         let rect: CGRect
         let leaderFrom: CGPoint?
+        var labelText: String
         var absorbed: [GlobeRaceMarker]
+    }
 
-        /// Final chip text. Behaviour:
-        /// * If nothing absorbed and this is a *selected* done race with a
-        ///   known winner driver code, returns "R03·ANT" (Phase 6A.18 —
-        ///   "memory anchor" treatment).
-        /// * Sprint weekends get a ⚡ suffix (Phase 6D #4) so users can
-        ///   distinguish them at a glance without opening the card.
-        /// * Otherwise the bare round label ("R06"), the contiguous range
-        ///   ("R06–R10") when absorbed rounds are contiguous, or the
-        ///   fallback "R06 +N".
-        var displayLabel: String {
-            let sprintSuffix = (absorbed.isEmpty && marker.isSprint) ? "⚡" : ""
-            if absorbed.isEmpty,
-               isSelected,
-               marker.tier == .done,
-               let code = marker.winnerDriverCode {
-                return "\(marker.roundLabel)·\(code)\(sprintSuffix)"
-            }
-            if absorbed.isEmpty { return marker.roundLabel + sprintSuffix }
-            let rounds = ([marker.round] + absorbed.map(\.round)).sorted()
-            if let first = rounds.first, let last = rounds.last,
-               last - first + 1 == rounds.count {
-                return "R\(String(format: "%02d", first))–R\(String(format: "%02d", last))"
-            }
-            return "\(marker.roundLabel) +\(absorbed.count)"
-        }
+    private struct RegionClusterPlacement {
+        let cluster: GlobeRegionCluster
+        let center: CGPoint
+        let rect: CGRect
+        let depth: Double
     }
 
 
@@ -671,6 +934,11 @@ struct GlobeRendererView: View {
                   lineWidth: 2.0)
     }
 
+    private var focusedRegionCluster: GlobeRegionCluster? {
+        guard let id = displayMode.focusedRegionId else { return nil }
+        return regionClusters.first(where: { $0.id == id })
+    }
+
     // MARK: - Gestures
 
     private var dragGesture: some Gesture {
@@ -680,19 +948,31 @@ struct GlobeRendererView: View {
                     isDragging = true
                     dragStartYaw = viewport.yaw
                     dragStartPitch = viewport.pitch
+                    shouldResumeAutoSpinAfterDrag = viewport.autoSpin
                 }
+                viewport.autoSpin = false
+                scheduleAutoSpinResumeAfterDragIdle()
                 viewport.yaw = dragStartYaw - value.translation.width * 0.0087
                 viewport.pitch = dragStartPitch - value.translation.height * 0.0087
             }
             .onEnded { _ in
                 isDragging = false
-                // Phase 6A.14 — Snap selection to the marker closest to the
-                // front-centre of the globe so the strip auto-scrolls and the
-                // bottom card reflects what the user just framed.
-                snapSelectionToFrontCenter(
-                    canvasSize: CGSize(width: diameter, height: diameter)
-                )
+                scheduleAutoSpinResumeAfterDragIdle()
             }
+    }
+
+    private func scheduleAutoSpinResumeAfterDragIdle() {
+        dragIdleToken += 1
+        let token = dragIdleToken
+        DispatchQueue.main.asyncAfter(deadline: .now() + 5) {
+            guard token == dragIdleToken,
+                  !isDragging,
+                  shouldResumeAutoSpinAfterDrag else { return }
+            withAnimation(.easeInOut(duration: 0.25)) {
+                viewport.autoSpin = true
+            }
+            shouldResumeAutoSpinAfterDrag = false
+        }
     }
 
     /// Phase 6F #11 — Pinch to zoom 1.0× → 2.5×. Composes with the drag
@@ -701,6 +981,7 @@ struct GlobeRendererView: View {
     private var zoomGesture: some Gesture {
         MagnificationGesture(minimumScaleDelta: 0.01)
             .onChanged { scale in
+                guard allowsZoom else { return }
                 // Treat each gesture as relative — start from current zoom.
                 if !isPinching {
                     isPinching = true
@@ -709,91 +990,194 @@ struct GlobeRendererView: View {
                 viewport.zoom = pinchStartZoom * Double(scale)
             }
             .onEnded { _ in
+                guard allowsZoom else { return }
                 isPinching = false
             }
     }
 
-    /// Phase 6A.14 — Find the visible marker whose projection is closest to
-    /// the canvas centre and update `selectedRaceId` if it differs from the
-    /// current one. Bail out if no marker is reasonably close (so a wild
-    /// drag into open ocean doesn't suddenly switch selection).
-    private func snapSelectionToFrontCenter(canvasSize: CGSize) {
+    private func handleTap(at point: CGPoint, canvasSize: CGSize) {
         let center = CGPoint(x: canvasSize.width / 2, y: canvasSize.height / 2)
-        let radius = Double(min(canvasSize.width, canvasSize.height) / 2 - 2)
-        var bestId: String?
-        var bestDistance: CGFloat = .infinity
-        for marker in markers {
-            let v = SphericalProjection.unitVector(
-                latitudeDegrees: marker.latitude, longitudeDegrees: marker.longitude
-            )
-            let r = SphericalProjection.rotate(v, yaw: viewport.yaw, pitch: viewport.pitch)
-            if r.z <= 0 { continue }
-            let screen = SphericalProjection.project(rotated: r, center: center, radius: radius)
-            let dx = screen.x - center.x
-            let dy = screen.y - center.y
-            let d = sqrt(dx * dx + dy * dy)
-            if d < bestDistance {
-                bestDistance = d
-                bestId = marker.id
-            }
+        let radius = (min(canvasSize.width, canvasSize.height) / 2 - 10) * CGFloat(viewport.zoom)
+        if let cluster = hitRegionCluster(at: point, center: center, radius: radius) {
+            onClusterTap?(cluster)
+            return
         }
-        // 0.55 × radius ≈ comfortable "this marker is near the centre" gate.
-        let threshold = CGFloat(radius) * 0.55
-        guard let bestId, bestDistance < threshold else { return }
-        if bestId != selectedRaceId {
+        if let labelHitId = hitMarkerLabel(at: point, center: center, radius: radius) {
+            selectMarker(labelHitId)
+            return
+        }
+
+        if let bestId = GlobeMarkerHitTester.nearestMarkerId(
+            at: point,
+            markers: markers,
+            viewport: viewport,
+            center: center,
+            radius: radius
+        ) {
+            selectMarker(bestId)
+        }
+    }
+
+    private func selectMarker(_ bestId: String) {
+        let action = GlobeInteractionPolicy.markerTapAction(
+            markerId: bestId,
+            singleTapNavigate: singleTapNavigate
+        )
+
+        switch action {
+        case .selectAndNavigate(let id):
+            // Phase 6B — Mini-globe: one tap selects + navigates.
+            withAnimation(Motion.spring) { selectedRaceId = id }
+            if let onNavigate {
+                onNavigate(id)
+            } else {
+                openDestination(.race(id))
+            }
+
+        case .selectOnly(let id):
+            // Full globe: marker taps are selection-only. This preserves the
+            // user's hand-formed viewport; RaceDetail navigation lives in the
+            // selected-race card below the globe.
             withAnimation(Motion.spring) {
-                selectedRaceId = bestId
+                if let onMarkerSelect {
+                    onMarkerSelect(id)
+                } else {
+                    selectedRaceId = id
+                }
             }
         }
     }
 
-    private func handleTap(at point: CGPoint, canvasSize: CGSize) {
-        let center = CGPoint(x: canvasSize.width / 2, y: canvasSize.height / 2)
-        let radius = Double(min(canvasSize.width, canvasSize.height) / 2 - 2)
-        // Find the closest visible marker within hit slop.
-        let hitSlop: CGFloat = 22
-        var bestId: String?
-        var bestDistance: CGFloat = .infinity
-        for marker in markers {
+    private func hitMarkerLabel(
+        at point: CGPoint,
+        center: CGPoint,
+        radius: CGFloat
+    ) -> String? {
+        if let hit = hitFocusedRegionLabel(at: point, center: center, radius: radius) {
+            return hit
+        }
+
+        let focusedMarkerIds = Set(focusedRegionCluster?.markerIds ?? [])
+        let clusteredMarkerIds = Set(regionClusters.flatMap(\.markerIds))
+        let visible = visibleMarkerEntries(center: center, radius: radius)
+            .sorted { lhs, rhs in
+                let lp = labelPriority(for: lhs.marker,
+                                       isSelected: lhs.marker.id == selectedRaceId,
+                                       clusteredMarkerIds: clusteredMarkerIds)
+                let rp = labelPriority(for: rhs.marker,
+                                       isSelected: rhs.marker.id == selectedRaceId,
+                                       clusteredMarkerIds: clusteredMarkerIds)
+                return lp > rp
+            }
+
+        for entry in visible {
+            let marker = entry.marker
+            let isSelected = marker.id == selectedRaceId
+            let isStandalonePlaceLabel = !clusteredMarkerIds.contains(marker.id)
+                && !focusedMarkerIds.contains(marker.id)
+                && displayMode != .preview
+            if displayMode == .preview, !isSelected {
+                continue
+            }
+            if focusedMarkerIds.contains(marker.id) { continue }
+            if clusteredMarkerIds.contains(marker.id),
+               !isSelected,
+               !marker.tier.isLabelHero {
+                continue
+            }
+            if !marker.carriesLabel && !isSelected && !isStandalonePlaceLabel { continue }
+            let isHero = isSelected || marker.tier.isLabelHero
+            let chipText = labelText(for: marker,
+                                     isSelected: isSelected,
+                                     isStandalonePlaceLabel: isStandalonePlaceLabel,
+                                     absorbed: [])
+            let layout = chipLayout(for: marker,
+                                    labelText: chipText,
+                                    dot: entry.screen,
+                                    isHero: isHero,
+                                    canvasCenter: center,
+                                    canvasRadius: radius)
+            if layout.rect.insetBy(dx: -10, dy: -8).contains(point) {
+                return marker.id
+            }
+        }
+        return nil
+    }
+
+    private func hitFocusedRegionLabel(
+        at point: CGPoint,
+        center: CGPoint,
+        radius: CGFloat
+    ) -> String? {
+        guard let cluster = focusedRegionCluster else { return nil }
+        let focusedIds = Set(cluster.markerIds)
+        let entries = visibleMarkerEntries(center: center, radius: radius)
+            .filter { focusedIds.contains($0.marker.id) }
+            .sorted { $0.marker.round < $1.marker.round }
+        guard !entries.isEmpty else { return nil }
+
+        let clusterPoint = projectedPoint(
+            latitudeDegrees: cluster.centroidLatitude,
+            longitudeDegrees: cluster.centroidLongitude,
+            center: center,
+            radius: radius,
+            cullBackface: false
+        )?.point ?? center
+        let side: CGFloat = clusterPoint.x >= center.x ? 1 : -1
+        let span = min(radius * 1.08, CGFloat(max(entries.count - 1, 1)) * 23)
+        let step = entries.count > 1 ? span / CGFloat(entries.count - 1) : 0
+        let baseY = center.y - span / 2
+        let x = center.x + side * radius * 0.62
+
+        for (index, entry) in entries.enumerated() {
+            let label = "\(entry.marker.compactRoundLabel) \(entry.marker.countryShortLabel)"
+            let chipCenter = CGPoint(x: x, y: baseY + CGFloat(index) * step)
+            let size = estimatedChipSize(labelText: label,
+                                         isHero: entry.marker.id == selectedRaceId)
+            let rect = CGRect(x: chipCenter.x - size.width / 2,
+                              y: chipCenter.y - size.height / 2,
+                              width: size.width,
+                              height: size.height)
+            if rect.insetBy(dx: -10, dy: -8).contains(point) {
+                return entry.marker.id
+            }
+        }
+        return nil
+    }
+
+    private func visibleMarkerEntries(
+        center: CGPoint,
+        radius: CGFloat
+    ) -> [(marker: GlobeRaceMarker, screen: CGPoint, depth: Double)] {
+        markers.compactMap { marker in
             let v = SphericalProjection.unitVector(
-                latitudeDegrees: marker.latitude, longitudeDegrees: marker.longitude
+                latitudeDegrees: marker.latitude,
+                longitudeDegrees: marker.longitude
             )
             let r = SphericalProjection.rotate(v, yaw: viewport.yaw, pitch: viewport.pitch)
-            if r.z <= 0 { continue }
-            let screen = SphericalProjection.project(rotated: r, center: center, radius: radius)
-            let dx = screen.x - point.x
-            let dy = screen.y - point.y
-            let d = sqrt(dx * dx + dy * dy)
-            if d < hitSlop && d < bestDistance {
-                bestDistance = d
-                bestId = marker.id
+            guard r.z > 0 else { return nil }
+            let screen = SphericalProjection.project(rotated: r,
+                                                     center: center,
+                                                     radius: Double(radius))
+            return (marker, screen, r.z)
+        }
+    }
+
+    private func hitRegionCluster(
+        at point: CGPoint,
+        center: CGPoint,
+        radius: CGFloat
+    ) -> GlobeRegionCluster? {
+        guard focusedRegionCluster == nil else { return nil }
+        for cluster in regionClusters.reversed() {
+            guard let placement = regionClusterPlacement(for: cluster,
+                                                         center: center,
+                                                         radius: radius) else { continue }
+            if placement.rect.insetBy(dx: -10, dy: -8).contains(point) {
+                return cluster
             }
         }
-        guard let bestId else { return }
-        // Phase 6B — Mini-globe: one tap selects + navigates.
-        if singleTapNavigate {
-            withAnimation(Motion.spring) { selectedRaceId = bestId }
-            if let onNavigate {
-                onNavigate(bestId)
-            } else {
-                openDestination(.race(bestId))
-            }
-            return
-        }
-        // Phase 6A.15 — Full-globe: tap-on-already-selected = open RaceDetail.
-        // First tap selects (and the card flies in below), second tap
-        // navigates. Mirrors iOS Maps: tap pin selects, tap pin info opens.
-        if bestId == selectedRaceId {
-            if let onNavigate {
-                onNavigate(bestId)
-            } else {
-                openDestination(.race(bestId))
-            }
-            return
-        }
-        withAnimation(Motion.spring) {
-            selectedRaceId = bestId
-        }
+        return nil
     }
 
     // MARK: - Adaptive colours
@@ -823,9 +1207,9 @@ struct GlobeRendererView: View {
     private var selectedAccessibilityValue: String {
         if let id = selectedRaceId,
            let marker = markers.first(where: { $0.id == id }) {
-            return "选中 \(marker.roundLabel) \(marker.grandPrixNameZh),\(marker.locationDisplay)"
+            return "选中 \(marker.roundLabel) \(marker.grandPrixNameZh),\(marker.locationDisplay)。下方卡片已更新。"
         }
-        return "共 \(markers.count) 站赛事。双击切换至列表查看详情。"
+        return "共 \(markers.count) 站赛事。点击赛站更新下方卡片,使用卡片按钮查看详情。"
     }
 }
 

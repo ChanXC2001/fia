@@ -1,0 +1,128 @@
+[
+  {
+    "id": "1982-constructor-standings-1-ferrari",
+    "year": 1982,
+    "teamId": "ferrari",
+    "position": 1,
+    "points": 74,
+    "sourceId": "f1-official-1982-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1982-constructor-standings-2-mclaren",
+    "year": 1982,
+    "teamId": "mclaren",
+    "position": 2,
+    "points": 69,
+    "sourceId": "f1-official-1982-constructors",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1982-constructor-standings-3-renault",
+    "year": 1982,
+    "teamId": "renault",
+    "position": 3,
+    "points": 62,
+    "sourceId": "f1-official-1982-constructors",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "1982-constructor-standings-4-williams",
+    "year": 1982,
+    "teamId": "williams",
+    "position": 4,
+    "points": 58,
+    "sourceId": "f1-official-1982-constructors",
+    "officialTeamName": "Williams Ford"
+  },
+  {
+    "id": "1982-constructor-standings-5-lotus-ford",
+    "year": 1982,
+    "teamId": "lotus-ford",
+    "position": 5,
+    "points": 30,
+    "sourceId": "f1-official-1982-constructors",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1982-constructor-standings-6-tyrrell-ford",
+    "year": 1982,
+    "teamId": "tyrrell-ford",
+    "position": 6,
+    "points": 25,
+    "sourceId": "f1-official-1982-constructors",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1982-constructor-standings-7-brabham-bmw",
+    "year": 1982,
+    "teamId": "brabham-bmw",
+    "position": 7,
+    "points": 22,
+    "sourceId": "f1-official-1982-constructors",
+    "officialTeamName": "Brabham BMW"
+  },
+  {
+    "id": "1982-constructor-standings-8-ligier-matra",
+    "year": 1982,
+    "teamId": "ligier-matra",
+    "position": 8,
+    "points": 20,
+    "sourceId": "f1-official-1982-constructors",
+    "officialTeamName": "Ligier Matra"
+  },
+  {
+    "id": "1982-constructor-standings-9-brabham-ford",
+    "year": 1982,
+    "teamId": "brabham-ford",
+    "position": 9,
+    "points": 19,
+    "sourceId": "f1-official-1982-constructors",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1982-constructor-standings-10-alfa-romeo",
+    "year": 1982,
+    "teamId": "alfa-romeo",
+    "position": 10,
+    "points": 7,
+    "sourceId": "f1-official-1982-constructors",
+    "officialTeamName": "Alfa Romeo"
+  },
+  {
+    "id": "1982-constructor-standings-11-arrows-ford",
+    "year": 1982,
+    "teamId": "arrows-ford",
+    "position": 11,
+    "points": 5,
+    "sourceId": "f1-official-1982-constructors",
+    "officialTeamName": "Arrows Ford"
+  },
+  {
+    "id": "1982-constructor-standings-12-ats-ford",
+    "year": 1982,
+    "teamId": "ats-ford",
+    "position": 12,
+    "points": 4,
+    "sourceId": "f1-official-1982-constructors",
+    "officialTeamName": "ATS Ford"
+  },
+  {
+    "id": "1982-constructor-standings-13-osella-ford",
+    "year": 1982,
+    "teamId": "osella-ford",
+    "position": 13,
+    "points": 3,
+    "sourceId": "f1-official-1982-constructors",
+    "officialTeamName": "Osella Ford"
+  },
+  {
+    "id": "1982-constructor-standings-14-fittipaldi-ford",
+    "year": 1982,
+    "teamId": "fittipaldi-ford",
+    "position": 14,
+    "points": 1,
+    "sourceId": "f1-official-1982-constructors",
+    "officialTeamName": "Fittipaldi Ford"
+  }
+]

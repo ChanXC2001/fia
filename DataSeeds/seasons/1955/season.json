@@ -1,0 +1,10 @@
+{
+  "year": 1955,
+  "name": "1955 Formula 1 Season",
+  "currentRound": 7,
+  "completedRounds": 7,
+  "totalRounds": 7,
+  "phase": "completed",
+  "sourceId": "f1-official-1955-races",
+  "notes": "Round count is based on Formula1.com race-results rows, not the full future schedule for an in-progress season."
+}

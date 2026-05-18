@@ -47,23 +47,3 @@ struct EventTimelineRow: View {
         .frame(maxWidth: .infinity, alignment: .leading)
     }
 }
-
-struct ResultRecentCard: View {
-    var result: String
-    var index: Int
-
-    var body: some View {
-        VStack(alignment: .leading, spacing: 6) {
-            Text("第 \(index + 1) 站")
-                .font(PTFont.caption)
-                .foregroundStyle(PTColor.textSecondary)
-            Text(result)
-                .font(.system(size: 22, weight: .heavy, design: .rounded))
-                .foregroundStyle(result == "DNF" ? PTColor.danger : PTColor.textPrimary)
-        }
-        .padding(PTSpacing.sm)
-        .frame(width: 86, alignment: .leading)
-        .background(.thinMaterial, in: RoundedRectangle(cornerRadius: PTRadius.small, style: .continuous))
-        .specularRim(cornerRadius: PTRadius.small)
-    }
-}

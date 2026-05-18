@@ -1,0 +1,33 @@
+{
+  "generatedAt": "2026-05-09T00:51:30Z",
+  "source": "https://api.openf1.org",
+  "authenticated": false,
+  "years": [
+    2025
+  ],
+  "rateLimitPolicy": {
+    "minIntervalSeconds": 0.2,
+    "maxRequestsPerMinuteTarget": 300
+  },
+  "files": {
+    "meetings": [
+      "DataSeeds/openf1/metadata/meetings.2025.json"
+    ],
+    "sessions": [
+      "DataSeeds/openf1/metadata/sessions.2025.json"
+    ],
+    "drivers": [
+      "DataSeeds/openf1/metadata/drivers.2025.json"
+    ]
+  },
+  "stats": [
+    {
+      "year": 2025,
+      "meetings": 25,
+      "sessions": 123,
+      "driverRosterSessions": 123,
+      "driverRosterSessionsMissingRows": 0,
+      "drivers": 2455
+    }
+  ]
+}

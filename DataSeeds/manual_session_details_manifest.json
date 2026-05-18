@@ -1,0 +1,24 @@
+{
+  "retrievedAt": "2026-05-09T03:24:42Z",
+  "source": "DataSeeds/manual_session_details.json",
+  "sessions": [
+    {
+      "sessionId": "2020-70th-anniversary-fp3",
+      "sourceUrl": "https://www.formula1.com/en/results/2020/races/1049/70th-anniversary/practice/3",
+      "rows": 20
+    },
+    {
+      "sessionId": "2021-abu-dhabi-fp2",
+      "sourceUrl": "https://www.formula1.com/en/results/2021/races/1107/abu-dhabi/practice/2",
+      "rows": 20
+    },
+    {
+      "sessionId": "2023-belgium-q",
+      "sourceUrl": "https://www.formula1.com/en/results/2023/races/1216/belgium/qualifying",
+      "rows": 20
+    }
+  ],
+  "sessionResults": 60,
+  "driverRosters": 60,
+  "dataSources": 3
+}

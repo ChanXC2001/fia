@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1959-constructor-standings-1-cooper-climax",
+    "year": 1959,
+    "teamId": "cooper-climax",
+    "position": 1,
+    "points": 40,
+    "sourceId": "f1-official-1959-constructors",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1959-constructor-standings-2-ferrari",
+    "year": 1959,
+    "teamId": "ferrari",
+    "position": 2,
+    "points": 32,
+    "sourceId": "f1-official-1959-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1959-constructor-standings-3-brm",
+    "year": 1959,
+    "teamId": "brm",
+    "position": 3,
+    "points": 18,
+    "sourceId": "f1-official-1959-constructors",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1959-constructor-standings-4-lotus-climax",
+    "year": 1959,
+    "teamId": "lotus-climax",
+    "position": 4,
+    "points": 5,
+    "sourceId": "f1-official-1959-constructors",
+    "officialTeamName": "Lotus Climax"
+  }
+]

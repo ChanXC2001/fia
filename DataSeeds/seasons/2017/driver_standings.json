@@ -1,0 +1,209 @@
+[
+  {
+    "id": "2017-driver-standings-1",
+    "year": 2017,
+    "driverId": "lewis-hamilton",
+    "position": 1,
+    "points": 363,
+    "sourceId": "f1-official-2017-drivers",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2017-driver-standings-2",
+    "year": 2017,
+    "driverId": "sebastian-vettel",
+    "position": 2,
+    "points": 317,
+    "sourceId": "f1-official-2017-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2017-driver-standings-3",
+    "year": 2017,
+    "driverId": "valtteri-bottas",
+    "position": 3,
+    "points": 305,
+    "sourceId": "f1-official-2017-drivers",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2017-driver-standings-4",
+    "year": 2017,
+    "driverId": "kimi-r-ikk-nen",
+    "position": 4,
+    "points": 205,
+    "sourceId": "f1-official-2017-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2017-driver-standings-5",
+    "year": 2017,
+    "driverId": "daniel-ricciardo",
+    "position": 5,
+    "points": 200,
+    "sourceId": "f1-official-2017-drivers",
+    "officialTeamName": "Red Bull Racing TAG Heuer"
+  },
+  {
+    "id": "2017-driver-standings-6",
+    "year": 2017,
+    "driverId": "max-verstappen",
+    "position": 6,
+    "points": 168,
+    "sourceId": "f1-official-2017-drivers",
+    "officialTeamName": "Red Bull Racing TAG Heuer"
+  },
+  {
+    "id": "2017-driver-standings-7",
+    "year": 2017,
+    "driverId": "sergio-perez",
+    "position": 7,
+    "points": 100,
+    "sourceId": "f1-official-2017-drivers",
+    "officialTeamName": "Force India Mercedes"
+  },
+  {
+    "id": "2017-driver-standings-8",
+    "year": 2017,
+    "driverId": "esteban-ocon",
+    "position": 8,
+    "points": 87,
+    "sourceId": "f1-official-2017-drivers",
+    "officialTeamName": "Force India Mercedes"
+  },
+  {
+    "id": "2017-driver-standings-9",
+    "year": 2017,
+    "driverId": "carlos-sainz",
+    "position": 9,
+    "points": 54,
+    "sourceId": "f1-official-2017-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2017-driver-standings-10",
+    "year": 2017,
+    "driverId": "nico-hulkenberg",
+    "position": 10,
+    "points": 43,
+    "sourceId": "f1-official-2017-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2017-driver-standings-11",
+    "year": 2017,
+    "driverId": "felipe-massa",
+    "position": 11,
+    "points": 43,
+    "sourceId": "f1-official-2017-drivers",
+    "officialTeamName": "Williams Mercedes"
+  },
+  {
+    "id": "2017-driver-standings-12",
+    "year": 2017,
+    "driverId": "lance-stroll",
+    "position": 12,
+    "points": 40,
+    "sourceId": "f1-official-2017-drivers",
+    "officialTeamName": "Williams Mercedes"
+  },
+  {
+    "id": "2017-driver-standings-13",
+    "year": 2017,
+    "driverId": "romain-grosjean",
+    "position": 13,
+    "points": 28,
+    "sourceId": "f1-official-2017-drivers",
+    "officialTeamName": "Haas Ferrari"
+  },
+  {
+    "id": "2017-driver-standings-14",
+    "year": 2017,
+    "driverId": "kevin-magnussen",
+    "position": 14,
+    "points": 19,
+    "sourceId": "f1-official-2017-drivers",
+    "officialTeamName": "Haas Ferrari"
+  },
+  {
+    "id": "2017-driver-standings-15",
+    "year": 2017,
+    "driverId": "fernando-alonso",
+    "position": 15,
+    "points": 17,
+    "sourceId": "f1-official-2017-drivers",
+    "officialTeamName": "McLaren Honda"
+  },
+  {
+    "id": "2017-driver-standings-16",
+    "year": 2017,
+    "driverId": "stoffel-vandoorne",
+    "position": 16,
+    "points": 13,
+    "sourceId": "f1-official-2017-drivers",
+    "officialTeamName": "McLaren Honda"
+  },
+  {
+    "id": "2017-driver-standings-17",
+    "year": 2017,
+    "driverId": "jolyon-palmer",
+    "position": 17,
+    "points": 8,
+    "sourceId": "f1-official-2017-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2017-driver-standings-18",
+    "year": 2017,
+    "driverId": "pascal-wehrlein",
+    "position": 18,
+    "points": 5,
+    "sourceId": "f1-official-2017-drivers",
+    "officialTeamName": "Sauber Ferrari"
+  },
+  {
+    "id": "2017-driver-standings-19",
+    "year": 2017,
+    "driverId": "daniil-kvyat",
+    "position": 19,
+    "points": 5,
+    "sourceId": "f1-official-2017-drivers",
+    "officialTeamName": "Toro Rosso"
+  },
+  {
+    "id": "2017-driver-standings-20",
+    "year": 2017,
+    "driverId": "marcus-ericsson",
+    "position": 20,
+    "points": 0,
+    "sourceId": "f1-official-2017-drivers",
+    "officialTeamName": "Sauber Ferrari"
+  },
+  {
+    "id": "2017-driver-standings-21",
+    "year": 2017,
+    "driverId": "pierre-gasly",
+    "position": 21,
+    "points": 0,
+    "sourceId": "f1-official-2017-drivers",
+    "officialTeamName": "Toro Rosso"
+  },
+  {
+    "id": "2017-driver-standings-22",
+    "year": 2017,
+    "driverId": "antonio-giovinazzi",
+    "position": 22,
+    "points": 0,
+    "sourceId": "f1-official-2017-drivers",
+    "officialTeamName": "Sauber Ferrari"
+  },
+  {
+    "id": "2017-driver-standings-23",
+    "year": 2017,
+    "driverId": "brendon-hartley",
+    "position": 23,
+    "points": 0,
+    "sourceId": "f1-official-2017-drivers",
+    "officialTeamName": "Toro Rosso"
+  }
+]

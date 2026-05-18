@@ -1,0 +1,13 @@
+{
+  "phase": "5J-2-openf1-local-readiness-chain",
+  "generatedAt": "2026-05-06T05:59:23Z",
+  "year": 2026,
+  "completedBefore": "2026-05-06T00:00:00Z",
+  "overall": "pass",
+  "report": "DataSeeds/openf1/phase5j_readiness.2026.json",
+  "scheduleDriftReport": "DataSeeds/openf1/openf1_schedule_drift.2026.json",
+  "appResources": [
+    "PITLINE/Resources/PitlineArchive.sqlite",
+    "PITLINE/Resources/PitlineSnapshot.2026.json"
+  ]
+}

@@ -1,0 +1,191 @@
+[
+  {
+    "id": "1975-driver-standings-1-niki-lauda",
+    "year": 1975,
+    "driverId": "niki-lauda",
+    "position": 1,
+    "points": 64.5,
+    "sourceId": "f1-official-1975-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1975-driver-standings-2-emerson-fittipaldi",
+    "year": 1975,
+    "driverId": "emerson-fittipaldi",
+    "position": 2,
+    "points": 45,
+    "sourceId": "f1-official-1975-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1975-driver-standings-3-carlos-reutemann",
+    "year": 1975,
+    "driverId": "carlos-reutemann",
+    "position": 3,
+    "points": 37,
+    "sourceId": "f1-official-1975-drivers",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1975-driver-standings-4-james-hunt",
+    "year": 1975,
+    "driverId": "james-hunt",
+    "position": 4,
+    "points": 33,
+    "sourceId": "f1-official-1975-drivers",
+    "officialTeamName": "Hesketh Ford"
+  },
+  {
+    "id": "1975-driver-standings-5-clay-regazzoni",
+    "year": 1975,
+    "driverId": "clay-regazzoni",
+    "position": 5,
+    "points": 25,
+    "sourceId": "f1-official-1975-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1975-driver-standings-6-carlos-pace",
+    "year": 1975,
+    "driverId": "carlos-pace",
+    "position": 6,
+    "points": 24,
+    "sourceId": "f1-official-1975-drivers",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1975-driver-standings-7-jody-scheckter",
+    "year": 1975,
+    "driverId": "jody-scheckter",
+    "position": 7,
+    "points": 20,
+    "sourceId": "f1-official-1975-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1975-driver-standings-7-jochen-mass",
+    "year": 1975,
+    "driverId": "jochen-mass",
+    "position": 7,
+    "points": 20,
+    "sourceId": "f1-official-1975-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1975-driver-standings-9-patrick-depailler",
+    "year": 1975,
+    "driverId": "patrick-depailler",
+    "position": 9,
+    "points": 12,
+    "sourceId": "f1-official-1975-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1975-driver-standings-10-tom-pryce",
+    "year": 1975,
+    "driverId": "tom-pryce",
+    "position": 10,
+    "points": 8,
+    "sourceId": "f1-official-1975-drivers",
+    "officialTeamName": "Shadow Ford"
+  },
+  {
+    "id": "1975-driver-standings-11-vittorio-brambilla",
+    "year": 1975,
+    "driverId": "vittorio-brambilla",
+    "position": 11,
+    "points": 6.5,
+    "sourceId": "f1-official-1975-drivers",
+    "officialTeamName": "March Ford"
+  },
+  {
+    "id": "1975-driver-standings-12-jacques-laffite",
+    "year": 1975,
+    "driverId": "jacques-laffite",
+    "position": 12,
+    "points": 6,
+    "sourceId": "f1-official-1975-drivers",
+    "officialTeamName": "Frank Williams Racing Cars/Williams"
+  },
+  {
+    "id": "1975-driver-standings-12-ronnie-peterson",
+    "year": 1975,
+    "driverId": "ronnie-peterson",
+    "position": 12,
+    "points": 6,
+    "sourceId": "f1-official-1975-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1975-driver-standings-14-mario-andretti",
+    "year": 1975,
+    "driverId": "mario-andretti",
+    "position": 14,
+    "points": 5,
+    "sourceId": "f1-official-1975-drivers",
+    "officialTeamName": "Parnelli Ford"
+  },
+  {
+    "id": "1975-driver-standings-15-mark-donohue",
+    "year": 1975,
+    "driverId": "mark-donohue",
+    "position": 15,
+    "points": 4,
+    "sourceId": "f1-official-1975-drivers",
+    "officialTeamName": "March Ford"
+  },
+  {
+    "id": "1975-driver-standings-16-jacky-ickx",
+    "year": 1975,
+    "driverId": "jacky-ickx",
+    "position": 16,
+    "points": 3,
+    "sourceId": "f1-official-1975-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1975-driver-standings-17-alan-jones",
+    "year": 1975,
+    "driverId": "alan-jones",
+    "position": 17,
+    "points": 2,
+    "sourceId": "f1-official-1975-drivers",
+    "officialTeamName": "Hill Ford"
+  },
+  {
+    "id": "1975-driver-standings-18-jean-pierre-jarier",
+    "year": 1975,
+    "driverId": "jean-pierre-jarier",
+    "position": 18,
+    "points": 1.5,
+    "sourceId": "f1-official-1975-drivers",
+    "officialTeamName": "Shadow Ford"
+  },
+  {
+    "id": "1975-driver-standings-19-tony-brise",
+    "year": 1975,
+    "driverId": "tony-brise",
+    "position": 19,
+    "points": 1,
+    "sourceId": "f1-official-1975-drivers",
+    "officialTeamName": "Hill Ford"
+  },
+  {
+    "id": "1975-driver-standings-19-gijs-van-lennep",
+    "year": 1975,
+    "driverId": "gijs-van-lennep",
+    "position": 19,
+    "points": 1,
+    "sourceId": "f1-official-1975-drivers",
+    "officialTeamName": "Ensign Ford"
+  },
+  {
+    "id": "1975-driver-standings-21-lella-lombardi",
+    "year": 1975,
+    "driverId": "lella-lombardi",
+    "position": 21,
+    "points": 0.5,
+    "sourceId": "f1-official-1975-drivers",
+    "officialTeamName": "Frank Williams Racing Cars/Williams"
+  }
+]

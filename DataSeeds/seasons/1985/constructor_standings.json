@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1985-constructor-standings-1-mclaren",
+    "year": 1985,
+    "teamId": "mclaren",
+    "position": 1,
+    "points": 90,
+    "sourceId": "f1-official-1985-constructors",
+    "officialTeamName": "McLaren TAG"
+  },
+  {
+    "id": "1985-constructor-standings-2-ferrari",
+    "year": 1985,
+    "teamId": "ferrari",
+    "position": 2,
+    "points": 82,
+    "sourceId": "f1-official-1985-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1985-constructor-standings-3-lotus",
+    "year": 1985,
+    "teamId": "lotus",
+    "position": 3,
+    "points": 71,
+    "sourceId": "f1-official-1985-constructors",
+    "officialTeamName": "Lotus Renault"
+  },
+  {
+    "id": "1985-constructor-standings-4-williams",
+    "year": 1985,
+    "teamId": "williams",
+    "position": 4,
+    "points": 71,
+    "sourceId": "f1-official-1985-constructors",
+    "officialTeamName": "Williams Honda"
+  },
+  {
+    "id": "1985-constructor-standings-5-brabham-bmw",
+    "year": 1985,
+    "teamId": "brabham-bmw",
+    "position": 5,
+    "points": 26,
+    "sourceId": "f1-official-1985-constructors",
+    "officialTeamName": "Brabham BMW"
+  },
+  {
+    "id": "1985-constructor-standings-6-ligier",
+    "year": 1985,
+    "teamId": "ligier",
+    "position": 6,
+    "points": 23,
+    "sourceId": "f1-official-1985-constructors",
+    "officialTeamName": "Ligier Renault"
+  },
+  {
+    "id": "1985-constructor-standings-7-renault",
+    "year": 1985,
+    "teamId": "renault",
+    "position": 7,
+    "points": 16,
+    "sourceId": "f1-official-1985-constructors",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "1985-constructor-standings-8-arrows-bmw",
+    "year": 1985,
+    "teamId": "arrows-bmw",
+    "position": 8,
+    "points": 14,
+    "sourceId": "f1-official-1985-constructors",
+    "officialTeamName": "Arrows BMW"
+  },
+  {
+    "id": "1985-constructor-standings-9-tyrrell-ford",
+    "year": 1985,
+    "teamId": "tyrrell-ford",
+    "position": 9,
+    "points": 4,
+    "sourceId": "f1-official-1985-constructors",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1985-constructor-standings-10-tyrrell",
+    "year": 1985,
+    "teamId": "tyrrell",
+    "position": 10,
+    "points": 3,
+    "sourceId": "f1-official-1985-constructors",
+    "officialTeamName": "Tyrrell Renault"
+  }
+]

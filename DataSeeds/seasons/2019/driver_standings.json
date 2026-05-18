@@ -1,0 +1,182 @@
+[
+  {
+    "id": "2019-driver-standings-1",
+    "year": 2019,
+    "driverId": "lewis-hamilton",
+    "position": 1,
+    "points": 413,
+    "sourceId": "f1-official-2019-drivers",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2019-driver-standings-2",
+    "year": 2019,
+    "driverId": "valtteri-bottas",
+    "position": 2,
+    "points": 326,
+    "sourceId": "f1-official-2019-drivers",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2019-driver-standings-3",
+    "year": 2019,
+    "driverId": "max-verstappen",
+    "position": 3,
+    "points": 278,
+    "sourceId": "f1-official-2019-drivers",
+    "officialTeamName": "Red Bull Racing Honda"
+  },
+  {
+    "id": "2019-driver-standings-4",
+    "year": 2019,
+    "driverId": "charles-leclerc",
+    "position": 4,
+    "points": 264,
+    "sourceId": "f1-official-2019-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2019-driver-standings-5",
+    "year": 2019,
+    "driverId": "sebastian-vettel",
+    "position": 5,
+    "points": 240,
+    "sourceId": "f1-official-2019-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2019-driver-standings-6",
+    "year": 2019,
+    "driverId": "carlos-sainz",
+    "position": 6,
+    "points": 96,
+    "sourceId": "f1-official-2019-drivers",
+    "officialTeamName": "McLaren Renault"
+  },
+  {
+    "id": "2019-driver-standings-7",
+    "year": 2019,
+    "driverId": "pierre-gasly",
+    "position": 7,
+    "points": 95,
+    "sourceId": "f1-official-2019-drivers",
+    "officialTeamName": "Scuderia Toro Rosso Honda"
+  },
+  {
+    "id": "2019-driver-standings-8",
+    "year": 2019,
+    "driverId": "alexander-albon",
+    "position": 8,
+    "points": 92,
+    "sourceId": "f1-official-2019-drivers",
+    "officialTeamName": "Red Bull Racing Honda"
+  },
+  {
+    "id": "2019-driver-standings-9",
+    "year": 2019,
+    "driverId": "daniel-ricciardo",
+    "position": 9,
+    "points": 54,
+    "sourceId": "f1-official-2019-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2019-driver-standings-10",
+    "year": 2019,
+    "driverId": "sergio-perez",
+    "position": 10,
+    "points": 52,
+    "sourceId": "f1-official-2019-drivers",
+    "officialTeamName": "Racing Point BWT Mercedes"
+  },
+  {
+    "id": "2019-driver-standings-11",
+    "year": 2019,
+    "driverId": "lando-norris",
+    "position": 11,
+    "points": 49,
+    "sourceId": "f1-official-2019-drivers",
+    "officialTeamName": "McLaren Renault"
+  },
+  {
+    "id": "2019-driver-standings-12",
+    "year": 2019,
+    "driverId": "kimi-r-ikk-nen",
+    "position": 12,
+    "points": 43,
+    "sourceId": "f1-official-2019-drivers",
+    "officialTeamName": "Alfa Romeo Racing Ferrari"
+  },
+  {
+    "id": "2019-driver-standings-13",
+    "year": 2019,
+    "driverId": "daniil-kvyat",
+    "position": 13,
+    "points": 37,
+    "sourceId": "f1-official-2019-drivers",
+    "officialTeamName": "Scuderia Toro Rosso Honda"
+  },
+  {
+    "id": "2019-driver-standings-14",
+    "year": 2019,
+    "driverId": "nico-hulkenberg",
+    "position": 14,
+    "points": 37,
+    "sourceId": "f1-official-2019-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2019-driver-standings-15",
+    "year": 2019,
+    "driverId": "lance-stroll",
+    "position": 15,
+    "points": 21,
+    "sourceId": "f1-official-2019-drivers",
+    "officialTeamName": "Racing Point BWT Mercedes"
+  },
+  {
+    "id": "2019-driver-standings-16",
+    "year": 2019,
+    "driverId": "kevin-magnussen",
+    "position": 16,
+    "points": 20,
+    "sourceId": "f1-official-2019-drivers",
+    "officialTeamName": "Haas Ferrari"
+  },
+  {
+    "id": "2019-driver-standings-17",
+    "year": 2019,
+    "driverId": "antonio-giovinazzi",
+    "position": 17,
+    "points": 14,
+    "sourceId": "f1-official-2019-drivers",
+    "officialTeamName": "Alfa Romeo Racing Ferrari"
+  },
+  {
+    "id": "2019-driver-standings-18",
+    "year": 2019,
+    "driverId": "romain-grosjean",
+    "position": 18,
+    "points": 8,
+    "sourceId": "f1-official-2019-drivers",
+    "officialTeamName": "Haas Ferrari"
+  },
+  {
+    "id": "2019-driver-standings-19",
+    "year": 2019,
+    "driverId": "robert-kubica",
+    "position": 19,
+    "points": 1,
+    "sourceId": "f1-official-2019-drivers",
+    "officialTeamName": "Williams Mercedes"
+  },
+  {
+    "id": "2019-driver-standings-20",
+    "year": 2019,
+    "driverId": "george-russell",
+    "position": 20,
+    "points": 0,
+    "sourceId": "f1-official-2019-drivers",
+    "officialTeamName": "Williams Mercedes"
+  }
+]

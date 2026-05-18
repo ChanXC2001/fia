@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1958-brm",
+    "teamId": "brm",
+    "year": 1958,
+    "entrantName": "BRM",
+    "chassisName": null,
+    "engineName": null,
+    "teamPrincipal": null,
+    "technicalChief": null,
+    "primaryColor": null,
+    "accentColor": null,
+    "sourceId": "f1-official-1958-constructors"
+  },
+  {
+    "id": "1958-cooper-climax",
+    "teamId": "cooper-climax",
+    "year": 1958,
+    "entrantName": "Cooper Climax",
+    "chassisName": null,
+    "engineName": null,
+    "teamPrincipal": null,
+    "technicalChief": null,
+    "primaryColor": null,
+    "accentColor": null,
+    "sourceId": "f1-official-1958-constructors"
+  },
+  {
+    "id": "1958-ferrari",
+    "teamId": "ferrari",
+    "year": 1958,
+    "entrantName": "Ferrari",
+    "chassisName": null,
+    "engineName": null,
+    "teamPrincipal": null,
+    "technicalChief": null,
+    "primaryColor": null,
+    "accentColor": null,
+    "sourceId": "f1-official-1958-constructors"
+  },
+  {
+    "id": "1958-lotus-climax",
+    "teamId": "lotus-climax",
+    "year": 1958,
+    "entrantName": "Lotus Climax",
+    "chassisName": null,
+    "engineName": null,
+    "teamPrincipal": null,
+    "technicalChief": null,
+    "primaryColor": null,
+    "accentColor": null,
+    "sourceId": "f1-official-1958-constructors"
+  },
+  {
+    "id": "1958-maserati",
+    "teamId": "maserati",
+    "year": 1958,
+    "entrantName": "Maserati",
+    "chassisName": null,
+    "engineName": null,
+    "teamPrincipal": null,
+    "technicalChief": null,
+    "primaryColor": null,
+    "accentColor": null,
+    "sourceId": "f1-official-1958-constructors"
+  },
+  {
+    "id": "1958-vanwall",
+    "teamId": "vanwall",
+    "year": 1958,
+    "entrantName": "Vanwall",
+    "chassisName": null,
+    "engineName": null,
+    "teamPrincipal": null,
+    "technicalChief": null,
+    "primaryColor": null,
+    "accentColor": null,
+    "sourceId": "f1-official-1958-constructors"
+  }
+]

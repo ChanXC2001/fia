@@ -1,0 +1,155 @@
+[
+  {
+    "id": "1961-driver-standings-1-phil-hill",
+    "year": 1961,
+    "driverId": "phil-hill",
+    "position": 1,
+    "points": 34,
+    "sourceId": "f1-official-1961-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1961-driver-standings-2-wolfgang-von-trips",
+    "year": 1961,
+    "driverId": "wolfgang-von-trips",
+    "position": 2,
+    "points": 33,
+    "sourceId": "f1-official-1961-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1961-driver-standings-3-stirling-moss",
+    "year": 1961,
+    "driverId": "stirling-moss",
+    "position": 3,
+    "points": 21,
+    "sourceId": "f1-official-1961-drivers",
+    "officialTeamName": "Lotus Climax"
+  },
+  {
+    "id": "1961-driver-standings-3-dan-gurney",
+    "year": 1961,
+    "driverId": "dan-gurney",
+    "position": 3,
+    "points": 21,
+    "sourceId": "f1-official-1961-drivers",
+    "officialTeamName": "Porsche"
+  },
+  {
+    "id": "1961-driver-standings-5-richie-ginther",
+    "year": 1961,
+    "driverId": "richie-ginther",
+    "position": 5,
+    "points": 16,
+    "sourceId": "f1-official-1961-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1961-driver-standings-6-innes-ireland",
+    "year": 1961,
+    "driverId": "innes-ireland",
+    "position": 6,
+    "points": 12,
+    "sourceId": "f1-official-1961-drivers",
+    "officialTeamName": "Lotus Climax"
+  },
+  {
+    "id": "1961-driver-standings-7-jim-clark",
+    "year": 1961,
+    "driverId": "jim-clark",
+    "position": 7,
+    "points": 11,
+    "sourceId": "f1-official-1961-drivers",
+    "officialTeamName": "Lotus Climax"
+  },
+  {
+    "id": "1961-driver-standings-7-bruce-mclaren",
+    "year": 1961,
+    "driverId": "bruce-mclaren",
+    "position": 7,
+    "points": 11,
+    "sourceId": "f1-official-1961-drivers",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1961-driver-standings-9-giancarlo-baghetti",
+    "year": 1961,
+    "driverId": "giancarlo-baghetti",
+    "position": 9,
+    "points": 9,
+    "sourceId": "f1-official-1961-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1961-driver-standings-10-tony-brooks",
+    "year": 1961,
+    "driverId": "tony-brooks",
+    "position": 10,
+    "points": 6,
+    "sourceId": "f1-official-1961-drivers",
+    "officialTeamName": "BRM Climax"
+  },
+  {
+    "id": "1961-driver-standings-11-jack-brabham",
+    "year": 1961,
+    "driverId": "jack-brabham",
+    "position": 11,
+    "points": 4,
+    "sourceId": "f1-official-1961-drivers",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1961-driver-standings-11-john-surtees",
+    "year": 1961,
+    "driverId": "john-surtees",
+    "position": 11,
+    "points": 4,
+    "sourceId": "f1-official-1961-drivers",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1961-driver-standings-13-olivier-gendebien",
+    "year": 1961,
+    "driverId": "olivier-gendebien",
+    "position": 13,
+    "points": 3,
+    "sourceId": "f1-official-1961-drivers",
+    "officialTeamName": "Lotus Climax"
+  },
+  {
+    "id": "1961-driver-standings-13-jackie-lewis",
+    "year": 1961,
+    "driverId": "jackie-lewis",
+    "position": 13,
+    "points": 3,
+    "sourceId": "f1-official-1961-drivers",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1961-driver-standings-13-jo-bonnier",
+    "year": 1961,
+    "driverId": "jo-bonnier",
+    "position": 13,
+    "points": 3,
+    "sourceId": "f1-official-1961-drivers",
+    "officialTeamName": "Porsche"
+  },
+  {
+    "id": "1961-driver-standings-13-graham-hill",
+    "year": 1961,
+    "driverId": "graham-hill",
+    "position": 13,
+    "points": 3,
+    "sourceId": "f1-official-1961-drivers",
+    "officialTeamName": "BRM Climax"
+  },
+  {
+    "id": "1961-driver-standings-17-roy-salvadori",
+    "year": 1961,
+    "driverId": "roy-salvadori",
+    "position": 17,
+    "points": 2,
+    "sourceId": "f1-official-1961-drivers",
+    "officialTeamName": "Cooper Climax"
+  }
+]

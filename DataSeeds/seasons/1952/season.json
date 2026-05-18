@@ -1,0 +1,10 @@
+{
+  "year": 1952,
+  "name": "1952 Formula 1 Season",
+  "currentRound": 8,
+  "completedRounds": 8,
+  "totalRounds": 8,
+  "phase": "completed",
+  "sourceId": "f1-official-1952-races",
+  "notes": "Round count is based on Formula1.com race-results rows, not the full future schedule for an in-progress season."
+}

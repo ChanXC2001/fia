@@ -1,0 +1,101 @@
+[
+  {
+    "id": "1967-constructor-standings-1-brabham-repco",
+    "year": 1967,
+    "teamId": "brabham-repco",
+    "position": 1,
+    "points": 63,
+    "sourceId": "f1-official-1967-constructors",
+    "officialTeamName": "Brabham Repco"
+  },
+  {
+    "id": "1967-constructor-standings-2-lotus-ford",
+    "year": 1967,
+    "teamId": "lotus-ford",
+    "position": 2,
+    "points": 44,
+    "sourceId": "f1-official-1967-constructors",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1967-constructor-standings-3-cooper-maserati",
+    "year": 1967,
+    "teamId": "cooper-maserati",
+    "position": 3,
+    "points": 28,
+    "sourceId": "f1-official-1967-constructors",
+    "officialTeamName": "Cooper Maserati"
+  },
+  {
+    "id": "1967-constructor-standings-4-honda",
+    "year": 1967,
+    "teamId": "honda",
+    "position": 4,
+    "points": 20,
+    "sourceId": "f1-official-1967-constructors",
+    "officialTeamName": "Honda"
+  },
+  {
+    "id": "1967-constructor-standings-4-ferrari",
+    "year": 1967,
+    "teamId": "ferrari",
+    "position": 4,
+    "points": 20,
+    "sourceId": "f1-official-1967-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1967-constructor-standings-6-brm",
+    "year": 1967,
+    "teamId": "brm",
+    "position": 6,
+    "points": 17,
+    "sourceId": "f1-official-1967-constructors",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1967-constructor-standings-7-eagle-weslake",
+    "year": 1967,
+    "teamId": "eagle-weslake",
+    "position": 7,
+    "points": 13,
+    "sourceId": "f1-official-1967-constructors",
+    "officialTeamName": "Eagle Weslake"
+  },
+  {
+    "id": "1967-constructor-standings-8-cooper-climax",
+    "year": 1967,
+    "teamId": "cooper-climax",
+    "position": 8,
+    "points": 6,
+    "sourceId": "f1-official-1967-constructors",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1967-constructor-standings-8-lotus-brm",
+    "year": 1967,
+    "teamId": "lotus-brm",
+    "position": 8,
+    "points": 6,
+    "sourceId": "f1-official-1967-constructors",
+    "officialTeamName": "Lotus BRM"
+  },
+  {
+    "id": "1967-constructor-standings-10-mclaren",
+    "year": 1967,
+    "teamId": "mclaren",
+    "position": 10,
+    "points": 3,
+    "sourceId": "f1-official-1967-constructors",
+    "officialTeamName": "McLaren BRM"
+  },
+  {
+    "id": "1967-constructor-standings-11-brabham-climax",
+    "year": 1967,
+    "teamId": "brabham-climax",
+    "position": 11,
+    "points": 2,
+    "sourceId": "f1-official-1967-constructors",
+    "officialTeamName": "Brabham Climax"
+  }
+]

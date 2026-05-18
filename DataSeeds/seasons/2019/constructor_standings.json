@@ -1,0 +1,92 @@
+[
+  {
+    "id": "2019-constructor-standings-1",
+    "year": 2019,
+    "teamId": "mercedes",
+    "position": 1,
+    "points": 739,
+    "sourceId": "f1-official-2019-constructors",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2019-constructor-standings-2",
+    "year": 2019,
+    "teamId": "ferrari",
+    "position": 2,
+    "points": 504,
+    "sourceId": "f1-official-2019-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2019-constructor-standings-3",
+    "year": 2019,
+    "teamId": "red-bull",
+    "position": 3,
+    "points": 417,
+    "sourceId": "f1-official-2019-constructors",
+    "officialTeamName": "Red Bull Racing Honda"
+  },
+  {
+    "id": "2019-constructor-standings-4",
+    "year": 2019,
+    "teamId": "mclaren",
+    "position": 4,
+    "points": 145,
+    "sourceId": "f1-official-2019-constructors",
+    "officialTeamName": "McLaren Renault"
+  },
+  {
+    "id": "2019-constructor-standings-5",
+    "year": 2019,
+    "teamId": "renault",
+    "position": 5,
+    "points": 91,
+    "sourceId": "f1-official-2019-constructors",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2019-constructor-standings-6",
+    "year": 2019,
+    "teamId": "scuderia-toro-rosso",
+    "position": 6,
+    "points": 85,
+    "sourceId": "f1-official-2019-constructors",
+    "officialTeamName": "Scuderia Toro Rosso Honda"
+  },
+  {
+    "id": "2019-constructor-standings-7",
+    "year": 2019,
+    "teamId": "racing-point",
+    "position": 7,
+    "points": 73,
+    "sourceId": "f1-official-2019-constructors",
+    "officialTeamName": "Racing Point BWT Mercedes"
+  },
+  {
+    "id": "2019-constructor-standings-8",
+    "year": 2019,
+    "teamId": "alfa-romeo",
+    "position": 8,
+    "points": 57,
+    "sourceId": "f1-official-2019-constructors",
+    "officialTeamName": "Alfa Romeo Racing Ferrari"
+  },
+  {
+    "id": "2019-constructor-standings-9",
+    "year": 2019,
+    "teamId": "haas",
+    "position": 9,
+    "points": 28,
+    "sourceId": "f1-official-2019-constructors",
+    "officialTeamName": "Haas Ferrari"
+  },
+  {
+    "id": "2019-constructor-standings-10",
+    "year": 2019,
+    "teamId": "williams",
+    "position": 10,
+    "points": 1,
+    "sourceId": "f1-official-2019-constructors",
+    "officialTeamName": "Williams Mercedes"
+  }
+]

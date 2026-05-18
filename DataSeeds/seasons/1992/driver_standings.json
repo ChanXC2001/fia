@@ -1,0 +1,173 @@
+[
+  {
+    "id": "1992-driver-standings-1-nigel-mansell",
+    "year": 1992,
+    "driverId": "nigel-mansell",
+    "position": 1,
+    "points": 108,
+    "sourceId": "f1-official-1992-drivers",
+    "officialTeamName": "Williams Renault"
+  },
+  {
+    "id": "1992-driver-standings-2-riccardo-patrese",
+    "year": 1992,
+    "driverId": "riccardo-patrese",
+    "position": 2,
+    "points": 56,
+    "sourceId": "f1-official-1992-drivers",
+    "officialTeamName": "Williams Renault"
+  },
+  {
+    "id": "1992-driver-standings-3-michael-schumacher",
+    "year": 1992,
+    "driverId": "michael-schumacher",
+    "position": 3,
+    "points": 53,
+    "sourceId": "f1-official-1992-drivers",
+    "officialTeamName": "Benetton Ford"
+  },
+  {
+    "id": "1992-driver-standings-4-ayrton-senna",
+    "year": 1992,
+    "driverId": "ayrton-senna",
+    "position": 4,
+    "points": 50,
+    "sourceId": "f1-official-1992-drivers",
+    "officialTeamName": "McLaren Honda"
+  },
+  {
+    "id": "1992-driver-standings-5-gerhard-berger",
+    "year": 1992,
+    "driverId": "gerhard-berger",
+    "position": 5,
+    "points": 49,
+    "sourceId": "f1-official-1992-drivers",
+    "officialTeamName": "McLaren Honda"
+  },
+  {
+    "id": "1992-driver-standings-6-martin-brundle",
+    "year": 1992,
+    "driverId": "martin-brundle",
+    "position": 6,
+    "points": 38,
+    "sourceId": "f1-official-1992-drivers",
+    "officialTeamName": "Benetton Ford"
+  },
+  {
+    "id": "1992-driver-standings-7-jean-alesi",
+    "year": 1992,
+    "driverId": "jean-alesi",
+    "position": 7,
+    "points": 18,
+    "sourceId": "f1-official-1992-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1992-driver-standings-8-mika-hakkinen",
+    "year": 1992,
+    "driverId": "mika-hakkinen",
+    "position": 8,
+    "points": 11,
+    "sourceId": "f1-official-1992-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1992-driver-standings-9-andrea-de-cesaris",
+    "year": 1992,
+    "driverId": "andrea-de-cesaris",
+    "position": 9,
+    "points": 8,
+    "sourceId": "f1-official-1992-drivers",
+    "officialTeamName": "Tyrrell Ilmor"
+  },
+  {
+    "id": "1992-driver-standings-10-michele-alboreto",
+    "year": 1992,
+    "driverId": "michele-alboreto",
+    "position": 10,
+    "points": 6,
+    "sourceId": "f1-official-1992-drivers",
+    "officialTeamName": "Footwork Mugen Honda"
+  },
+  {
+    "id": "1992-driver-standings-11-erik-comas",
+    "year": 1992,
+    "driverId": "erik-comas",
+    "position": 11,
+    "points": 4,
+    "sourceId": "f1-official-1992-drivers",
+    "officialTeamName": "Ligier Renault"
+  },
+  {
+    "id": "1992-driver-standings-12-karl-wendlinger",
+    "year": 1992,
+    "driverId": "karl-wendlinger",
+    "position": 12,
+    "points": 3,
+    "sourceId": "f1-official-1992-drivers",
+    "officialTeamName": "March Ilmor"
+  },
+  {
+    "id": "1992-driver-standings-12-ivan-capelli",
+    "year": 1992,
+    "driverId": "ivan-capelli",
+    "position": 12,
+    "points": 3,
+    "sourceId": "f1-official-1992-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1992-driver-standings-14-thierry-boutsen",
+    "year": 1992,
+    "driverId": "thierry-boutsen",
+    "position": 14,
+    "points": 2,
+    "sourceId": "f1-official-1992-drivers",
+    "officialTeamName": "Ligier Renault"
+  },
+  {
+    "id": "1992-driver-standings-15-pierluigi-martini",
+    "year": 1992,
+    "driverId": "pierluigi-martini",
+    "position": 15,
+    "points": 2,
+    "sourceId": "f1-official-1992-drivers",
+    "officialTeamName": "Dallara Ferrari"
+  },
+  {
+    "id": "1992-driver-standings-16-johnny-herbert",
+    "year": 1992,
+    "driverId": "johnny-herbert",
+    "position": 16,
+    "points": 2,
+    "sourceId": "f1-official-1992-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1992-driver-standings-17-stefano-modena",
+    "year": 1992,
+    "driverId": "stefano-modena",
+    "position": 17,
+    "points": 1,
+    "sourceId": "f1-official-1992-drivers",
+    "officialTeamName": "Jordan Yamaha"
+  },
+  {
+    "id": "1992-driver-standings-18-christian-fittipaldi",
+    "year": 1992,
+    "driverId": "christian-fittipaldi",
+    "position": 18,
+    "points": 1,
+    "sourceId": "f1-official-1992-drivers",
+    "officialTeamName": "Minardi Lamborghini"
+  },
+  {
+    "id": "1992-driver-standings-19-bertrand-gachot",
+    "year": 1992,
+    "driverId": "bertrand-gachot",
+    "position": 19,
+    "points": 1,
+    "sourceId": "f1-official-1992-drivers",
+    "officialTeamName": "Venturi Lamborghini"
+  }
+]

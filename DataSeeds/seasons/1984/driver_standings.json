@@ -1,0 +1,182 @@
+[
+  {
+    "id": "1984-driver-standings-1-niki-lauda",
+    "year": 1984,
+    "driverId": "niki-lauda",
+    "position": 1,
+    "points": 72,
+    "sourceId": "f1-official-1984-drivers",
+    "officialTeamName": "McLaren TAG"
+  },
+  {
+    "id": "1984-driver-standings-2-alain-prost",
+    "year": 1984,
+    "driverId": "alain-prost",
+    "position": 2,
+    "points": 71.5,
+    "sourceId": "f1-official-1984-drivers",
+    "officialTeamName": "McLaren TAG"
+  },
+  {
+    "id": "1984-driver-standings-3-elio-de-angelis",
+    "year": 1984,
+    "driverId": "elio-de-angelis",
+    "position": 3,
+    "points": 34,
+    "sourceId": "f1-official-1984-drivers",
+    "officialTeamName": "Lotus Renault"
+  },
+  {
+    "id": "1984-driver-standings-4-michele-alboreto",
+    "year": 1984,
+    "driverId": "michele-alboreto",
+    "position": 4,
+    "points": 30.5,
+    "sourceId": "f1-official-1984-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1984-driver-standings-5-nelson-piquet",
+    "year": 1984,
+    "driverId": "nelson-piquet",
+    "position": 5,
+    "points": 29,
+    "sourceId": "f1-official-1984-drivers",
+    "officialTeamName": "Brabham BMW"
+  },
+  {
+    "id": "1984-driver-standings-6-rene-arnoux",
+    "year": 1984,
+    "driverId": "rene-arnoux",
+    "position": 6,
+    "points": 27,
+    "sourceId": "f1-official-1984-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1984-driver-standings-7-derek-warwick",
+    "year": 1984,
+    "driverId": "derek-warwick",
+    "position": 7,
+    "points": 23,
+    "sourceId": "f1-official-1984-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "1984-driver-standings-8-keke-rosberg",
+    "year": 1984,
+    "driverId": "keke-rosberg",
+    "position": 8,
+    "points": 20.5,
+    "sourceId": "f1-official-1984-drivers",
+    "officialTeamName": "Williams Honda"
+  },
+  {
+    "id": "1984-driver-standings-9-ayrton-senna",
+    "year": 1984,
+    "driverId": "ayrton-senna",
+    "position": 9,
+    "points": 13,
+    "sourceId": "f1-official-1984-drivers",
+    "officialTeamName": "Toleman Hart"
+  },
+  {
+    "id": "1984-driver-standings-10-nigel-mansell",
+    "year": 1984,
+    "driverId": "nigel-mansell",
+    "position": 10,
+    "points": 13,
+    "sourceId": "f1-official-1984-drivers",
+    "officialTeamName": "Lotus Renault"
+  },
+  {
+    "id": "1984-driver-standings-11-patrick-tambay",
+    "year": 1984,
+    "driverId": "patrick-tambay",
+    "position": 11,
+    "points": 11,
+    "sourceId": "f1-official-1984-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "1984-driver-standings-12-teo-fabi",
+    "year": 1984,
+    "driverId": "teo-fabi",
+    "position": 12,
+    "points": 9,
+    "sourceId": "f1-official-1984-drivers",
+    "officialTeamName": "Brabham BMW"
+  },
+  {
+    "id": "1984-driver-standings-13-riccardo-patrese",
+    "year": 1984,
+    "driverId": "riccardo-patrese",
+    "position": 13,
+    "points": 8,
+    "sourceId": "f1-official-1984-drivers",
+    "officialTeamName": "Alfa Romeo"
+  },
+  {
+    "id": "1984-driver-standings-14-jacques-laffite",
+    "year": 1984,
+    "driverId": "jacques-laffite",
+    "position": 14,
+    "points": 5,
+    "sourceId": "f1-official-1984-drivers",
+    "officialTeamName": "Williams Honda"
+  },
+  {
+    "id": "1984-driver-standings-15-thierry-boutsen",
+    "year": 1984,
+    "driverId": "thierry-boutsen",
+    "position": 15,
+    "points": 5,
+    "sourceId": "f1-official-1984-drivers",
+    "officialTeamName": "Arrows BMW"
+  },
+  {
+    "id": "1984-driver-standings-16-eddie-cheever",
+    "year": 1984,
+    "driverId": "eddie-cheever",
+    "position": 16,
+    "points": 3,
+    "sourceId": "f1-official-1984-drivers",
+    "officialTeamName": "Alfa Romeo"
+  },
+  {
+    "id": "1984-driver-standings-17-stefan-johansson",
+    "year": 1984,
+    "driverId": "stefan-johansson",
+    "position": 17,
+    "points": 3,
+    "sourceId": "f1-official-1984-drivers",
+    "officialTeamName": "Toleman Hart"
+  },
+  {
+    "id": "1984-driver-standings-18-andrea-de-cesaris",
+    "year": 1984,
+    "driverId": "andrea-de-cesaris",
+    "position": 18,
+    "points": 3,
+    "sourceId": "f1-official-1984-drivers",
+    "officialTeamName": "Ligier Renault"
+  },
+  {
+    "id": "1984-driver-standings-19-piercarlo-ghinzani",
+    "year": 1984,
+    "driverId": "piercarlo-ghinzani",
+    "position": 19,
+    "points": 2,
+    "sourceId": "f1-official-1984-drivers",
+    "officialTeamName": "Osella Alfa Romeo"
+  },
+  {
+    "id": "1984-driver-standings-20-marc-surer",
+    "year": 1984,
+    "driverId": "marc-surer",
+    "position": 20,
+    "points": 1,
+    "sourceId": "f1-official-1984-drivers",
+    "officialTeamName": "Arrows BMW"
+  }
+]

@@ -1,0 +1,164 @@
+[
+  {
+    "id": "1999-driver-standings-1-mika-hakkinen",
+    "year": 1999,
+    "driverId": "mika-hakkinen",
+    "position": 1,
+    "points": 76,
+    "sourceId": "f1-official-1999-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "1999-driver-standings-2-eddie-irvine",
+    "year": 1999,
+    "driverId": "eddie-irvine",
+    "position": 2,
+    "points": 74,
+    "sourceId": "f1-official-1999-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1999-driver-standings-3-heinz-harald-frentzen",
+    "year": 1999,
+    "driverId": "heinz-harald-frentzen",
+    "position": 3,
+    "points": 54,
+    "sourceId": "f1-official-1999-drivers",
+    "officialTeamName": "Jordan Mugen Honda"
+  },
+  {
+    "id": "1999-driver-standings-4-david-coulthard",
+    "year": 1999,
+    "driverId": "david-coulthard",
+    "position": 4,
+    "points": 48,
+    "sourceId": "f1-official-1999-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "1999-driver-standings-5-michael-schumacher",
+    "year": 1999,
+    "driverId": "michael-schumacher",
+    "position": 5,
+    "points": 44,
+    "sourceId": "f1-official-1999-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1999-driver-standings-6-ralf-schumacher",
+    "year": 1999,
+    "driverId": "ralf-schumacher",
+    "position": 6,
+    "points": 35,
+    "sourceId": "f1-official-1999-drivers",
+    "officialTeamName": "Williams Supertec"
+  },
+  {
+    "id": "1999-driver-standings-7-rubens-barrichello",
+    "year": 1999,
+    "driverId": "rubens-barrichello",
+    "position": 7,
+    "points": 21,
+    "sourceId": "f1-official-1999-drivers",
+    "officialTeamName": "Stewart Ford"
+  },
+  {
+    "id": "1999-driver-standings-8-johnny-herbert",
+    "year": 1999,
+    "driverId": "johnny-herbert",
+    "position": 8,
+    "points": 15,
+    "sourceId": "f1-official-1999-drivers",
+    "officialTeamName": "Stewart Ford"
+  },
+  {
+    "id": "1999-driver-standings-9-giancarlo-fisichella",
+    "year": 1999,
+    "driverId": "giancarlo-fisichella",
+    "position": 9,
+    "points": 13,
+    "sourceId": "f1-official-1999-drivers",
+    "officialTeamName": "Benetton Playlife"
+  },
+  {
+    "id": "1999-driver-standings-10-mika-salo",
+    "year": 1999,
+    "driverId": "mika-salo",
+    "position": 10,
+    "points": 10,
+    "sourceId": "f1-official-1999-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1999-driver-standings-11-jarno-trulli",
+    "year": 1999,
+    "driverId": "jarno-trulli",
+    "position": 11,
+    "points": 7,
+    "sourceId": "f1-official-1999-drivers",
+    "officialTeamName": "Prost Peugeot"
+  },
+  {
+    "id": "1999-driver-standings-12-damon-hill",
+    "year": 1999,
+    "driverId": "damon-hill",
+    "position": 12,
+    "points": 7,
+    "sourceId": "f1-official-1999-drivers",
+    "officialTeamName": "Jordan Mugen Honda"
+  },
+  {
+    "id": "1999-driver-standings-13-alexander-wurz",
+    "year": 1999,
+    "driverId": "alexander-wurz",
+    "position": 13,
+    "points": 3,
+    "sourceId": "f1-official-1999-drivers",
+    "officialTeamName": "Benetton Playlife"
+  },
+  {
+    "id": "1999-driver-standings-14-pedro-diniz",
+    "year": 1999,
+    "driverId": "pedro-diniz",
+    "position": 14,
+    "points": 3,
+    "sourceId": "f1-official-1999-drivers",
+    "officialTeamName": "Sauber Petronas"
+  },
+  {
+    "id": "1999-driver-standings-15-olivier-panis",
+    "year": 1999,
+    "driverId": "olivier-panis",
+    "position": 15,
+    "points": 2,
+    "sourceId": "f1-official-1999-drivers",
+    "officialTeamName": "Prost Peugeot"
+  },
+  {
+    "id": "1999-driver-standings-16-jean-alesi",
+    "year": 1999,
+    "driverId": "jean-alesi",
+    "position": 16,
+    "points": 2,
+    "sourceId": "f1-official-1999-drivers",
+    "officialTeamName": "Sauber Petronas"
+  },
+  {
+    "id": "1999-driver-standings-17-pedro-de-la-rosa",
+    "year": 1999,
+    "driverId": "pedro-de-la-rosa",
+    "position": 17,
+    "points": 1,
+    "sourceId": "f1-official-1999-drivers",
+    "officialTeamName": "Arrows"
+  },
+  {
+    "id": "1999-driver-standings-18-marc-gene",
+    "year": 1999,
+    "driverId": "marc-gene",
+    "position": 18,
+    "points": 1,
+    "sourceId": "f1-official-1999-drivers",
+    "officialTeamName": "Minardi Ford"
+  }
+]

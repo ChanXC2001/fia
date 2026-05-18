@@ -1,0 +1,101 @@
+[
+  {
+    "id": "1994-constructor-standings-1-williams",
+    "year": 1994,
+    "teamId": "williams",
+    "position": 1,
+    "points": 118,
+    "sourceId": "f1-official-1994-constructors",
+    "officialTeamName": "Williams Renault"
+  },
+  {
+    "id": "1994-constructor-standings-2-benetton-ford",
+    "year": 1994,
+    "teamId": "benetton-ford",
+    "position": 2,
+    "points": 103,
+    "sourceId": "f1-official-1994-constructors",
+    "officialTeamName": "Benetton Ford"
+  },
+  {
+    "id": "1994-constructor-standings-3-ferrari",
+    "year": 1994,
+    "teamId": "ferrari",
+    "position": 3,
+    "points": 71,
+    "sourceId": "f1-official-1994-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1994-constructor-standings-4-mclaren",
+    "year": 1994,
+    "teamId": "mclaren",
+    "position": 4,
+    "points": 42,
+    "sourceId": "f1-official-1994-constructors",
+    "officialTeamName": "McLaren Peugeot"
+  },
+  {
+    "id": "1994-constructor-standings-5-jordan-hart",
+    "year": 1994,
+    "teamId": "jordan-hart",
+    "position": 5,
+    "points": 28,
+    "sourceId": "f1-official-1994-constructors",
+    "officialTeamName": "Jordan Hart"
+  },
+  {
+    "id": "1994-constructor-standings-6-ligier",
+    "year": 1994,
+    "teamId": "ligier",
+    "position": 6,
+    "points": 13,
+    "sourceId": "f1-official-1994-constructors",
+    "officialTeamName": "Ligier Renault"
+  },
+  {
+    "id": "1994-constructor-standings-6-tyrrell-yamaha",
+    "year": 1994,
+    "teamId": "tyrrell-yamaha",
+    "position": 6,
+    "points": 13,
+    "sourceId": "f1-official-1994-constructors",
+    "officialTeamName": "Tyrrell Yamaha"
+  },
+  {
+    "id": "1994-constructor-standings-8-sauber",
+    "year": 1994,
+    "teamId": "sauber",
+    "position": 8,
+    "points": 12,
+    "sourceId": "f1-official-1994-constructors",
+    "officialTeamName": "Sauber Mercedes"
+  },
+  {
+    "id": "1994-constructor-standings-9-footwork-ford",
+    "year": 1994,
+    "teamId": "footwork-ford",
+    "position": 9,
+    "points": 9,
+    "sourceId": "f1-official-1994-constructors",
+    "officialTeamName": "Footwork Ford"
+  },
+  {
+    "id": "1994-constructor-standings-10-minardi-ford",
+    "year": 1994,
+    "teamId": "minardi-ford",
+    "position": 10,
+    "points": 5,
+    "sourceId": "f1-official-1994-constructors",
+    "officialTeamName": "Minardi Ford"
+  },
+  {
+    "id": "1994-constructor-standings-11-larrousse-ford",
+    "year": 1994,
+    "teamId": "larrousse-ford",
+    "position": 11,
+    "points": 2,
+    "sourceId": "f1-official-1994-constructors",
+    "officialTeamName": "Larrousse Ford"
+  }
+]

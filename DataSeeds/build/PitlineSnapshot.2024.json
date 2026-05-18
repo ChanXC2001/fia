@@ -1,7 +1,7 @@
 {
   "source": {
     "label": "PITLINE SQLite archive seed",
-    "updatedAt": "2026-04-28",
+    "updatedAt": "2026-05-02",
     "links": [
       "https://www.formula1.com/en/racing/2020/germany",
       "https://www.formula1.com/en/racing/2020/sakhir",
@@ -31,9 +31,29 @@
       "https://www.formula1.com/en/racing/2025/spain",
       "https://www.formula1.com/en/racing/2025/united-arab-emirates",
       "https://www.formula1.com/en/racing/2025/united-states",
+      "https://www.formula1.com/en/racing/2026",
       "https://www.formula1.com/en/racing/2026/australia",
+      "https://www.formula1.com/en/racing/2026/austria",
+      "https://www.formula1.com/en/racing/2026/azerbaijan",
+      "https://www.formula1.com/en/racing/2026/barcelona-catalunya",
+      "https://www.formula1.com/en/racing/2026/belgium",
+      "https://www.formula1.com/en/racing/2026/brazil",
+      "https://www.formula1.com/en/racing/2026/canada",
       "https://www.formula1.com/en/racing/2026/china",
+      "https://www.formula1.com/en/racing/2026/great-britain",
+      "https://www.formula1.com/en/racing/2026/hungary",
+      "https://www.formula1.com/en/racing/2026/italy",
       "https://www.formula1.com/en/racing/2026/japan",
+      "https://www.formula1.com/en/racing/2026/las-vegas",
+      "https://www.formula1.com/en/racing/2026/mexico",
+      "https://www.formula1.com/en/racing/2026/miami",
+      "https://www.formula1.com/en/racing/2026/monaco",
+      "https://www.formula1.com/en/racing/2026/netherlands",
+      "https://www.formula1.com/en/racing/2026/qatar",
+      "https://www.formula1.com/en/racing/2026/singapore",
+      "https://www.formula1.com/en/racing/2026/spain",
+      "https://www.formula1.com/en/racing/2026/united-arab-emirates",
+      "https://www.formula1.com/en/racing/2026/united-states",
       "https://www.formula1.com/en/results/2024/drivers",
       "https://www.formula1.com/en/results/2024/races",
       "https://www.formula1.com/en/results/2024/races/1229/bahrain/qualifying",
@@ -111,9 +131,20 @@
       "id": "mclaren",
       "rank": 1,
       "name": "迈凯伦",
+      "fullName": "McLaren Mastercard F1 Team",
       "shortName": "McLaren",
       "code": "MCL",
       "country": "英国",
+      "baseLocation": "Woking, United Kingdom",
+      "logoUrl": null,
+      "logoAsset": "team_mclaren_logo",
+      "profileUrl": "https://www.formula1.com/en/teams/mclaren",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/McLaren",
+      "chassisName": null,
+      "engineName": null,
+      "teamPrincipal": null,
+      "technicalChief": null,
+      "firstTeamEntry": null,
       "color": "#ff8000",
       "accent": "#ffd0a3",
       "points": 666,
@@ -132,9 +163,20 @@
       "id": "ferrari",
       "rank": 2,
       "name": "法拉利",
+      "fullName": "Scuderia Ferrari HP",
       "shortName": "Ferrari",
       "code": "FER",
       "country": "意大利",
+      "baseLocation": "Maranello, Italy",
+      "logoUrl": null,
+      "logoAsset": "team_ferrari_logo",
+      "profileUrl": "https://www.formula1.com/en/teams/ferrari",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+      "chassisName": null,
+      "engineName": null,
+      "teamPrincipal": null,
+      "technicalChief": null,
+      "firstTeamEntry": null,
       "color": "#e80020",
       "accent": "#ffc0c5",
       "points": 652,
@@ -153,9 +195,20 @@
       "id": "red-bull",
       "rank": 3,
       "name": "红牛车队",
+      "fullName": "Oracle Red Bull Racing",
       "shortName": "Red Bull Racing",
       "code": "RBR",
       "country": "奥地利",
+      "baseLocation": "Milton Keynes, United Kingdom",
+      "logoUrl": null,
+      "logoAsset": "team_red-bull_logo",
+      "profileUrl": "https://www.formula1.com/en/teams/red-bull-racing",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Red_Bull_Racing",
+      "chassisName": null,
+      "engineName": null,
+      "teamPrincipal": null,
+      "technicalChief": null,
+      "firstTeamEntry": null,
       "color": "#1e41ff",
       "accent": "#fcd700",
       "points": 589,
@@ -174,9 +227,20 @@
       "id": "mercedes",
       "rank": 4,
       "name": "梅赛德斯",
+      "fullName": "Mercedes-AMG PETRONAS Formula One Team",
       "shortName": "Mercedes",
       "code": "MER",
       "country": "德国",
+      "baseLocation": "Brackley, United Kingdom",
+      "logoUrl": null,
+      "logoAsset": "team_mercedes_logo",
+      "profileUrl": "https://www.formula1.com/en/teams/mercedes",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One",
+      "chassisName": null,
+      "engineName": null,
+      "teamPrincipal": null,
+      "technicalChief": null,
+      "firstTeamEntry": null,
       "color": "#00a19c",
       "accent": "#baf7f0",
       "points": 468,
@@ -195,9 +259,20 @@
       "id": "aston-martin",
       "rank": 5,
       "name": "阿斯顿·马丁",
+      "fullName": "Aston Martin Aramco Formula One Team",
       "shortName": "Aston Martin",
       "code": "AMR",
       "country": "英国",
+      "baseLocation": "Silverstone, United Kingdom",
+      "logoUrl": null,
+      "logoAsset": "team_aston-martin_logo",
+      "profileUrl": "https://www.formula1.com/en/teams/aston-martin",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aston_Martin_in_Formula_One",
+      "chassisName": null,
+      "engineName": null,
+      "teamPrincipal": null,
+      "technicalChief": null,
+      "firstTeamEntry": null,
       "color": "#006f62",
       "accent": "#cedc00",
       "points": 94,
@@ -216,9 +291,20 @@
       "id": "alpine",
       "rank": 6,
       "name": "阿尔派",
+      "fullName": "BWT Alpine Formula One Team",
       "shortName": "Alpine",
       "code": "ALP",
       "country": "法国",
+      "baseLocation": "Enstone, United Kingdom",
+      "logoUrl": null,
+      "logoAsset": "team_alpine_logo",
+      "profileUrl": "https://www.formula1.com/en/teams/alpine",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alpine_F1_Team",
+      "chassisName": null,
+      "engineName": null,
+      "teamPrincipal": null,
+      "technicalChief": null,
+      "firstTeamEntry": null,
       "color": "#2293d1",
       "accent": "#ff87bc",
       "points": 65,
@@ -237,9 +323,20 @@
       "id": "haas",
       "rank": 7,
       "name": "哈斯",
+      "fullName": "TGR Haas F1 Team",
       "shortName": "Haas",
       "code": "HAA",
       "country": "美国",
+      "baseLocation": "Kannapolis, United States",
+      "logoUrl": null,
+      "logoAsset": "team_haas_logo",
+      "profileUrl": "https://www.formula1.com/en/teams/haas",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Haas_F1_Team",
+      "chassisName": null,
+      "engineName": null,
+      "teamPrincipal": null,
+      "technicalChief": null,
+      "firstTeamEntry": null,
       "color": "#b6babd",
       "accent": "#ffffff",
       "points": 58,
@@ -258,9 +355,20 @@
       "id": "rb",
       "rank": 8,
       "name": "RB",
+      "fullName": null,
       "shortName": "RB",
       "code": "RB",
       "country": "意大利",
+      "baseLocation": null,
+      "logoUrl": null,
+      "logoAsset": null,
+      "profileUrl": "https://www.formula1.com/en/results/2024/team/RB-Honda-RBPT",
+      "wikipediaUrl": null,
+      "chassisName": null,
+      "engineName": null,
+      "teamPrincipal": null,
+      "technicalChief": null,
+      "firstTeamEntry": null,
       "color": "#1634cb",
       "accent": "#d4defd",
       "points": 46,
@@ -279,9 +387,20 @@
       "id": "williams",
       "rank": 9,
       "name": "威廉姆斯",
+      "fullName": "Atlassian Williams F1 Team",
       "shortName": "Williams",
       "code": "WIL",
       "country": "英国",
+      "baseLocation": "Grove, United Kingdom",
+      "logoUrl": null,
+      "logoAsset": "team_williams_logo",
+      "profileUrl": "https://www.formula1.com/en/teams/williams",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Williams_Racing",
+      "chassisName": null,
+      "engineName": null,
+      "teamPrincipal": null,
+      "technicalChief": null,
+      "firstTeamEntry": null,
       "color": "#00a3e0",
       "accent": "#b7e8ff",
       "points": 17,
@@ -300,9 +419,20 @@
       "id": "sauber",
       "rank": 10,
       "name": "索伯",
+      "fullName": null,
       "shortName": "Sauber",
       "code": "SAU",
       "country": "瑞士",
+      "baseLocation": null,
+      "logoUrl": null,
+      "logoAsset": null,
+      "profileUrl": "https://www.formula1.com/en/results/2025/team/Kick-Sauber-Ferrari",
+      "wikipediaUrl": null,
+      "chassisName": null,
+      "engineName": null,
+      "teamPrincipal": null,
+      "technicalChief": null,
+      "firstTeamEntry": null,
       "color": "#52e252",
       "accent": "#111111",
       "points": 4,
@@ -328,6 +458,12 @@
       "code": "VER",
       "nationality": "NED",
       "teamId": "red-bull",
+      "dateOfBirth": "1997-09-30",
+      "birthPlace": "Hasselt",
+      "headshotUrl": null,
+      "headshotAsset": "driver_max-verstappen_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/max-verstappen",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Max_Verstappen",
       "points": 437,
       "wins": 9,
       "podiums": 14,
@@ -377,6 +513,12 @@
       "code": "NOR",
       "nationality": "GBR",
       "teamId": "mclaren",
+      "dateOfBirth": "1999-11-13",
+      "birthPlace": "Bristol",
+      "headshotUrl": null,
+      "headshotAsset": "driver_lando-norris_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/lando-norris",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lando_Norris",
       "points": 374,
       "wins": 4,
       "podiums": 13,
@@ -426,6 +568,12 @@
       "code": "LEC",
       "nationality": "MON",
       "teamId": "ferrari",
+      "dateOfBirth": "1997-10-16",
+      "birthPlace": "Monte Carlo",
+      "headshotUrl": null,
+      "headshotAsset": "driver_charles-leclerc_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/charles-leclerc",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Charles_Leclerc",
       "points": 356,
       "wins": 3,
       "podiums": 13,
@@ -475,6 +623,12 @@
       "code": "PIA",
       "nationality": "AUS",
       "teamId": "mclaren",
+      "dateOfBirth": "2001-04-06",
+      "birthPlace": "Melbourne",
+      "headshotUrl": null,
+      "headshotAsset": "driver_oscar-piastri_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/oscar-piastri",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oscar_Piastri",
       "points": 292,
       "wins": 2,
       "podiums": 8,
@@ -524,6 +678,12 @@
       "code": "SAI",
       "nationality": "ESP",
       "teamId": "ferrari",
+      "dateOfBirth": "1994-09-01",
+      "birthPlace": "Madrid",
+      "headshotUrl": null,
+      "headshotAsset": "driver_carlos-sainz_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/carlos-sainz",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Carlos_Sainz_Jr.",
       "points": 290,
       "wins": 2,
       "podiums": 9,
@@ -573,6 +733,12 @@
       "code": "RUS",
       "nationality": "GBR",
       "teamId": "mercedes",
+      "dateOfBirth": "1998-02-15",
+      "birthPlace": "King's Lynn",
+      "headshotUrl": null,
+      "headshotAsset": "driver_george-russell_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/george-russell",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/George_Russell_%28racing_driver%29",
       "points": 245,
       "wins": 2,
       "podiums": 4,
@@ -622,6 +788,12 @@
       "code": "HAM",
       "nationality": "GBR",
       "teamId": "mercedes",
+      "dateOfBirth": "1985-01-07",
+      "birthPlace": "Stevenage",
+      "headshotUrl": null,
+      "headshotAsset": "driver_lewis-hamilton_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/lewis-hamilton",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lewis_Hamilton",
       "points": 223,
       "wins": 2,
       "podiums": 5,
@@ -671,6 +843,12 @@
       "code": "PER",
       "nationality": "MEX",
       "teamId": "red-bull",
+      "dateOfBirth": "1990-01-26",
+      "birthPlace": "Guadalajara",
+      "headshotUrl": null,
+      "headshotAsset": "driver_sergio-perez_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/sergio-perez",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sergio_P%C3%A9rez",
       "points": 152,
       "wins": 0,
       "podiums": 4,
@@ -720,6 +898,12 @@
       "code": "ALO",
       "nationality": "ESP",
       "teamId": "aston-martin",
+      "dateOfBirth": "1981-07-29",
+      "birthPlace": "Oviedo",
+      "headshotUrl": null,
+      "headshotAsset": "driver_fernando-alonso_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/fernando-alonso",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fernando_Alonso",
       "points": 70,
       "wins": 0,
       "podiums": 0,
@@ -769,6 +953,12 @@
       "code": "GAS",
       "nationality": "FRA",
       "teamId": "alpine",
+      "dateOfBirth": "1996-02-07",
+      "birthPlace": "Rouen",
+      "headshotUrl": null,
+      "headshotAsset": "driver_pierre-gasly_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/pierre-gasly",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pierre_Gasly",
       "points": 42,
       "wins": 0,
       "podiums": 1,
@@ -818,6 +1008,12 @@
       "code": "HUL",
       "nationality": "GER",
       "teamId": "haas",
+      "dateOfBirth": "1987-08-19",
+      "birthPlace": "Emmerich am Rhein",
+      "headshotUrl": null,
+      "headshotAsset": "driver_nico-hulkenberg_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/nico-hulkenberg",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nico_H%C3%BClkenberg",
       "points": 41,
       "wins": 0,
       "podiums": 0,
@@ -867,6 +1063,12 @@
       "code": "TSU",
       "nationality": "JPN",
       "teamId": "rb",
+      "dateOfBirth": null,
+      "birthPlace": null,
+      "headshotUrl": null,
+      "headshotAsset": null,
+      "profileUrl": "https://www.formula1.com/en/results/2025/drivers/YUKTSU01/yuki-tsunoda",
+      "wikipediaUrl": null,
       "points": 30,
       "wins": 0,
       "podiums": 0,
@@ -916,6 +1118,12 @@
       "code": "STR",
       "nationality": "CAN",
       "teamId": "aston-martin",
+      "dateOfBirth": "1998-10-29",
+      "birthPlace": "Montreal",
+      "headshotUrl": null,
+      "headshotAsset": "driver_lance-stroll_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/lance-stroll",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lance_Stroll",
       "points": 24,
       "wins": 0,
       "podiums": 0,
@@ -965,6 +1173,12 @@
       "code": "OCO",
       "nationality": "FRA",
       "teamId": "alpine",
+      "dateOfBirth": "1996-09-17",
+      "birthPlace": "Évreux",
+      "headshotUrl": null,
+      "headshotAsset": "driver_esteban-ocon_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/esteban-ocon",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Esteban_Ocon",
       "points": 23,
       "wins": 0,
       "podiums": 1,
@@ -1014,6 +1228,12 @@
       "code": "MAG",
       "nationality": "DEN",
       "teamId": "haas",
+      "dateOfBirth": null,
+      "birthPlace": null,
+      "headshotUrl": null,
+      "headshotAsset": null,
+      "profileUrl": "https://www.formula1.com/en/results/2024/drivers/KEVMAG01/kevin-magnussen",
+      "wikipediaUrl": null,
       "points": 16,
       "wins": 0,
       "podiums": 0,
@@ -1063,6 +1283,12 @@
       "code": "ALB",
       "nationality": "THA",
       "teamId": "williams",
+      "dateOfBirth": "1996-03-23",
+      "birthPlace": "Portland Hospital",
+      "headshotUrl": null,
+      "headshotAsset": "driver_alexander-albon_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/alexander-albon",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alex_Albon",
       "points": 12,
       "wins": 0,
       "podiums": 0,
@@ -1112,6 +1338,12 @@
       "code": "RIC",
       "nationality": "AUS",
       "teamId": "rb",
+      "dateOfBirth": null,
+      "birthPlace": null,
+      "headshotUrl": null,
+      "headshotAsset": null,
+      "profileUrl": "https://www.formula1.com/en/results/2024/drivers/DANRIC01/daniel-ricciardo",
+      "wikipediaUrl": null,
       "points": 12,
       "wins": 0,
       "podiums": 0,
@@ -1161,6 +1393,12 @@
       "code": "BEA",
       "nationality": "GBR",
       "teamId": "haas",
+      "dateOfBirth": "2005-05-08",
+      "birthPlace": "Chelmsford",
+      "headshotUrl": null,
+      "headshotAsset": "driver_oliver-bearman_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/oliver-bearman",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oliver_Bearman",
       "points": 7,
       "wins": 0,
       "podiums": 0,
@@ -1208,6 +1446,12 @@
       "code": "COL",
       "nationality": "ARG",
       "teamId": "williams",
+      "dateOfBirth": "2003-05-27",
+      "birthPlace": "Pilar",
+      "headshotUrl": null,
+      "headshotAsset": "driver_franco-colapinto_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/franco-colapinto",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Franco_Colapinto",
       "points": 5,
       "wins": 0,
       "podiums": 0,
@@ -1257,6 +1501,12 @@
       "code": "ZHO",
       "nationality": "",
       "teamId": "sauber",
+      "dateOfBirth": null,
+      "birthPlace": null,
+      "headshotUrl": null,
+      "headshotAsset": null,
+      "profileUrl": null,
+      "wikipediaUrl": null,
       "points": 4,
       "wins": 0,
       "podiums": 0,
@@ -1306,6 +1556,12 @@
       "code": "LAW",
       "nationality": "NZL",
       "teamId": "rb",
+      "dateOfBirth": "2002-02-11",
+      "birthPlace": "Hastings",
+      "headshotUrl": null,
+      "headshotAsset": "driver_liam-lawson_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/liam-lawson",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Liam_Lawson",
       "points": 4,
       "wins": 0,
       "podiums": 0,
@@ -1355,6 +1611,12 @@
       "code": "BOT",
       "nationality": "FIN",
       "teamId": "sauber",
+      "dateOfBirth": "1989-08-28",
+      "birthPlace": "Nastola",
+      "headshotUrl": null,
+      "headshotAsset": "driver_valtteri-bottas_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/valtteri-bottas",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Valtteri_Bottas",
       "points": 0,
       "wins": 0,
       "podiums": 0,
@@ -1404,6 +1666,12 @@
       "code": "SAR",
       "nationality": "USA",
       "teamId": "williams",
+      "dateOfBirth": null,
+      "birthPlace": null,
+      "headshotUrl": null,
+      "headshotAsset": null,
+      "profileUrl": "https://www.formula1.com/en/results/2024/drivers/LOGSAR01/logan-sargeant",
+      "wikipediaUrl": null,
       "points": 0,
       "wins": 0,
       "podiums": 0,
@@ -1453,6 +1721,12 @@
       "code": "DOO",
       "nationality": "AUS",
       "teamId": "alpine",
+      "dateOfBirth": null,
+      "birthPlace": null,
+      "headshotUrl": null,
+      "headshotAsset": null,
+      "profileUrl": "https://www.formula1.com/en/results/2025/drivers/JACDOO01/jack-doohan",
+      "wikipediaUrl": null,
       "points": 0,
       "wins": 0,
       "podiums": 0,
@@ -1498,11 +1772,19 @@
       "countryFlag": "BH",
       "name": "巴林大奖赛",
       "englishName": "Bahrain Grand Prix",
+      "circuitId": "bahrain-international-circuit",
       "circuit": "巴林国际赛道",
       "city": "Sakhir",
       "country": "巴林",
+      "circuitLatitude": null,
+      "circuitLongitude": null,
+      "circuitCorners": null,
+      "circuitFirstGrandPrixYear": 2004,
+      "circuitRaceDistanceKm": 308.238,
+      "circuitLapRecord": "1:31.447 · Pedro de la Rosa (2005)",
+      "circuitWikipediaUrl": null,
       "dateRange": "02.29 - 03.02",
-      "localStart": "03/02 正赛",
+      "localStart": "03/01 正赛",
       "timezone": "F1 官方 My Time",
       "timeZoneIdentifier": null,
       "weekendStartAt": "2024-02-29",
@@ -1544,17 +1826,48 @@
       ],
       "sessions": [
         {
+          "type": "FP1",
+          "name": "练习赛 1",
+          "date": "02月29日",
+          "time": "11:30 - 12:30",
+          "startAt": "2024-02-29T11:30:00Z",
+          "endAt": "2024-02-29T12:30:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP2",
+          "name": "练习赛 2",
+          "date": "02月29日",
+          "time": "15:00 - 16:00",
+          "startAt": "2024-02-29T15:00:00Z",
+          "endAt": "2024-02-29T16:00:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP3",
+          "name": "练习赛 3",
+          "date": "03月01日",
+          "time": "12:30 - 13:30",
+          "startAt": "2024-03-01T12:30:00Z",
+          "endAt": "2024-03-01T13:30:00Z",
+          "status": "done"
+        },
+        {
           "type": "Q",
           "name": "排位赛",
           "date": "03月01日",
-          "time": "已完赛",
+          "time": "16:00 - 17:00",
+          "startAt": "2024-03-01T16:00:00Z",
+          "endAt": "2024-03-01T17:00:00Z",
           "status": "done"
         },
         {
           "type": "RACE",
           "name": "正赛",
           "date": "03月02日",
-          "time": "已完赛",
+          "time": "15:00 - 17:00",
+          "startAt": "2024-03-02T15:00:00Z",
+          "endAt": "2024-03-02T17:00:00Z",
           "status": "done"
         }
       ],
@@ -1567,11 +1880,19 @@
       "countryFlag": "SA",
       "name": "沙特阿拉伯大奖赛",
       "englishName": "Saudi Arabia Grand Prix",
+      "circuitId": "jeddah-corniche-circuit",
       "circuit": "吉达滨海赛道",
       "city": "Jeddah",
       "country": "沙特阿拉伯",
+      "circuitLatitude": null,
+      "circuitLongitude": null,
+      "circuitCorners": null,
+      "circuitFirstGrandPrixYear": 2021,
+      "circuitRaceDistanceKm": 308.45,
+      "circuitLapRecord": "1:30.734 · Lewis Hamilton (2021)",
+      "circuitWikipediaUrl": null,
       "dateRange": "03.07 - 03.09",
-      "localStart": "03/09 正赛",
+      "localStart": "03/08 正赛",
       "timezone": "F1 官方 My Time",
       "timeZoneIdentifier": null,
       "weekendStartAt": "2024-03-07",
@@ -1613,17 +1934,48 @@
       ],
       "sessions": [
         {
+          "type": "FP1",
+          "name": "练习赛 1",
+          "date": "03月07日",
+          "time": "13:30 - 14:30",
+          "startAt": "2024-03-07T13:30:00Z",
+          "endAt": "2024-03-07T14:30:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP2",
+          "name": "练习赛 2",
+          "date": "03月07日",
+          "time": "17:10 - 18:10",
+          "startAt": "2024-03-07T17:10:00Z",
+          "endAt": "2024-03-07T18:10:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP3",
+          "name": "练习赛 3",
+          "date": "03月08日",
+          "time": "13:30 - 14:30",
+          "startAt": "2024-03-08T13:30:00Z",
+          "endAt": "2024-03-08T14:30:00Z",
+          "status": "done"
+        },
+        {
           "type": "Q",
           "name": "排位赛",
           "date": "03月08日",
-          "time": "已完赛",
+          "time": "17:00 - 18:00",
+          "startAt": "2024-03-08T17:00:00Z",
+          "endAt": "2024-03-08T18:00:00Z",
           "status": "done"
         },
         {
           "type": "RACE",
           "name": "正赛",
           "date": "03月09日",
-          "time": "已完赛",
+          "time": "17:00 - 19:00",
+          "startAt": "2024-03-09T17:00:00Z",
+          "endAt": "2024-03-09T19:00:00Z",
           "status": "done"
         }
       ],
@@ -1636,11 +1988,19 @@
       "countryFlag": "AU",
       "name": "澳大利亚大奖赛",
       "englishName": "Australia Grand Prix",
+      "circuitId": "albert-park-grand-prix-circuit",
       "circuit": "阿尔伯特公园赛道",
       "city": "Melbourne",
       "country": "澳大利亚",
+      "circuitLatitude": -37.849722222222,
+      "circuitLongitude": 144.96833333333,
+      "circuitCorners": 14,
+      "circuitFirstGrandPrixYear": 1996,
+      "circuitRaceDistanceKm": 306.124,
+      "circuitLapRecord": "1:19.813 · Charles Leclerc (2024)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Albert_Park_Circuit",
       "dateRange": "03.22 - 03.24",
-      "localStart": "03/24 正赛",
+      "localStart": "03/23 正赛",
       "timezone": "F1 官方 My Time",
       "timeZoneIdentifier": null,
       "weekendStartAt": "2024-03-22",
@@ -1658,6 +2018,11 @@
           "label": "赛道长度",
           "value": "5.278",
           "unit": "km"
+        },
+        {
+          "label": "弯角数量",
+          "value": "14",
+          "unit": "个"
         },
         {
           "label": "首次办赛",
@@ -1682,21 +2047,56 @@
       ],
       "sessions": [
         {
+          "type": "FP1",
+          "name": "练习赛 1",
+          "date": "03月22日",
+          "time": "01:30 - 02:30",
+          "startAt": "2024-03-22T01:30:00Z",
+          "endAt": "2024-03-22T02:30:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP2",
+          "name": "练习赛 2",
+          "date": "03月22日",
+          "time": "05:00 - 06:00",
+          "startAt": "2024-03-22T05:00:00Z",
+          "endAt": "2024-03-22T06:00:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP3",
+          "name": "练习赛 3",
+          "date": "03月23日",
+          "time": "01:30 - 02:30",
+          "startAt": "2024-03-23T01:30:00Z",
+          "endAt": "2024-03-23T02:30:00Z",
+          "status": "done"
+        },
+        {
           "type": "Q",
           "name": "排位赛",
           "date": "03月23日",
-          "time": "已完赛",
+          "time": "05:00 - 06:00",
+          "startAt": "2024-03-23T05:00:00Z",
+          "endAt": "2024-03-23T06:00:00Z",
           "status": "done"
         },
         {
           "type": "RACE",
           "name": "正赛",
           "date": "03月24日",
-          "time": "已完赛",
+          "time": "04:00 - 06:00",
+          "startAt": "2024-03-24T04:00:00Z",
+          "endAt": "2024-03-24T06:00:00Z",
           "status": "done"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_albert-park-grand-prix-circuit_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "japan",
@@ -1705,11 +2105,19 @@
       "countryFlag": "JP",
       "name": "日本大奖赛",
       "englishName": "Japan Grand Prix",
+      "circuitId": "suzuka-circuit",
       "circuit": "铃鹿赛道",
       "city": "Suzuka",
       "country": "日本",
+      "circuitLatitude": 34.84166666666667,
+      "circuitLongitude": 136.5388888888889,
+      "circuitCorners": 18,
+      "circuitFirstGrandPrixYear": 1987,
+      "circuitRaceDistanceKm": 307.471,
+      "circuitLapRecord": "1:30.965 · Kimi Antonelli (2025)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Suzuka_Circuit",
       "dateRange": "04.05 - 04.07",
-      "localStart": "04/07 正赛",
+      "localStart": "04/06 正赛",
       "timezone": "F1 官方 My Time",
       "timeZoneIdentifier": null,
       "weekendStartAt": "2024-04-05",
@@ -1727,6 +2135,11 @@
           "label": "赛道长度",
           "value": "5.807",
           "unit": "km"
+        },
+        {
+          "label": "弯角数量",
+          "value": "18",
+          "unit": "个"
         },
         {
           "label": "首次办赛",
@@ -1751,21 +2164,56 @@
       ],
       "sessions": [
         {
+          "type": "FP1",
+          "name": "练习赛 1",
+          "date": "04月05日",
+          "time": "02:30 - 03:30",
+          "startAt": "2024-04-05T02:30:00Z",
+          "endAt": "2024-04-05T03:30:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP2",
+          "name": "练习赛 2",
+          "date": "04月05日",
+          "time": "06:00 - 07:00",
+          "startAt": "2024-04-05T06:00:00Z",
+          "endAt": "2024-04-05T07:00:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP3",
+          "name": "练习赛 3",
+          "date": "04月06日",
+          "time": "02:30 - 03:30",
+          "startAt": "2024-04-06T02:30:00Z",
+          "endAt": "2024-04-06T03:30:00Z",
+          "status": "done"
+        },
+        {
           "type": "Q",
           "name": "排位赛",
           "date": "04月06日",
-          "time": "已完赛",
+          "time": "06:00 - 07:00",
+          "startAt": "2024-04-06T06:00:00Z",
+          "endAt": "2024-04-06T07:00:00Z",
           "status": "done"
         },
         {
           "type": "RACE",
           "name": "正赛",
           "date": "04月07日",
-          "time": "已完赛",
+          "time": "05:00 - 07:00",
+          "startAt": "2024-04-07T05:00:00Z",
+          "endAt": "2024-04-07T07:00:00Z",
           "status": "done"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_suzuka-circuit_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "china",
@@ -1774,11 +2222,19 @@
       "countryFlag": "CN",
       "name": "中国大奖赛",
       "englishName": "China Grand Prix",
+      "circuitId": "shanghai-international-circuit",
       "circuit": "上海国际赛车场",
       "city": "Shanghai",
       "country": "中国",
+      "circuitLatitude": 31.338888888889,
+      "circuitLongitude": 121.21972222222,
+      "circuitCorners": 16,
+      "circuitFirstGrandPrixYear": 2004,
+      "circuitRaceDistanceKm": 305.066,
+      "circuitLapRecord": "1:32.238 · Michael Schumacher (2004)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Shanghai_International_Circuit",
       "dateRange": "04.19 - 04.21",
-      "localStart": "04/21 正赛",
+      "localStart": "04/20 正赛",
       "timezone": "F1 官方 My Time",
       "timeZoneIdentifier": null,
       "weekendStartAt": "2024-04-19",
@@ -1796,6 +2252,11 @@
           "label": "赛道长度",
           "value": "5.451",
           "unit": "km"
+        },
+        {
+          "label": "弯角数量",
+          "value": "16",
+          "unit": "个"
         },
         {
           "label": "首次办赛",
@@ -1820,28 +2281,56 @@
       ],
       "sessions": [
         {
-          "type": "SPRINT",
+          "type": "FP1",
+          "name": "练习赛 1",
+          "date": "04月19日",
+          "time": "03:30 - 04:30",
+          "startAt": "2024-04-19T03:30:00Z",
+          "endAt": "2024-04-19T04:30:00Z",
+          "status": "done"
+        },
+        {
+          "type": "SQ",
+          "name": "冲刺排位赛",
+          "date": "04月19日",
+          "time": "07:30 - 08:14",
+          "startAt": "2024-04-19T07:30:00Z",
+          "endAt": "2024-04-19T08:14:00Z",
+          "status": "done"
+        },
+        {
+          "type": "SPR",
           "name": "冲刺赛",
           "date": "04月20日",
-          "time": "已完赛",
+          "time": "03:00 - 04:00",
+          "startAt": "2024-04-20T03:00:00Z",
+          "endAt": "2024-04-20T04:00:00Z",
           "status": "done"
         },
         {
           "type": "Q",
           "name": "排位赛",
           "date": "04月20日",
-          "time": "已完赛",
+          "time": "07:00 - 08:00",
+          "startAt": "2024-04-20T07:00:00Z",
+          "endAt": "2024-04-20T08:00:00Z",
           "status": "done"
         },
         {
           "type": "RACE",
           "name": "正赛",
           "date": "04月21日",
-          "time": "已完赛",
+          "time": "07:00 - 09:00",
+          "startAt": "2024-04-21T07:00:00Z",
+          "endAt": "2024-04-21T09:00:00Z",
           "status": "done"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_shanghai-international-circuit_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "miami",
@@ -1850,11 +2339,19 @@
       "countryFlag": "US",
       "name": "迈阿密大奖赛",
       "englishName": "Miami Grand Prix",
+      "circuitId": "miami-international-autodrome",
       "circuit": "迈阿密国际赛道",
       "city": "Miami Gardens",
       "country": "美国",
+      "circuitLatitude": 25.958055555555557,
+      "circuitLongitude": -80.2388888888889,
+      "circuitCorners": 19,
+      "circuitFirstGrandPrixYear": 2022,
+      "circuitRaceDistanceKm": 308.326,
+      "circuitLapRecord": "1:29.708 · Max Verstappen (2023)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Miami_International_Autodrome",
       "dateRange": "05.03 - 05.05",
-      "localStart": "05/05 正赛",
+      "localStart": "05/04 正赛",
       "timezone": "F1 官方 My Time",
       "timeZoneIdentifier": null,
       "weekendStartAt": "2024-05-03",
@@ -1872,6 +2369,11 @@
           "label": "赛道长度",
           "value": "5.412",
           "unit": "km"
+        },
+        {
+          "label": "弯角数量",
+          "value": "19",
+          "unit": "个"
         },
         {
           "label": "首次办赛",
@@ -1896,28 +2398,56 @@
       ],
       "sessions": [
         {
-          "type": "SPRINT",
+          "type": "FP1",
+          "name": "练习赛 1",
+          "date": "05月03日",
+          "time": "16:30 - 17:30",
+          "startAt": "2024-05-03T16:30:00Z",
+          "endAt": "2024-05-03T17:30:00Z",
+          "status": "done"
+        },
+        {
+          "type": "SQ",
+          "name": "冲刺排位赛",
+          "date": "05月03日",
+          "time": "20:30 - 21:14",
+          "startAt": "2024-05-03T20:30:00Z",
+          "endAt": "2024-05-03T21:14:00Z",
+          "status": "done"
+        },
+        {
+          "type": "SPR",
           "name": "冲刺赛",
           "date": "05月04日",
-          "time": "已完赛",
+          "time": "16:00 - 17:00",
+          "startAt": "2024-05-04T16:00:00Z",
+          "endAt": "2024-05-04T17:00:00Z",
           "status": "done"
         },
         {
           "type": "Q",
           "name": "排位赛",
           "date": "05月04日",
-          "time": "已完赛",
+          "time": "20:00 - 21:00",
+          "startAt": "2024-05-04T20:00:00Z",
+          "endAt": "2024-05-04T21:00:00Z",
           "status": "done"
         },
         {
           "type": "RACE",
           "name": "正赛",
           "date": "05月05日",
-          "time": "已完赛",
+          "time": "20:00 - 22:00",
+          "startAt": "2024-05-05T20:00:00Z",
+          "endAt": "2024-05-05T22:00:00Z",
           "status": "done"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_miami-international-autodrome_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "emilia-romagna",
@@ -1926,11 +2456,19 @@
       "countryFlag": "IT",
       "name": "艾米利亚-罗马涅大奖赛",
       "englishName": "Emilia-Romagna Grand Prix",
+      "circuitId": "autodromo-internazionale-enzo-e-dino-ferrari",
       "circuit": "恩佐与迪诺·法拉利赛道",
       "city": "Imola",
       "country": "意大利",
+      "circuitLatitude": null,
+      "circuitLongitude": null,
+      "circuitCorners": null,
+      "circuitFirstGrandPrixYear": 1980,
+      "circuitRaceDistanceKm": 309.049,
+      "circuitLapRecord": "1:15.484 · Lewis Hamilton (2020)",
+      "circuitWikipediaUrl": null,
       "dateRange": "05.17 - 05.19",
-      "localStart": "05/19 正赛",
+      "localStart": "05/18 正赛",
       "timezone": "F1 官方 My Time",
       "timeZoneIdentifier": null,
       "weekendStartAt": "2024-05-17",
@@ -1972,17 +2510,48 @@
       ],
       "sessions": [
         {
+          "type": "FP1",
+          "name": "练习赛 1",
+          "date": "05月17日",
+          "time": "11:30 - 12:30",
+          "startAt": "2024-05-17T11:30:00Z",
+          "endAt": "2024-05-17T12:30:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP2",
+          "name": "练习赛 2",
+          "date": "05月17日",
+          "time": "15:00 - 16:00",
+          "startAt": "2024-05-17T15:00:00Z",
+          "endAt": "2024-05-17T16:00:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP3",
+          "name": "练习赛 3",
+          "date": "05月18日",
+          "time": "10:30 - 11:30",
+          "startAt": "2024-05-18T10:30:00Z",
+          "endAt": "2024-05-18T11:30:00Z",
+          "status": "done"
+        },
+        {
           "type": "Q",
           "name": "排位赛",
           "date": "05月18日",
-          "time": "已完赛",
+          "time": "14:00 - 15:00",
+          "startAt": "2024-05-18T14:00:00Z",
+          "endAt": "2024-05-18T15:00:00Z",
           "status": "done"
         },
         {
           "type": "RACE",
           "name": "正赛",
           "date": "05月19日",
-          "time": "已完赛",
+          "time": "13:00 - 15:00",
+          "startAt": "2024-05-19T13:00:00Z",
+          "endAt": "2024-05-19T15:00:00Z",
           "status": "done"
         }
       ],
@@ -1995,11 +2564,19 @@
       "countryFlag": "MC",
       "name": "摩纳哥大奖赛",
       "englishName": "Monaco Grand Prix",
+      "circuitId": "circuit-de-monaco",
       "circuit": "摩纳哥赛道",
       "city": "Monaco",
       "country": "摩纳哥",
+      "circuitLatitude": 43.734722222222,
+      "circuitLongitude": 7.4205555555556,
+      "circuitCorners": 19,
+      "circuitFirstGrandPrixYear": 1950,
+      "circuitRaceDistanceKm": 260.286,
+      "circuitLapRecord": "1:12.909 · Lewis Hamilton (2021)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Circuit_de_Monaco",
       "dateRange": "05.24 - 05.26",
-      "localStart": "05/26 正赛",
+      "localStart": "05/25 正赛",
       "timezone": "F1 官方 My Time",
       "timeZoneIdentifier": null,
       "weekendStartAt": "2024-05-24",
@@ -2017,6 +2594,11 @@
           "label": "赛道长度",
           "value": "3.337",
           "unit": "km"
+        },
+        {
+          "label": "弯角数量",
+          "value": "19",
+          "unit": "个"
         },
         {
           "label": "首次办赛",
@@ -2041,21 +2623,56 @@
       ],
       "sessions": [
         {
+          "type": "FP1",
+          "name": "练习赛 1",
+          "date": "05月24日",
+          "time": "11:30 - 12:30",
+          "startAt": "2024-05-24T11:30:00Z",
+          "endAt": "2024-05-24T12:30:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP2",
+          "name": "练习赛 2",
+          "date": "05月24日",
+          "time": "15:00 - 16:00",
+          "startAt": "2024-05-24T15:00:00Z",
+          "endAt": "2024-05-24T16:00:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP3",
+          "name": "练习赛 3",
+          "date": "05月25日",
+          "time": "10:30 - 11:30",
+          "startAt": "2024-05-25T10:30:00Z",
+          "endAt": "2024-05-25T11:30:00Z",
+          "status": "done"
+        },
+        {
           "type": "Q",
           "name": "排位赛",
           "date": "05月25日",
-          "time": "已完赛",
+          "time": "14:00 - 15:00",
+          "startAt": "2024-05-25T14:00:00Z",
+          "endAt": "2024-05-25T15:00:00Z",
           "status": "done"
         },
         {
           "type": "RACE",
           "name": "正赛",
           "date": "05月26日",
-          "time": "已完赛",
+          "time": "13:00 - 15:00",
+          "startAt": "2024-05-26T13:00:00Z",
+          "endAt": "2024-05-26T15:00:00Z",
           "status": "done"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_circuit-de-monaco_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "canada",
@@ -2064,11 +2681,19 @@
       "countryFlag": "CA",
       "name": "加拿大大奖赛",
       "englishName": "Canada Grand Prix",
+      "circuitId": "circuit-gilles-villeneuve",
       "circuit": "吉尔·维伦纽夫赛道",
       "city": "Montréal",
       "country": "加拿大",
+      "circuitLatitude": 45.50055555555556,
+      "circuitLongitude": -73.5225,
+      "circuitCorners": 14,
+      "circuitFirstGrandPrixYear": 1978,
+      "circuitRaceDistanceKm": 305.27,
+      "circuitLapRecord": "1:13.078 · Valtteri Bottas (2019)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Circuit_Gilles_Villeneuve",
       "dateRange": "06.07 - 06.09",
-      "localStart": "06/09 正赛",
+      "localStart": "06/08 正赛",
       "timezone": "F1 官方 My Time",
       "timeZoneIdentifier": null,
       "weekendStartAt": "2024-06-07",
@@ -2086,6 +2711,11 @@
           "label": "赛道长度",
           "value": "4.361",
           "unit": "km"
+        },
+        {
+          "label": "弯角数量",
+          "value": "14",
+          "unit": "个"
         },
         {
           "label": "首次办赛",
@@ -2110,21 +2740,56 @@
       ],
       "sessions": [
         {
+          "type": "FP1",
+          "name": "练习赛 1",
+          "date": "06月07日",
+          "time": "17:30 - 18:30",
+          "startAt": "2024-06-07T17:30:00Z",
+          "endAt": "2024-06-07T18:30:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP2",
+          "name": "练习赛 2",
+          "date": "06月07日",
+          "time": "21:00 - 22:00",
+          "startAt": "2024-06-07T21:00:00Z",
+          "endAt": "2024-06-07T22:00:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP3",
+          "name": "练习赛 3",
+          "date": "06月08日",
+          "time": "16:30 - 17:30",
+          "startAt": "2024-06-08T16:30:00Z",
+          "endAt": "2024-06-08T17:30:00Z",
+          "status": "done"
+        },
+        {
           "type": "Q",
           "name": "排位赛",
           "date": "06月08日",
-          "time": "已完赛",
+          "time": "20:00 - 21:00",
+          "startAt": "2024-06-08T20:00:00Z",
+          "endAt": "2024-06-08T21:00:00Z",
           "status": "done"
         },
         {
           "type": "RACE",
           "name": "正赛",
           "date": "06月09日",
-          "time": "已完赛",
+          "time": "18:00 - 20:00",
+          "startAt": "2024-06-09T18:00:00Z",
+          "endAt": "2024-06-09T20:00:00Z",
           "status": "done"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_circuit-gilles-villeneuve_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "spain",
@@ -2133,11 +2798,19 @@
       "countryFlag": "ES",
       "name": "西班牙大奖赛",
       "englishName": "Spain Grand Prix",
+      "circuitId": "circuit-de-barcelona-catalunya",
       "circuit": "巴塞罗那-加泰罗尼亚赛道",
       "city": "Barcelona",
       "country": "西班牙",
+      "circuitLatitude": 41.57,
+      "circuitLongitude": 2.2611111111111,
+      "circuitCorners": 14,
+      "circuitFirstGrandPrixYear": 1991,
+      "circuitRaceDistanceKm": 307.236,
+      "circuitLapRecord": "1:15.743 · Oscar Piastri (2025)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Circuit_de_Barcelona-Catalunya",
       "dateRange": "06.21 - 06.23",
-      "localStart": "06/23 正赛",
+      "localStart": "06/22 正赛",
       "timezone": "F1 官方 My Time",
       "timeZoneIdentifier": null,
       "weekendStartAt": "2024-06-21",
@@ -2155,6 +2828,11 @@
           "label": "赛道长度",
           "value": "4.657",
           "unit": "km"
+        },
+        {
+          "label": "弯角数量",
+          "value": "14",
+          "unit": "个"
         },
         {
           "label": "首次办赛",
@@ -2179,21 +2857,56 @@
       ],
       "sessions": [
         {
+          "type": "FP1",
+          "name": "练习赛 1",
+          "date": "06月21日",
+          "time": "11:30 - 12:30",
+          "startAt": "2024-06-21T11:30:00Z",
+          "endAt": "2024-06-21T12:30:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP2",
+          "name": "练习赛 2",
+          "date": "06月21日",
+          "time": "15:00 - 16:00",
+          "startAt": "2024-06-21T15:00:00Z",
+          "endAt": "2024-06-21T16:00:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP3",
+          "name": "练习赛 3",
+          "date": "06月22日",
+          "time": "10:30 - 11:30",
+          "startAt": "2024-06-22T10:30:00Z",
+          "endAt": "2024-06-22T11:30:00Z",
+          "status": "done"
+        },
+        {
           "type": "Q",
           "name": "排位赛",
           "date": "06月22日",
-          "time": "已完赛",
+          "time": "14:00 - 15:00",
+          "startAt": "2024-06-22T14:00:00Z",
+          "endAt": "2024-06-22T15:00:00Z",
           "status": "done"
         },
         {
           "type": "RACE",
           "name": "正赛",
           "date": "06月23日",
-          "time": "已完赛",
+          "time": "13:00 - 15:00",
+          "startAt": "2024-06-23T13:00:00Z",
+          "endAt": "2024-06-23T15:00:00Z",
           "status": "done"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_circuit-de-barcelona-catalunya_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "austria",
@@ -2202,11 +2915,19 @@
       "countryFlag": "AT",
       "name": "奥地利大奖赛",
       "englishName": "Austria Grand Prix",
+      "circuitId": "red-bull-ring",
       "circuit": "红牛环",
       "city": "Spielberg",
       "country": "奥地利",
+      "circuitLatitude": 47.219722222222,
+      "circuitLongitude": 14.764722222222,
+      "circuitCorners": 10,
+      "circuitFirstGrandPrixYear": 1970,
+      "circuitRaceDistanceKm": 307.018,
+      "circuitLapRecord": "1:07.924 · Oscar Piastri (2025)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Red_Bull_Ring",
       "dateRange": "06.28 - 06.30",
-      "localStart": "06/30 正赛",
+      "localStart": "06/29 正赛",
       "timezone": "F1 官方 My Time",
       "timeZoneIdentifier": null,
       "weekendStartAt": "2024-06-28",
@@ -2224,6 +2945,11 @@
           "label": "赛道长度",
           "value": "4.326",
           "unit": "km"
+        },
+        {
+          "label": "弯角数量",
+          "value": "10",
+          "unit": "个"
         },
         {
           "label": "首次办赛",
@@ -2248,28 +2974,56 @@
       ],
       "sessions": [
         {
-          "type": "SPRINT",
+          "type": "FP1",
+          "name": "练习赛 1",
+          "date": "06月28日",
+          "time": "10:30 - 11:30",
+          "startAt": "2024-06-28T10:30:00Z",
+          "endAt": "2024-06-28T11:30:00Z",
+          "status": "done"
+        },
+        {
+          "type": "SQ",
+          "name": "冲刺排位赛",
+          "date": "06月28日",
+          "time": "14:30 - 15:14",
+          "startAt": "2024-06-28T14:30:00Z",
+          "endAt": "2024-06-28T15:14:00Z",
+          "status": "done"
+        },
+        {
+          "type": "SPR",
           "name": "冲刺赛",
           "date": "06月29日",
-          "time": "已完赛",
+          "time": "10:00 - 11:00",
+          "startAt": "2024-06-29T10:00:00Z",
+          "endAt": "2024-06-29T11:00:00Z",
           "status": "done"
         },
         {
           "type": "Q",
           "name": "排位赛",
           "date": "06月29日",
-          "time": "已完赛",
+          "time": "14:00 - 15:00",
+          "startAt": "2024-06-29T14:00:00Z",
+          "endAt": "2024-06-29T15:00:00Z",
           "status": "done"
         },
         {
           "type": "RACE",
           "name": "正赛",
           "date": "06月30日",
-          "time": "已完赛",
+          "time": "13:00 - 15:00",
+          "startAt": "2024-06-30T13:00:00Z",
+          "endAt": "2024-06-30T15:00:00Z",
           "status": "done"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_red-bull-ring_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "great-britain",
@@ -2278,11 +3032,19 @@
       "countryFlag": "GB",
       "name": "英国大奖赛",
       "englishName": "Great Britain Grand Prix",
+      "circuitId": "silverstone-circuit",
       "circuit": "银石赛道",
       "city": "Silverstone",
       "country": "英国",
+      "circuitLatitude": 52.075,
+      "circuitLongitude": -1.0166666666666666,
+      "circuitCorners": 18,
+      "circuitFirstGrandPrixYear": 1950,
+      "circuitRaceDistanceKm": 306.198,
+      "circuitLapRecord": "1:27.097 · Max Verstappen (2020)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Silverstone_Circuit",
       "dateRange": "07.05 - 07.07",
-      "localStart": "07/07 正赛",
+      "localStart": "07/06 正赛",
       "timezone": "F1 官方 My Time",
       "timeZoneIdentifier": null,
       "weekendStartAt": "2024-07-05",
@@ -2300,6 +3062,11 @@
           "label": "赛道长度",
           "value": "5.891",
           "unit": "km"
+        },
+        {
+          "label": "弯角数量",
+          "value": "18",
+          "unit": "个"
         },
         {
           "label": "首次办赛",
@@ -2324,21 +3091,56 @@
       ],
       "sessions": [
         {
+          "type": "FP1",
+          "name": "练习赛 1",
+          "date": "07月05日",
+          "time": "11:30 - 12:30",
+          "startAt": "2024-07-05T11:30:00Z",
+          "endAt": "2024-07-05T12:30:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP2",
+          "name": "练习赛 2",
+          "date": "07月05日",
+          "time": "15:00 - 16:00",
+          "startAt": "2024-07-05T15:00:00Z",
+          "endAt": "2024-07-05T16:00:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP3",
+          "name": "练习赛 3",
+          "date": "07月06日",
+          "time": "10:30 - 11:30",
+          "startAt": "2024-07-06T10:30:00Z",
+          "endAt": "2024-07-06T11:30:00Z",
+          "status": "done"
+        },
+        {
           "type": "Q",
           "name": "排位赛",
           "date": "07月06日",
-          "time": "已完赛",
+          "time": "14:00 - 15:00",
+          "startAt": "2024-07-06T14:00:00Z",
+          "endAt": "2024-07-06T15:00:00Z",
           "status": "done"
         },
         {
           "type": "RACE",
           "name": "正赛",
           "date": "07月07日",
-          "time": "已完赛",
+          "time": "14:00 - 16:00",
+          "startAt": "2024-07-07T14:00:00Z",
+          "endAt": "2024-07-07T16:00:00Z",
           "status": "done"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_silverstone-circuit_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "hungary",
@@ -2347,11 +3149,19 @@
       "countryFlag": "HU",
       "name": "匈牙利大奖赛",
       "englishName": "Hungary Grand Prix",
+      "circuitId": "hungaroring",
       "circuit": "亨格罗宁赛道",
       "city": "Budapest",
       "country": "匈牙利",
+      "circuitLatitude": 47.582222222222,
+      "circuitLongitude": 19.251111111111,
+      "circuitCorners": 14,
+      "circuitFirstGrandPrixYear": 1986,
+      "circuitRaceDistanceKm": 306.63,
+      "circuitLapRecord": "1:16.627 · Lewis Hamilton (2020)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Hungaroring",
       "dateRange": "07.19 - 07.21",
-      "localStart": "07/21 正赛",
+      "localStart": "07/20 正赛",
       "timezone": "F1 官方 My Time",
       "timeZoneIdentifier": null,
       "weekendStartAt": "2024-07-19",
@@ -2369,6 +3179,11 @@
           "label": "赛道长度",
           "value": "4.381",
           "unit": "km"
+        },
+        {
+          "label": "弯角数量",
+          "value": "14",
+          "unit": "个"
         },
         {
           "label": "首次办赛",
@@ -2393,21 +3208,56 @@
       ],
       "sessions": [
         {
+          "type": "FP1",
+          "name": "练习赛 1",
+          "date": "07月19日",
+          "time": "11:30 - 12:30",
+          "startAt": "2024-07-19T11:30:00Z",
+          "endAt": "2024-07-19T12:30:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP2",
+          "name": "练习赛 2",
+          "date": "07月19日",
+          "time": "15:00 - 16:00",
+          "startAt": "2024-07-19T15:00:00Z",
+          "endAt": "2024-07-19T16:00:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP3",
+          "name": "练习赛 3",
+          "date": "07月20日",
+          "time": "10:30 - 11:30",
+          "startAt": "2024-07-20T10:30:00Z",
+          "endAt": "2024-07-20T11:30:00Z",
+          "status": "done"
+        },
+        {
           "type": "Q",
           "name": "排位赛",
           "date": "07月20日",
-          "time": "已完赛",
+          "time": "14:00 - 15:00",
+          "startAt": "2024-07-20T14:00:00Z",
+          "endAt": "2024-07-20T15:00:00Z",
           "status": "done"
         },
         {
           "type": "RACE",
           "name": "正赛",
           "date": "07月21日",
-          "time": "已完赛",
+          "time": "13:00 - 15:00",
+          "startAt": "2024-07-21T13:00:00Z",
+          "endAt": "2024-07-21T15:00:00Z",
           "status": "done"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_hungaroring_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "belgium",
@@ -2416,11 +3266,19 @@
       "countryFlag": "BE",
       "name": "比利时大奖赛",
       "englishName": "Belgium Grand Prix",
+      "circuitId": "circuit-de-spa-francorchamps",
       "circuit": "斯帕-弗朗科尔尚赛道",
       "city": "Spa-Francorchamps",
       "country": "比利时",
+      "circuitLatitude": 50.437222222222,
+      "circuitLongitude": 5.9713888888889,
+      "circuitCorners": 19,
+      "circuitFirstGrandPrixYear": 1950,
+      "circuitRaceDistanceKm": 308.052,
+      "circuitLapRecord": "1:44.701 · Sergio Perez (2024)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Circuit_de_Spa-Francorchamps",
       "dateRange": "07.26 - 07.28",
-      "localStart": "07/28 正赛",
+      "localStart": "07/27 正赛",
       "timezone": "F1 官方 My Time",
       "timeZoneIdentifier": null,
       "weekendStartAt": "2024-07-26",
@@ -2438,6 +3296,11 @@
           "label": "赛道长度",
           "value": "7.004",
           "unit": "km"
+        },
+        {
+          "label": "弯角数量",
+          "value": "19",
+          "unit": "个"
         },
         {
           "label": "首次办赛",
@@ -2462,21 +3325,56 @@
       ],
       "sessions": [
         {
+          "type": "FP1",
+          "name": "练习赛 1",
+          "date": "07月26日",
+          "time": "11:30 - 12:30",
+          "startAt": "2024-07-26T11:30:00Z",
+          "endAt": "2024-07-26T12:30:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP2",
+          "name": "练习赛 2",
+          "date": "07月26日",
+          "time": "15:00 - 16:00",
+          "startAt": "2024-07-26T15:00:00Z",
+          "endAt": "2024-07-26T16:00:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP3",
+          "name": "练习赛 3",
+          "date": "07月27日",
+          "time": "10:30 - 11:30",
+          "startAt": "2024-07-27T10:30:00Z",
+          "endAt": "2024-07-27T11:30:00Z",
+          "status": "done"
+        },
+        {
           "type": "Q",
           "name": "排位赛",
           "date": "07月27日",
-          "time": "已完赛",
+          "time": "14:00 - 15:00",
+          "startAt": "2024-07-27T14:00:00Z",
+          "endAt": "2024-07-27T15:00:00Z",
           "status": "done"
         },
         {
           "type": "RACE",
           "name": "正赛",
           "date": "07月28日",
-          "time": "已完赛",
+          "time": "13:00 - 15:00",
+          "startAt": "2024-07-28T13:00:00Z",
+          "endAt": "2024-07-28T15:00:00Z",
           "status": "done"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_circuit-de-spa-francorchamps_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "netherlands",
@@ -2485,11 +3383,19 @@
       "countryFlag": "NL",
       "name": "荷兰大奖赛",
       "englishName": "Netherlands Grand Prix",
+      "circuitId": "circuit-zandvoort",
       "circuit": "赞德沃特赛道",
       "city": "Zandvoort",
       "country": "荷兰",
+      "circuitLatitude": 52.388292,
+      "circuitLongitude": 4.543011,
+      "circuitCorners": 14,
+      "circuitFirstGrandPrixYear": 1952,
+      "circuitRaceDistanceKm": 306.587,
+      "circuitLapRecord": "1:11.097 · Lewis Hamilton (2021)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Circuit_Zandvoort",
       "dateRange": "08.23 - 08.25",
-      "localStart": "08/25 正赛",
+      "localStart": "08/24 正赛",
       "timezone": "F1 官方 My Time",
       "timeZoneIdentifier": null,
       "weekendStartAt": "2024-08-23",
@@ -2507,6 +3413,11 @@
           "label": "赛道长度",
           "value": "4.259",
           "unit": "km"
+        },
+        {
+          "label": "弯角数量",
+          "value": "14",
+          "unit": "个"
         },
         {
           "label": "首次办赛",
@@ -2531,21 +3442,56 @@
       ],
       "sessions": [
         {
+          "type": "FP1",
+          "name": "练习赛 1",
+          "date": "08月23日",
+          "time": "10:30 - 11:30",
+          "startAt": "2024-08-23T10:30:00Z",
+          "endAt": "2024-08-23T11:30:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP2",
+          "name": "练习赛 2",
+          "date": "08月23日",
+          "time": "14:00 - 15:00",
+          "startAt": "2024-08-23T14:00:00Z",
+          "endAt": "2024-08-23T15:00:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP3",
+          "name": "练习赛 3",
+          "date": "08月24日",
+          "time": "09:30 - 10:30",
+          "startAt": "2024-08-24T09:30:00Z",
+          "endAt": "2024-08-24T10:30:00Z",
+          "status": "done"
+        },
+        {
           "type": "Q",
           "name": "排位赛",
           "date": "08月24日",
-          "time": "已完赛",
+          "time": "13:00 - 14:00",
+          "startAt": "2024-08-24T13:00:00Z",
+          "endAt": "2024-08-24T14:00:00Z",
           "status": "done"
         },
         {
           "type": "RACE",
           "name": "正赛",
           "date": "08月25日",
-          "time": "已完赛",
+          "time": "13:00 - 15:00",
+          "startAt": "2024-08-25T13:00:00Z",
+          "endAt": "2024-08-25T15:00:00Z",
           "status": "done"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_circuit-zandvoort_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "italy",
@@ -2554,11 +3500,19 @@
       "countryFlag": "IT",
       "name": "意大利大奖赛",
       "englishName": "Italy Grand Prix",
+      "circuitId": "autodromo-nazionale-monza",
       "circuit": "蒙扎国家赛车场",
       "city": "Monza",
       "country": "意大利",
+      "circuitLatitude": 45.620555555556,
+      "circuitLongitude": 9.2894444444444,
+      "circuitCorners": 11,
+      "circuitFirstGrandPrixYear": 1950,
+      "circuitRaceDistanceKm": 306.72,
+      "circuitLapRecord": "1:20.901 · Lando Norris (2025)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Monza_Circuit",
       "dateRange": "08.30 - 09.01",
-      "localStart": "09/01 正赛",
+      "localStart": "08/31 正赛",
       "timezone": "F1 官方 My Time",
       "timeZoneIdentifier": null,
       "weekendStartAt": "2024-08-30",
@@ -2576,6 +3530,11 @@
           "label": "赛道长度",
           "value": "5.793",
           "unit": "km"
+        },
+        {
+          "label": "弯角数量",
+          "value": "11",
+          "unit": "个"
         },
         {
           "label": "首次办赛",
@@ -2600,21 +3559,56 @@
       ],
       "sessions": [
         {
+          "type": "FP1",
+          "name": "练习赛 1",
+          "date": "08月30日",
+          "time": "11:30 - 12:30",
+          "startAt": "2024-08-30T11:30:00Z",
+          "endAt": "2024-08-30T12:30:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP2",
+          "name": "练习赛 2",
+          "date": "08月30日",
+          "time": "15:00 - 16:00",
+          "startAt": "2024-08-30T15:00:00Z",
+          "endAt": "2024-08-30T16:00:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP3",
+          "name": "练习赛 3",
+          "date": "08月31日",
+          "time": "10:30 - 11:30",
+          "startAt": "2024-08-31T10:30:00Z",
+          "endAt": "2024-08-31T11:30:00Z",
+          "status": "done"
+        },
+        {
           "type": "Q",
           "name": "排位赛",
           "date": "08月31日",
-          "time": "已完赛",
+          "time": "14:00 - 15:00",
+          "startAt": "2024-08-31T14:00:00Z",
+          "endAt": "2024-08-31T15:00:00Z",
           "status": "done"
         },
         {
           "type": "RACE",
           "name": "正赛",
           "date": "09月01日",
-          "time": "已完赛",
+          "time": "13:00 - 15:00",
+          "startAt": "2024-09-01T13:00:00Z",
+          "endAt": "2024-09-01T15:00:00Z",
           "status": "done"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_autodromo-nazionale-monza_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "azerbaijan",
@@ -2623,11 +3617,19 @@
       "countryFlag": "AZ",
       "name": "阿塞拜疆大奖赛",
       "englishName": "Azerbaijan Grand Prix",
+      "circuitId": "baku-city-circuit",
       "circuit": "巴库城市赛道",
       "city": "Baku",
       "country": "阿塞拜疆",
+      "circuitLatitude": 40.3725,
+      "circuitLongitude": 49.8533,
+      "circuitCorners": 20,
+      "circuitFirstGrandPrixYear": 2016,
+      "circuitRaceDistanceKm": 306.049,
+      "circuitLapRecord": "1:43.009 · Charles Leclerc (2019)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Baku_City_Circuit",
       "dateRange": "09.13 - 09.15",
-      "localStart": "09/15 正赛",
+      "localStart": "09/14 正赛",
       "timezone": "F1 官方 My Time",
       "timeZoneIdentifier": null,
       "weekendStartAt": "2024-09-13",
@@ -2645,6 +3647,11 @@
           "label": "赛道长度",
           "value": "6.003",
           "unit": "km"
+        },
+        {
+          "label": "弯角数量",
+          "value": "20",
+          "unit": "个"
         },
         {
           "label": "首次办赛",
@@ -2669,21 +3676,56 @@
       ],
       "sessions": [
         {
+          "type": "FP1",
+          "name": "练习赛 1",
+          "date": "09月13日",
+          "time": "09:30 - 10:30",
+          "startAt": "2024-09-13T09:30:00Z",
+          "endAt": "2024-09-13T10:30:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP2",
+          "name": "练习赛 2",
+          "date": "09月13日",
+          "time": "13:00 - 14:00",
+          "startAt": "2024-09-13T13:00:00Z",
+          "endAt": "2024-09-13T14:00:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP3",
+          "name": "练习赛 3",
+          "date": "09月14日",
+          "time": "08:30 - 09:30",
+          "startAt": "2024-09-14T08:30:00Z",
+          "endAt": "2024-09-14T09:30:00Z",
+          "status": "done"
+        },
+        {
           "type": "Q",
           "name": "排位赛",
           "date": "09月14日",
-          "time": "已完赛",
+          "time": "12:00 - 13:00",
+          "startAt": "2024-09-14T12:00:00Z",
+          "endAt": "2024-09-14T13:00:00Z",
           "status": "done"
         },
         {
           "type": "RACE",
           "name": "正赛",
           "date": "09月15日",
-          "time": "已完赛",
+          "time": "11:00 - 13:00",
+          "startAt": "2024-09-15T11:00:00Z",
+          "endAt": "2024-09-15T13:00:00Z",
           "status": "done"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_baku-city-circuit_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "singapore",
@@ -2692,11 +3734,19 @@
       "countryFlag": "SG",
       "name": "新加坡大奖赛",
       "englishName": "Singapore Grand Prix",
+      "circuitId": "marina-bay-street-circuit",
       "circuit": "滨海湾街道赛道",
       "city": "Marina Bay",
       "country": "新加坡",
+      "circuitLatitude": 1.291403,
+      "circuitLongitude": 103.864147,
+      "circuitCorners": 19,
+      "circuitFirstGrandPrixYear": 2008,
+      "circuitRaceDistanceKm": 305.337,
+      "circuitLapRecord": "1:33.808 · Lewis Hamilton (2025)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Marina_Bay_Street_Circuit",
       "dateRange": "09.20 - 09.22",
-      "localStart": "09/22 正赛",
+      "localStart": "09/21 正赛",
       "timezone": "F1 官方 My Time",
       "timeZoneIdentifier": null,
       "weekendStartAt": "2024-09-20",
@@ -2714,6 +3764,11 @@
           "label": "赛道长度",
           "value": "4.927",
           "unit": "km"
+        },
+        {
+          "label": "弯角数量",
+          "value": "19",
+          "unit": "个"
         },
         {
           "label": "首次办赛",
@@ -2738,21 +3793,56 @@
       ],
       "sessions": [
         {
+          "type": "FP1",
+          "name": "练习赛 1",
+          "date": "09月20日",
+          "time": "09:30 - 10:30",
+          "startAt": "2024-09-20T09:30:00Z",
+          "endAt": "2024-09-20T10:30:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP2",
+          "name": "练习赛 2",
+          "date": "09月20日",
+          "time": "13:00 - 14:00",
+          "startAt": "2024-09-20T13:00:00Z",
+          "endAt": "2024-09-20T14:00:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP3",
+          "name": "练习赛 3",
+          "date": "09月21日",
+          "time": "09:30 - 10:30",
+          "startAt": "2024-09-21T09:30:00Z",
+          "endAt": "2024-09-21T10:30:00Z",
+          "status": "done"
+        },
+        {
           "type": "Q",
           "name": "排位赛",
           "date": "09月21日",
-          "time": "已完赛",
+          "time": "13:00 - 14:00",
+          "startAt": "2024-09-21T13:00:00Z",
+          "endAt": "2024-09-21T14:00:00Z",
           "status": "done"
         },
         {
           "type": "RACE",
           "name": "正赛",
           "date": "09月22日",
-          "time": "已完赛",
+          "time": "12:00 - 14:00",
+          "startAt": "2024-09-22T12:00:00Z",
+          "endAt": "2024-09-22T14:00:00Z",
           "status": "done"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_marina-bay-street-circuit_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "united-states",
@@ -2761,11 +3851,19 @@
       "countryFlag": "US",
       "name": "美国大奖赛",
       "englishName": "United States Grand Prix",
+      "circuitId": "circuit-of-the-americas",
       "circuit": "美洲赛道",
       "city": "Austin",
       "country": "美国",
+      "circuitLatitude": 30.1328,
+      "circuitLongitude": -97.6411,
+      "circuitCorners": 20,
+      "circuitFirstGrandPrixYear": 2012,
+      "circuitRaceDistanceKm": 308.405,
+      "circuitLapRecord": "1:36.169 · Charles Leclerc (2019)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Circuit_of_the_Americas",
       "dateRange": "10.18 - 10.20",
-      "localStart": "10/20 正赛",
+      "localStart": "10/19 正赛",
       "timezone": "F1 官方 My Time",
       "timeZoneIdentifier": null,
       "weekendStartAt": "2024-10-18",
@@ -2783,6 +3881,11 @@
           "label": "赛道长度",
           "value": "5.513",
           "unit": "km"
+        },
+        {
+          "label": "弯角数量",
+          "value": "20",
+          "unit": "个"
         },
         {
           "label": "首次办赛",
@@ -2807,28 +3910,56 @@
       ],
       "sessions": [
         {
-          "type": "SPRINT",
+          "type": "FP1",
+          "name": "练习赛 1",
+          "date": "10月18日",
+          "time": "17:30 - 18:30",
+          "startAt": "2024-10-18T17:30:00Z",
+          "endAt": "2024-10-18T18:30:00Z",
+          "status": "done"
+        },
+        {
+          "type": "SQ",
+          "name": "冲刺排位赛",
+          "date": "10月18日",
+          "time": "21:30 - 22:14",
+          "startAt": "2024-10-18T21:30:00Z",
+          "endAt": "2024-10-18T22:14:00Z",
+          "status": "done"
+        },
+        {
+          "type": "SPR",
           "name": "冲刺赛",
           "date": "10月19日",
-          "time": "已完赛",
+          "time": "18:00 - 19:00",
+          "startAt": "2024-10-19T18:00:00Z",
+          "endAt": "2024-10-19T19:00:00Z",
           "status": "done"
         },
         {
           "type": "Q",
           "name": "排位赛",
           "date": "10月19日",
-          "time": "已完赛",
+          "time": "22:00 - 23:00",
+          "startAt": "2024-10-19T22:00:00Z",
+          "endAt": "2024-10-19T23:00:00Z",
           "status": "done"
         },
         {
           "type": "RACE",
           "name": "正赛",
           "date": "10月20日",
-          "time": "已完赛",
+          "time": "19:00 - 21:00",
+          "startAt": "2024-10-20T19:00:00Z",
+          "endAt": "2024-10-20T21:00:00Z",
           "status": "done"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_circuit-of-the-americas_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "mexico",
@@ -2837,11 +3968,19 @@
       "countryFlag": "MX",
       "name": "墨西哥大奖赛",
       "englishName": "Mexico Grand Prix",
+      "circuitId": "aut-dromo-hermanos-rodr-guez",
       "circuit": "罗德里格斯兄弟赛道",
       "city": "Mexico City",
       "country": "墨西哥",
+      "circuitLatitude": 19.404197222222,
+      "circuitLongitude": -99.088747222222,
+      "circuitCorners": 17,
+      "circuitFirstGrandPrixYear": 1963,
+      "circuitRaceDistanceKm": 305.354,
+      "circuitLapRecord": "1:17.774 · Valtteri Bottas (2021)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez",
       "dateRange": "10.25 - 10.27",
-      "localStart": "10/27 正赛",
+      "localStart": "10/26 正赛",
       "timezone": "F1 官方 My Time",
       "timeZoneIdentifier": null,
       "weekendStartAt": "2024-10-25",
@@ -2859,6 +3998,11 @@
           "label": "赛道长度",
           "value": "4.304",
           "unit": "km"
+        },
+        {
+          "label": "弯角数量",
+          "value": "17",
+          "unit": "个"
         },
         {
           "label": "首次办赛",
@@ -2883,21 +4027,56 @@
       ],
       "sessions": [
         {
+          "type": "FP1",
+          "name": "练习赛 1",
+          "date": "10月25日",
+          "time": "18:30 - 19:30",
+          "startAt": "2024-10-25T18:30:00Z",
+          "endAt": "2024-10-25T19:30:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP2",
+          "name": "练习赛 2",
+          "date": "10月25日",
+          "time": "22:00 - 23:30",
+          "startAt": "2024-10-25T22:00:00Z",
+          "endAt": "2024-10-25T23:30:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP3",
+          "name": "练习赛 3",
+          "date": "10月26日",
+          "time": "17:30 - 18:30",
+          "startAt": "2024-10-26T17:30:00Z",
+          "endAt": "2024-10-26T18:30:00Z",
+          "status": "done"
+        },
+        {
           "type": "Q",
           "name": "排位赛",
           "date": "10月26日",
-          "time": "已完赛",
+          "time": "21:00 - 22:00",
+          "startAt": "2024-10-26T21:00:00Z",
+          "endAt": "2024-10-26T22:00:00Z",
           "status": "done"
         },
         {
           "type": "RACE",
           "name": "正赛",
           "date": "10月27日",
-          "time": "已完赛",
+          "time": "20:00 - 22:00",
+          "startAt": "2024-10-27T20:00:00Z",
+          "endAt": "2024-10-27T22:00:00Z",
           "status": "done"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_aut-dromo-hermanos-rodr-guez_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "brazil",
@@ -2906,11 +4085,19 @@
       "countryFlag": "BR",
       "name": "巴西大奖赛",
       "englishName": "Brazil Grand Prix",
+      "circuitId": "aut-dromo-jos-carlos-pace",
       "circuit": "若泽·卡洛斯·帕塞赛道",
       "city": "São Paulo",
       "country": "巴西",
+      "circuitLatitude": -23.701111111111,
+      "circuitLongitude": -46.697222222222,
+      "circuitCorners": 15,
+      "circuitFirstGrandPrixYear": 1973,
+      "circuitRaceDistanceKm": 305.879,
+      "circuitLapRecord": "1:10.540 · Valtteri Bottas (2018)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Interlagos_Circuit",
       "dateRange": "11.01 - 11.03",
-      "localStart": "11/03 正赛",
+      "localStart": "11/02 正赛",
       "timezone": "F1 官方 My Time",
       "timeZoneIdentifier": null,
       "weekendStartAt": "2024-11-01",
@@ -2928,6 +4115,11 @@
           "label": "赛道长度",
           "value": "4.309",
           "unit": "km"
+        },
+        {
+          "label": "弯角数量",
+          "value": "15",
+          "unit": "个"
         },
         {
           "label": "首次办赛",
@@ -2952,28 +4144,56 @@
       ],
       "sessions": [
         {
-          "type": "SPRINT",
+          "type": "FP1",
+          "name": "练习赛 1",
+          "date": "11月01日",
+          "time": "14:30 - 15:30",
+          "startAt": "2024-11-01T14:30:00Z",
+          "endAt": "2024-11-01T15:30:00Z",
+          "status": "done"
+        },
+        {
+          "type": "SQ",
+          "name": "冲刺排位赛",
+          "date": "11月01日",
+          "time": "18:30 - 19:14",
+          "startAt": "2024-11-01T18:30:00Z",
+          "endAt": "2024-11-01T19:14:00Z",
+          "status": "done"
+        },
+        {
+          "type": "SPR",
           "name": "冲刺赛",
           "date": "11月02日",
-          "time": "已完赛",
+          "time": "14:00 - 15:00",
+          "startAt": "2024-11-02T14:00:00Z",
+          "endAt": "2024-11-02T15:00:00Z",
           "status": "done"
         },
         {
           "type": "Q",
           "name": "排位赛",
-          "date": "11月02日",
-          "time": "已完赛",
+          "date": "11月03日",
+          "time": "10:30 - 11:30",
+          "startAt": "2024-11-03T10:30:00Z",
+          "endAt": "2024-11-03T11:30:00Z",
           "status": "done"
         },
         {
           "type": "RACE",
           "name": "正赛",
           "date": "11月03日",
-          "time": "已完赛",
+          "time": "15:30 - 17:30",
+          "startAt": "2024-11-03T15:30:00Z",
+          "endAt": "2024-11-03T17:30:00Z",
           "status": "done"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_aut-dromo-jos-carlos-pace_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "las-vegas",
@@ -2982,11 +4202,19 @@
       "countryFlag": "US",
       "name": "拉斯维加斯大奖赛",
       "englishName": "Las Vegas Grand Prix",
+      "circuitId": "las-vegas-strip-circuit",
       "circuit": "拉斯维加斯大道赛道",
       "city": "Las Vegas",
       "country": "美国",
+      "circuitLatitude": 36.11002777777778,
+      "circuitLongitude": -115.16180555555556,
+      "circuitCorners": 17,
+      "circuitFirstGrandPrixYear": 2023,
+      "circuitRaceDistanceKm": 309.958,
+      "circuitLapRecord": "1:33.365 · Max Verstappen (2025)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Las_Vegas_Strip_Circuit",
       "dateRange": "11.21 - 11.23",
-      "localStart": "11/23 正赛",
+      "localStart": "11/22 正赛",
       "timezone": "F1 官方 My Time",
       "timeZoneIdentifier": null,
       "weekendStartAt": "2024-11-21",
@@ -3004,6 +4232,11 @@
           "label": "赛道长度",
           "value": "6.201",
           "unit": "km"
+        },
+        {
+          "label": "弯角数量",
+          "value": "17",
+          "unit": "个"
         },
         {
           "label": "首次办赛",
@@ -3028,21 +4261,56 @@
       ],
       "sessions": [
         {
+          "type": "FP1",
+          "name": "练习赛 1",
+          "date": "11月22日",
+          "time": "02:30 - 03:30",
+          "startAt": "2024-11-22T02:30:00Z",
+          "endAt": "2024-11-22T03:30:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP2",
+          "name": "练习赛 2",
+          "date": "11月22日",
+          "time": "06:00 - 07:00",
+          "startAt": "2024-11-22T06:00:00Z",
+          "endAt": "2024-11-22T07:00:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP3",
+          "name": "练习赛 3",
+          "date": "11月23日",
+          "time": "02:30 - 03:30",
+          "startAt": "2024-11-23T02:30:00Z",
+          "endAt": "2024-11-23T03:30:00Z",
+          "status": "done"
+        },
+        {
           "type": "Q",
           "name": "排位赛",
-          "date": "11月22日",
-          "time": "已完赛",
+          "date": "11月23日",
+          "time": "06:00 - 07:00",
+          "startAt": "2024-11-23T06:00:00Z",
+          "endAt": "2024-11-23T07:00:00Z",
           "status": "done"
         },
         {
           "type": "RACE",
           "name": "正赛",
-          "date": "11月23日",
-          "time": "已完赛",
+          "date": "11月24日",
+          "time": "06:00 - 07:59",
+          "startAt": "2024-11-24T06:00:00Z",
+          "endAt": "2024-11-24T07:59:59Z",
           "status": "done"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_las-vegas-strip-circuit_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "qatar",
@@ -3051,11 +4319,19 @@
       "countryFlag": "QA",
       "name": "卡塔尔大奖赛",
       "englishName": "Qatar Grand Prix",
+      "circuitId": "lusail-international-circuit",
       "circuit": "卢赛尔国际赛道",
       "city": "Lusail",
       "country": "卡塔尔",
+      "circuitLatitude": 25.49,
+      "circuitLongitude": 51.45417,
+      "circuitCorners": 16,
+      "circuitFirstGrandPrixYear": 2021,
+      "circuitRaceDistanceKm": 308.611,
+      "circuitLapRecord": "1:22.384 · Lando Norris (2024)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Lusail_International_Circuit",
       "dateRange": "11.29 - 12.01",
-      "localStart": "12/01 正赛",
+      "localStart": "11/30 正赛",
       "timezone": "F1 官方 My Time",
       "timeZoneIdentifier": null,
       "weekendStartAt": "2024-11-29",
@@ -3073,6 +4349,11 @@
           "label": "赛道长度",
           "value": "5.419",
           "unit": "km"
+        },
+        {
+          "label": "弯角数量",
+          "value": "16",
+          "unit": "个"
         },
         {
           "label": "首次办赛",
@@ -3097,28 +4378,56 @@
       ],
       "sessions": [
         {
-          "type": "SPRINT",
+          "type": "FP1",
+          "name": "练习赛 1",
+          "date": "11月29日",
+          "time": "13:30 - 14:30",
+          "startAt": "2024-11-29T13:30:00Z",
+          "endAt": "2024-11-29T14:30:00Z",
+          "status": "done"
+        },
+        {
+          "type": "SQ",
+          "name": "冲刺排位赛",
+          "date": "11月29日",
+          "time": "17:30 - 18:14",
+          "startAt": "2024-11-29T17:30:00Z",
+          "endAt": "2024-11-29T18:14:00Z",
+          "status": "done"
+        },
+        {
+          "type": "SPR",
           "name": "冲刺赛",
           "date": "11月30日",
-          "time": "已完赛",
+          "time": "14:00 - 15:00",
+          "startAt": "2024-11-30T14:00:00Z",
+          "endAt": "2024-11-30T15:00:00Z",
           "status": "done"
         },
         {
           "type": "Q",
           "name": "排位赛",
           "date": "11月30日",
-          "time": "已完赛",
+          "time": "18:00 - 19:00",
+          "startAt": "2024-11-30T18:00:00Z",
+          "endAt": "2024-11-30T19:00:00Z",
           "status": "done"
         },
         {
           "type": "RACE",
           "name": "正赛",
           "date": "12月01日",
-          "time": "已完赛",
+          "time": "16:00 - 18:00",
+          "startAt": "2024-12-01T16:00:00Z",
+          "endAt": "2024-12-01T18:00:00Z",
           "status": "done"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_lusail-international-circuit_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "abu-dhabi",
@@ -3127,11 +4436,19 @@
       "countryFlag": "AE",
       "name": "阿布扎比大奖赛",
       "englishName": "Abu Dhabi Grand Prix",
+      "circuitId": "yas-marina-circuit",
       "circuit": "亚斯码头赛道",
       "city": "Yas Island",
       "country": "阿拉伯联合酋长国",
+      "circuitLatitude": 24.470244444444,
+      "circuitLongitude": 54.606075,
+      "circuitCorners": 16,
+      "circuitFirstGrandPrixYear": 2009,
+      "circuitRaceDistanceKm": 306.183,
+      "circuitLapRecord": "1:25.637 · Kevin Magnussen (2024)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Yas_Marina_Circuit",
       "dateRange": "12.06 - 12.08",
-      "localStart": "12/08 正赛",
+      "localStart": "12/07 正赛",
       "timezone": "F1 官方 My Time",
       "timeZoneIdentifier": null,
       "weekendStartAt": "2024-12-06",
@@ -3149,6 +4466,11 @@
           "label": "赛道长度",
           "value": "5.281",
           "unit": "km"
+        },
+        {
+          "label": "弯角数量",
+          "value": "16",
+          "unit": "个"
         },
         {
           "label": "首次办赛",
@@ -3173,21 +4495,56 @@
       ],
       "sessions": [
         {
+          "type": "FP1",
+          "name": "练习赛 1",
+          "date": "12月06日",
+          "time": "09:30 - 10:30",
+          "startAt": "2024-12-06T09:30:00Z",
+          "endAt": "2024-12-06T10:30:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP2",
+          "name": "练习赛 2",
+          "date": "12月06日",
+          "time": "13:00 - 14:00",
+          "startAt": "2024-12-06T13:00:00Z",
+          "endAt": "2024-12-06T14:00:00Z",
+          "status": "done"
+        },
+        {
+          "type": "FP3",
+          "name": "练习赛 3",
+          "date": "12月07日",
+          "time": "10:30 - 11:30",
+          "startAt": "2024-12-07T10:30:00Z",
+          "endAt": "2024-12-07T11:30:00Z",
+          "status": "done"
+        },
+        {
           "type": "Q",
           "name": "排位赛",
           "date": "12月07日",
-          "time": "已完赛",
+          "time": "14:00 - 15:00",
+          "startAt": "2024-12-07T14:00:00Z",
+          "endAt": "2024-12-07T15:00:00Z",
           "status": "done"
         },
         {
           "type": "RACE",
           "name": "正赛",
           "date": "12月08日",
-          "time": "已完赛",
+          "time": "13:00 - 15:00",
+          "startAt": "2024-12-08T13:00:00Z",
+          "endAt": "2024-12-08T15:00:00Z",
           "status": "done"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_yas-marina-circuit_map",
+        "viewBox": "0 0 120 80"
+      }
     }
   ],
   "liveRace": {

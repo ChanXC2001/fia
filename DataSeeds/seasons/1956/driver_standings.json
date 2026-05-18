@@ -1,0 +1,245 @@
+[
+  {
+    "id": "1956-driver-standings-1-juan-manuel-fangio",
+    "year": 1956,
+    "driverId": "juan-manuel-fangio",
+    "position": 1,
+    "points": 30,
+    "sourceId": "f1-official-1956-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1956-driver-standings-2-stirling-moss",
+    "year": 1956,
+    "driverId": "stirling-moss",
+    "position": 2,
+    "points": 27,
+    "sourceId": "f1-official-1956-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1956-driver-standings-3-peter-collins",
+    "year": 1956,
+    "driverId": "peter-collins",
+    "position": 3,
+    "points": 25,
+    "sourceId": "f1-official-1956-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1956-driver-standings-4-jean-behra",
+    "year": 1956,
+    "driverId": "jean-behra",
+    "position": 4,
+    "points": 22,
+    "sourceId": "f1-official-1956-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1956-driver-standings-5-pat-flaherty",
+    "year": 1956,
+    "driverId": "pat-flaherty",
+    "position": 5,
+    "points": 8,
+    "sourceId": "f1-official-1956-drivers",
+    "officialTeamName": "Watson Offenhauser"
+  },
+  {
+    "id": "1956-driver-standings-6-eugenio-castellotti",
+    "year": 1956,
+    "driverId": "eugenio-castellotti",
+    "position": 6,
+    "points": 7.5,
+    "sourceId": "f1-official-1956-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1956-driver-standings-7-sam-hanks",
+    "year": 1956,
+    "driverId": "sam-hanks",
+    "position": 7,
+    "points": 6,
+    "sourceId": "f1-official-1956-drivers",
+    "officialTeamName": "Kurtis Kraft Offenhauser"
+  },
+  {
+    "id": "1956-driver-standings-7-paul-frere",
+    "year": 1956,
+    "driverId": "paul-frere",
+    "position": 7,
+    "points": 6,
+    "sourceId": "f1-official-1956-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1956-driver-standings-7-paco-godia",
+    "year": 1956,
+    "driverId": "paco-godia",
+    "position": 7,
+    "points": 6,
+    "sourceId": "f1-official-1956-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1956-driver-standings-10-jack-fairman",
+    "year": 1956,
+    "driverId": "jack-fairman",
+    "position": 10,
+    "points": 5,
+    "sourceId": "f1-official-1956-drivers",
+    "officialTeamName": "Connaught Alta"
+  },
+  {
+    "id": "1956-driver-standings-11-mike-hawthorn",
+    "year": 1956,
+    "driverId": "mike-hawthorn",
+    "position": 11,
+    "points": 4,
+    "sourceId": "f1-official-1956-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1956-driver-standings-11-luigi-musso",
+    "year": 1956,
+    "driverId": "luigi-musso",
+    "position": 11,
+    "points": 4,
+    "sourceId": "f1-official-1956-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1956-driver-standings-11-don-freeland",
+    "year": 1956,
+    "driverId": "don-freeland",
+    "position": 11,
+    "points": 4,
+    "sourceId": "f1-official-1956-drivers",
+    "officialTeamName": "Phillips Offenhauser"
+  },
+  {
+    "id": "1956-driver-standings-11-ron-flockhart",
+    "year": 1956,
+    "driverId": "ron-flockhart",
+    "position": 11,
+    "points": 4,
+    "sourceId": "f1-official-1956-drivers",
+    "officialTeamName": "Connaught Alta"
+  },
+  {
+    "id": "1956-driver-standings-15-johnnie-parsons",
+    "year": 1956,
+    "driverId": "johnnie-parsons",
+    "position": 15,
+    "points": 3,
+    "sourceId": "f1-official-1956-drivers",
+    "officialTeamName": "Kuzma Offenhauser"
+  },
+  {
+    "id": "1956-driver-standings-15-harry-schell",
+    "year": 1956,
+    "driverId": "harry-schell",
+    "position": 15,
+    "points": 3,
+    "sourceId": "f1-official-1956-drivers",
+    "officialTeamName": "Vanwall"
+  },
+  {
+    "id": "1956-driver-standings-15-alfonso-de-portago",
+    "year": 1956,
+    "driverId": "alfonso-de-portago",
+    "position": 15,
+    "points": 3,
+    "sourceId": "f1-official-1956-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1956-driver-standings-15-cesare-perdisa",
+    "year": 1956,
+    "driverId": "cesare-perdisa",
+    "position": 15,
+    "points": 3,
+    "sourceId": "f1-official-1956-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1956-driver-standings-19-olivier-gendebien",
+    "year": 1956,
+    "driverId": "olivier-gendebien",
+    "position": 19,
+    "points": 2,
+    "sourceId": "f1-official-1956-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1956-driver-standings-19-hermano-da-silva-ramos",
+    "year": 1956,
+    "driverId": "hermano-da-silva-ramos",
+    "position": 19,
+    "points": 2,
+    "sourceId": "f1-official-1956-drivers",
+    "officialTeamName": "Gordini"
+  },
+  {
+    "id": "1956-driver-standings-19-dick-rathmann",
+    "year": 1956,
+    "driverId": "dick-rathmann",
+    "position": 19,
+    "points": 2,
+    "sourceId": "f1-official-1956-drivers",
+    "officialTeamName": "Kurtis Kraft Offenhauser"
+  },
+  {
+    "id": "1956-driver-standings-19-luigi-villoresi",
+    "year": 1956,
+    "driverId": "luigi-villoresi",
+    "position": 19,
+    "points": 2,
+    "sourceId": "f1-official-1956-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1956-driver-standings-19-horace-gould",
+    "year": 1956,
+    "driverId": "horace-gould",
+    "position": 19,
+    "points": 2,
+    "sourceId": "f1-official-1956-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1956-driver-standings-19-louis-rosier",
+    "year": 1956,
+    "driverId": "louis-rosier",
+    "position": 19,
+    "points": 2,
+    "sourceId": "f1-official-1956-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1956-driver-standings-25-gerino-gerini",
+    "year": 1956,
+    "driverId": "gerino-gerini",
+    "position": 25,
+    "points": 1.5,
+    "sourceId": "f1-official-1956-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1956-driver-standings-25-chico-landi",
+    "year": 1956,
+    "driverId": "chico-landi",
+    "position": 25,
+    "points": 1.5,
+    "sourceId": "f1-official-1956-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1956-driver-standings-27-paul-russo",
+    "year": 1956,
+    "driverId": "paul-russo",
+    "position": 27,
+    "points": 1,
+    "sourceId": "f1-official-1956-drivers",
+    "officialTeamName": "Kurtis Kraft Novi"
+  }
+]

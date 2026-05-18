@@ -16,13 +16,38 @@ struct WidgetsScreen: View {
     @Environment(\.openDestination) private var openDestination
 
     @State private var selectedRaceId: String?
+    @State private var focusedRegionClusterId: String?
     @State private var viewport = GlobeViewport()
     @State private var presentImmersive = false
+    @State private var markerCache: [GlobeRaceMarker] = []
+    @State private var markerCacheKey: String = ""
     /// Phase 6F #13 — `.searchable` text. Empty = no filter; non-empty
     /// filters the strip and surfaces a top-of-list result panel.
     @State private var searchText: String = ""
 
     private var markers: [GlobeRaceMarker] {
+        if !markerCache.isEmpty, markerCacheKey == markerSourceKey {
+            return markerCache
+        }
+        return buildMarkers()
+    }
+
+    private var markerSourceKey: String {
+        let raceKey = store.snapshot.races
+            .map { race in
+                [
+                    race.id,
+                    String(race.round),
+                    "\(race.status)",
+                    "\(race.effectiveStatus)",
+                    race.raceStartAt?.iso8601 ?? "legacy"
+                ].joined(separator: ":")
+            }
+            .joined(separator: "|")
+        return "\(store.snapshot.season.year)#\(store.snapshot.drivers.count)#\(raceKey)"
+    }
+
+    private func buildMarkers() -> [GlobeRaceMarker] {
         GlobeRaceMarker.build(
             from: store.snapshot.races,
             repository: store.repository,
@@ -39,16 +64,32 @@ struct WidgetsScreen: View {
     }
 
     var body: some View {
-        ScrollAwareScreen(tab: .widgets) {
+        ScrollAwareScreen(
+            tab: .widgets,
+            taglineOverride: seasonRouteTagline,
+            bottomPadding: PTSpacing.safeBottom + 112
+        ) {
             VStack(spacing: PTSpacing.lg) {
                 SeasonGlobeContainer(
                     markers: markers,
                     selectedRaceId: $selectedRaceId,
                     viewport: viewport,
+                    displayMode: globeDisplayMode,
+                    regionClusters: regionClusters,
+                    onClusterFocus: focusOnRegionCluster,
+                    onMarkerSelect: selectMarkerOnCurrentViewport,
+                    onResetDisplay: resetGlobeDisplay,
                     presentImmersive: $presentImmersive
                 )
+                .background(
+                    RoundedRectangle(cornerRadius: 28, style: .continuous)
+                        .fill(PTColor.background)
+                )
+                // Keep the globe module aligned with the selected-race card.
+                // The backing must sit inside this inset, otherwise it spans
+                // the full scroll width and reads as a page section.
                 .padding(.horizontal, PTSpacing.screenEdge)
-                .accessibilityHidden(true)  // Decorative; strip carries semantics
+                .accessibilityElement(children: .contain)
 
                 if let selectedMarker {
                     SelectedRaceCard(
@@ -57,19 +98,26 @@ struct WidgetsScreen: View {
                     )
                     .padding(.horizontal, PTSpacing.screenEdge)
                     .transition(.opacity.combined(with: .move(edge: .bottom)))
+                } else if let selectedRegionCluster {
+                    SelectedRegionClusterCard(
+                        cluster: selectedRegionCluster,
+                        markers: markers.filter { selectedRegionCluster.contains($0) },
+                        onSelectMarker: { marker in
+                            selectedRaceId = marker.id
+                            focusOnRace(marker, clearRegionFocus: false)
+                        }
+                    )
+                    .padding(.horizontal, PTSpacing.screenEdge)
+                    .transition(.opacity.combined(with: .move(edge: .bottom)))
                 }
 
                 // Phase 6F #12 — Round-axis jog wheel below the card.
                 SeasonTimeSlider(
                     markers: markers,
-                    selectedRaceId: $selectedRaceId
+                    selectedRaceId: $selectedRaceId,
+                    onFocus: { marker in focusOnRace(marker) }
                 )
                 .padding(.horizontal, PTSpacing.screenEdge)
-                .onChange(of: selectedRaceId) { _, newId in
-                    guard let id = newId,
-                          let marker = markers.first(where: { $0.id == id }) else { return }
-                    focusOnRace(marker)
-                }
 
                 // Phase 6F #13 — Filtered strip via `.searchable`. When the
                 // search text matches nothing, fall back to all markers so
@@ -78,7 +126,7 @@ struct WidgetsScreen: View {
                 SeasonRaceStrip(
                     markers: filtered.isEmpty ? markers : filtered,
                     selectedRaceId: $selectedRaceId,
-                    onFocus: focusOnRace
+                    onFocus: { marker in focusOnRace(marker) }
                 )
 
                 // Visually hidden but VoiceOver-readable summary so screen
@@ -87,7 +135,14 @@ struct WidgetsScreen: View {
             }
             .animation(Motion.spring, value: selectedRaceId)
         }
-        .onAppear(perform: applyInitialSelectionIfNeeded)
+        .onAppear {
+            refreshMarkerCacheIfNeeded()
+            applyInitialSelectionIfNeeded()
+        }
+        .onChange(of: markerSourceKey) { _, _ in
+            refreshMarkerCacheIfNeeded()
+            applyInitialSelectionIfNeeded()
+        }
         .fullScreenCover(isPresented: $presentImmersive) {
             ImmersiveGlobeSheet(markers: markers, isPresented: $presentImmersive)
         }
@@ -122,6 +177,37 @@ struct WidgetsScreen: View {
         return markers.first(where: { $0.id == id })
     }
 
+    private var regionClusters: [GlobeRegionCluster] {
+        GlobeRegionCluster.semanticClusters(from: markers)
+    }
+
+    private var selectedRegionCluster: GlobeRegionCluster? {
+        guard let id = focusedRegionClusterId else { return nil }
+        return regionClusters.first(where: { $0.id == id })
+    }
+
+    private var globeDisplayMode: GlobeDisplayMode {
+        if let focusedRegionClusterId {
+            return .regionFocus(focusedRegionClusterId)
+        }
+        if let selectedRaceId {
+            return .stationFocus(selectedRaceId)
+        }
+        return .global
+    }
+
+    private var seasonRouteTagline: String {
+        let doneCount = markers.filter { $0.tier == .done }.count
+        let totalCount = markers.count
+        if let next = markers.first(where: { $0.tier == .next }) {
+            return "\(doneCount)站完赛 · 下一站\(next.countryShortLabel) · \(next.roundLabel)"
+        }
+        if let live = markers.first(where: { $0.tier == .live }) {
+            return "\(doneCount)站完赛 · 正在\(live.countryShortLabel) · \(live.roundLabel)"
+        }
+        return "\(doneCount)/\(totalCount)站完赛 · 赛季路线"
+    }
+
     private func applyInitialSelectionIfNeeded() {
         guard selectedRaceId == nil, let defaultMarker = defaultSelection else { return }
         selectedRaceId = defaultMarker.id
@@ -132,7 +218,22 @@ struct WidgetsScreen: View {
         }
     }
 
-    private func focusOnRace(_ marker: GlobeRaceMarker) {
+    private func refreshMarkerCacheIfNeeded() {
+        let key = markerSourceKey
+        guard key != markerCacheKey || markerCache.isEmpty else { return }
+        let nextMarkers = buildMarkers()
+        markerCache = nextMarkers
+        markerCacheKey = key
+        if let selectedRaceId,
+           !nextMarkers.contains(where: { $0.id == selectedRaceId }) {
+            self.selectedRaceId = nil
+        }
+    }
+
+    private func focusOnRace(_ marker: GlobeRaceMarker, clearRegionFocus: Bool = true) {
+        if clearRegionFocus {
+            focusedRegionClusterId = nil
+        }
         let target = GlobeViewport.focus(
             latitudeDegrees: marker.latitude,
             longitudeDegrees: marker.longitude
@@ -140,7 +241,35 @@ struct WidgetsScreen: View {
         withAnimation(.smooth(duration: 0.55)) {
             viewport.yaw = target.yaw
             viewport.pitch = target.pitch
+            viewport.zoom = 1
         }
+    }
+
+    private func focusOnRegionCluster(_ cluster: GlobeRegionCluster) {
+        let target = GlobeViewport.focus(
+            latitudeDegrees: cluster.centroidLatitude,
+            longitudeDegrees: cluster.centroidLongitude
+        )
+        withAnimation(.smooth(duration: 0.55)) {
+            selectedRaceId = nil
+            focusedRegionClusterId = cluster.id
+            viewport.yaw = target.yaw
+            viewport.pitch = target.pitch
+            // Keep the embedded globe fully round. The "lens" is expressed
+            // through expanded labels and leader lines, not by growing the
+            // sphere past the Canvas bounds.
+            viewport.zoom = 1
+            viewport.autoSpin = false
+        }
+    }
+
+    private func resetGlobeDisplay() {
+        focusedRegionClusterId = nil
+    }
+
+    private func selectMarkerOnCurrentViewport(_ id: String) {
+        selectedRaceId = id
+        viewport.autoSpin = false
     }
 }
 

@@ -1,0 +1,10 @@
+{
+  "year": 2000,
+  "name": "2000 Formula 1 Season",
+  "currentRound": 17,
+  "completedRounds": 17,
+  "totalRounds": 17,
+  "phase": "completed",
+  "sourceId": "f1-official-2000-races",
+  "notes": "Round count is based on Formula1.com race-results rows, not the full future schedule for an in-progress season."
+}

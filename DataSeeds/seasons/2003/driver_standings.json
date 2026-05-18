@@ -1,0 +1,218 @@
+[
+  {
+    "id": "2003-driver-standings-1",
+    "year": 2003,
+    "driverId": "michael-schumacher",
+    "position": 1,
+    "points": 93,
+    "sourceId": "f1-official-2003-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2003-driver-standings-2",
+    "year": 2003,
+    "driverId": "kimi-r-ikk-nen",
+    "position": 2,
+    "points": 91,
+    "sourceId": "f1-official-2003-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2003-driver-standings-3",
+    "year": 2003,
+    "driverId": "juan-pablo-montoya",
+    "position": 3,
+    "points": 82,
+    "sourceId": "f1-official-2003-drivers",
+    "officialTeamName": "Williams BMW"
+  },
+  {
+    "id": "2003-driver-standings-4",
+    "year": 2003,
+    "driverId": "rubens-barrichello",
+    "position": 4,
+    "points": 65,
+    "sourceId": "f1-official-2003-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2003-driver-standings-5",
+    "year": 2003,
+    "driverId": "ralf-schumacher",
+    "position": 5,
+    "points": 58,
+    "sourceId": "f1-official-2003-drivers",
+    "officialTeamName": "Williams BMW"
+  },
+  {
+    "id": "2003-driver-standings-6",
+    "year": 2003,
+    "driverId": "fernando-alonso",
+    "position": 6,
+    "points": 55,
+    "sourceId": "f1-official-2003-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2003-driver-standings-7",
+    "year": 2003,
+    "driverId": "david-coulthard",
+    "position": 7,
+    "points": 51,
+    "sourceId": "f1-official-2003-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2003-driver-standings-8",
+    "year": 2003,
+    "driverId": "jarno-trulli",
+    "position": 8,
+    "points": 33,
+    "sourceId": "f1-official-2003-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2003-driver-standings-9",
+    "year": 2003,
+    "driverId": "jenson-button",
+    "position": 9,
+    "points": 17,
+    "sourceId": "f1-official-2003-drivers",
+    "officialTeamName": "BAR Honda"
+  },
+  {
+    "id": "2003-driver-standings-10",
+    "year": 2003,
+    "driverId": "mark-webber",
+    "position": 10,
+    "points": 17,
+    "sourceId": "f1-official-2003-drivers",
+    "officialTeamName": "Jaguar Cosworth"
+  },
+  {
+    "id": "2003-driver-standings-11",
+    "year": 2003,
+    "driverId": "heinz-harald-frentzen",
+    "position": 11,
+    "points": 13,
+    "sourceId": "f1-official-2003-drivers",
+    "officialTeamName": "Sauber Petronas"
+  },
+  {
+    "id": "2003-driver-standings-12",
+    "year": 2003,
+    "driverId": "giancarlo-fisichella",
+    "position": 12,
+    "points": 12,
+    "sourceId": "f1-official-2003-drivers",
+    "officialTeamName": "Jordan Ford"
+  },
+  {
+    "id": "2003-driver-standings-13",
+    "year": 2003,
+    "driverId": "cristiano-da-matta",
+    "position": 13,
+    "points": 10,
+    "sourceId": "f1-official-2003-drivers",
+    "officialTeamName": "Toyota"
+  },
+  {
+    "id": "2003-driver-standings-14",
+    "year": 2003,
+    "driverId": "nick-heidfeld",
+    "position": 14,
+    "points": 6,
+    "sourceId": "f1-official-2003-drivers",
+    "officialTeamName": "Sauber Petronas"
+  },
+  {
+    "id": "2003-driver-standings-15",
+    "year": 2003,
+    "driverId": "olivier-panis",
+    "position": 15,
+    "points": 6,
+    "sourceId": "f1-official-2003-drivers",
+    "officialTeamName": "Toyota"
+  },
+  {
+    "id": "2003-driver-standings-16",
+    "year": 2003,
+    "driverId": "jacques-villeneuve",
+    "position": 16,
+    "points": 6,
+    "sourceId": "f1-official-2003-drivers",
+    "officialTeamName": "BAR Honda"
+  },
+  {
+    "id": "2003-driver-standings-17",
+    "year": 2003,
+    "driverId": "marc-gene",
+    "position": 17,
+    "points": 4,
+    "sourceId": "f1-official-2003-drivers",
+    "officialTeamName": "Williams BMW"
+  },
+  {
+    "id": "2003-driver-standings-18",
+    "year": 2003,
+    "driverId": "takuma-sato",
+    "position": 18,
+    "points": 3,
+    "sourceId": "f1-official-2003-drivers",
+    "officialTeamName": "BAR Honda"
+  },
+  {
+    "id": "2003-driver-standings-19",
+    "year": 2003,
+    "driverId": "ralph-firman",
+    "position": 19,
+    "points": 1,
+    "sourceId": "f1-official-2003-drivers",
+    "officialTeamName": "Jordan Ford"
+  },
+  {
+    "id": "2003-driver-standings-20",
+    "year": 2003,
+    "driverId": "justin-wilson",
+    "position": 20,
+    "points": 1,
+    "sourceId": "f1-official-2003-drivers",
+    "officialTeamName": "Jaguar Cosworth"
+  },
+  {
+    "id": "2003-driver-standings-21",
+    "year": 2003,
+    "driverId": "antonio-pizzonia",
+    "position": 21,
+    "points": 0,
+    "sourceId": "f1-official-2003-drivers",
+    "officialTeamName": "Jaguar Cosworth"
+  },
+  {
+    "id": "2003-driver-standings-22",
+    "year": 2003,
+    "driverId": "jos-verstappen",
+    "position": 22,
+    "points": 0,
+    "sourceId": "f1-official-2003-drivers",
+    "officialTeamName": "Minardi Cosworth"
+  },
+  {
+    "id": "2003-driver-standings-23",
+    "year": 2003,
+    "driverId": "nicolas-kiesa",
+    "position": 23,
+    "points": 0,
+    "sourceId": "f1-official-2003-drivers",
+    "officialTeamName": "Minardi Cosworth"
+  },
+  {
+    "id": "2003-driver-standings-24",
+    "year": 2003,
+    "driverId": "zsolt-baumgartner",
+    "position": 24,
+    "points": 0,
+    "sourceId": "f1-official-2003-drivers",
+    "officialTeamName": "Jordan Ford"
+  }
+]

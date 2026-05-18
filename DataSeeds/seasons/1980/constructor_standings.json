@@ -1,0 +1,101 @@
+[
+  {
+    "id": "1980-constructor-standings-1-williams",
+    "year": 1980,
+    "teamId": "williams",
+    "position": 1,
+    "points": 120,
+    "sourceId": "f1-official-1980-constructors",
+    "officialTeamName": "Williams Ford"
+  },
+  {
+    "id": "1980-constructor-standings-2-ligier-ford",
+    "year": 1980,
+    "teamId": "ligier-ford",
+    "position": 2,
+    "points": 66,
+    "sourceId": "f1-official-1980-constructors",
+    "officialTeamName": "Ligier Ford"
+  },
+  {
+    "id": "1980-constructor-standings-3-brabham-ford",
+    "year": 1980,
+    "teamId": "brabham-ford",
+    "position": 3,
+    "points": 55,
+    "sourceId": "f1-official-1980-constructors",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1980-constructor-standings-4-renault",
+    "year": 1980,
+    "teamId": "renault",
+    "position": 4,
+    "points": 38,
+    "sourceId": "f1-official-1980-constructors",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "1980-constructor-standings-5-lotus-ford",
+    "year": 1980,
+    "teamId": "lotus-ford",
+    "position": 5,
+    "points": 14,
+    "sourceId": "f1-official-1980-constructors",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1980-constructor-standings-6-tyrrell-ford",
+    "year": 1980,
+    "teamId": "tyrrell-ford",
+    "position": 6,
+    "points": 12,
+    "sourceId": "f1-official-1980-constructors",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1980-constructor-standings-7-arrows-ford",
+    "year": 1980,
+    "teamId": "arrows-ford",
+    "position": 7,
+    "points": 11,
+    "sourceId": "f1-official-1980-constructors",
+    "officialTeamName": "Arrows Ford"
+  },
+  {
+    "id": "1980-constructor-standings-7-fittipaldi-ford",
+    "year": 1980,
+    "teamId": "fittipaldi-ford",
+    "position": 7,
+    "points": 11,
+    "sourceId": "f1-official-1980-constructors",
+    "officialTeamName": "Fittipaldi Ford"
+  },
+  {
+    "id": "1980-constructor-standings-7-mclaren",
+    "year": 1980,
+    "teamId": "mclaren",
+    "position": 7,
+    "points": 11,
+    "sourceId": "f1-official-1980-constructors",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1980-constructor-standings-10-ferrari",
+    "year": 1980,
+    "teamId": "ferrari",
+    "position": 10,
+    "points": 8,
+    "sourceId": "f1-official-1980-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1980-constructor-standings-11-alfa-romeo",
+    "year": 1980,
+    "teamId": "alfa-romeo",
+    "position": 11,
+    "points": 4,
+    "sourceId": "f1-official-1980-constructors",
+    "officialTeamName": "Alfa Romeo"
+  }
+]

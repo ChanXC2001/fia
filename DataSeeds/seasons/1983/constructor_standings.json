@@ -1,0 +1,119 @@
+[
+  {
+    "id": "1983-constructor-standings-1-ferrari",
+    "year": 1983,
+    "teamId": "ferrari",
+    "position": 1,
+    "points": 89,
+    "sourceId": "f1-official-1983-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1983-constructor-standings-2-renault",
+    "year": 1983,
+    "teamId": "renault",
+    "position": 2,
+    "points": 79,
+    "sourceId": "f1-official-1983-constructors",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "1983-constructor-standings-3-brabham-bmw",
+    "year": 1983,
+    "teamId": "brabham-bmw",
+    "position": 3,
+    "points": 72,
+    "sourceId": "f1-official-1983-constructors",
+    "officialTeamName": "Brabham BMW"
+  },
+  {
+    "id": "1983-constructor-standings-4-williams",
+    "year": 1983,
+    "teamId": "williams",
+    "position": 4,
+    "points": 36,
+    "sourceId": "f1-official-1983-constructors",
+    "officialTeamName": "Williams Ford"
+  },
+  {
+    "id": "1983-constructor-standings-5-mclaren",
+    "year": 1983,
+    "teamId": "mclaren",
+    "position": 5,
+    "points": 34,
+    "sourceId": "f1-official-1983-constructors",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1983-constructor-standings-6-alfa-romeo",
+    "year": 1983,
+    "teamId": "alfa-romeo",
+    "position": 6,
+    "points": 18,
+    "sourceId": "f1-official-1983-constructors",
+    "officialTeamName": "Alfa Romeo"
+  },
+  {
+    "id": "1983-constructor-standings-7-tyrrell-ford",
+    "year": 1983,
+    "teamId": "tyrrell-ford",
+    "position": 7,
+    "points": 12,
+    "sourceId": "f1-official-1983-constructors",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1983-constructor-standings-8-lotus",
+    "year": 1983,
+    "teamId": "lotus",
+    "position": 8,
+    "points": 11,
+    "sourceId": "f1-official-1983-constructors",
+    "officialTeamName": "Lotus Renault"
+  },
+  {
+    "id": "1983-constructor-standings-9-toleman-hart",
+    "year": 1983,
+    "teamId": "toleman-hart",
+    "position": 9,
+    "points": 10,
+    "sourceId": "f1-official-1983-constructors",
+    "officialTeamName": "Toleman Hart"
+  },
+  {
+    "id": "1983-constructor-standings-10-arrows-ford",
+    "year": 1983,
+    "teamId": "arrows-ford",
+    "position": 10,
+    "points": 4,
+    "sourceId": "f1-official-1983-constructors",
+    "officialTeamName": "Arrows Ford"
+  },
+  {
+    "id": "1983-constructor-standings-11-williams",
+    "year": 1983,
+    "teamId": "williams",
+    "position": 11,
+    "points": 2,
+    "sourceId": "f1-official-1983-constructors",
+    "officialTeamName": "Williams Honda"
+  },
+  {
+    "id": "1983-constructor-standings-12-theodore-ford",
+    "year": 1983,
+    "teamId": "theodore-ford",
+    "position": 12,
+    "points": 1,
+    "sourceId": "f1-official-1983-constructors",
+    "officialTeamName": "Theodore Ford"
+  },
+  {
+    "id": "1983-constructor-standings-13-lotus-ford",
+    "year": 1983,
+    "teamId": "lotus-ford",
+    "position": 13,
+    "points": 1,
+    "sourceId": "f1-official-1983-constructors",
+    "officialTeamName": "Lotus Ford"
+  }
+]

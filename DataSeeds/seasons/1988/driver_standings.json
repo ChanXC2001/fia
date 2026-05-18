@@ -1,0 +1,155 @@
+[
+  {
+    "id": "1988-driver-standings-1-ayrton-senna",
+    "year": 1988,
+    "driverId": "ayrton-senna",
+    "position": 1,
+    "points": 90,
+    "sourceId": "f1-official-1988-drivers",
+    "officialTeamName": "McLaren Honda"
+  },
+  {
+    "id": "1988-driver-standings-2-alain-prost",
+    "year": 1988,
+    "driverId": "alain-prost",
+    "position": 2,
+    "points": 87,
+    "sourceId": "f1-official-1988-drivers",
+    "officialTeamName": "McLaren Honda"
+  },
+  {
+    "id": "1988-driver-standings-3-gerhard-berger",
+    "year": 1988,
+    "driverId": "gerhard-berger",
+    "position": 3,
+    "points": 41,
+    "sourceId": "f1-official-1988-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1988-driver-standings-4-thierry-boutsen",
+    "year": 1988,
+    "driverId": "thierry-boutsen",
+    "position": 4,
+    "points": 27,
+    "sourceId": "f1-official-1988-drivers",
+    "officialTeamName": "Benetton Ford"
+  },
+  {
+    "id": "1988-driver-standings-5-michele-alboreto",
+    "year": 1988,
+    "driverId": "michele-alboreto",
+    "position": 5,
+    "points": 24,
+    "sourceId": "f1-official-1988-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1988-driver-standings-6-nelson-piquet",
+    "year": 1988,
+    "driverId": "nelson-piquet",
+    "position": 6,
+    "points": 22,
+    "sourceId": "f1-official-1988-drivers",
+    "officialTeamName": "Lotus Honda"
+  },
+  {
+    "id": "1988-driver-standings-7-ivan-capelli",
+    "year": 1988,
+    "driverId": "ivan-capelli",
+    "position": 7,
+    "points": 17,
+    "sourceId": "f1-official-1988-drivers",
+    "officialTeamName": "March Judd"
+  },
+  {
+    "id": "1988-driver-standings-8-derek-warwick",
+    "year": 1988,
+    "driverId": "derek-warwick",
+    "position": 8,
+    "points": 17,
+    "sourceId": "f1-official-1988-drivers",
+    "officialTeamName": "Arrows Megatron"
+  },
+  {
+    "id": "1988-driver-standings-9-nigel-mansell",
+    "year": 1988,
+    "driverId": "nigel-mansell",
+    "position": 9,
+    "points": 12,
+    "sourceId": "f1-official-1988-drivers",
+    "officialTeamName": "Williams Judd"
+  },
+  {
+    "id": "1988-driver-standings-10-alessandro-nannini",
+    "year": 1988,
+    "driverId": "alessandro-nannini",
+    "position": 10,
+    "points": 12,
+    "sourceId": "f1-official-1988-drivers",
+    "officialTeamName": "Benetton Ford"
+  },
+  {
+    "id": "1988-driver-standings-11-riccardo-patrese",
+    "year": 1988,
+    "driverId": "riccardo-patrese",
+    "position": 11,
+    "points": 8,
+    "sourceId": "f1-official-1988-drivers",
+    "officialTeamName": "Williams Judd"
+  },
+  {
+    "id": "1988-driver-standings-12-eddie-cheever",
+    "year": 1988,
+    "driverId": "eddie-cheever",
+    "position": 12,
+    "points": 6,
+    "sourceId": "f1-official-1988-drivers",
+    "officialTeamName": "Arrows Megatron"
+  },
+  {
+    "id": "1988-driver-standings-13-mauricio-gugelmin",
+    "year": 1988,
+    "driverId": "mauricio-gugelmin",
+    "position": 13,
+    "points": 5,
+    "sourceId": "f1-official-1988-drivers",
+    "officialTeamName": "March Judd"
+  },
+  {
+    "id": "1988-driver-standings-14-jonathan-palmer",
+    "year": 1988,
+    "driverId": "jonathan-palmer",
+    "position": 14,
+    "points": 5,
+    "sourceId": "f1-official-1988-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1988-driver-standings-15-andrea-de-cesaris",
+    "year": 1988,
+    "driverId": "andrea-de-cesaris",
+    "position": 15,
+    "points": 3,
+    "sourceId": "f1-official-1988-drivers",
+    "officialTeamName": "Rial Ford"
+  },
+  {
+    "id": "1988-driver-standings-16-pierluigi-martini",
+    "year": 1988,
+    "driverId": "pierluigi-martini",
+    "position": 16,
+    "points": 1,
+    "sourceId": "f1-official-1988-drivers",
+    "officialTeamName": "Minardi Ford"
+  },
+  {
+    "id": "1988-driver-standings-17-satoru-nakajima",
+    "year": 1988,
+    "driverId": "satoru-nakajima",
+    "position": 17,
+    "points": 1,
+    "sourceId": "f1-official-1988-drivers",
+    "officialTeamName": "Lotus Honda"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "2007-constructor-standings-1",
+    "year": 2007,
+    "teamId": "ferrari",
+    "position": 1,
+    "points": 204,
+    "sourceId": "f1-official-2007-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2007-constructor-standings-2",
+    "year": 2007,
+    "teamId": "sauber",
+    "position": 2,
+    "points": 101,
+    "sourceId": "f1-official-2007-constructors",
+    "officialTeamName": "Sauber BMW"
+  },
+  {
+    "id": "2007-constructor-standings-3",
+    "year": 2007,
+    "teamId": "renault",
+    "position": 3,
+    "points": 51,
+    "sourceId": "f1-official-2007-constructors",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2007-constructor-standings-4",
+    "year": 2007,
+    "teamId": "williams",
+    "position": 4,
+    "points": 33,
+    "sourceId": "f1-official-2007-constructors",
+    "officialTeamName": "Williams Toyota"
+  },
+  {
+    "id": "2007-constructor-standings-5",
+    "year": 2007,
+    "teamId": "red-bull",
+    "position": 5,
+    "points": 24,
+    "sourceId": "f1-official-2007-constructors",
+    "officialTeamName": "Red Bull Renault"
+  },
+  {
+    "id": "2007-constructor-standings-6",
+    "year": 2007,
+    "teamId": "toyota",
+    "position": 6,
+    "points": 13,
+    "sourceId": "f1-official-2007-constructors",
+    "officialTeamName": "Toyota"
+  },
+  {
+    "id": "2007-constructor-standings-7",
+    "year": 2007,
+    "teamId": "str",
+    "position": 7,
+    "points": 8,
+    "sourceId": "f1-official-2007-constructors",
+    "officialTeamName": "STR Ferrari"
+  },
+  {
+    "id": "2007-constructor-standings-8",
+    "year": 2007,
+    "teamId": "honda",
+    "position": 8,
+    "points": 6,
+    "sourceId": "f1-official-2007-constructors",
+    "officialTeamName": "Honda"
+  },
+  {
+    "id": "2007-constructor-standings-9",
+    "year": 2007,
+    "teamId": "super-aguri",
+    "position": 9,
+    "points": 4,
+    "sourceId": "f1-official-2007-constructors",
+    "officialTeamName": "Super Aguri Honda"
+  },
+  {
+    "id": "2007-constructor-standings-10",
+    "year": 2007,
+    "teamId": "spyker",
+    "position": 10,
+    "points": 1,
+    "sourceId": "f1-official-2007-constructors",
+    "officialTeamName": "Spyker Ferrari"
+  }
+]

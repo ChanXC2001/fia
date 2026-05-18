@@ -1,0 +1,119 @@
+[
+  {
+    "id": "1976-constructor-standings-1-ferrari",
+    "year": 1976,
+    "teamId": "ferrari",
+    "position": 1,
+    "points": 83,
+    "sourceId": "f1-official-1976-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1976-constructor-standings-2-mclaren",
+    "year": 1976,
+    "teamId": "mclaren",
+    "position": 2,
+    "points": 74,
+    "sourceId": "f1-official-1976-constructors",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1976-constructor-standings-3-tyrrell-ford",
+    "year": 1976,
+    "teamId": "tyrrell-ford",
+    "position": 3,
+    "points": 71,
+    "sourceId": "f1-official-1976-constructors",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1976-constructor-standings-4-lotus-ford",
+    "year": 1976,
+    "teamId": "lotus-ford",
+    "position": 4,
+    "points": 29,
+    "sourceId": "f1-official-1976-constructors",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1976-constructor-standings-5-penske-ford",
+    "year": 1976,
+    "teamId": "penske-ford",
+    "position": 5,
+    "points": 20,
+    "sourceId": "f1-official-1976-constructors",
+    "officialTeamName": "Penske Ford"
+  },
+  {
+    "id": "1976-constructor-standings-5-ligier-matra",
+    "year": 1976,
+    "teamId": "ligier-matra",
+    "position": 5,
+    "points": 20,
+    "sourceId": "f1-official-1976-constructors",
+    "officialTeamName": "Ligier Matra"
+  },
+  {
+    "id": "1976-constructor-standings-7-march-ford",
+    "year": 1976,
+    "teamId": "march-ford",
+    "position": 7,
+    "points": 19,
+    "sourceId": "f1-official-1976-constructors",
+    "officialTeamName": "March Ford"
+  },
+  {
+    "id": "1976-constructor-standings-8-shadow-ford",
+    "year": 1976,
+    "teamId": "shadow-ford",
+    "position": 8,
+    "points": 10,
+    "sourceId": "f1-official-1976-constructors",
+    "officialTeamName": "Shadow Ford"
+  },
+  {
+    "id": "1976-constructor-standings-9-brabham-alfa-romeo",
+    "year": 1976,
+    "teamId": "brabham-alfa-romeo",
+    "position": 9,
+    "points": 9,
+    "sourceId": "f1-official-1976-constructors",
+    "officialTeamName": "Brabham Alfa Romeo"
+  },
+  {
+    "id": "1976-constructor-standings-10-surtees-ford",
+    "year": 1976,
+    "teamId": "surtees-ford",
+    "position": 10,
+    "points": 7,
+    "sourceId": "f1-official-1976-constructors",
+    "officialTeamName": "Surtees Ford"
+  },
+  {
+    "id": "1976-constructor-standings-11-fittipaldi-ford",
+    "year": 1976,
+    "teamId": "fittipaldi-ford",
+    "position": 11,
+    "points": 3,
+    "sourceId": "f1-official-1976-constructors",
+    "officialTeamName": "Fittipaldi Ford"
+  },
+  {
+    "id": "1976-constructor-standings-12-ensign-ford",
+    "year": 1976,
+    "teamId": "ensign-ford",
+    "position": 12,
+    "points": 2,
+    "sourceId": "f1-official-1976-constructors",
+    "officialTeamName": "Ensign Ford"
+  },
+  {
+    "id": "1976-constructor-standings-13-parnelli-ford",
+    "year": 1976,
+    "teamId": "parnelli-ford",
+    "position": 13,
+    "points": 1,
+    "sourceId": "f1-official-1976-constructors",
+    "officialTeamName": "Parnelli Ford"
+  }
+]

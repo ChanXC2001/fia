@@ -1,0 +1,200 @@
+[
+  {
+    "id": "1952-driver-standings-1-alberto-ascari",
+    "year": 1952,
+    "driverId": "alberto-ascari",
+    "position": 1,
+    "points": 36,
+    "sourceId": "f1-official-1952-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1952-driver-standings-2-nino-farina",
+    "year": 1952,
+    "driverId": "nino-farina",
+    "position": 2,
+    "points": 24,
+    "sourceId": "f1-official-1952-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1952-driver-standings-3-piero-taruffi",
+    "year": 1952,
+    "driverId": "piero-taruffi",
+    "position": 3,
+    "points": 22,
+    "sourceId": "f1-official-1952-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1952-driver-standings-4-rudi-fischer",
+    "year": 1952,
+    "driverId": "rudi-fischer",
+    "position": 4,
+    "points": 10,
+    "sourceId": "f1-official-1952-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1952-driver-standings-4-mike-hawthorn",
+    "year": 1952,
+    "driverId": "mike-hawthorn",
+    "position": 4,
+    "points": 10,
+    "sourceId": "f1-official-1952-drivers",
+    "officialTeamName": "Cooper Bristol"
+  },
+  {
+    "id": "1952-driver-standings-6-robert-manzon",
+    "year": 1952,
+    "driverId": "robert-manzon",
+    "position": 6,
+    "points": 9,
+    "sourceId": "f1-official-1952-drivers",
+    "officialTeamName": "Gordini"
+  },
+  {
+    "id": "1952-driver-standings-7-troy-ruttman",
+    "year": 1952,
+    "driverId": "troy-ruttman",
+    "position": 7,
+    "points": 8,
+    "sourceId": "f1-official-1952-drivers",
+    "officialTeamName": "Kuzma Offenhauser"
+  },
+  {
+    "id": "1952-driver-standings-7-luigi-villoresi",
+    "year": 1952,
+    "driverId": "luigi-villoresi",
+    "position": 7,
+    "points": 8,
+    "sourceId": "f1-official-1952-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1952-driver-standings-9-jose-froilan-gonzalez",
+    "year": 1952,
+    "driverId": "jose-froilan-gonzalez",
+    "position": 9,
+    "points": 6.5,
+    "sourceId": "f1-official-1952-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1952-driver-standings-10-jim-rathmann",
+    "year": 1952,
+    "driverId": "jim-rathmann",
+    "position": 10,
+    "points": 6,
+    "sourceId": "f1-official-1952-drivers",
+    "officialTeamName": "Kurtis Kraft Offenhauser"
+  },
+  {
+    "id": "1952-driver-standings-10-jean-behra",
+    "year": 1952,
+    "driverId": "jean-behra",
+    "position": 10,
+    "points": 6,
+    "sourceId": "f1-official-1952-drivers",
+    "officialTeamName": "Gordini"
+  },
+  {
+    "id": "1952-driver-standings-12-sam-hanks",
+    "year": 1952,
+    "driverId": "sam-hanks",
+    "position": 12,
+    "points": 4,
+    "sourceId": "f1-official-1952-drivers",
+    "officialTeamName": "Kurtis Kraft Offenhauser"
+  },
+  {
+    "id": "1952-driver-standings-13-ken-wharton",
+    "year": 1952,
+    "driverId": "ken-wharton",
+    "position": 13,
+    "points": 3,
+    "sourceId": "f1-official-1952-drivers",
+    "officialTeamName": ""
+  },
+  {
+    "id": "1952-driver-standings-13-duane-carter",
+    "year": 1952,
+    "driverId": "duane-carter",
+    "position": 13,
+    "points": 3,
+    "sourceId": "f1-official-1952-drivers",
+    "officialTeamName": "Lesovsky Offenhauser"
+  },
+  {
+    "id": "1952-driver-standings-13-dennis-poore",
+    "year": 1952,
+    "driverId": "dennis-poore",
+    "position": 13,
+    "points": 3,
+    "sourceId": "f1-official-1952-drivers",
+    "officialTeamName": "Connaught Lea Francis"
+  },
+  {
+    "id": "1952-driver-standings-16-alan-brown",
+    "year": 1952,
+    "driverId": "alan-brown",
+    "position": 16,
+    "points": 2,
+    "sourceId": "f1-official-1952-drivers",
+    "officialTeamName": "Cooper Bristol"
+  },
+  {
+    "id": "1952-driver-standings-16-art-cross",
+    "year": 1952,
+    "driverId": "art-cross",
+    "position": 16,
+    "points": 2,
+    "sourceId": "f1-official-1952-drivers",
+    "officialTeamName": "Kurtis Kraft Offenhauser"
+  },
+  {
+    "id": "1952-driver-standings-16-paul-frere",
+    "year": 1952,
+    "driverId": "paul-frere",
+    "position": 16,
+    "points": 2,
+    "sourceId": "f1-official-1952-drivers",
+    "officialTeamName": "Simca-Gordini"
+  },
+  {
+    "id": "1952-driver-standings-16-maurice-trintignant",
+    "year": 1952,
+    "driverId": "maurice-trintignant",
+    "position": 16,
+    "points": 2,
+    "sourceId": "f1-official-1952-drivers",
+    "officialTeamName": "Gordini"
+  },
+  {
+    "id": "1952-driver-standings-16-eric-thompson",
+    "year": 1952,
+    "driverId": "eric-thompson",
+    "position": 16,
+    "points": 2,
+    "sourceId": "f1-official-1952-drivers",
+    "officialTeamName": "Connaught Lea Francis"
+  },
+  {
+    "id": "1952-driver-standings-16-felice-bonetto",
+    "year": 1952,
+    "driverId": "felice-bonetto",
+    "position": 16,
+    "points": 2,
+    "sourceId": "f1-official-1952-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1952-driver-standings-22-bill-vukovich",
+    "year": 1952,
+    "driverId": "bill-vukovich",
+    "position": 22,
+    "points": 1,
+    "sourceId": "f1-official-1952-drivers",
+    "officialTeamName": "Kurtis Kraft Offenhauser"
+  }
+]

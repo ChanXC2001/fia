@@ -1,0 +1,245 @@
+[
+  {
+    "id": "1960-driver-standings-1-jack-brabham",
+    "year": 1960,
+    "driverId": "jack-brabham",
+    "position": 1,
+    "points": 43,
+    "sourceId": "f1-official-1960-drivers",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1960-driver-standings-2-bruce-mclaren",
+    "year": 1960,
+    "driverId": "bruce-mclaren",
+    "position": 2,
+    "points": 34,
+    "sourceId": "f1-official-1960-drivers",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1960-driver-standings-3-stirling-moss",
+    "year": 1960,
+    "driverId": "stirling-moss",
+    "position": 3,
+    "points": 19,
+    "sourceId": "f1-official-1960-drivers",
+    "officialTeamName": "Lotus Climax"
+  },
+  {
+    "id": "1960-driver-standings-4-innes-ireland",
+    "year": 1960,
+    "driverId": "innes-ireland",
+    "position": 4,
+    "points": 18,
+    "sourceId": "f1-official-1960-drivers",
+    "officialTeamName": "Lotus Climax"
+  },
+  {
+    "id": "1960-driver-standings-5-phil-hill",
+    "year": 1960,
+    "driverId": "phil-hill",
+    "position": 5,
+    "points": 16,
+    "sourceId": "f1-official-1960-drivers",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1960-driver-standings-6-olivier-gendebien",
+    "year": 1960,
+    "driverId": "olivier-gendebien",
+    "position": 6,
+    "points": 10,
+    "sourceId": "f1-official-1960-drivers",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1960-driver-standings-6-wolfgang-von-trips",
+    "year": 1960,
+    "driverId": "wolfgang-von-trips",
+    "position": 6,
+    "points": 10,
+    "sourceId": "f1-official-1960-drivers",
+    "officialTeamName": "Cooper Maserati"
+  },
+  {
+    "id": "1960-driver-standings-8-jim-rathmann",
+    "year": 1960,
+    "driverId": "jim-rathmann",
+    "position": 8,
+    "points": 8,
+    "sourceId": "f1-official-1960-drivers",
+    "officialTeamName": "Watson Offenhauser"
+  },
+  {
+    "id": "1960-driver-standings-8-richie-ginther",
+    "year": 1960,
+    "driverId": "richie-ginther",
+    "position": 8,
+    "points": 8,
+    "sourceId": "f1-official-1960-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1960-driver-standings-8-jim-clark",
+    "year": 1960,
+    "driverId": "jim-clark",
+    "position": 8,
+    "points": 8,
+    "sourceId": "f1-official-1960-drivers",
+    "officialTeamName": "Lotus Climax"
+  },
+  {
+    "id": "1960-driver-standings-11-tony-brooks",
+    "year": 1960,
+    "driverId": "tony-brooks",
+    "position": 11,
+    "points": 7,
+    "sourceId": "f1-official-1960-drivers",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1960-driver-standings-12-cliff-allison",
+    "year": 1960,
+    "driverId": "cliff-allison",
+    "position": 12,
+    "points": 6,
+    "sourceId": "f1-official-1960-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1960-driver-standings-12-rodger-ward",
+    "year": 1960,
+    "driverId": "rodger-ward",
+    "position": 12,
+    "points": 6,
+    "sourceId": "f1-official-1960-drivers",
+    "officialTeamName": "Watson Offenhauser"
+  },
+  {
+    "id": "1960-driver-standings-12-john-surtees",
+    "year": 1960,
+    "driverId": "john-surtees",
+    "position": 12,
+    "points": 6,
+    "sourceId": "f1-official-1960-drivers",
+    "officialTeamName": "Lotus Climax"
+  },
+  {
+    "id": "1960-driver-standings-15-paul-goldsmith",
+    "year": 1960,
+    "driverId": "paul-goldsmith",
+    "position": 15,
+    "points": 4,
+    "sourceId": "f1-official-1960-drivers",
+    "officialTeamName": "Epperly Offenhauser"
+  },
+  {
+    "id": "1960-driver-standings-15-graham-hill",
+    "year": 1960,
+    "driverId": "graham-hill",
+    "position": 15,
+    "points": 4,
+    "sourceId": "f1-official-1960-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1960-driver-standings-15-willy-mairesse",
+    "year": 1960,
+    "driverId": "willy-mairesse",
+    "position": 15,
+    "points": 4,
+    "sourceId": "f1-official-1960-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1960-driver-standings-15-jo-bonnier",
+    "year": 1960,
+    "driverId": "jo-bonnier",
+    "position": 15,
+    "points": 4,
+    "sourceId": "f1-official-1960-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1960-driver-standings-19-carlos-menditeguy",
+    "year": 1960,
+    "driverId": "carlos-menditeguy",
+    "position": 19,
+    "points": 3,
+    "sourceId": "f1-official-1960-drivers",
+    "officialTeamName": "Cooper Maserati"
+  },
+  {
+    "id": "1960-driver-standings-19-don-branson",
+    "year": 1960,
+    "driverId": "don-branson",
+    "position": 19,
+    "points": 3,
+    "sourceId": "f1-official-1960-drivers",
+    "officialTeamName": "Phillips Offenhauser"
+  },
+  {
+    "id": "1960-driver-standings-19-henry-taylor",
+    "year": 1960,
+    "driverId": "henry-taylor",
+    "position": 19,
+    "points": 3,
+    "sourceId": "f1-official-1960-drivers",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1960-driver-standings-19-giulio-cabianca",
+    "year": 1960,
+    "driverId": "giulio-cabianca",
+    "position": 19,
+    "points": 3,
+    "sourceId": "f1-official-1960-drivers",
+    "officialTeamName": "Cooper Castellotti"
+  },
+  {
+    "id": "1960-driver-standings-23-johnny-thomson",
+    "year": 1960,
+    "driverId": "johnny-thomson",
+    "position": 23,
+    "points": 2,
+    "sourceId": "f1-official-1960-drivers",
+    "officialTeamName": "Lesovsky Offenhauser"
+  },
+  {
+    "id": "1960-driver-standings-24-eddie-johnson",
+    "year": 1960,
+    "driverId": "eddie-johnson",
+    "position": 24,
+    "points": 1,
+    "sourceId": "f1-official-1960-drivers",
+    "officialTeamName": "Trevis Offenhauser"
+  },
+  {
+    "id": "1960-driver-standings-24-lucien-bianchi",
+    "year": 1960,
+    "driverId": "lucien-bianchi",
+    "position": 24,
+    "points": 1,
+    "sourceId": "f1-official-1960-drivers",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1960-driver-standings-24-ron-flockhart",
+    "year": 1960,
+    "driverId": "ron-flockhart",
+    "position": 24,
+    "points": 1,
+    "sourceId": "f1-official-1960-drivers",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1960-driver-standings-24-hans-herrmann",
+    "year": 1960,
+    "driverId": "hans-herrmann",
+    "position": 24,
+    "points": 1,
+    "sourceId": "f1-official-1960-drivers",
+    "officialTeamName": "Porsche"
+  }
+]

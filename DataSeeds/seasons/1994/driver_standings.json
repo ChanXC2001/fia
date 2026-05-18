@@ -1,0 +1,227 @@
+[
+  {
+    "id": "1994-driver-standings-1-michael-schumacher",
+    "year": 1994,
+    "driverId": "michael-schumacher",
+    "position": 1,
+    "points": 92,
+    "sourceId": "f1-official-1994-drivers",
+    "officialTeamName": "Benetton Ford"
+  },
+  {
+    "id": "1994-driver-standings-2-damon-hill",
+    "year": 1994,
+    "driverId": "damon-hill",
+    "position": 2,
+    "points": 91,
+    "sourceId": "f1-official-1994-drivers",
+    "officialTeamName": "Williams Renault"
+  },
+  {
+    "id": "1994-driver-standings-3-gerhard-berger",
+    "year": 1994,
+    "driverId": "gerhard-berger",
+    "position": 3,
+    "points": 41,
+    "sourceId": "f1-official-1994-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1994-driver-standings-4-mika-hakkinen",
+    "year": 1994,
+    "driverId": "mika-hakkinen",
+    "position": 4,
+    "points": 26,
+    "sourceId": "f1-official-1994-drivers",
+    "officialTeamName": "McLaren Peugeot"
+  },
+  {
+    "id": "1994-driver-standings-5-jean-alesi",
+    "year": 1994,
+    "driverId": "jean-alesi",
+    "position": 5,
+    "points": 24,
+    "sourceId": "f1-official-1994-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1994-driver-standings-6-rubens-barrichello",
+    "year": 1994,
+    "driverId": "rubens-barrichello",
+    "position": 6,
+    "points": 19,
+    "sourceId": "f1-official-1994-drivers",
+    "officialTeamName": "Jordan Hart"
+  },
+  {
+    "id": "1994-driver-standings-7-martin-brundle",
+    "year": 1994,
+    "driverId": "martin-brundle",
+    "position": 7,
+    "points": 16,
+    "sourceId": "f1-official-1994-drivers",
+    "officialTeamName": "McLaren Peugeot"
+  },
+  {
+    "id": "1994-driver-standings-8-david-coulthard",
+    "year": 1994,
+    "driverId": "david-coulthard",
+    "position": 8,
+    "points": 14,
+    "sourceId": "f1-official-1994-drivers",
+    "officialTeamName": "Williams Renault"
+  },
+  {
+    "id": "1994-driver-standings-9-nigel-mansell",
+    "year": 1994,
+    "driverId": "nigel-mansell",
+    "position": 9,
+    "points": 13,
+    "sourceId": "f1-official-1994-drivers",
+    "officialTeamName": "Williams Renault"
+  },
+  {
+    "id": "1994-driver-standings-10-jos-verstappen",
+    "year": 1994,
+    "driverId": "jos-verstappen",
+    "position": 10,
+    "points": 10,
+    "sourceId": "f1-official-1994-drivers",
+    "officialTeamName": "Benetton Ford"
+  },
+  {
+    "id": "1994-driver-standings-11-olivier-panis",
+    "year": 1994,
+    "driverId": "olivier-panis",
+    "position": 11,
+    "points": 9,
+    "sourceId": "f1-official-1994-drivers",
+    "officialTeamName": "Ligier Renault"
+  },
+  {
+    "id": "1994-driver-standings-12-mark-blundell",
+    "year": 1994,
+    "driverId": "mark-blundell",
+    "position": 12,
+    "points": 8,
+    "sourceId": "f1-official-1994-drivers",
+    "officialTeamName": "Tyrrell Yamaha"
+  },
+  {
+    "id": "1994-driver-standings-13-heinz-harald-frentzen",
+    "year": 1994,
+    "driverId": "heinz-harald-frentzen",
+    "position": 13,
+    "points": 7,
+    "sourceId": "f1-official-1994-drivers",
+    "officialTeamName": "Sauber Mercedes"
+  },
+  {
+    "id": "1994-driver-standings-14-nicola-larini",
+    "year": 1994,
+    "driverId": "nicola-larini",
+    "position": 14,
+    "points": 6,
+    "sourceId": "f1-official-1994-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1994-driver-standings-15-christian-fittipaldi",
+    "year": 1994,
+    "driverId": "christian-fittipaldi",
+    "position": 15,
+    "points": 6,
+    "sourceId": "f1-official-1994-drivers",
+    "officialTeamName": "Footwork Ford"
+  },
+  {
+    "id": "1994-driver-standings-16-eddie-irvine",
+    "year": 1994,
+    "driverId": "eddie-irvine",
+    "position": 16,
+    "points": 6,
+    "sourceId": "f1-official-1994-drivers",
+    "officialTeamName": "Jordan Hart"
+  },
+  {
+    "id": "1994-driver-standings-17-ukyo-katayama",
+    "year": 1994,
+    "driverId": "ukyo-katayama",
+    "position": 17,
+    "points": 5,
+    "sourceId": "f1-official-1994-drivers",
+    "officialTeamName": "Tyrrell Yamaha"
+  },
+  {
+    "id": "1994-driver-standings-18-eric-bernard",
+    "year": 1994,
+    "driverId": "eric-bernard",
+    "position": 18,
+    "points": 4,
+    "sourceId": "f1-official-1994-drivers",
+    "officialTeamName": "Lotus Mugen Honda"
+  },
+  {
+    "id": "1994-driver-standings-19-karl-wendlinger",
+    "year": 1994,
+    "driverId": "karl-wendlinger",
+    "position": 19,
+    "points": 4,
+    "sourceId": "f1-official-1994-drivers",
+    "officialTeamName": "Sauber Mercedes"
+  },
+  {
+    "id": "1994-driver-standings-20-andrea-de-cesaris",
+    "year": 1994,
+    "driverId": "andrea-de-cesaris",
+    "position": 20,
+    "points": 4,
+    "sourceId": "f1-official-1994-drivers",
+    "officialTeamName": "Sauber Mercedes"
+  },
+  {
+    "id": "1994-driver-standings-21-pierluigi-martini",
+    "year": 1994,
+    "driverId": "pierluigi-martini",
+    "position": 21,
+    "points": 4,
+    "sourceId": "f1-official-1994-drivers",
+    "officialTeamName": "Minardi Ford"
+  },
+  {
+    "id": "1994-driver-standings-22-gianni-morbidelli",
+    "year": 1994,
+    "driverId": "gianni-morbidelli",
+    "position": 22,
+    "points": 3,
+    "sourceId": "f1-official-1994-drivers",
+    "officialTeamName": "Footwork Ford"
+  },
+  {
+    "id": "1994-driver-standings-23-erik-comas",
+    "year": 1994,
+    "driverId": "erik-comas",
+    "position": 23,
+    "points": 2,
+    "sourceId": "f1-official-1994-drivers",
+    "officialTeamName": "Larrousse Ford"
+  },
+  {
+    "id": "1994-driver-standings-24-michele-alboreto",
+    "year": 1994,
+    "driverId": "michele-alboreto",
+    "position": 24,
+    "points": 1,
+    "sourceId": "f1-official-1994-drivers",
+    "officialTeamName": "Minardi Ford"
+  },
+  {
+    "id": "1994-driver-standings-25-jyrki-jarvilehto",
+    "year": 1994,
+    "driverId": "jyrki-jarvilehto",
+    "position": 25,
+    "points": 1,
+    "sourceId": "f1-official-1994-drivers",
+    "officialTeamName": "Sauber Mercedes"
+  }
+]

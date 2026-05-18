@@ -13,6 +13,7 @@ DataSeeds/
     teams.json
     circuits.json
     data_sources.json
+    profile_enrichment_2026.json
   seasons/
     2020/
       season.json
@@ -94,8 +95,11 @@ Every seed file should be traceable.
     "nationality": "Dutch",
     "countryCode": "NL",
     "dateOfBirth": "1997-09-30",
+    "birthPlace": "Hasselt, Belgium",
     "headshotUrl": null,
+    "headshotAsset": "driver_max-verstappen_portrait",
     "profileUrl": null,
+    "wikipediaUrl": null,
     "sourceId": "manual-driver-catalog"
   }
 ]
@@ -119,13 +123,62 @@ Catalog fields should not include current points, rank, wins, podiums, or team.
     "primaryColor": "#1E41FF",
     "accentColor": "#FCD700",
     "logoUrl": null,
+    "logoAsset": "team_red-bull_logo",
     "profileUrl": null,
+    "wikipediaUrl": null,
     "sourceId": "manual-team-catalog"
   }
 ]
 ```
 
 Yearly entrant names, engine names, and principal names belong in `team_season_identities`, not here.
+
+## Profile Enrichment Overlay
+
+Current-season profile fields can be kept in an overlay file instead of editing historical catalog rows directly:
+
+```json
+{
+  "schemaVersion": 1,
+  "year": 2026,
+  "drivers": {
+    "george-russell": {
+      "dateOfBirth": "1998-02-15",
+      "birthPlace": "King's Lynn",
+      "headshotAsset": "driver_george-russell_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/george-russell",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/George_Russell_(racing_driver)"
+    }
+  },
+  "teams": {
+    "mercedes": {
+      "fullName": "Mercedes-AMG PETRONAS Formula One Team",
+      "baseLocation": "Brackley, United Kingdom",
+      "logoAsset": "team_mercedes_logo",
+      "profileUrl": "https://www.formula1.com/en/teams/mercedes",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One",
+      "seasonIdentity": {
+        "teamPrincipal": "Toto Wolff",
+        "technicalChief": "James Allison",
+        "chassisName": "W17",
+        "engineName": "Mercedes",
+        "firstTeamEntry": 1970
+      }
+    }
+  },
+  "circuits": {
+    "miami-international-autodrome": {
+      "latitude": 25.95806,
+      "longitude": -80.23889,
+      "corners": 19,
+      "trackMapAsset": "circuit_miami-international-autodrome_map",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Miami_International_Autodrome"
+    }
+  }
+}
+```
+
+The archive builder merges this file into SQLite when present. It stores asset names only; original artwork stays in the app asset catalog or bundled resources.
 
 ## Driver-Team Season Mapping
 
@@ -300,4 +353,3 @@ liveRace = mock/live cache fixture
 ```
 
 This keeps current UI stable while the data source changes underneath.
-

@@ -1,0 +1,191 @@
+[
+  {
+    "id": "1979-driver-standings-1-jody-scheckter",
+    "year": 1979,
+    "driverId": "jody-scheckter",
+    "position": 1,
+    "points": 51,
+    "sourceId": "f1-official-1979-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1979-driver-standings-2-gilles-villeneuve",
+    "year": 1979,
+    "driverId": "gilles-villeneuve",
+    "position": 2,
+    "points": 47,
+    "sourceId": "f1-official-1979-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1979-driver-standings-3-alan-jones",
+    "year": 1979,
+    "driverId": "alan-jones",
+    "position": 3,
+    "points": 40,
+    "sourceId": "f1-official-1979-drivers",
+    "officialTeamName": "Williams Ford"
+  },
+  {
+    "id": "1979-driver-standings-4-jacques-laffite",
+    "year": 1979,
+    "driverId": "jacques-laffite",
+    "position": 4,
+    "points": 36,
+    "sourceId": "f1-official-1979-drivers",
+    "officialTeamName": "Ligier Ford"
+  },
+  {
+    "id": "1979-driver-standings-5-clay-regazzoni",
+    "year": 1979,
+    "driverId": "clay-regazzoni",
+    "position": 5,
+    "points": 29,
+    "sourceId": "f1-official-1979-drivers",
+    "officialTeamName": "Williams Ford"
+  },
+  {
+    "id": "1979-driver-standings-6-patrick-depailler",
+    "year": 1979,
+    "driverId": "patrick-depailler",
+    "position": 6,
+    "points": 20,
+    "sourceId": "f1-official-1979-drivers",
+    "officialTeamName": "Ligier Ford"
+  },
+  {
+    "id": "1979-driver-standings-6-carlos-reutemann",
+    "year": 1979,
+    "driverId": "carlos-reutemann",
+    "position": 6,
+    "points": 20,
+    "sourceId": "f1-official-1979-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1979-driver-standings-8-rene-arnoux",
+    "year": 1979,
+    "driverId": "rene-arnoux",
+    "position": 8,
+    "points": 17,
+    "sourceId": "f1-official-1979-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "1979-driver-standings-9-john-watson",
+    "year": 1979,
+    "driverId": "john-watson",
+    "position": 9,
+    "points": 15,
+    "sourceId": "f1-official-1979-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1979-driver-standings-10-didier-pironi",
+    "year": 1979,
+    "driverId": "didier-pironi",
+    "position": 10,
+    "points": 14,
+    "sourceId": "f1-official-1979-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1979-driver-standings-10-jean-pierre-jarier",
+    "year": 1979,
+    "driverId": "jean-pierre-jarier",
+    "position": 10,
+    "points": 14,
+    "sourceId": "f1-official-1979-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1979-driver-standings-10-mario-andretti",
+    "year": 1979,
+    "driverId": "mario-andretti",
+    "position": 10,
+    "points": 14,
+    "sourceId": "f1-official-1979-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1979-driver-standings-13-jean-pierre-jabouille",
+    "year": 1979,
+    "driverId": "jean-pierre-jabouille",
+    "position": 13,
+    "points": 9,
+    "sourceId": "f1-official-1979-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "1979-driver-standings-14-niki-lauda",
+    "year": 1979,
+    "driverId": "niki-lauda",
+    "position": 14,
+    "points": 4,
+    "sourceId": "f1-official-1979-drivers",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1979-driver-standings-15-nelson-piquet",
+    "year": 1979,
+    "driverId": "nelson-piquet",
+    "position": 15,
+    "points": 3,
+    "sourceId": "f1-official-1979-drivers",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1979-driver-standings-15-elio-de-angelis",
+    "year": 1979,
+    "driverId": "elio-de-angelis",
+    "position": 15,
+    "points": 3,
+    "sourceId": "f1-official-1979-drivers",
+    "officialTeamName": "Shadow Ford"
+  },
+  {
+    "id": "1979-driver-standings-15-jacky-ickx",
+    "year": 1979,
+    "driverId": "jacky-ickx",
+    "position": 15,
+    "points": 3,
+    "sourceId": "f1-official-1979-drivers",
+    "officialTeamName": "Ligier Ford"
+  },
+  {
+    "id": "1979-driver-standings-15-jochen-mass",
+    "year": 1979,
+    "driverId": "jochen-mass",
+    "position": 15,
+    "points": 3,
+    "sourceId": "f1-official-1979-drivers",
+    "officialTeamName": "Arrows Ford"
+  },
+  {
+    "id": "1979-driver-standings-19-riccardo-patrese",
+    "year": 1979,
+    "driverId": "riccardo-patrese",
+    "position": 19,
+    "points": 2,
+    "sourceId": "f1-official-1979-drivers",
+    "officialTeamName": "Arrows Ford"
+  },
+  {
+    "id": "1979-driver-standings-19-hans-joachim-stuck",
+    "year": 1979,
+    "driverId": "hans-joachim-stuck",
+    "position": 19,
+    "points": 2,
+    "sourceId": "f1-official-1979-drivers",
+    "officialTeamName": "ATS Ford"
+  },
+  {
+    "id": "1979-driver-standings-21-emerson-fittipaldi",
+    "year": 1979,
+    "driverId": "emerson-fittipaldi",
+    "position": 21,
+    "points": 1,
+    "sourceId": "f1-official-1979-drivers",
+    "officialTeamName": "Fittipaldi Ford"
+  }
+]

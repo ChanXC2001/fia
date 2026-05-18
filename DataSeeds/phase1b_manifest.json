@@ -1,47 +1,311 @@
 {
-  "retrievedAt": "2026-04-28T14:58:12Z",
+  "retrievedAt": "2026-05-11T14:36:20Z",
   "years": {
-    "2020": {
-      "races": 17,
-      "raceResults": 340,
-      "qualifyingResults": 340,
+    "1950": {
+      "races": 7,
+      "raceResults": 158,
+      "qualifyingResults": 0,
       "sprintResults": 0
     },
-    "2021": {
-      "races": 22,
-      "raceResults": 439,
-      "qualifyingResults": 438,
-      "sprintResults": 60
+    "1951": {
+      "races": 8,
+      "raceResults": 176,
+      "qualifyingResults": 0,
+      "sprintResults": 0
     },
-    "2022": {
-      "races": 22,
-      "raceResults": 439,
-      "qualifyingResults": 439,
-      "sprintResults": 60
+    "1952": {
+      "races": 8,
+      "raceResults": 203,
+      "qualifyingResults": 0,
+      "sprintResults": 0
     },
-    "2023": {
-      "races": 22,
-      "raceResults": 439,
-      "qualifyingResults": 440,
-      "sprintResults": 119
+    "1953": {
+      "races": 9,
+      "raceResults": 247,
+      "qualifyingResults": 0,
+      "sprintResults": 0
     },
-    "2024": {
-      "races": 24,
-      "raceResults": 479,
-      "qualifyingResults": 478,
-      "sprintResults": 120
+    "1954": {
+      "races": 9,
+      "raceResults": 219,
+      "qualifyingResults": 0,
+      "sprintResults": 0
     },
-    "2025": {
-      "races": 24,
-      "raceResults": 479,
-      "qualifyingResults": 479,
-      "sprintResults": 120
+    "1955": {
+      "races": 7,
+      "raceResults": 170,
+      "qualifyingResults": 0,
+      "sprintResults": 0
     },
-    "2026": {
-      "races": 3,
-      "raceResults": 66,
-      "qualifyingResults": 63,
-      "sprintResults": 22
+    "1956": {
+      "races": 8,
+      "raceResults": 183,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1957": {
+      "races": 8,
+      "raceResults": 165,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1958": {
+      "races": 11,
+      "raceResults": 224,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1959": {
+      "races": 9,
+      "raceResults": 179,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1960": {
+      "races": 10,
+      "raceResults": 204,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1961": {
+      "races": 8,
+      "raceResults": 187,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1962": {
+      "races": 9,
+      "raceResults": 175,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1963": {
+      "races": 10,
+      "raceResults": 200,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1964": {
+      "races": 10,
+      "raceResults": 193,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1965": {
+      "races": 10,
+      "raceResults": 186,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1966": {
+      "races": 9,
+      "raceResults": 169,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1967": {
+      "races": 11,
+      "raceResults": 201,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1968": {
+      "races": 12,
+      "raceResults": 227,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1969": {
+      "races": 11,
+      "raceResults": 182,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1970": {
+      "races": 13,
+      "raceResults": 261,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1971": {
+      "races": 11,
+      "raceResults": 255,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1972": {
+      "races": 12,
+      "raceResults": 304,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1973": {
+      "races": 15,
+      "raceResults": 350,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1974": {
+      "races": 15,
+      "raceResults": 384,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1975": {
+      "races": 14,
+      "raceResults": 338,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1976": {
+      "races": 16,
+      "raceResults": 394,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1977": {
+      "races": 17,
+      "raceResults": 404,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1978": {
+      "races": 16,
+      "raceResults": 388,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1979": {
+      "races": 15,
+      "raceResults": 356,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1980": {
+      "races": 14,
+      "raceResults": 332,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1981": {
+      "races": 15,
+      "raceResults": 355,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1982": {
+      "races": 16,
+      "raceResults": 392,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1983": {
+      "races": 15,
+      "raceResults": 367,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1984": {
+      "races": 16,
+      "raceResults": 373,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1985": {
+      "races": 16,
+      "raceResults": 394,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1986": {
+      "races": 16,
+      "raceResults": 401,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1987": {
+      "races": 16,
+      "raceResults": 404,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1988": {
+      "races": 16,
+      "raceResults": 405,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1989": {
+      "races": 16,
+      "raceResults": 396,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1990": {
+      "races": 16,
+      "raceResults": 393,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1991": {
+      "races": 16,
+      "raceResults": 405,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1992": {
+      "races": 16,
+      "raceResults": 397,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1993": {
+      "races": 16,
+      "raceResults": 382,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1994": {
+      "races": 16,
+      "raceResults": 407,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1995": {
+      "races": 17,
+      "raceResults": 408,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1996": {
+      "races": 16,
+      "raceResults": 323,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1997": {
+      "races": 17,
+      "raceResults": 368,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1998": {
+      "races": 16,
+      "raceResults": 342,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "1999": {
+      "races": 16,
+      "raceResults": 347,
+      "qualifyingResults": 0,
+      "sprintResults": 0
+    },
+    "2000": {
+      "races": 17,
+      "raceResults": 368,
+      "qualifyingResults": 0,
+      "sprintResults": 0
     }
   }
 }

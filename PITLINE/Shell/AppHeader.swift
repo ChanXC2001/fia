@@ -4,6 +4,7 @@ import SwiftUI
 struct AppHeader: View {
     var tab: PitlineTab
     var collapsed: Bool
+    var taglineOverride: String?
     var onProfileTap: (() -> Void)? = nil
 
     var body: some View {
@@ -60,6 +61,7 @@ struct AppHeader: View {
     }
 
     private var tagline: String {
+        if let taglineOverride { return taglineOverride }
         switch tab {
         case .home: return "下一站、关注与赛周行动"
         case .schedule: return "浏览当前赛季的分站安排"

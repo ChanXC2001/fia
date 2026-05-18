@@ -1,0 +1,173 @@
+[
+  {
+    "id": "1959-driver-standings-1-jack-brabham",
+    "year": 1959,
+    "driverId": "jack-brabham",
+    "position": 1,
+    "points": 31,
+    "sourceId": "f1-official-1959-drivers",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1959-driver-standings-2-tony-brooks",
+    "year": 1959,
+    "driverId": "tony-brooks",
+    "position": 2,
+    "points": 27,
+    "sourceId": "f1-official-1959-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1959-driver-standings-3-stirling-moss",
+    "year": 1959,
+    "driverId": "stirling-moss",
+    "position": 3,
+    "points": 25.5,
+    "sourceId": "f1-official-1959-drivers",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1959-driver-standings-4-phil-hill",
+    "year": 1959,
+    "driverId": "phil-hill",
+    "position": 4,
+    "points": 20,
+    "sourceId": "f1-official-1959-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1959-driver-standings-5-maurice-trintignant",
+    "year": 1959,
+    "driverId": "maurice-trintignant",
+    "position": 5,
+    "points": 19,
+    "sourceId": "f1-official-1959-drivers",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1959-driver-standings-6-bruce-mclaren",
+    "year": 1959,
+    "driverId": "bruce-mclaren",
+    "position": 6,
+    "points": 16.5,
+    "sourceId": "f1-official-1959-drivers",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1959-driver-standings-7-dan-gurney",
+    "year": 1959,
+    "driverId": "dan-gurney",
+    "position": 7,
+    "points": 13,
+    "sourceId": "f1-official-1959-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1959-driver-standings-8-jo-bonnier",
+    "year": 1959,
+    "driverId": "jo-bonnier",
+    "position": 8,
+    "points": 10,
+    "sourceId": "f1-official-1959-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1959-driver-standings-8-masten-gregory",
+    "year": 1959,
+    "driverId": "masten-gregory",
+    "position": 8,
+    "points": 10,
+    "sourceId": "f1-official-1959-drivers",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1959-driver-standings-10-rodger-ward",
+    "year": 1959,
+    "driverId": "rodger-ward",
+    "position": 10,
+    "points": 8,
+    "sourceId": "f1-official-1959-drivers",
+    "officialTeamName": "Kurtis Kraft Offenhauser"
+  },
+  {
+    "id": "1959-driver-standings-11-jim-rathmann",
+    "year": 1959,
+    "driverId": "jim-rathmann",
+    "position": 11,
+    "points": 6,
+    "sourceId": "f1-official-1959-drivers",
+    "officialTeamName": "Watson Offenhauser"
+  },
+  {
+    "id": "1959-driver-standings-12-johnny-thomson",
+    "year": 1959,
+    "driverId": "johnny-thomson",
+    "position": 12,
+    "points": 5,
+    "sourceId": "f1-official-1959-drivers",
+    "officialTeamName": "Lesovsky Offenhauser"
+  },
+  {
+    "id": "1959-driver-standings-12-innes-ireland",
+    "year": 1959,
+    "driverId": "innes-ireland",
+    "position": 12,
+    "points": 5,
+    "sourceId": "f1-official-1959-drivers",
+    "officialTeamName": "Lotus Climax"
+  },
+  {
+    "id": "1959-driver-standings-12-harry-schell",
+    "year": 1959,
+    "driverId": "harry-schell",
+    "position": 12,
+    "points": 5,
+    "sourceId": "f1-official-1959-drivers",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1959-driver-standings-15-tony-bettenhausen",
+    "year": 1959,
+    "driverId": "tony-bettenhausen",
+    "position": 15,
+    "points": 3,
+    "sourceId": "f1-official-1959-drivers",
+    "officialTeamName": "Epperly Offenhauser"
+  },
+  {
+    "id": "1959-driver-standings-15-olivier-gendebien",
+    "year": 1959,
+    "driverId": "olivier-gendebien",
+    "position": 15,
+    "points": 3,
+    "sourceId": "f1-official-1959-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1959-driver-standings-17-paul-goldsmith",
+    "year": 1959,
+    "driverId": "paul-goldsmith",
+    "position": 17,
+    "points": 2,
+    "sourceId": "f1-official-1959-drivers",
+    "officialTeamName": "Epperly Offenhauser"
+  },
+  {
+    "id": "1959-driver-standings-17-jean-behra",
+    "year": 1959,
+    "driverId": "jean-behra",
+    "position": 17,
+    "points": 2,
+    "sourceId": "f1-official-1959-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1959-driver-standings-17-cliff-allison",
+    "year": 1959,
+    "driverId": "cliff-allison",
+    "position": 17,
+    "points": 2,
+    "sourceId": "f1-official-1959-drivers",
+    "officialTeamName": "Ferrari"
+  }
+]

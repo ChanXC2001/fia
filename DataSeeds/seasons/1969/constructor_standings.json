@@ -1,0 +1,56 @@
+[
+  {
+    "id": "1969-constructor-standings-1-matra-ford",
+    "year": 1969,
+    "teamId": "matra-ford",
+    "position": 1,
+    "points": 66,
+    "sourceId": "f1-official-1969-constructors",
+    "officialTeamName": "Matra Ford"
+  },
+  {
+    "id": "1969-constructor-standings-2-brabham-ford",
+    "year": 1969,
+    "teamId": "brabham-ford",
+    "position": 2,
+    "points": 49,
+    "sourceId": "f1-official-1969-constructors",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1969-constructor-standings-3-lotus-ford",
+    "year": 1969,
+    "teamId": "lotus-ford",
+    "position": 3,
+    "points": 47,
+    "sourceId": "f1-official-1969-constructors",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1969-constructor-standings-4-mclaren",
+    "year": 1969,
+    "teamId": "mclaren",
+    "position": 4,
+    "points": 38,
+    "sourceId": "f1-official-1969-constructors",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1969-constructor-standings-5-ferrari",
+    "year": 1969,
+    "teamId": "ferrari",
+    "position": 5,
+    "points": 7,
+    "sourceId": "f1-official-1969-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1969-constructor-standings-5-brm",
+    "year": 1969,
+    "teamId": "brm",
+    "position": 5,
+    "points": 7,
+    "sourceId": "f1-official-1969-constructors",
+    "officialTeamName": "BRM"
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "updatedAt": "2026-05-01T16:42:18Z",
+  "phase": "4B",
+  "status": "pass",
+  "scope": "Archive Graph read model for driver, team, race, circuit, and season relationship queries.",
+  "runtimePolicy": {
+    "localFirst": true,
+    "appRuntimeNetworkFetch": false,
+    "sqliteAccessBoundary": "LocalRepository delegates graph queries to ArchiveGraphStore.",
+    "uiChanges": "No new UI surface in Phase 4B; detail pages can consume repository graph queries in a later phase."
+  },
+  "files": {
+    "models": [
+      "PITLINE/Models/ArchiveGraphModels.swift"
+    ],
+    "data": [
+      "PITLINE/Data/ArchiveGraphStore.swift",
+      "PITLINE/Data/Repository.swift"
+    ],
+    "schema": [
+      "Docs/PITLINE_Archive_Schema_v0.sql"
+    ],
+    "tests": [
+      "PITLINETests/ArchiveGraphTests.swift"
+    ],
+    "docs": [
+      "Docs/PITLINE_ArchiveGraph_Phase4B_Runbook.md"
+    ],
+    "validation": [
+      "Scripts/validate_phase4b_archive_graph.py"
+    ],
+    "resources": [
+      "DataSeeds/build/PitlineArchive.seed.sqlite",
+      "PITLINE/Resources/PitlineArchive.sqlite",
+      "DataSeeds/build/PitlineSnapshot.2026.json",
+      "PITLINE/Resources/PitlineSnapshot.2026.json"
+    ]
+  },
+  "repositoryQueries": [
+    "driverCareer",
+    "driverSeason",
+    "teamSeason",
+    "raceClassification",
+    "circuitHistory"
+  ],
+  "lockedSamples": [
+    {
+      "query": "driverSeason(driverId: lewis-hamilton, year: 2026)",
+      "edge": "2026 Japan GP",
+      "expected": "Ferrari, P6, 8 points"
+    },
+    {
+      "query": "teamSeason(teamId: ferrari, year: 2026)",
+      "expected": "Constructor standing P2 and driver stints for Charles Leclerc plus Lewis Hamilton"
+    },
+    {
+      "query": "raceClassification(year: 2026, raceId: japan)",
+      "expected": "Suzuka circuit, Kimi Antonelli winner, Mercedes team"
+    },
+    {
+      "query": "circuitHistory(circuitId: suzuka-circuit)",
+      "expected": "History includes 2022 and 2026 race weekends"
+    }
+  ],
+  "validationCommands": [
+    "python3 Scripts/build_pitline_archive.py --overwrite",
+    "python3 Scripts/assemble_pitline_snapshot.py --year 2026",
+    "cp DataSeeds/build/PitlineArchive.seed.sqlite PITLINE/Resources/PitlineArchive.sqlite",
+    "cp DataSeeds/build/PitlineSnapshot.2026.json PITLINE/Resources/PitlineSnapshot.2026.json",
+    "python3 Scripts/validate_phase4b_archive_graph.py",
+    "python3 Scripts/validate_phase3b_sqlite_runtime.py",
+    "python3 Scripts/validate_phase3c_multi_season.py",
+    "python3 Scripts/validate_pitline_data_quality.py --year 2026",
+    "python3 -c 'py_compile for Phase 4B scripts'",
+    "xcodebuild -project PITLINE.xcodeproj -scheme PITLINE -destination 'generic/platform=iOS' -derivedDataPath /private/tmp/PITLINE_DerivedData_Phase4B build CODE_SIGNING_ALLOWED=NO",
+    "xcodebuild test -project PITLINE.xcodeproj -scheme PITLINE -destination 'platform=iOS Simulator,name=iPhone 17' -derivedDataPath /private/tmp/PITLINE_DerivedData_Phase4B_Test",
+    "git diff --check"
+  ]
+}

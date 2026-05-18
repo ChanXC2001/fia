@@ -2,15 +2,14 @@ import SwiftUI
 
 /// Phase 6B — Compact Season Globe for cross-tab discoverability.
 ///
-/// Embeds in `ScheduleScreen`'s top section as a Liquid-Glass-walled card.
-/// Auto-rotates and focuses on the next race; single-tap on any marker
-/// opens that race's detail directly. "展开" pushes the user to the full
-/// globe on the 更多 tab.
+/// Embeds in `DashboardScreen` / `ScheduleScreen` as a quiet preview card.
+/// Auto-rotates and focuses on the next race, while the full regional lens
+/// and dense labels remain on the 更多 tab.
 ///
 /// Visual distinctions from the full globe:
-/// * Smaller diameter (220–260pt).
+/// * Smaller diameter (190–220pt).
 /// * Route arcs disabled — they read as noise at small scale.
-/// * Single-tap navigates immediately (no intermediate selected card).
+/// * Ordinary labels hidden — only the next/live/selected label is shown.
 /// * Lightweight header + "展开" CTA in place of the bottom control row.
 struct MiniSeasonGlobe: View {
     var races: [Race]
@@ -20,10 +19,9 @@ struct MiniSeasonGlobe: View {
     var drivers: [Driver]
     var year: Int
     /// Diameter of the globe canvas. The container adds ~24pt of chrome.
-    var diameter: CGFloat = 220
+    var diameter: CGFloat = 200
 
     @Environment(\.openTab) private var openTab
-    @Environment(\.openDestination) private var openDestination
     @Environment(\.colorScheme) private var colorScheme
 
     @State private var selectedRaceId: String?
@@ -34,7 +32,7 @@ struct MiniSeasonGlobe: View {
          repository: PitlineRepositoryProtocol? = nil,
          drivers: [Driver] = [],
          year: Int = 2026,
-         diameter: CGFloat = 220) {
+         diameter: CGFloat = 200) {
         self.races = races
         self.repository = repository
         self.drivers = drivers
@@ -50,10 +48,20 @@ struct MiniSeasonGlobe: View {
     }
 
     private var nextRaceLabel: String {
-        guard let next = markers.first(where: { $0.tier == .next }) else {
-            return "2026 赛季全球路线"
-        }
-        return "下一站 · \(next.flagEmoji) \(next.grandPrixNameZh)"
+        guard let nextMarker else { return "2026 赛季全球路线" }
+        return "\(doneCount)/\(totalCount) 已完成 · 下一站 \(nextMarker.roundLabel) \(nextMarker.countryShortLabel)"
+    }
+
+    private var nextMarker: GlobeRaceMarker? {
+        markers.first(where: { $0.tier == .next })
+    }
+
+    private var doneCount: Int {
+        markers.filter { $0.tier == .done }.count
+    }
+
+    private var totalCount: Int {
+        markers.count
     }
 
     var body: some View {
@@ -65,11 +73,12 @@ struct MiniSeasonGlobe: View {
                 diameter: diameter,
                 viewport: viewport,
                 showsRouteArcs: false,
-                onNavigate: { id in openDestination(.race(id)) },
-                singleTapNavigate: true
+                displayMode: .preview
             )
             .frame(maxWidth: .infinity)
+            .allowsHitTesting(false)
             .accessibilityHidden(true)  // strip / list below carry the semantics
+            progressRail
         }
         .padding(PTSpacing.md)
         .background(cardBackground)
@@ -78,6 +87,10 @@ struct MiniSeasonGlobe: View {
                 .strokeBorder(PTColor.cardStroke, lineWidth: 0.6)
         )
         .clipShape(RoundedRectangle(cornerRadius: PTRadius.card, style: .continuous))
+        .contentShape(RoundedRectangle(cornerRadius: PTRadius.card, style: .continuous))
+        .onTapGesture {
+            openTab(.widgets)
+        }
         .onAppear(perform: applyInitialFocus)
     }
 
@@ -112,6 +125,40 @@ struct MiniSeasonGlobe: View {
         }
     }
 
+    private var progressRail: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            HStack {
+                Text("2026 赛季")
+                    .font(.system(size: 11, weight: .semibold, design: .rounded))
+                    .foregroundStyle(.secondary)
+                Spacer(minLength: 8)
+                Text(nextMarker.map { "\($0.roundLabel) / \(totalCount)" } ?? "\(doneCount) / \(totalCount)")
+                    .font(.system(size: 11, weight: .semibold, design: .rounded))
+                    .foregroundStyle(.secondary)
+            }
+
+            HStack(spacing: 4) {
+                ForEach(markers.sorted { $0.round < $1.round }) { marker in
+                    Capsule()
+                        .fill(progressColor(for: marker))
+                        .frame(height: marker.id == selectedRaceId ? 7 : 5)
+                        .frame(maxWidth: .infinity)
+                }
+            }
+            .frame(height: 8)
+        }
+        .padding(.top, 2)
+    }
+
+    private func progressColor(for marker: GlobeRaceMarker) -> Color {
+        if marker.id == selectedRaceId { return PTColor.primary }
+        switch marker.tier {
+        case .live, .next: return PTColor.primary.opacity(0.45)
+        case .upcomingLater: return PTColor.amber.opacity(0.38)
+        case .done: return PTColor.primary.opacity(0.20)
+        }
+    }
+
     private func applyInitialFocus() {
         if let next = markers.first(where: { $0.tier == .next }) {
             selectedRaceId = next.id
@@ -123,6 +170,7 @@ struct MiniSeasonGlobe: View {
                 withAnimation(.smooth(duration: 0.55)) {
                     viewport.yaw = target.yaw
                     viewport.pitch = target.pitch
+                    viewport.zoom = 1
                 }
             }
         }
@@ -130,16 +178,7 @@ struct MiniSeasonGlobe: View {
 
     @ViewBuilder
     private var cardBackground: some View {
-        if #available(iOS 26.0, *) {
-            RoundedRectangle(cornerRadius: PTRadius.card, style: .continuous)
-                .fill(.thinMaterial)
-                .background(
-                    RoundedRectangle(cornerRadius: PTRadius.card, style: .continuous)
-                        .fill(PTColor.primary.opacity(colorScheme == .dark ? 0.06 : 0.03))
-                )
-        } else {
-            RoundedRectangle(cornerRadius: PTRadius.card, style: .continuous)
-                .fill(PTMaterial.card)
-        }
+        RoundedRectangle(cornerRadius: PTRadius.card, style: .continuous)
+            .fill(colorScheme == .dark ? PTColor.surface : PTColor.background)
     }
 }

@@ -1,0 +1,191 @@
+[
+  {
+    "id": "1980-driver-standings-1-alan-jones",
+    "year": 1980,
+    "driverId": "alan-jones",
+    "position": 1,
+    "points": 67,
+    "sourceId": "f1-official-1980-drivers",
+    "officialTeamName": "Williams Ford"
+  },
+  {
+    "id": "1980-driver-standings-2-nelson-piquet",
+    "year": 1980,
+    "driverId": "nelson-piquet",
+    "position": 2,
+    "points": 54,
+    "sourceId": "f1-official-1980-drivers",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1980-driver-standings-3-carlos-reutemann",
+    "year": 1980,
+    "driverId": "carlos-reutemann",
+    "position": 3,
+    "points": 42,
+    "sourceId": "f1-official-1980-drivers",
+    "officialTeamName": "Williams Ford"
+  },
+  {
+    "id": "1980-driver-standings-4-jacques-laffite",
+    "year": 1980,
+    "driverId": "jacques-laffite",
+    "position": 4,
+    "points": 34,
+    "sourceId": "f1-official-1980-drivers",
+    "officialTeamName": "Ligier Ford"
+  },
+  {
+    "id": "1980-driver-standings-5-didier-pironi",
+    "year": 1980,
+    "driverId": "didier-pironi",
+    "position": 5,
+    "points": 32,
+    "sourceId": "f1-official-1980-drivers",
+    "officialTeamName": "Ligier Ford"
+  },
+  {
+    "id": "1980-driver-standings-6-rene-arnoux",
+    "year": 1980,
+    "driverId": "rene-arnoux",
+    "position": 6,
+    "points": 29,
+    "sourceId": "f1-official-1980-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "1980-driver-standings-7-elio-de-angelis",
+    "year": 1980,
+    "driverId": "elio-de-angelis",
+    "position": 7,
+    "points": 13,
+    "sourceId": "f1-official-1980-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1980-driver-standings-8-jean-pierre-jabouille",
+    "year": 1980,
+    "driverId": "jean-pierre-jabouille",
+    "position": 8,
+    "points": 9,
+    "sourceId": "f1-official-1980-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "1980-driver-standings-9-riccardo-patrese",
+    "year": 1980,
+    "driverId": "riccardo-patrese",
+    "position": 9,
+    "points": 7,
+    "sourceId": "f1-official-1980-drivers",
+    "officialTeamName": "Arrows Ford"
+  },
+  {
+    "id": "1980-driver-standings-10-keke-rosberg",
+    "year": 1980,
+    "driverId": "keke-rosberg",
+    "position": 10,
+    "points": 6,
+    "sourceId": "f1-official-1980-drivers",
+    "officialTeamName": "Fittipaldi Ford"
+  },
+  {
+    "id": "1980-driver-standings-10-derek-daly",
+    "year": 1980,
+    "driverId": "derek-daly",
+    "position": 10,
+    "points": 6,
+    "sourceId": "f1-official-1980-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1980-driver-standings-10-john-watson",
+    "year": 1980,
+    "driverId": "john-watson",
+    "position": 10,
+    "points": 6,
+    "sourceId": "f1-official-1980-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1980-driver-standings-10-jean-pierre-jarier",
+    "year": 1980,
+    "driverId": "jean-pierre-jarier",
+    "position": 10,
+    "points": 6,
+    "sourceId": "f1-official-1980-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1980-driver-standings-10-gilles-villeneuve",
+    "year": 1980,
+    "driverId": "gilles-villeneuve",
+    "position": 10,
+    "points": 6,
+    "sourceId": "f1-official-1980-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1980-driver-standings-15-emerson-fittipaldi",
+    "year": 1980,
+    "driverId": "emerson-fittipaldi",
+    "position": 15,
+    "points": 5,
+    "sourceId": "f1-official-1980-drivers",
+    "officialTeamName": "Fittipaldi Ford"
+  },
+  {
+    "id": "1980-driver-standings-15-alain-prost",
+    "year": 1980,
+    "driverId": "alain-prost",
+    "position": 15,
+    "points": 5,
+    "sourceId": "f1-official-1980-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1980-driver-standings-17-jochen-mass",
+    "year": 1980,
+    "driverId": "jochen-mass",
+    "position": 17,
+    "points": 4,
+    "sourceId": "f1-official-1980-drivers",
+    "officialTeamName": "Arrows Ford"
+  },
+  {
+    "id": "1980-driver-standings-17-bruno-giacomelli",
+    "year": 1980,
+    "driverId": "bruno-giacomelli",
+    "position": 17,
+    "points": 4,
+    "sourceId": "f1-official-1980-drivers",
+    "officialTeamName": "Alfa Romeo"
+  },
+  {
+    "id": "1980-driver-standings-19-jody-scheckter",
+    "year": 1980,
+    "driverId": "jody-scheckter",
+    "position": 19,
+    "points": 2,
+    "sourceId": "f1-official-1980-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1980-driver-standings-20-hector-rebaque",
+    "year": 1980,
+    "driverId": "hector-rebaque",
+    "position": 20,
+    "points": 1,
+    "sourceId": "f1-official-1980-drivers",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1980-driver-standings-20-mario-andretti",
+    "year": 1980,
+    "driverId": "mario-andretti",
+    "position": 20,
+    "points": 1,
+    "sourceId": "f1-official-1980-drivers",
+    "officialTeamName": "Lotus Ford"
+  }
+]

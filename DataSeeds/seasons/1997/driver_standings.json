@@ -1,0 +1,173 @@
+[
+  {
+    "id": "1997-driver-standings-1-jacques-villeneuve",
+    "year": 1997,
+    "driverId": "jacques-villeneuve",
+    "position": 1,
+    "points": 81,
+    "sourceId": "f1-official-1997-drivers",
+    "officialTeamName": "Williams Renault"
+  },
+  {
+    "id": "1997-driver-standings-2-heinz-harald-frentzen",
+    "year": 1997,
+    "driverId": "heinz-harald-frentzen",
+    "position": 2,
+    "points": 42,
+    "sourceId": "f1-official-1997-drivers",
+    "officialTeamName": "Williams Renault"
+  },
+  {
+    "id": "1997-driver-standings-3-david-coulthard",
+    "year": 1997,
+    "driverId": "david-coulthard",
+    "position": 3,
+    "points": 36,
+    "sourceId": "f1-official-1997-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "1997-driver-standings-4-jean-alesi",
+    "year": 1997,
+    "driverId": "jean-alesi",
+    "position": 4,
+    "points": 36,
+    "sourceId": "f1-official-1997-drivers",
+    "officialTeamName": "Benetton Renault"
+  },
+  {
+    "id": "1997-driver-standings-5-gerhard-berger",
+    "year": 1997,
+    "driverId": "gerhard-berger",
+    "position": 5,
+    "points": 27,
+    "sourceId": "f1-official-1997-drivers",
+    "officialTeamName": "Benetton Renault"
+  },
+  {
+    "id": "1997-driver-standings-6-mika-hakkinen",
+    "year": 1997,
+    "driverId": "mika-hakkinen",
+    "position": 6,
+    "points": 27,
+    "sourceId": "f1-official-1997-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "1997-driver-standings-7-eddie-irvine",
+    "year": 1997,
+    "driverId": "eddie-irvine",
+    "position": 7,
+    "points": 24,
+    "sourceId": "f1-official-1997-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1997-driver-standings-8-giancarlo-fisichella",
+    "year": 1997,
+    "driverId": "giancarlo-fisichella",
+    "position": 8,
+    "points": 20,
+    "sourceId": "f1-official-1997-drivers",
+    "officialTeamName": "Jordan Peugeot"
+  },
+  {
+    "id": "1997-driver-standings-9-olivier-panis",
+    "year": 1997,
+    "driverId": "olivier-panis",
+    "position": 9,
+    "points": 16,
+    "sourceId": "f1-official-1997-drivers",
+    "officialTeamName": "Prost Mugen Honda"
+  },
+  {
+    "id": "1997-driver-standings-10-johnny-herbert",
+    "year": 1997,
+    "driverId": "johnny-herbert",
+    "position": 10,
+    "points": 15,
+    "sourceId": "f1-official-1997-drivers",
+    "officialTeamName": "Sauber Petronas"
+  },
+  {
+    "id": "1997-driver-standings-11-ralf-schumacher",
+    "year": 1997,
+    "driverId": "ralf-schumacher",
+    "position": 11,
+    "points": 13,
+    "sourceId": "f1-official-1997-drivers",
+    "officialTeamName": "Jordan Peugeot"
+  },
+  {
+    "id": "1997-driver-standings-12-damon-hill",
+    "year": 1997,
+    "driverId": "damon-hill",
+    "position": 12,
+    "points": 7,
+    "sourceId": "f1-official-1997-drivers",
+    "officialTeamName": "Arrows Yamaha"
+  },
+  {
+    "id": "1997-driver-standings-13-rubens-barrichello",
+    "year": 1997,
+    "driverId": "rubens-barrichello",
+    "position": 13,
+    "points": 6,
+    "sourceId": "f1-official-1997-drivers",
+    "officialTeamName": "Stewart Ford"
+  },
+  {
+    "id": "1997-driver-standings-14-alexander-wurz",
+    "year": 1997,
+    "driverId": "alexander-wurz",
+    "position": 14,
+    "points": 4,
+    "sourceId": "f1-official-1997-drivers",
+    "officialTeamName": "Benetton Renault"
+  },
+  {
+    "id": "1997-driver-standings-15-jarno-trulli",
+    "year": 1997,
+    "driverId": "jarno-trulli",
+    "position": 15,
+    "points": 3,
+    "sourceId": "f1-official-1997-drivers",
+    "officialTeamName": "Prost Mugen Honda"
+  },
+  {
+    "id": "1997-driver-standings-16-mika-salo",
+    "year": 1997,
+    "driverId": "mika-salo",
+    "position": 16,
+    "points": 2,
+    "sourceId": "f1-official-1997-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1997-driver-standings-17-pedro-diniz",
+    "year": 1997,
+    "driverId": "pedro-diniz",
+    "position": 17,
+    "points": 2,
+    "sourceId": "f1-official-1997-drivers",
+    "officialTeamName": "Arrows Yamaha"
+  },
+  {
+    "id": "1997-driver-standings-18-shinji-nakano",
+    "year": 1997,
+    "driverId": "shinji-nakano",
+    "position": 18,
+    "points": 2,
+    "sourceId": "f1-official-1997-drivers",
+    "officialTeamName": "Prost Mugen Honda"
+  },
+  {
+    "id": "1997-driver-standings-19-nicola-larini",
+    "year": 1997,
+    "driverId": "nicola-larini",
+    "position": 19,
+    "points": 1,
+    "sourceId": "f1-official-1997-drivers",
+    "officialTeamName": "Sauber Petronas"
+  }
+]

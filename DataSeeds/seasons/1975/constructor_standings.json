@@ -1,0 +1,119 @@
+[
+  {
+    "id": "1975-constructor-standings-1-ferrari",
+    "year": 1975,
+    "teamId": "ferrari",
+    "position": 1,
+    "points": 72.5,
+    "sourceId": "f1-official-1975-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1975-constructor-standings-2-brabham-ford",
+    "year": 1975,
+    "teamId": "brabham-ford",
+    "position": 2,
+    "points": 54,
+    "sourceId": "f1-official-1975-constructors",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1975-constructor-standings-3-mclaren",
+    "year": 1975,
+    "teamId": "mclaren",
+    "position": 3,
+    "points": 53,
+    "sourceId": "f1-official-1975-constructors",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1975-constructor-standings-4-hesketh-ford",
+    "year": 1975,
+    "teamId": "hesketh-ford",
+    "position": 4,
+    "points": 33,
+    "sourceId": "f1-official-1975-constructors",
+    "officialTeamName": "Hesketh Ford"
+  },
+  {
+    "id": "1975-constructor-standings-5-tyrrell-ford",
+    "year": 1975,
+    "teamId": "tyrrell-ford",
+    "position": 5,
+    "points": 25,
+    "sourceId": "f1-official-1975-constructors",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1975-constructor-standings-6-shadow-ford",
+    "year": 1975,
+    "teamId": "shadow-ford",
+    "position": 6,
+    "points": 9.5,
+    "sourceId": "f1-official-1975-constructors",
+    "officialTeamName": "Shadow Ford"
+  },
+  {
+    "id": "1975-constructor-standings-7-lotus-ford",
+    "year": 1975,
+    "teamId": "lotus-ford",
+    "position": 7,
+    "points": 9,
+    "sourceId": "f1-official-1975-constructors",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1975-constructor-standings-8-march-ford",
+    "year": 1975,
+    "teamId": "march-ford",
+    "position": 8,
+    "points": 7.5,
+    "sourceId": "f1-official-1975-constructors",
+    "officialTeamName": "March Ford"
+  },
+  {
+    "id": "1975-constructor-standings-9-frank-williams-cars",
+    "year": 1975,
+    "teamId": "frank-williams-cars",
+    "position": 9,
+    "points": 6,
+    "sourceId": "f1-official-1975-constructors",
+    "officialTeamName": "Frank Williams Racing Cars/Williams"
+  },
+  {
+    "id": "1975-constructor-standings-10-parnelli-ford",
+    "year": 1975,
+    "teamId": "parnelli-ford",
+    "position": 10,
+    "points": 5,
+    "sourceId": "f1-official-1975-constructors",
+    "officialTeamName": "Parnelli Ford"
+  },
+  {
+    "id": "1975-constructor-standings-11-hill-ford",
+    "year": 1975,
+    "teamId": "hill-ford",
+    "position": 11,
+    "points": 3,
+    "sourceId": "f1-official-1975-constructors",
+    "officialTeamName": "Hill Ford"
+  },
+  {
+    "id": "1975-constructor-standings-12-penske-ford",
+    "year": 1975,
+    "teamId": "penske-ford",
+    "position": 12,
+    "points": 2,
+    "sourceId": "f1-official-1975-constructors",
+    "officialTeamName": "Penske Ford"
+  },
+  {
+    "id": "1975-constructor-standings-13-ensign-ford",
+    "year": 1975,
+    "teamId": "ensign-ford",
+    "position": 13,
+    "points": 1,
+    "sourceId": "f1-official-1975-constructors",
+    "officialTeamName": "Ensign Ford"
+  }
+]

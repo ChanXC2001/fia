@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1986-constructor-standings-1-williams",
+    "year": 1986,
+    "teamId": "williams",
+    "position": 1,
+    "points": 141,
+    "sourceId": "f1-official-1986-constructors",
+    "officialTeamName": "Williams Honda"
+  },
+  {
+    "id": "1986-constructor-standings-2-mclaren",
+    "year": 1986,
+    "teamId": "mclaren",
+    "position": 2,
+    "points": 96,
+    "sourceId": "f1-official-1986-constructors",
+    "officialTeamName": "McLaren TAG"
+  },
+  {
+    "id": "1986-constructor-standings-3-lotus",
+    "year": 1986,
+    "teamId": "lotus",
+    "position": 3,
+    "points": 58,
+    "sourceId": "f1-official-1986-constructors",
+    "officialTeamName": "Lotus Renault"
+  },
+  {
+    "id": "1986-constructor-standings-4-ferrari",
+    "year": 1986,
+    "teamId": "ferrari",
+    "position": 4,
+    "points": 37,
+    "sourceId": "f1-official-1986-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1986-constructor-standings-5-ligier",
+    "year": 1986,
+    "teamId": "ligier",
+    "position": 5,
+    "points": 29,
+    "sourceId": "f1-official-1986-constructors",
+    "officialTeamName": "Ligier Renault"
+  },
+  {
+    "id": "1986-constructor-standings-6-benetton-bmw",
+    "year": 1986,
+    "teamId": "benetton-bmw",
+    "position": 6,
+    "points": 19,
+    "sourceId": "f1-official-1986-constructors",
+    "officialTeamName": "Benetton BMW"
+  },
+  {
+    "id": "1986-constructor-standings-7-tyrrell",
+    "year": 1986,
+    "teamId": "tyrrell",
+    "position": 7,
+    "points": 11,
+    "sourceId": "f1-official-1986-constructors",
+    "officialTeamName": "Tyrrell Renault"
+  },
+  {
+    "id": "1986-constructor-standings-8-lola-ford",
+    "year": 1986,
+    "teamId": "lola-ford",
+    "position": 8,
+    "points": 6,
+    "sourceId": "f1-official-1986-constructors",
+    "officialTeamName": "Lola Ford"
+  },
+  {
+    "id": "1986-constructor-standings-9-brabham-bmw",
+    "year": 1986,
+    "teamId": "brabham-bmw",
+    "position": 9,
+    "points": 2,
+    "sourceId": "f1-official-1986-constructors",
+    "officialTeamName": "Brabham BMW"
+  },
+  {
+    "id": "1986-constructor-standings-10-arrows-bmw",
+    "year": 1986,
+    "teamId": "arrows-bmw",
+    "position": 10,
+    "points": 1,
+    "sourceId": "f1-official-1986-constructors",
+    "officialTeamName": "Arrows BMW"
+  }
+]

@@ -1,0 +1,173 @@
+[
+  {
+    "id": "1962-driver-standings-1-graham-hill",
+    "year": 1962,
+    "driverId": "graham-hill",
+    "position": 1,
+    "points": 42,
+    "sourceId": "f1-official-1962-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1962-driver-standings-2-jim-clark",
+    "year": 1962,
+    "driverId": "jim-clark",
+    "position": 2,
+    "points": 30,
+    "sourceId": "f1-official-1962-drivers",
+    "officialTeamName": "Lotus Climax"
+  },
+  {
+    "id": "1962-driver-standings-3-bruce-mclaren",
+    "year": 1962,
+    "driverId": "bruce-mclaren",
+    "position": 3,
+    "points": 27,
+    "sourceId": "f1-official-1962-drivers",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1962-driver-standings-4-john-surtees",
+    "year": 1962,
+    "driverId": "john-surtees",
+    "position": 4,
+    "points": 19,
+    "sourceId": "f1-official-1962-drivers",
+    "officialTeamName": "Lola Climax"
+  },
+  {
+    "id": "1962-driver-standings-5-dan-gurney",
+    "year": 1962,
+    "driverId": "dan-gurney",
+    "position": 5,
+    "points": 15,
+    "sourceId": "f1-official-1962-drivers",
+    "officialTeamName": "Porsche"
+  },
+  {
+    "id": "1962-driver-standings-6-phil-hill",
+    "year": 1962,
+    "driverId": "phil-hill",
+    "position": 6,
+    "points": 14,
+    "sourceId": "f1-official-1962-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1962-driver-standings-7-tony-maggs",
+    "year": 1962,
+    "driverId": "tony-maggs",
+    "position": 7,
+    "points": 13,
+    "sourceId": "f1-official-1962-drivers",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1962-driver-standings-8-richie-ginther",
+    "year": 1962,
+    "driverId": "richie-ginther",
+    "position": 8,
+    "points": 10,
+    "sourceId": "f1-official-1962-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1962-driver-standings-9-jack-brabham",
+    "year": 1962,
+    "driverId": "jack-brabham",
+    "position": 9,
+    "points": 9,
+    "sourceId": "f1-official-1962-drivers",
+    "officialTeamName": "Brabham Climax"
+  },
+  {
+    "id": "1962-driver-standings-10-trevor-taylor",
+    "year": 1962,
+    "driverId": "trevor-taylor",
+    "position": 10,
+    "points": 6,
+    "sourceId": "f1-official-1962-drivers",
+    "officialTeamName": "Lotus Climax"
+  },
+  {
+    "id": "1962-driver-standings-11-giancarlo-baghetti",
+    "year": 1962,
+    "driverId": "giancarlo-baghetti",
+    "position": 11,
+    "points": 5,
+    "sourceId": "f1-official-1962-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1962-driver-standings-12-lorenzo-bandini",
+    "year": 1962,
+    "driverId": "lorenzo-bandini",
+    "position": 12,
+    "points": 4,
+    "sourceId": "f1-official-1962-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1962-driver-standings-12-ricardo-rodriguez",
+    "year": 1962,
+    "driverId": "ricardo-rodriguez",
+    "position": 12,
+    "points": 4,
+    "sourceId": "f1-official-1962-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1962-driver-standings-14-willy-mairesse",
+    "year": 1962,
+    "driverId": "willy-mairesse",
+    "position": 14,
+    "points": 3,
+    "sourceId": "f1-official-1962-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1962-driver-standings-14-jo-bonnier",
+    "year": 1962,
+    "driverId": "jo-bonnier",
+    "position": 14,
+    "points": 3,
+    "sourceId": "f1-official-1962-drivers",
+    "officialTeamName": "Porsche"
+  },
+  {
+    "id": "1962-driver-standings-16-innes-ireland",
+    "year": 1962,
+    "driverId": "innes-ireland",
+    "position": 16,
+    "points": 2,
+    "sourceId": "f1-official-1962-drivers",
+    "officialTeamName": "Lotus Climax"
+  },
+  {
+    "id": "1962-driver-standings-16-carel-godin-de-beaufort",
+    "year": 1962,
+    "driverId": "carel-godin-de-beaufort",
+    "position": 16,
+    "points": 2,
+    "sourceId": "f1-official-1962-drivers",
+    "officialTeamName": "Porsche"
+  },
+  {
+    "id": "1962-driver-standings-18-masten-gregory",
+    "year": 1962,
+    "driverId": "masten-gregory",
+    "position": 18,
+    "points": 1,
+    "sourceId": "f1-official-1962-drivers",
+    "officialTeamName": "Lotus BRM"
+  },
+  {
+    "id": "1962-driver-standings-18-neville-lederle",
+    "year": 1962,
+    "driverId": "neville-lederle",
+    "position": 18,
+    "points": 1,
+    "sourceId": "f1-official-1962-drivers",
+    "officialTeamName": "Lotus Climax"
+  }
+]

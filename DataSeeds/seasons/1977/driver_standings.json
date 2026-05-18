@@ -1,0 +1,191 @@
+[
+  {
+    "id": "1977-driver-standings-1-niki-lauda",
+    "year": 1977,
+    "driverId": "niki-lauda",
+    "position": 1,
+    "points": 72,
+    "sourceId": "f1-official-1977-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1977-driver-standings-2-jody-scheckter",
+    "year": 1977,
+    "driverId": "jody-scheckter",
+    "position": 2,
+    "points": 55,
+    "sourceId": "f1-official-1977-drivers",
+    "officialTeamName": "Wolf Ford"
+  },
+  {
+    "id": "1977-driver-standings-3-mario-andretti",
+    "year": 1977,
+    "driverId": "mario-andretti",
+    "position": 3,
+    "points": 47,
+    "sourceId": "f1-official-1977-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1977-driver-standings-4-carlos-reutemann",
+    "year": 1977,
+    "driverId": "carlos-reutemann",
+    "position": 4,
+    "points": 42,
+    "sourceId": "f1-official-1977-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1977-driver-standings-5-james-hunt",
+    "year": 1977,
+    "driverId": "james-hunt",
+    "position": 5,
+    "points": 40,
+    "sourceId": "f1-official-1977-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1977-driver-standings-6-jochen-mass",
+    "year": 1977,
+    "driverId": "jochen-mass",
+    "position": 6,
+    "points": 25,
+    "sourceId": "f1-official-1977-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1977-driver-standings-7-alan-jones",
+    "year": 1977,
+    "driverId": "alan-jones",
+    "position": 7,
+    "points": 22,
+    "sourceId": "f1-official-1977-drivers",
+    "officialTeamName": "Shadow Ford"
+  },
+  {
+    "id": "1977-driver-standings-8-gunnar-nilsson",
+    "year": 1977,
+    "driverId": "gunnar-nilsson",
+    "position": 8,
+    "points": 20,
+    "sourceId": "f1-official-1977-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1977-driver-standings-8-patrick-depailler",
+    "year": 1977,
+    "driverId": "patrick-depailler",
+    "position": 8,
+    "points": 20,
+    "sourceId": "f1-official-1977-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1977-driver-standings-10-jacques-laffite",
+    "year": 1977,
+    "driverId": "jacques-laffite",
+    "position": 10,
+    "points": 18,
+    "sourceId": "f1-official-1977-drivers",
+    "officialTeamName": "Ligier Matra"
+  },
+  {
+    "id": "1977-driver-standings-11-hans-joachim-stuck",
+    "year": 1977,
+    "driverId": "hans-joachim-stuck",
+    "position": 11,
+    "points": 12,
+    "sourceId": "f1-official-1977-drivers",
+    "officialTeamName": "Brabham Alfa Romeo"
+  },
+  {
+    "id": "1977-driver-standings-12-emerson-fittipaldi",
+    "year": 1977,
+    "driverId": "emerson-fittipaldi",
+    "position": 12,
+    "points": 11,
+    "sourceId": "f1-official-1977-drivers",
+    "officialTeamName": "Fittipaldi Ford"
+  },
+  {
+    "id": "1977-driver-standings-13-john-watson",
+    "year": 1977,
+    "driverId": "john-watson",
+    "position": 13,
+    "points": 9,
+    "sourceId": "f1-official-1977-drivers",
+    "officialTeamName": "Brabham Alfa Romeo"
+  },
+  {
+    "id": "1977-driver-standings-14-ronnie-peterson",
+    "year": 1977,
+    "driverId": "ronnie-peterson",
+    "position": 14,
+    "points": 7,
+    "sourceId": "f1-official-1977-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1977-driver-standings-15-carlos-pace",
+    "year": 1977,
+    "driverId": "carlos-pace",
+    "position": 15,
+    "points": 6,
+    "sourceId": "f1-official-1977-drivers",
+    "officialTeamName": "Brabham Alfa Romeo"
+  },
+  {
+    "id": "1977-driver-standings-15-vittorio-brambilla",
+    "year": 1977,
+    "driverId": "vittorio-brambilla",
+    "position": 15,
+    "points": 6,
+    "sourceId": "f1-official-1977-drivers",
+    "officialTeamName": "Surtees Ford"
+  },
+  {
+    "id": "1977-driver-standings-17-patrick-tambay",
+    "year": 1977,
+    "driverId": "patrick-tambay",
+    "position": 17,
+    "points": 5,
+    "sourceId": "f1-official-1977-drivers",
+    "officialTeamName": "Ensign Ford"
+  },
+  {
+    "id": "1977-driver-standings-17-clay-regazzoni",
+    "year": 1977,
+    "driverId": "clay-regazzoni",
+    "position": 17,
+    "points": 5,
+    "sourceId": "f1-official-1977-drivers",
+    "officialTeamName": "Ensign Ford"
+  },
+  {
+    "id": "1977-driver-standings-19-renzo-zorzi",
+    "year": 1977,
+    "driverId": "renzo-zorzi",
+    "position": 19,
+    "points": 1,
+    "sourceId": "f1-official-1977-drivers",
+    "officialTeamName": "Shadow Ford"
+  },
+  {
+    "id": "1977-driver-standings-19-jean-pierre-jarier",
+    "year": 1977,
+    "driverId": "jean-pierre-jarier",
+    "position": 19,
+    "points": 1,
+    "sourceId": "f1-official-1977-drivers",
+    "officialTeamName": "Ligier Matra"
+  },
+  {
+    "id": "1977-driver-standings-19-riccardo-patrese",
+    "year": 1977,
+    "driverId": "riccardo-patrese",
+    "position": 19,
+    "points": 1,
+    "sourceId": "f1-official-1977-drivers",
+    "officialTeamName": "Shadow Ford"
+  }
+]

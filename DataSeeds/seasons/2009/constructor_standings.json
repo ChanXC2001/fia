@@ -1,0 +1,92 @@
+[
+  {
+    "id": "2009-constructor-standings-1",
+    "year": 2009,
+    "teamId": "brawn",
+    "position": 1,
+    "points": 172,
+    "sourceId": "f1-official-2009-constructors",
+    "officialTeamName": "Brawn Mercedes"
+  },
+  {
+    "id": "2009-constructor-standings-2",
+    "year": 2009,
+    "teamId": "rbr",
+    "position": 2,
+    "points": 153.5,
+    "sourceId": "f1-official-2009-constructors",
+    "officialTeamName": "RBR Renault"
+  },
+  {
+    "id": "2009-constructor-standings-3",
+    "year": 2009,
+    "teamId": "mclaren",
+    "position": 3,
+    "points": 71,
+    "sourceId": "f1-official-2009-constructors",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2009-constructor-standings-4",
+    "year": 2009,
+    "teamId": "ferrari",
+    "position": 4,
+    "points": 70,
+    "sourceId": "f1-official-2009-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2009-constructor-standings-5",
+    "year": 2009,
+    "teamId": "toyota",
+    "position": 5,
+    "points": 59.5,
+    "sourceId": "f1-official-2009-constructors",
+    "officialTeamName": "Toyota"
+  },
+  {
+    "id": "2009-constructor-standings-6",
+    "year": 2009,
+    "teamId": "sauber",
+    "position": 6,
+    "points": 36,
+    "sourceId": "f1-official-2009-constructors",
+    "officialTeamName": "Sauber BMW"
+  },
+  {
+    "id": "2009-constructor-standings-7",
+    "year": 2009,
+    "teamId": "williams",
+    "position": 7,
+    "points": 34.5,
+    "sourceId": "f1-official-2009-constructors",
+    "officialTeamName": "Williams Toyota"
+  },
+  {
+    "id": "2009-constructor-standings-8",
+    "year": 2009,
+    "teamId": "renault",
+    "position": 8,
+    "points": 26,
+    "sourceId": "f1-official-2009-constructors",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2009-constructor-standings-9",
+    "year": 2009,
+    "teamId": "force-india",
+    "position": 9,
+    "points": 13,
+    "sourceId": "f1-official-2009-constructors",
+    "officialTeamName": "Force India Mercedes"
+  },
+  {
+    "id": "2009-constructor-standings-10",
+    "year": 2009,
+    "teamId": "str",
+    "position": 10,
+    "points": 8,
+    "sourceId": "f1-official-2009-constructors",
+    "officialTeamName": "STR Ferrari"
+  }
+]

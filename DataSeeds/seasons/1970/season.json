@@ -1,0 +1,10 @@
+{
+  "year": 1970,
+  "name": "1970 Formula 1 Season",
+  "currentRound": 13,
+  "completedRounds": 13,
+  "totalRounds": 13,
+  "phase": "completed",
+  "sourceId": "f1-official-1970-races",
+  "notes": "Round count is based on Formula1.com race-results rows, not the full future schedule for an in-progress season."
+}

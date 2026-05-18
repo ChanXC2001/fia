@@ -1,0 +1,236 @@
+[
+  {
+    "id": "1954-driver-standings-1-juan-manuel-fangio",
+    "year": 1954,
+    "driverId": "juan-manuel-fangio",
+    "position": 1,
+    "points": 42,
+    "sourceId": "f1-official-1954-drivers",
+    "officialTeamName": "Mercedes-Benz"
+  },
+  {
+    "id": "1954-driver-standings-2-jose-froilan-gonzalez",
+    "year": 1954,
+    "driverId": "jose-froilan-gonzalez",
+    "position": 2,
+    "points": 25.1,
+    "sourceId": "f1-official-1954-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1954-driver-standings-3-mike-hawthorn",
+    "year": 1954,
+    "driverId": "mike-hawthorn",
+    "position": 3,
+    "points": 24.6,
+    "sourceId": "f1-official-1954-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1954-driver-standings-4-maurice-trintignant",
+    "year": 1954,
+    "driverId": "maurice-trintignant",
+    "position": 4,
+    "points": 17,
+    "sourceId": "f1-official-1954-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1954-driver-standings-5-karl-kling",
+    "year": 1954,
+    "driverId": "karl-kling",
+    "position": 5,
+    "points": 12,
+    "sourceId": "f1-official-1954-drivers",
+    "officialTeamName": "Mercedes-Benz"
+  },
+  {
+    "id": "1954-driver-standings-6-bill-vukovich",
+    "year": 1954,
+    "driverId": "bill-vukovich",
+    "position": 6,
+    "points": 8,
+    "sourceId": "f1-official-1954-drivers",
+    "officialTeamName": "Kurtis Kraft Offenhauser"
+  },
+  {
+    "id": "1954-driver-standings-6-hans-herrmann",
+    "year": 1954,
+    "driverId": "hans-herrmann",
+    "position": 6,
+    "points": 8,
+    "sourceId": "f1-official-1954-drivers",
+    "officialTeamName": "Mercedes-Benz"
+  },
+  {
+    "id": "1954-driver-standings-8-nino-farina",
+    "year": 1954,
+    "driverId": "nino-farina",
+    "position": 8,
+    "points": 6,
+    "sourceId": "f1-official-1954-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1954-driver-standings-8-jimmy-bryan",
+    "year": 1954,
+    "driverId": "jimmy-bryan",
+    "position": 8,
+    "points": 6,
+    "sourceId": "f1-official-1954-drivers",
+    "officialTeamName": "Kuzma Offenhauser"
+  },
+  {
+    "id": "1954-driver-standings-8-luigi-musso",
+    "year": 1954,
+    "driverId": "luigi-musso",
+    "position": 8,
+    "points": 6,
+    "sourceId": "f1-official-1954-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1954-driver-standings-8-roberto-mieres",
+    "year": 1954,
+    "driverId": "roberto-mieres",
+    "position": 8,
+    "points": 6,
+    "sourceId": "f1-official-1954-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1954-driver-standings-12-jack-mcgrath",
+    "year": 1954,
+    "driverId": "jack-mcgrath",
+    "position": 12,
+    "points": 5,
+    "sourceId": "f1-official-1954-drivers",
+    "officialTeamName": "Kurtis Kraft Offenhauser"
+  },
+  {
+    "id": "1954-driver-standings-13-stirling-moss",
+    "year": 1954,
+    "driverId": "stirling-moss",
+    "position": 13,
+    "points": 4.1,
+    "sourceId": "f1-official-1954-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1954-driver-standings-13-onofre-marimon",
+    "year": 1954,
+    "driverId": "onofre-marimon",
+    "position": 13,
+    "points": 4.1,
+    "sourceId": "f1-official-1954-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1954-driver-standings-15-robert-manzon",
+    "year": 1954,
+    "driverId": "robert-manzon",
+    "position": 15,
+    "points": 4,
+    "sourceId": "f1-official-1954-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1954-driver-standings-15-sergio-mantovani",
+    "year": 1954,
+    "driverId": "sergio-mantovani",
+    "position": 15,
+    "points": 4,
+    "sourceId": "f1-official-1954-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1954-driver-standings-17-prince-bira",
+    "year": 1954,
+    "driverId": "prince-bira",
+    "position": 17,
+    "points": 3,
+    "sourceId": "f1-official-1954-drivers",
+    "officialTeamName": "Maserati"
+  },
+  {
+    "id": "1954-driver-standings-18-elie-bayol",
+    "year": 1954,
+    "driverId": "elie-bayol",
+    "position": 18,
+    "points": 2,
+    "sourceId": "f1-official-1954-drivers",
+    "officialTeamName": "Gordini"
+  },
+  {
+    "id": "1954-driver-standings-18-mike-nazaruk",
+    "year": 1954,
+    "driverId": "mike-nazaruk",
+    "position": 18,
+    "points": 2,
+    "sourceId": "f1-official-1954-drivers",
+    "officialTeamName": "Kurtis Kraft Offenhauser"
+  },
+  {
+    "id": "1954-driver-standings-18-andre-pilette",
+    "year": 1954,
+    "driverId": "andre-pilette",
+    "position": 18,
+    "points": 2,
+    "sourceId": "f1-official-1954-drivers",
+    "officialTeamName": "Gordini"
+  },
+  {
+    "id": "1954-driver-standings-18-luigi-villoresi",
+    "year": 1954,
+    "driverId": "luigi-villoresi",
+    "position": 18,
+    "points": 2,
+    "sourceId": "f1-official-1954-drivers",
+    "officialTeamName": "Lancia"
+  },
+  {
+    "id": "1954-driver-standings-18-umberto-maglioli",
+    "year": 1954,
+    "driverId": "umberto-maglioli",
+    "position": 18,
+    "points": 2,
+    "sourceId": "f1-official-1954-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1954-driver-standings-23-troy-ruttman",
+    "year": 1954,
+    "driverId": "troy-ruttman",
+    "position": 23,
+    "points": 1.5,
+    "sourceId": "f1-official-1954-drivers",
+    "officialTeamName": "Kurtis Kraft Offenhauser"
+  },
+  {
+    "id": "1954-driver-standings-23-duane-carter",
+    "year": 1954,
+    "driverId": "duane-carter",
+    "position": 23,
+    "points": 1.5,
+    "sourceId": "f1-official-1954-drivers",
+    "officialTeamName": "Kurtis Kraft Offenhauser"
+  },
+  {
+    "id": "1954-driver-standings-25-alberto-ascari",
+    "year": 1954,
+    "driverId": "alberto-ascari",
+    "position": 25,
+    "points": 1.1,
+    "sourceId": "f1-official-1954-drivers",
+    "officialTeamName": "Lancia"
+  },
+  {
+    "id": "1954-driver-standings-26-jean-behra",
+    "year": 1954,
+    "driverId": "jean-behra",
+    "position": 26,
+    "points": 0.1,
+    "sourceId": "f1-official-1954-drivers",
+    "officialTeamName": "Gordini"
+  }
+]

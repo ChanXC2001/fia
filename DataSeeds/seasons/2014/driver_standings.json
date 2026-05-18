@@ -1,0 +1,209 @@
+[
+  {
+    "id": "2014-driver-standings-1",
+    "year": 2014,
+    "driverId": "lewis-hamilton",
+    "position": 1,
+    "points": 384,
+    "sourceId": "f1-official-2014-drivers",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2014-driver-standings-2",
+    "year": 2014,
+    "driverId": "nico-rosberg",
+    "position": 2,
+    "points": 317,
+    "sourceId": "f1-official-2014-drivers",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2014-driver-standings-3",
+    "year": 2014,
+    "driverId": "daniel-ricciardo",
+    "position": 3,
+    "points": 238,
+    "sourceId": "f1-official-2014-drivers",
+    "officialTeamName": "Red Bull Racing Renault"
+  },
+  {
+    "id": "2014-driver-standings-4",
+    "year": 2014,
+    "driverId": "valtteri-bottas",
+    "position": 4,
+    "points": 186,
+    "sourceId": "f1-official-2014-drivers",
+    "officialTeamName": "Williams Mercedes"
+  },
+  {
+    "id": "2014-driver-standings-5",
+    "year": 2014,
+    "driverId": "sebastian-vettel",
+    "position": 5,
+    "points": 167,
+    "sourceId": "f1-official-2014-drivers",
+    "officialTeamName": "Red Bull Racing Renault"
+  },
+  {
+    "id": "2014-driver-standings-6",
+    "year": 2014,
+    "driverId": "fernando-alonso",
+    "position": 6,
+    "points": 161,
+    "sourceId": "f1-official-2014-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2014-driver-standings-7",
+    "year": 2014,
+    "driverId": "felipe-massa",
+    "position": 7,
+    "points": 134,
+    "sourceId": "f1-official-2014-drivers",
+    "officialTeamName": "Williams Mercedes"
+  },
+  {
+    "id": "2014-driver-standings-8",
+    "year": 2014,
+    "driverId": "jenson-button",
+    "position": 8,
+    "points": 126,
+    "sourceId": "f1-official-2014-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2014-driver-standings-9",
+    "year": 2014,
+    "driverId": "nico-hulkenberg",
+    "position": 9,
+    "points": 96,
+    "sourceId": "f1-official-2014-drivers",
+    "officialTeamName": "Force India Mercedes"
+  },
+  {
+    "id": "2014-driver-standings-10",
+    "year": 2014,
+    "driverId": "sergio-perez",
+    "position": 10,
+    "points": 59,
+    "sourceId": "f1-official-2014-drivers",
+    "officialTeamName": "Force India Mercedes"
+  },
+  {
+    "id": "2014-driver-standings-11",
+    "year": 2014,
+    "driverId": "kevin-magnussen",
+    "position": 11,
+    "points": 55,
+    "sourceId": "f1-official-2014-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2014-driver-standings-12",
+    "year": 2014,
+    "driverId": "kimi-r-ikk-nen",
+    "position": 12,
+    "points": 55,
+    "sourceId": "f1-official-2014-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2014-driver-standings-13",
+    "year": 2014,
+    "driverId": "jean-eric-vergne",
+    "position": 13,
+    "points": 22,
+    "sourceId": "f1-official-2014-drivers",
+    "officialTeamName": "STR Renault"
+  },
+  {
+    "id": "2014-driver-standings-14",
+    "year": 2014,
+    "driverId": "romain-grosjean",
+    "position": 14,
+    "points": 8,
+    "sourceId": "f1-official-2014-drivers",
+    "officialTeamName": "Lotus Renault"
+  },
+  {
+    "id": "2014-driver-standings-15",
+    "year": 2014,
+    "driverId": "daniil-kvyat",
+    "position": 15,
+    "points": 8,
+    "sourceId": "f1-official-2014-drivers",
+    "officialTeamName": "STR Renault"
+  },
+  {
+    "id": "2014-driver-standings-16",
+    "year": 2014,
+    "driverId": "pastor-maldonado",
+    "position": 16,
+    "points": 2,
+    "sourceId": "f1-official-2014-drivers",
+    "officialTeamName": "Lotus Renault"
+  },
+  {
+    "id": "2014-driver-standings-17",
+    "year": 2014,
+    "driverId": "jules-bianchi",
+    "position": 17,
+    "points": 2,
+    "sourceId": "f1-official-2014-drivers",
+    "officialTeamName": "Marussia Ferrari"
+  },
+  {
+    "id": "2014-driver-standings-18",
+    "year": 2014,
+    "driverId": "adrian-sutil",
+    "position": 18,
+    "points": 0,
+    "sourceId": "f1-official-2014-drivers",
+    "officialTeamName": "Sauber Ferrari"
+  },
+  {
+    "id": "2014-driver-standings-19",
+    "year": 2014,
+    "driverId": "marcus-ericsson",
+    "position": 19,
+    "points": 0,
+    "sourceId": "f1-official-2014-drivers",
+    "officialTeamName": "Caterham Renault"
+  },
+  {
+    "id": "2014-driver-standings-20",
+    "year": 2014,
+    "driverId": "esteban-gutierrez",
+    "position": 20,
+    "points": 0,
+    "sourceId": "f1-official-2014-drivers",
+    "officialTeamName": "Sauber Ferrari"
+  },
+  {
+    "id": "2014-driver-standings-21",
+    "year": 2014,
+    "driverId": "max-chilton",
+    "position": 21,
+    "points": 0,
+    "sourceId": "f1-official-2014-drivers",
+    "officialTeamName": "Marussia Ferrari"
+  },
+  {
+    "id": "2014-driver-standings-22",
+    "year": 2014,
+    "driverId": "kamui-kobayashi",
+    "position": 22,
+    "points": 0,
+    "sourceId": "f1-official-2014-drivers",
+    "officialTeamName": "Caterham Renault"
+  },
+  {
+    "id": "2014-driver-standings-23",
+    "year": 2014,
+    "driverId": "will-stevens",
+    "position": 23,
+    "points": 0,
+    "sourceId": "f1-official-2014-drivers",
+    "officialTeamName": "Caterham Renault"
+  }
+]

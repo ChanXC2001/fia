@@ -135,6 +135,8 @@ def race_stats(row: dict[str, Any]) -> list[dict[str, str]]:
     stats: list[dict[str, str]] = []
     if row.get("length_km") is not None:
         stats.append({"label": "赛道长度", "value": f"{row['length_km']:.3f}", "unit": "km"})
+    if row.get("corners") is not None:
+        stats.append({"label": "弯角数量", "value": str(row["corners"]), "unit": "个"})
     if row.get("first_grand_prix_year") is not None:
         stats.append({"label": "首次办赛", "value": str(row["first_grand_prix_year"]), "unit": ""})
     if row.get("race_laps") is not None:
@@ -195,7 +197,7 @@ def session_rows(cursor: sqlite3.Cursor, race: dict[str, Any]) -> list[dict[str,
         sprint_date = qualifying_date or race_date
         sessions.append(
             {
-                "type": "SPRINT",
+                "type": "SPR",
                 "name": "冲刺赛",
                 "date": f"{sprint_date:%m月%d日}" if sprint_date else "待定",
                 "time": "已完赛" if status == "done" else "待定",
@@ -241,6 +243,7 @@ def load_source(cursor: sqlite3.Cursor, year: int) -> dict[str, Any]:
             url LIKE ?
             OR url LIKE ?
             OR url LIKE 'https://www.formula1.com/en/racing/%'
+            OR url LIKE 'https://api.openf1.org/v1/championship_%'
           )
         ORDER BY url
         LIMIT 120
@@ -347,7 +350,8 @@ def load_drivers(cursor: sqlite3.Cursor, year: int) -> list[dict[str, Any]]:
         cursor,
         """
         SELECT dss.*, d.permanent_number, d.code, d.display_name_zh, d.display_name_en,
-               d.nationality, d.country_code
+               d.nationality, d.country_code, d.date_of_birth, d.birth_place,
+               d.headshot_url, d.headshot_asset, d.profile_url, d.wikipedia_url
         FROM driver_season_standings dss
         JOIN drivers d ON d.id = dss.driver_id
         WHERE dss.year = ?
@@ -398,6 +402,12 @@ def load_drivers(cursor: sqlite3.Cursor, year: int) -> list[dict[str, Any]]:
                 "code": row["code"] or "",
                 "nationality": COUNTRY_ZH.get(row["country_code"], row["nationality"] or ""),
                 "teamId": latest_driver_team(cursor, year, driver_id),
+                "dateOfBirth": row.get("date_of_birth"),
+                "birthPlace": row.get("birth_place"),
+                "headshotUrl": row.get("headshot_url"),
+                "headshotAsset": row.get("headshot_asset"),
+                "profileUrl": row.get("profile_url"),
+                "wikipediaUrl": row.get("wikipedia_url"),
                 "points": whole_number(row["points"]),
                 "wins": int(wins),
                 "podiums": int(podiums),
@@ -434,9 +444,14 @@ def load_teams(cursor: sqlite3.Cursor, year: int) -> list[dict[str, Any]]:
         cursor,
         """
         SELECT css.*, t.display_name_zh, t.display_name_en, t.short_name, t.code, t.country,
-               t.primary_color, t.accent_color
+               t.full_name, t.base_location, t.primary_color, t.accent_color,
+               t.logo_url, t.logo_asset, t.profile_url, t.wikipedia_url,
+               tsi.chassis_name, tsi.engine_name, tsi.team_principal,
+               tsi.technical_chief, tsi.first_team_entry
         FROM constructor_season_standings css
         JOIN teams t ON t.id = css.team_id
+        LEFT JOIN team_season_identities tsi
+          ON tsi.team_id = t.id AND tsi.year = css.year
         WHERE css.year = ?
         ORDER BY css.position
         """,
@@ -470,9 +485,20 @@ def load_teams(cursor: sqlite3.Cursor, year: int) -> list[dict[str, Any]]:
                 "id": team_id,
                 "rank": row["position"],
                 "name": row["display_name_zh"],
+                "fullName": row.get("full_name"),
                 "shortName": row["short_name"] or row["display_name_en"],
                 "code": row["code"] or "",
                 "country": row["country"] or "",
+                "baseLocation": row.get("base_location"),
+                "logoUrl": row.get("logo_url"),
+                "logoAsset": row.get("logo_asset"),
+                "profileUrl": row.get("profile_url"),
+                "wikipediaUrl": row.get("wikipedia_url"),
+                "chassisName": row.get("chassis_name"),
+                "engineName": row.get("engine_name"),
+                "teamPrincipal": row.get("team_principal"),
+                "technicalChief": row.get("technical_chief"),
+                "firstTeamEntry": row.get("first_team_entry"),
                 "color": row["primary_color"] or "#2f6df6",
                 "accent": row["accent_color"] or "#dbe7ff",
                 "points": whole_number(row["points"]),
@@ -492,7 +518,8 @@ def load_races(cursor: sqlite3.Cursor, year: int) -> list[dict[str, Any]]:
         SELECT rw.*, c.display_name_zh AS circuit_zh, c.display_name_en AS circuit_en,
                c.city, c.country, c.country_code AS circuit_country_code, c.length_km,
                c.first_grand_prix_year, c.race_laps, c.race_distance_km, c.lap_record,
-               c.track_map_path, c.track_map_view_box
+               c.latitude, c.longitude, c.corners, c.track_map_path, c.track_map_asset,
+               c.track_map_view_box, c.wikipedia_url
         FROM race_weekends rw
         JOIN circuits c ON c.id = rw.circuit_id
         WHERE rw.year = ?
@@ -511,9 +538,18 @@ def load_races(cursor: sqlite3.Cursor, year: int) -> list[dict[str, Any]]:
             "countryFlag": row["country_code"] or row["circuit_country_code"] or "",
             "name": row["grand_prix_name_zh"],
             "englishName": row["grand_prix_name_en"],
+            "circuitId": row["circuit_id"],
+            "circuitEnglishName": row["circuit_en"],
             "circuit": row["circuit_zh"] or row["circuit_en"],
             "city": row["city"] or "",
             "country": row["country"] or COUNTRY_ZH.get(row["country_code"], ""),
+            "circuitLatitude": row.get("latitude"),
+            "circuitLongitude": row.get("longitude"),
+            "circuitCorners": row.get("corners"),
+            "circuitFirstGrandPrixYear": row.get("first_grand_prix_year"),
+            "circuitRaceDistanceKm": row.get("race_distance_km"),
+            "circuitLapRecord": row.get("lap_record"),
+            "circuitWikipediaUrl": row.get("wikipedia_url"),
             "dateRange": date_range(row.get("weekend_start_at"), row.get("weekend_end_at")),
             "localStart": local_start(row.get("race_start_at")),
             "timezone": "F1 官方 My Time",
@@ -527,11 +563,11 @@ def load_races(cursor: sqlite3.Cursor, year: int) -> list[dict[str, Any]]:
             "sessions": session_rows(cursor, row),
             "trackMap": None,
         }
-        if row.get("track_map_path") and row.get("track_map_view_box"):
+        if row.get("track_map_path") or row.get("track_map_asset"):
             race["trackMap"] = {
-                "path": row["track_map_path"],
-                "sourceImage": None,
-                "viewBox": row["track_map_view_box"],
+                "path": row.get("track_map_path") or "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+                "sourceImage": row.get("track_map_asset"),
+                "viewBox": row.get("track_map_view_box") or "0 0 120 80",
             }
         races.append(race)
     return races
@@ -544,7 +580,13 @@ def load_live_race(cursor: sqlite3.Cursor, year: int) -> dict[str, Any]:
         SELECT rw.*, c.race_laps
         FROM race_weekends rw
         JOIN circuits c ON c.id = rw.circuit_id
-        WHERE rw.year = ? AND rw.status = 'done'
+        WHERE rw.year = ?
+          AND rw.status = 'done'
+          AND EXISTS (
+              SELECT 1
+              FROM race_results rr
+              WHERE rr.race_weekend_id = rw.id
+          )
         ORDER BY rw.round DESC
         LIMIT 1
         """,

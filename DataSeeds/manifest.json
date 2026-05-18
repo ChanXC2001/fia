@@ -1,54 +1,19 @@
 {
-  "retrievedAt": "2026-04-28T14:09:32Z",
+  "retrievedAt": "2026-05-11T14:35:45Z",
   "years": {
-    "2020": {
-      "driverStandings": 23,
-      "constructorStandings": 10,
-      "driverTeamSeasons": 23,
-      "teamSeasonIdentities": 10,
-      "races": 17
+    "1954": {
+      "driverStandings": 26,
+      "constructorStandings": 0,
+      "driverTeamSeasons": 26,
+      "teamSeasonIdentities": 0,
+      "races": 9
     },
-    "2021": {
-      "driverStandings": 21,
-      "constructorStandings": 10,
-      "driverTeamSeasons": 21,
-      "teamSeasonIdentities": 10,
-      "races": 22
-    },
-    "2022": {
-      "driverStandings": 22,
-      "constructorStandings": 10,
-      "driverTeamSeasons": 22,
-      "teamSeasonIdentities": 10,
-      "races": 22
-    },
-    "2023": {
-      "driverStandings": 22,
-      "constructorStandings": 10,
-      "driverTeamSeasons": 22,
-      "teamSeasonIdentities": 10,
-      "races": 22
-    },
-    "2024": {
-      "driverStandings": 24,
-      "constructorStandings": 10,
-      "driverTeamSeasons": 24,
-      "teamSeasonIdentities": 10,
-      "races": 24
-    },
-    "2025": {
-      "driverStandings": 21,
-      "constructorStandings": 10,
-      "driverTeamSeasons": 21,
-      "teamSeasonIdentities": 10,
-      "races": 24
-    },
-    "2026": {
-      "driverStandings": 22,
-      "constructorStandings": 11,
-      "driverTeamSeasons": 22,
-      "teamSeasonIdentities": 11,
-      "races": 3
+    "1955": {
+      "driverStandings": 25,
+      "constructorStandings": 0,
+      "driverTeamSeasons": 25,
+      "teamSeasonIdentities": 0,
+      "races": 7
     }
   }
 }

@@ -1,0 +1,942 @@
+[
+  {
+    "year": 2020,
+    "rank": 1,
+    "rating": "S",
+    "raceId": "turkey",
+    "raceName": "土耳其大奖赛",
+    "circuit": "Istanbul Park",
+    "winner": "Lewis Hamilton",
+    "tags": [
+      "雨战技术型",
+      "封王战"
+    ],
+    "headline": "Lewis Hamilton · 雨战技术型 / 封王战",
+    "detail": "年度粉丝投票中成为 2020 年最佳比赛；低抓地、雨战、Stroll 杆位、Vettel 领奖台、Hamilton 第七冠，比赛技术含量和历史重量都很高。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/watch-extended-highlights-of-the-2020-turkish-grand-prix-your-pick-as-the.7z8EVZ9ux7FEF3Gm4GghxJ",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2020,
+    "rank": 2,
+    "rating": "S-",
+    "raceId": "italy",
+    "raceName": "意大利大奖赛",
+    "circuit": "Monza",
+    "winner": "Pierre Gasly",
+    "tags": [
+      "爆冷首胜",
+      "末段追击"
+    ],
+    "headline": "Pierre Gasly · 爆冷首胜 / 末段追击",
+    "detail": "Gasly 首胜，Sainz 最后阶段持续追击，Mercedes、Ferrari、Red Bull 都未上领奖台，是混动时代最意外的比赛之一。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/gasly-takes-maiden-win-in-monza-thriller-from-sainz-as-penalty-leaves.2wjQyiSgOy8ggwcJlWHhsi",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2020,
+    "rank": 3,
+    "rating": "A+",
+    "raceId": "sakhir",
+    "raceName": "萨基尔大奖赛",
+    "circuit": "Bahrain Outer",
+    "winner": "Sergio Perez",
+    "tags": [
+      "命运反转",
+      "首胜"
+    ],
+    "headline": "Sergio Perez · 命运反转 / 首胜",
+    "detail": "Perez 从开局事故后逆袭首胜；Russell 代打 Mercedes 几乎首胜，却因换胎失误和轮胎问题错失机会，剧情反转极强。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/sergio-perez-takes-sensational-maiden-win-in-sakhir-gp-as-tyre-issues-ruin.2TBf7rg5wpgELNALXJLRHV",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2020,
+    "rank": 4,
+    "rating": "A+",
+    "raceId": "tuscany",
+    "raceName": "托斯卡纳大奖赛",
+    "circuit": "Mugello",
+    "winner": "Lewis Hamilton",
+    "tags": [
+      "混乱红旗",
+      "新赛道"
+    ],
+    "headline": "Lewis Hamilton · 混乱红旗 / 新赛道",
+    "detail": "Mugello 首次办 F1 正赛，多次重大事故、红旗重启、Albon 首个领奖台，属于高混乱密度赛事。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/hamilton-beats-bottas-to-win-crazy-tuscan-gp-as-albon-secures-maiden-podium.6TqXlnjsxf0fZ5q0tubg18",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2020,
+    "rank": 5,
+    "rating": "A",
+    "raceId": "austria",
+    "raceName": "奥地利大奖赛",
+    "circuit": "Red Bull Ring",
+    "winner": "Valtteri Bottas",
+    "tags": [
+      "赛季揭幕",
+      "混乱安全车"
+    ],
+    "headline": "Valtteri Bottas · 赛季揭幕 / 混乱安全车",
+    "detail": "疫情后赛季揭幕战，退赛、处罚、安全车不断，Norris 末段冲上首个领奖台，比赛波动明显。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/bottas-beats-leclerc-and-norris-to-win-dramatic-austrian-gp-as-hamilton-is.4hTWtVVkWLxgPKSqkmKfYF",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2020,
+    "rank": 6,
+    "rating": "A-",
+    "raceId": "great-britain",
+    "raceName": "英国大奖赛",
+    "circuit": "Silverstone",
+    "winner": "Lewis Hamilton",
+    "tags": [
+      "最后一圈轮胎危机"
+    ],
+    "headline": "Lewis Hamilton · 最后一圈轮胎危机",
+    "detail": "比赛前段不算神作，但最后几圈 Bottas 与 Hamilton 轮胎危机形成强记忆点，Hamilton 用受损左前胎撑到终点。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/hamilton-limps-to-seventh-british-grand-prix-victory-after-late-tyre-drama.5M1ymXB39Krga1wQRJ5RNc",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2021,
+    "rank": 1,
+    "rating": "S+",
+    "raceId": "brazil",
+    "raceName": "圣保罗大奖赛",
+    "circuit": "Interlagos",
+    "winner": "Lewis Hamilton",
+    "tags": [
+      "争冠逆袭",
+      "代表作"
+    ],
+    "headline": "Lewis Hamilton · 争冠逆袭 / 代表作",
+    "detail": "Hamilton 从周末逆境中反击，正赛从 P10 追到胜利，并在赛道上击败 Verstappen，是 2021 赛季驾驶表现和叙事张力最强的一站。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/hamilton-takes-victory-in-brazil-after-stunning-drive-from-p10-and-pass-on.6svQJahOZ1FjwZHX0Zm3Bx",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2021,
+    "rank": 2,
+    "rating": "S",
+    "raceId": "abu-dhabi",
+    "raceName": "阿布扎比大奖赛",
+    "circuit": "Yas Marina",
+    "winner": "Max Verstappen",
+    "tags": [
+      "冠军决战",
+      "历史争议"
+    ],
+    "headline": "Max Verstappen · 冠军决战 / 历史争议",
+    "detail": "Hamilton 与 Verstappen 同分进入收官战，最后安全车后的单圈冲刺决定世界冠军；历史意义极高，但判罚争议必须标注。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/brilliant-verstappen-claims-maiden-title-after-victory-in-abu-dhabi-season.22Arui4l6BKK2PUsJgKqpZ",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2021,
+    "rank": 3,
+    "rating": "S-",
+    "raceId": "italy",
+    "raceName": "意大利大奖赛",
+    "circuit": "Monza",
+    "winner": "Daniel Ricciardo",
+    "tags": [
+      "McLaren 1-2",
+      "争冠碰撞"
+    ],
+    "headline": "Daniel Ricciardo · McLaren 1-2 / 争冠碰撞",
+    "detail": "Ricciardo 带来 McLaren 多年后首胜并包揽 1-2；Hamilton 与 Verstappen 再次相撞退赛，竞技与叙事双重高能。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/ricciardo-leads-stunning-mclaren-1-2-at-monza-after-verstappen-and-hamilton.2BH4g9dpznux3HTK3SXj9B",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2021,
+    "rank": 4,
+    "rating": "A+",
+    "raceId": "azerbaijan",
+    "raceName": "阿塞拜疆大奖赛",
+    "circuit": "Baku",
+    "winner": "Sergio Perez",
+    "tags": [
+      "爆胎",
+      "重启",
+      "双争冠手失分"
+    ],
+    "headline": "Sergio Perez · 爆胎 / 重启 / 双争冠手失分",
+    "detail": "Verstappen 领先时爆胎退赛，Hamilton 重启时锁死冲出赛道，Perez 取胜，结尾两圈极具戏剧性。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/perez-beats-vettel-to-baku-victory-after-verstappen-crashes-out-from-lead.aLIxuNGxwBFgZ4Z8OhuRw",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2021,
+    "rank": 5,
+    "rating": "A+",
+    "raceId": "russia",
+    "raceName": "俄罗斯大奖赛",
+    "circuit": "Sochi",
+    "winner": "Lewis Hamilton",
+    "tags": [
+      "末段雨战",
+      "首胜梦碎"
+    ],
+    "headline": "Lewis Hamilton · 末段雨战 / 首胜梦碎",
+    "detail": "Norris 距离首胜只差几圈，末段雨势改变比赛，Hamilton 第 100 胜，Verstappen 从 P20 追到 P2。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/hamilton-takes-100th-f1-victory-after-late-rain-shower-denies-long-time.4pIst5Rju75ZKdmtcfIJpE",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2021,
+    "rank": 6,
+    "rating": "A+",
+    "raceId": "saudi-arabia",
+    "raceName": "沙特阿拉伯大奖赛",
+    "circuit": "Jeddah",
+    "winner": "Lewis Hamilton",
+    "tags": [
+      "双红旗",
+      "争冠冲突"
+    ],
+    "headline": "Lewis Hamilton · 双红旗 / 争冠冲突",
+    "detail": "首届沙特站，双红旗、多次重启、位置归还争议和碰撞，Hamilton 与 Verstappen 同分进入最终站。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/hamilton-beats-verstappen-in-controversy-filled-first-ever-saudi-arabian.5tXuSymwVOwoVCU4LYBHNl",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2021,
+    "rank": 7,
+    "rating": "A+",
+    "raceId": "bahrain",
+    "raceName": "巴林大奖赛",
+    "circuit": "Sakhir",
+    "winner": "Lewis Hamilton",
+    "tags": [
+      "争冠序章",
+      "最后几圈攻防"
+    ],
+    "headline": "Lewis Hamilton · 争冠序章 / 最后几圈攻防",
+    "detail": "Hamilton 与 Verstappen 的赛季开幕对决以 0.7 秒差距结束，Turn 4 赛道限制成为关键节点。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/hamilton-holds-off-verstappen-to-win-thrilling-season-opener-in-bahrain.7tmfUOaLpSS1fHrEtU9n2x",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2021,
+    "rank": 8,
+    "rating": "A",
+    "raceId": "great-britain",
+    "raceName": "英国大奖赛",
+    "circuit": "Silverstone",
+    "winner": "Lewis Hamilton",
+    "tags": [
+      "争冠碰撞",
+      "追击胜利"
+    ],
+    "headline": "Lewis Hamilton · 争冠碰撞 / 追击胜利",
+    "detail": "Hamilton 与 Verstappen 首圈碰撞后红旗，Hamilton 受罚后追击 Leclerc 并在最后阶段完成超越；争议较大。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/hamilton-overcomes-first-lap-collision-with-verstappen-to-hunt-down-leclerc.AgFOAxlzlpWSTiHS0Hsbe",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2021,
+    "rank": 9,
+    "rating": "A",
+    "raceId": "hungary",
+    "raceName": "匈牙利大奖赛",
+    "circuit": "Hungaroring",
+    "winner": "Esteban Ocon",
+    "tags": [
+      "混乱开局",
+      "爆冷首胜"
+    ],
+    "headline": "Esteban Ocon · 混乱开局 / 爆冷首胜",
+    "detail": "开局事故重塑比赛，Ocon 首胜，Alonso 长时间防守 Hamilton 成为胜负关键，是 Alpine 时代最重要的一站。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/ocon-beats-vettel-to-claim-shock-maiden-victory-in-action-packed-hungarian.4Ewxz6olluqX7Y4E1U8NOq",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2021,
+    "rank": 10,
+    "rating": "A",
+    "raceId": "france",
+    "raceName": "法国大奖赛",
+    "circuit": "Paul Ricard",
+    "winner": "Max Verstappen",
+    "tags": [
+      "策略反杀",
+      "末段超车"
+    ],
+    "headline": "Max Verstappen · 策略反杀 / 末段超车",
+    "detail": "Red Bull 两停策略让 Verstappen 最后阶段追上并超过 Hamilton，是 2021 最典型的策略制胜比赛之一。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/verstappen-triumphs-over-hamilton-after-late-pass-in-scintillating-french.22o4zqXsOtjAcFiaBxva2q",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2021,
+    "rank": 11,
+    "rating": "A-",
+    "raceId": "emilia-romagna",
+    "raceName": "艾米利亚-罗马涅大奖赛",
+    "circuit": "Imola",
+    "winner": "Max Verstappen",
+    "tags": [
+      "雨中混乱",
+      "红旗恢复"
+    ],
+    "headline": "Max Verstappen · 雨中混乱 / 红旗恢复",
+    "detail": "湿地条件、Hamilton 失误后追击、Bottas/Russell 事故红旗、Norris 领奖台，整体事件密度足够高。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/verstappen-takes-victory-from-hamilton-and-norris-in-action-packed-grand.4skUwE9rxHf7BE1xI2M1AG",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2022,
+    "rank": 1,
+    "rating": "S",
+    "raceId": "great-britain",
+    "raceName": "英国大奖赛",
+    "circuit": "Silverstone",
+    "winner": "Carlos Sainz",
+    "tags": [
+      "全元素名局",
+      "首胜",
+      "末段大战"
+    ],
+    "headline": "Carlos Sainz · 全元素名局 / 首胜 / 末段大战",
+    "detail": "Zhou 严重事故红旗、Sainz 首胜、Leclerc/Perez/Hamilton 末段大战，事故、策略、情绪和轮对轮对抗全部具备。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/sainz-converts-pole-into-maiden-grand-prix-victory-at-silverstone-after.46XBmmWmBvK1Ahi6rtAzQh",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2022,
+    "rank": 2,
+    "rating": "A+",
+    "raceId": "saudi-arabia",
+    "raceName": "沙特阿拉伯大奖赛",
+    "circuit": "Jeddah",
+    "winner": "Max Verstappen",
+    "tags": [
+      "DRS 心理战",
+      "0.549 秒"
+    ],
+    "headline": "Max Verstappen · DRS 心理战 / 0.549 秒",
+    "detail": "Verstappen 与 Leclerc 进行高质量头名争夺，DRS 检测线博弈明显，最终差距仅 0.549 秒。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/verstappen-beats-leclerc-by-just-0-5s-in-epic-saudi-arabian-grand-prix.oTicpPnf2hMbdjTzCyROM",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2022,
+    "rank": 3,
+    "rating": "A+",
+    "raceId": "austria",
+    "raceName": "奥地利大奖赛",
+    "circuit": "Red Bull Ring",
+    "winner": "Charles Leclerc",
+    "tags": [
+      "正面超车",
+      "可靠性压力"
+    ],
+    "headline": "Charles Leclerc · 正面超车 / 可靠性压力",
+    "detail": "Leclerc 多次在赛道上超过 Verstappen，最后还要带着油门故障守住胜利。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/leclerc-shrugs-off-late-reliability-scare-to-overhaul-verstappen-for.15sh3VKHXNeDyFc4FJO65i",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2022,
+    "rank": 4,
+    "rating": "A",
+    "raceId": "bahrain",
+    "raceName": "巴林大奖赛",
+    "circuit": "Sakhir",
+    "winner": "Charles Leclerc",
+    "tags": [
+      "新规揭幕",
+      "Ferrari 1-2"
+    ],
+    "headline": "Charles Leclerc · 新规揭幕 / Ferrari 1-2",
+    "detail": "新规时代揭幕战，Leclerc 与 Verstappen 多轮对攻，Ferrari 1-2，Red Bull 双车末段退赛。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/leclerc-leads-1-2-for-ferrari-in-bahrain-gp-as-both-red-bulls-suffer-late.3GyOQOvMIMA8FIH17cXOoT",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2022,
+    "rank": 5,
+    "rating": "A",
+    "raceId": "hungary",
+    "raceName": "匈牙利大奖赛",
+    "circuit": "Hungaroring",
+    "winner": "Max Verstappen",
+    "tags": [
+      "P10 逆袭",
+      "策略执行"
+    ],
+    "headline": "Max Verstappen · P10 逆袭 / 策略执行",
+    "detail": "Verstappen P10 起步取胜，中途 360 度打转仍靠节奏和策略逆转，是 2022 红牛执行力代表作。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/verstappen-recovers-from-p10-to-take-hungarian-gp-win-as-mercedes-secure.41mevfV7YnC3RrLK6mUv23",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2022,
+    "rank": 6,
+    "rating": "A",
+    "raceId": "brazil",
+    "raceName": "圣保罗大奖赛",
+    "circuit": "Interlagos",
+    "winner": "George Russell",
+    "tags": [
+      "首胜",
+      "Mercedes 1-2"
+    ],
+    "headline": "George Russell · 首胜 / Mercedes 1-2",
+    "detail": "Russell F1 首胜，Mercedes 2022 唯一胜利并包揽 1-2，周末还有 Magnussen 爆冷杆位和 Sprint 剧情背景。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/russell-takes-maiden-victory-as-hamilton-backs-up-mercedes-1-2-in-sao-paulo.212mwanKmfKE9cGauTgjL6",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2022,
+    "rank": 7,
+    "rating": "A-",
+    "raceId": "singapore",
+    "raceName": "新加坡大奖赛",
+    "circuit": "Marina Bay",
+    "winner": "Sergio Perez",
+    "tags": [
+      "湿地街道战",
+      "赛后处罚阴影"
+    ],
+    "headline": "Sergio Perez · 湿地街道战 / 赛后处罚阴影",
+    "detail": "Perez 顶住 Leclerc 压力，湿地街道赛、多次安全车、赛后 5 秒处罚仍保住胜利。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/perez-holds-off-leclerc-to-win-rollercoaster-2022-singapore-grand-prix-as.6fJ3Awe6YmTCf7KSqI2IVG",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2022,
+    "rank": 8,
+    "rating": "A-",
+    "raceId": "netherlands",
+    "raceName": "荷兰大奖赛",
+    "circuit": "Zandvoort",
+    "winner": "Max Verstappen",
+    "tags": [
+      "安全车",
+      "Mercedes 争胜窗口"
+    ],
+    "headline": "Max Verstappen · 安全车 / Mercedes 争胜窗口",
+    "detail": "Mercedes 一度进入争胜窗口，末段安全车改变比赛，Hamilton 无线电情绪和 Verstappen 主场胜利构成较强剧情。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/verstappen-wins-dramatic-dutch-gp-as-russell-and-leclerc-complete-podium.7sGMacvx6CE3ki0xVcoYS9",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2022,
+    "rank": 9,
+    "rating": "A-",
+    "raceId": "japan",
+    "raceName": "日本大奖赛",
+    "circuit": "Suzuka",
+    "winner": "Max Verstappen",
+    "tags": [
+      "雨战",
+      "封王",
+      "最后一圈处罚"
+    ],
+    "headline": "Max Verstappen · 雨战 / 封王 / 最后一圈处罚",
+    "detail": "持续降雨、红旗、Leclerc 最后一圈切弯被罚，Verstappen 当场确认第二个世界冠军。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/verstappen-crowned-world-champion-with-japanese-gp-victory-after-late.7g1xgGHHew3f2If32u8U1z",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2023,
+    "rank": 1,
+    "rating": "S",
+    "raceId": "singapore",
+    "raceName": "新加坡大奖赛",
+    "circuit": "Marina Bay",
+    "winner": "Carlos Sainz",
+    "tags": [
+      "反统治",
+      "末段四车压力"
+    ],
+    "headline": "Carlos Sainz · 反统治 / 末段四车压力",
+    "detail": "Sainz 用 DRS 战术让 Norris 卡住 Mercedes，顶住 Russell/Hamilton 追击；这是 2023 唯一非 Red Bull 胜利。",
+    "sourceURL": "https://www.formula1.com/en/latest/article.sainz-holds-off-norris-and-fast-charging-mercedes-pair-to-take-sensational.16sNsRUz2MAFyXxSE3RdwX.html",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2023,
+    "rank": 2,
+    "rating": "S-",
+    "raceId": "las-vegas",
+    "raceName": "拉斯维加斯大奖赛",
+    "circuit": "Las Vegas",
+    "winner": "Max Verstappen",
+    "tags": [
+      "新赛道首秀",
+      "多次领先变化"
+    ],
+    "headline": "Max Verstappen · 新赛道首秀 / 多次领先变化",
+    "detail": "Verstappen、Leclerc、Perez 都曾领跑，安全车与处罚不断，Leclerc 最后一圈抢回第二。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/verstappen-beats-leclerc-and-perez-to-victory-in-action-packed-las-vegas.czJOEppYohzdjCwIugjwN",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2023,
+    "rank": 3,
+    "rating": "A+",
+    "raceId": "netherlands",
+    "raceName": "荷兰大奖赛",
+    "circuit": "Zandvoort",
+    "winner": "Max Verstappen",
+    "tags": [
+      "雨战混乱",
+      "红旗",
+      "领奖台惊喜"
+    ],
+    "headline": "Max Verstappen · 雨战混乱 / 红旗 / 领奖台惊喜",
+    "detail": "雨战、多轮进站、Zhou 事故红旗、Alonso 与 Gasly 领奖台，Verstappen 追平九连胜纪录。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/verstappen-overcomes-wet-weather-chaos-to-make-it-a-hat-trick-of-dutch-gp.4VJ0ULOqjodSSN1zC6kWui",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2023,
+    "rank": 4,
+    "rating": "A",
+    "raceId": "australia",
+    "raceName": "澳大利亚大奖赛",
+    "circuit": "Melbourne",
+    "winner": "Max Verstappen",
+    "tags": [
+      "三红旗",
+      "混乱重启"
+    ],
+    "headline": "Max Verstappen · 三红旗 / 混乱重启",
+    "detail": "多次红旗、末段站立重启混乱、安全车完赛，是 2023 事件密度最高的比赛之一。",
+    "sourceURL": "https://www.formula1.com/en/latest/article.verstappen-takes-first-ever-australian-gp-win-amid-huge-drama-in-melbourne.1G5wUCOWxmWQyNeB4hPXTx.html",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2023,
+    "rank": 5,
+    "rating": "A-",
+    "raceId": "united-states",
+    "raceName": "美国大奖赛",
+    "circuit": "COTA",
+    "winner": "Max Verstappen",
+    "tags": [
+      "追击防守",
+      "赛后取消成绩"
+    ],
+    "headline": "Max Verstappen · 追击防守 / 赛后取消成绩",
+    "detail": "Verstappen 从第六起步赢下第 50 胜，Hamilton 和 Norris 给出压力；赛后 Hamilton 与 Leclerc 因底板磨损被取消成绩。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/verstappen-holds-off-charging-hamilton-to-claim-50th-f1-victory-at-the.5M5ooYWVUa3VG2vABu6H0r",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2023,
+    "rank": 6,
+    "rating": "A-",
+    "raceId": "monaco",
+    "raceName": "摩纳哥大奖赛",
+    "circuit": "Monaco",
+    "winner": "Max Verstappen",
+    "tags": [
+      "后段降雨",
+      "街道混乱"
+    ],
+    "headline": "Max Verstappen · 后段降雨 / 街道混乱",
+    "detail": "摩纳哥本身超车受限，但后段降雨制造混乱，Alonso 与 Ocon 的领奖台也提升了故事价值。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/verstappen-beats-alonso-to-monaco-gp-victory-despite-rain-causing-late-drama.uszYLTBk2UIa3GIpag9Fa",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2023,
+    "rank": 7,
+    "rating": "A-",
+    "raceId": "brazil",
+    "raceName": "圣保罗大奖赛",
+    "circuit": "Interlagos",
+    "winner": "Max Verstappen",
+    "tags": [
+      "领奖台攻防",
+      "0.053 秒"
+    ],
+    "headline": "Max Verstappen · 领奖台攻防 / 0.053 秒",
+    "detail": "争胜悬念一般，但 Alonso 与 Perez 的最后领奖台争夺极佳，终点线差距仅 0.053 秒。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/perez-found-intense-battle-with-alonso-super-enjoyable-despite-missing-out.jyGXOmAusHieeyAPp3KHR",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2023,
+    "rank": 8,
+    "rating": "A-",
+    "raceId": "qatar",
+    "raceName": "卡塔尔大奖赛",
+    "circuit": "Lusail",
+    "winner": "Max Verstappen",
+    "tags": [
+      "极限体能",
+      "赛道限制",
+      "队友碰撞"
+    ],
+    "headline": "Max Verstappen · 极限体能 / 赛道限制 / 队友碰撞",
+    "detail": "Verstappen 胜利较稳，但高温、强制轮胎窗口、Mercedes 队友开局碰撞、McLaren 双领奖台让其成为特殊赛事。",
+    "sourceURL": "https://www.formula1.com/en/latest/article.highlights-watch-the-action-from-an-entertaining-qatar-grand-prix-as.3x43o5yWBohGgpwr9ALtvj.html",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2024,
+    "rank": 1,
+    "rating": "S+",
+    "raceId": "brazil",
+    "raceName": "圣保罗大奖赛",
+    "circuit": "Interlagos",
+    "winner": "Max Verstappen",
+    "tags": [
+      "雨战逆袭",
+      "历史级驾驶"
+    ],
+    "headline": "Max Verstappen · 雨战逆袭 / 历史级驾驶",
+    "detail": "Verstappen 从 P17 在大雨与混乱中取胜，Alpine 爆冷双领奖台；年度粉丝投票评为 2024 年最佳比赛。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/revealed-your-favourite-race-of-the-thrilling-2024-season.7t2FReCra8WXnwGa5qpNd0",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2024,
+    "rank": 2,
+    "rating": "S",
+    "raceId": "great-britain",
+    "raceName": "英国大奖赛",
+    "circuit": "Silverstone",
+    "winner": "Lewis Hamilton",
+    "tags": [
+      "湿干转换",
+      "情绪价值"
+    ],
+    "headline": "Lewis Hamilton · 湿干转换 / 情绪价值",
+    "detail": "Hamilton 结束长期胜荒，第九次赢得英国站，湿干转换下顶住 Norris 与 Verstappen 压力。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/hamilton-beats-verstappen-to-first-win-since-2021-with-record-breaking-9th.3teU9bznaWJlC2TGAYh0Vl",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2024,
+    "rank": 3,
+    "rating": "S-",
+    "raceId": "azerbaijan",
+    "raceName": "阿塞拜疆大奖赛",
+    "circuit": "Baku",
+    "winner": "Oscar Piastri",
+    "tags": [
+      "长时间攻防",
+      "末段事故"
+    ],
+    "headline": "Oscar Piastri · 长时间攻防 / 末段事故",
+    "detail": "Piastri 与 Leclerc 长时间争夺胜利，Perez 与 Sainz 倒数第二圈撞车，结尾张力极高。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/piastri-edges-out-leclerc-for-dramatic-azerbaijan-gp-win-amid-late-race.3ZnRWkx1JNAx8lX8HbS2py",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2024,
+    "rank": 4,
+    "rating": "S-",
+    "raceId": "austria",
+    "raceName": "奥地利大奖赛",
+    "circuit": "Red Bull Ring",
+    "winner": "George Russell",
+    "tags": [
+      "头名碰撞",
+      "意外胜利"
+    ],
+    "headline": "George Russell · 头名碰撞 / 意外胜利",
+    "detail": "Verstappen 与 Norris 在争夺胜利时碰撞，Russell 意外获胜，是 2024 争冠关系明显升温的节点。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/russell-claims-surprise-win-in-austria-after-verstappen-and-norris.2Kmxvn4a42JYDFhvklagYk",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2024,
+    "rank": 5,
+    "rating": "A+",
+    "raceId": "canada",
+    "raceName": "加拿大大奖赛",
+    "circuit": "Montreal",
+    "winner": "Max Verstappen",
+    "tags": [
+      "湿干转换",
+      "多次安全车"
+    ],
+    "headline": "Max Verstappen · 湿干转换 / 多次安全车",
+    "detail": "雨停雨落、领跑变化、多次安全车，Verstappen、Norris、Russell 都有争胜窗口。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/verstappen-beats-norris-to-victory-in-thrilling-wet-dry-canadian-gp.6ytkbh7iDTWC3pJBwiaboI",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2024,
+    "rank": 6,
+    "rating": "A+",
+    "raceId": "belgium",
+    "raceName": "比利时大奖赛",
+    "circuit": "Spa",
+    "winner": "Lewis Hamilton",
+    "tags": [
+      "一停赌博",
+      "赛后反转"
+    ],
+    "headline": "Lewis Hamilton · 一停赌博 / 赛后反转",
+    "detail": "Russell 赛道上靠一停策略险胜 Hamilton，但因车重不足被取消成绩，Hamilton 递补获胜。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/breaking-russell-disqualified-from-belgian-grand-prix-for-underweight-car-as.2NIuo4cHgOl1LgplIkGG5D",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2024,
+    "rank": 7,
+    "rating": "A",
+    "raceId": "miami",
+    "raceName": "迈阿密大奖赛",
+    "circuit": "Miami",
+    "winner": "Lando Norris",
+    "tags": [
+      "突破首胜",
+      "安全车窗口"
+    ],
+    "headline": "Lando Norris · 突破首胜 / 安全车窗口",
+    "detail": "Norris 拿下 F1 首胜，安全车窗口改变格局，但 McLaren 比赛速度也足够支撑胜利。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/norris-beats-verstappen-for-breakthrough-maiden-f1-victory-in-action-packed.7f9W6X9L3kPQILyO3NljL1",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2024,
+    "rank": 8,
+    "rating": "A",
+    "raceId": "italy",
+    "raceName": "意大利大奖赛",
+    "circuit": "Monza",
+    "winner": "Charles Leclerc",
+    "tags": [
+      "大胆一停",
+      "主场胜利"
+    ],
+    "headline": "Charles Leclerc · 大胆一停 / 主场胜利",
+    "detail": "Ferrari 用一停击败 McLaren，Leclerc 在 Monza 取胜，策略张力和情绪价值都很强。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/leclerc-thrills-the-tifosi-to-triumph-at-monza-ahead-of-piastri-and-norris.1aiYZF3rWZp2Q9yQtcuvqV",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2024,
+    "rank": 9,
+    "rating": "A-",
+    "raceId": "qatar",
+    "raceName": "卡塔尔大奖赛",
+    "circuit": "Lusail",
+    "winner": "Max Verstappen",
+    "tags": [
+      "多安全车",
+      "判罚",
+      "事件密集"
+    ],
+    "headline": "Max Verstappen · 多安全车 / 判罚 / 事件密集",
+    "detail": "三次安全车、多起事故，Norris 黄旗下未减速被罚，争胜线和判罚线交织。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/verstappen-surges-to-victory-ahead-of-leclerc-and-piastri-in-action-packed.4HUw20VKaLxIVNs3h0DJXE",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2024,
+    "rank": 10,
+    "rating": "A-",
+    "raceId": "emilia-romagna",
+    "raceName": "艾米利亚-罗马涅大奖赛",
+    "circuit": "Imola",
+    "winner": "Max Verstappen",
+    "tags": [
+      "末段追击",
+      "红牛受压"
+    ],
+    "headline": "Max Verstappen · 末段追击 / 红牛受压",
+    "detail": "最后阶段 Norris 逼近 Verstappen，差距压到 1 秒附近，是 2024 红牛优势开始被削弱的早期信号。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/verstappen-holds-off-thrilling-late-charge-from-norris-to-win-emilia-romagna.2CgBWm3GodjE3QIYIMWL0x",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2025,
+    "rank": 1,
+    "rating": "S",
+    "raceId": "great-britain",
+    "raceName": "英国大奖赛",
+    "circuit": "Silverstone",
+    "winner": "Lando Norris",
+    "tags": [
+      "湿干转换",
+      "主场胜",
+      "Hulkenberg 首领奖台"
+    ],
+    "headline": "Lando Norris · 湿干转换 / 主场胜 / Hulkenberg 首领奖台",
+    "detail": "年度粉丝投票评为 2025 年最佳比赛；Norris 主场胜利，Hulkenberg 第 239 场拿到生涯首个领奖台。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/revealed-your-favourite-race-of-an-exhilarating-2025-f1-season.gvJCOHZ8hsVN7YI1tASIm",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2025,
+    "rank": 2,
+    "rating": "S-",
+    "raceId": "brazil",
+    "raceName": "圣保罗大奖赛",
+    "circuit": "Interlagos",
+    "winner": "Lando Norris",
+    "tags": [
+      "冠军线关键战",
+      "维修区到领奖台"
+    ],
+    "headline": "Lando Norris · 冠军线关键战 / 维修区到领奖台",
+    "detail": "Norris 获胜扩大优势，Antonelli 顶住 Verstappen 拿第二，Verstappen 从维修区发车追到第三。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/norris-wins-thrilling-sao-paulo-gp-from-antonelli-as-verstappen-climbs-to.4T0Y5xGNn1MOVegzhGTqAx",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2025,
+    "rank": 3,
+    "rating": "A+",
+    "raceId": "abu-dhabi",
+    "raceName": "阿布扎比大奖赛",
+    "circuit": "Yas Marina",
+    "winner": "Max Verstappen",
+    "tags": [
+      "冠军决战",
+      "2 分差"
+    ],
+    "headline": "Max Verstappen · 冠军决战 / 2 分差",
+    "detail": "Norris 以第三名锁定首个世界冠军，Verstappen 赢得比赛但以极小分差错失冠军。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/norris-secures-maiden-f1-title-in-abu-dhabi-with-podium-finish-behind.EMJtmvRA0uzmzUC4MZgmw",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2025,
+    "rank": 4,
+    "rating": "A",
+    "raceId": "australia",
+    "raceName": "澳大利亚大奖赛",
+    "circuit": "Melbourne",
+    "winner": "Lando Norris",
+    "tags": [
+      "揭幕战",
+      "混合天气",
+      "末段混乱"
+    ],
+    "headline": "Lando Norris · 揭幕战 / 混合天气 / 末段混乱",
+    "detail": "混合天气、多次事故、安全车和末段大雨重塑比赛，是 2025 赛季开场高能局。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/norris-beats-verstappen-to-victory-in-dramatic-australian-gp-opener-amid.5rKGxQHJoDl1P8stMSHlIN",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2025,
+    "rank": 5,
+    "rating": "A",
+    "raceId": "belgium",
+    "raceName": "比利时大奖赛",
+    "circuit": "Spa",
+    "winner": "Oscar Piastri",
+    "tags": [
+      "湿干转换",
+      "McLaren 冠军线"
+    ],
+    "headline": "Oscar Piastri · 湿干转换 / McLaren 冠军线",
+    "detail": "大雨延迟开赛，Piastri 在湿干转换中击败 Norris，扩大车手积分领先。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/piastri-wins-wet-dry-belgian-gp-after-late-pressure-from-title-rival-and.7QmPcUP90MvR5iX0w3j91",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2025,
+    "rank": 6,
+    "rating": "A",
+    "raceId": "austria",
+    "raceName": "奥地利大奖赛",
+    "circuit": "Red Bull Ring",
+    "winner": "Lando Norris",
+    "tags": [
+      "McLaren 队内全场缠斗"
+    ],
+    "headline": "Lando Norris · McLaren 队内全场缠斗",
+    "detail": "Norris 与 Piastri 进行长距离队内争胜，McLaren 1-2，是纯轮对轮质量很高的一站。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/norris-fends-off-piastri-for-austrian-gp-victory-in-thrilling-race-long.2CH71wVvRP1FaU8s04Tj7f",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2025,
+    "rank": 7,
+    "rating": "A-",
+    "raceId": "hungary",
+    "raceName": "匈牙利大奖赛",
+    "circuit": "Hungaroring",
+    "winner": "Lando Norris",
+    "tags": [
+      "McLaren 队内争胜"
+    ],
+    "headline": "Lando Norris · McLaren 队内争胜",
+    "detail": "Norris 顶住 Piastri 压力取胜，属于战术与队内压力型精彩比赛。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/norris-holds-of-piastri-in-thrilling-battle-to-win-hungarian-grand-prix.3nguaFMU2JVNsT9QWopwzK",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2025,
+    "rank": 8,
+    "rating": "A-",
+    "raceId": "canada",
+    "raceName": "加拿大大奖赛",
+    "circuit": "Montreal",
+    "winner": "George Russell",
+    "tags": [
+      "McLaren 队友碰撞",
+      "Mercedes 胜利"
+    ],
+    "headline": "George Russell · McLaren 队友碰撞 / Mercedes 胜利",
+    "detail": "Russell 获胜，Piastri 与 Norris 末段碰撞成为冠军线关键事件，Antonelli 首个 F1 领奖台。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/russell-takes-solid-victory-as-piastri-and-norris-collide-late-on-in.2cri9oFCALqhfsbvpqDfBq",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2026,
+    "rank": 1,
+    "rating": "S-",
+    "raceId": "miami",
+    "raceName": "迈阿密大奖赛",
+    "circuit": "Miami",
+    "winner": "Kimi Antonelli",
+    "tags": [
+      "新星连胜",
+      "多队竞争"
+    ],
+    "headline": "Kimi Antonelli · 新星连胜 / 多队竞争",
+    "detail": "Antonelli 取得赛季三连胜，顶住 Norris 压力；赛后报道将其形容为 thrilling Miami Grand Prix。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/antonelli-wins-thrilling-miami-grand-prix-from-norris-and-piastri.2bxaKuYKJjxlXx8KOJf7lc",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2026,
+    "rank": 2,
+    "rating": "A",
+    "raceId": "australia",
+    "raceName": "澳大利亚大奖赛",
+    "circuit": "Melbourne",
+    "winner": "George Russell",
+    "tags": [
+      "新赛季揭幕",
+      "Mercedes 1-2"
+    ],
+    "headline": "George Russell · 新赛季揭幕 / Mercedes 1-2",
+    "detail": "Russell 取胜，Antonelli 第二，Mercedes 新赛季开局 1-2，并与 Ferrari 形成早期竞争线。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/russell-wins-action-packed-australian-gp-from-antonelli-as-mercedes-secure-1.4WRxPAtF4dFtrKCsWIiQX2",
+    "sourceLabel": "F1 官方"
+  },
+  {
+    "year": 2026,
+    "rank": 3,
+    "rating": "A-",
+    "raceId": "japan",
+    "raceName": "日本大奖赛",
+    "circuit": "Suzuka",
+    "winner": "Kimi Antonelli",
+    "tags": [
+      "积分榜转折",
+      "新星确立"
+    ],
+    "headline": "Kimi Antonelli · 积分榜转折 / 新星确立",
+    "detail": "Antonelli 在铃鹿获胜并登上车手积分榜首，比赛历史意义强于纯混乱程度。",
+    "sourceURL": "https://www.formula1.com/en/latest/article/antonelli-takes-championship-lead-after-surging-to-victory-in-japan-from.4EC4uZc29IUEO2iE5nKpUp",
+    "sourceLabel": "F1 官方"
+  }
+]

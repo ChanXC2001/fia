@@ -1,0 +1,110 @@
+[
+  {
+    "id": "2012-constructor-standings-1",
+    "year": 2012,
+    "teamId": "red-bull",
+    "position": 1,
+    "points": 460,
+    "sourceId": "f1-official-2012-constructors",
+    "officialTeamName": "Red Bull Racing Renault"
+  },
+  {
+    "id": "2012-constructor-standings-2",
+    "year": 2012,
+    "teamId": "ferrari",
+    "position": 2,
+    "points": 400,
+    "sourceId": "f1-official-2012-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2012-constructor-standings-3",
+    "year": 2012,
+    "teamId": "mclaren",
+    "position": 3,
+    "points": 378,
+    "sourceId": "f1-official-2012-constructors",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2012-constructor-standings-4",
+    "year": 2012,
+    "teamId": "lotus",
+    "position": 4,
+    "points": 303,
+    "sourceId": "f1-official-2012-constructors",
+    "officialTeamName": "Lotus Renault"
+  },
+  {
+    "id": "2012-constructor-standings-5",
+    "year": 2012,
+    "teamId": "mercedes",
+    "position": 5,
+    "points": 142,
+    "sourceId": "f1-official-2012-constructors",
+    "officialTeamName": "Mercedes"
+  },
+  {
+    "id": "2012-constructor-standings-6",
+    "year": 2012,
+    "teamId": "sauber",
+    "position": 6,
+    "points": 126,
+    "sourceId": "f1-official-2012-constructors",
+    "officialTeamName": "Sauber Ferrari"
+  },
+  {
+    "id": "2012-constructor-standings-7",
+    "year": 2012,
+    "teamId": "force-india",
+    "position": 7,
+    "points": 109,
+    "sourceId": "f1-official-2012-constructors",
+    "officialTeamName": "Force India Mercedes"
+  },
+  {
+    "id": "2012-constructor-standings-8",
+    "year": 2012,
+    "teamId": "williams",
+    "position": 8,
+    "points": 76,
+    "sourceId": "f1-official-2012-constructors",
+    "officialTeamName": "Williams Renault"
+  },
+  {
+    "id": "2012-constructor-standings-9",
+    "year": 2012,
+    "teamId": "str",
+    "position": 9,
+    "points": 26,
+    "sourceId": "f1-official-2012-constructors",
+    "officialTeamName": "STR Ferrari"
+  },
+  {
+    "id": "2012-constructor-standings-10",
+    "year": 2012,
+    "teamId": "caterham",
+    "position": 10,
+    "points": 0,
+    "sourceId": "f1-official-2012-constructors",
+    "officialTeamName": "Caterham Renault"
+  },
+  {
+    "id": "2012-constructor-standings-11",
+    "year": 2012,
+    "teamId": "marussia-cosworth",
+    "position": 11,
+    "points": 0,
+    "sourceId": "f1-official-2012-constructors",
+    "officialTeamName": "Marussia Cosworth"
+  },
+  {
+    "id": "2012-constructor-standings-12",
+    "year": 2012,
+    "teamId": "hrt-cosworth",
+    "position": 12,
+    "points": 0,
+    "sourceId": "f1-official-2012-constructors",
+    "officialTeamName": "HRT Cosworth"
+  }
+]

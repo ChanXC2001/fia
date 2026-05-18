@@ -1,0 +1,182 @@
+[
+  {
+    "id": "1974-driver-standings-1-emerson-fittipaldi",
+    "year": 1974,
+    "driverId": "emerson-fittipaldi",
+    "position": 1,
+    "points": 55,
+    "sourceId": "f1-official-1974-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1974-driver-standings-2-clay-regazzoni",
+    "year": 1974,
+    "driverId": "clay-regazzoni",
+    "position": 2,
+    "points": 52,
+    "sourceId": "f1-official-1974-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1974-driver-standings-3-jody-scheckter",
+    "year": 1974,
+    "driverId": "jody-scheckter",
+    "position": 3,
+    "points": 45,
+    "sourceId": "f1-official-1974-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1974-driver-standings-4-niki-lauda",
+    "year": 1974,
+    "driverId": "niki-lauda",
+    "position": 4,
+    "points": 38,
+    "sourceId": "f1-official-1974-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1974-driver-standings-5-ronnie-peterson",
+    "year": 1974,
+    "driverId": "ronnie-peterson",
+    "position": 5,
+    "points": 35,
+    "sourceId": "f1-official-1974-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1974-driver-standings-6-carlos-reutemann",
+    "year": 1974,
+    "driverId": "carlos-reutemann",
+    "position": 6,
+    "points": 32,
+    "sourceId": "f1-official-1974-drivers",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1974-driver-standings-7-denny-hulme",
+    "year": 1974,
+    "driverId": "denny-hulme",
+    "position": 7,
+    "points": 20,
+    "sourceId": "f1-official-1974-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1974-driver-standings-8-james-hunt",
+    "year": 1974,
+    "driverId": "james-hunt",
+    "position": 8,
+    "points": 15,
+    "sourceId": "f1-official-1974-drivers",
+    "officialTeamName": "Hesketh Ford"
+  },
+  {
+    "id": "1974-driver-standings-9-patrick-depailler",
+    "year": 1974,
+    "driverId": "patrick-depailler",
+    "position": 9,
+    "points": 14,
+    "sourceId": "f1-official-1974-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1974-driver-standings-10-jacky-ickx",
+    "year": 1974,
+    "driverId": "jacky-ickx",
+    "position": 10,
+    "points": 12,
+    "sourceId": "f1-official-1974-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1974-driver-standings-10-mike-hailwood",
+    "year": 1974,
+    "driverId": "mike-hailwood",
+    "position": 10,
+    "points": 12,
+    "sourceId": "f1-official-1974-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1974-driver-standings-12-carlos-pace",
+    "year": 1974,
+    "driverId": "carlos-pace",
+    "position": 12,
+    "points": 11,
+    "sourceId": "f1-official-1974-drivers",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1974-driver-standings-13-jean-pierre-beltoise",
+    "year": 1974,
+    "driverId": "jean-pierre-beltoise",
+    "position": 13,
+    "points": 10,
+    "sourceId": "f1-official-1974-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1974-driver-standings-14-jean-pierre-jarier",
+    "year": 1974,
+    "driverId": "jean-pierre-jarier",
+    "position": 14,
+    "points": 6,
+    "sourceId": "f1-official-1974-drivers",
+    "officialTeamName": "Shadow Ford"
+  },
+  {
+    "id": "1974-driver-standings-14-john-watson",
+    "year": 1974,
+    "driverId": "john-watson",
+    "position": 14,
+    "points": 6,
+    "sourceId": "f1-official-1974-drivers",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1974-driver-standings-16-hans-joachim-stuck",
+    "year": 1974,
+    "driverId": "hans-joachim-stuck",
+    "position": 16,
+    "points": 5,
+    "sourceId": "f1-official-1974-drivers",
+    "officialTeamName": "March Ford"
+  },
+  {
+    "id": "1974-driver-standings-17-arturo-merzario",
+    "year": 1974,
+    "driverId": "arturo-merzario",
+    "position": 17,
+    "points": 4,
+    "sourceId": "f1-official-1974-drivers",
+    "officialTeamName": "Iso Marlboro Ford"
+  },
+  {
+    "id": "1974-driver-standings-18-graham-hill",
+    "year": 1974,
+    "driverId": "graham-hill",
+    "position": 18,
+    "points": 1,
+    "sourceId": "f1-official-1974-drivers",
+    "officialTeamName": "Lola Ford"
+  },
+  {
+    "id": "1974-driver-standings-18-tom-pryce",
+    "year": 1974,
+    "driverId": "tom-pryce",
+    "position": 18,
+    "points": 1,
+    "sourceId": "f1-official-1974-drivers",
+    "officialTeamName": "Shadow Ford"
+  },
+  {
+    "id": "1974-driver-standings-18-vittorio-brambilla",
+    "year": 1974,
+    "driverId": "vittorio-brambilla",
+    "position": 18,
+    "points": 1,
+    "sourceId": "f1-official-1974-drivers",
+    "officialTeamName": "March Ford"
+  }
+]

@@ -42,19 +42,6 @@ struct ScheduleScreen: View {
     var body: some View {
         ScrollAwareScreen(tab: .schedule) {
             VStack(spacing: PTSpacing.md) {
-                // Phase 6B — Mini globe hero. Shown only for the current
-                // (live) season because archive years are tiny snapshots
-                // where the timeline list is enough on its own.
-                if selectedYear == store.snapshot.season.year,
-                   !store.snapshot.races.isEmpty {
-                    MiniSeasonGlobe(
-                        races: store.snapshot.races,
-                        repository: store.repository,
-                        drivers: store.snapshot.drivers,
-                        year: store.snapshot.season.year
-                    )
-                }
-
                 ScheduleFilterBar(
                     years: data.years,
                     selectedYear: $selectedYear,

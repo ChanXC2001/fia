@@ -48,21 +48,3 @@ struct ResultChip: View {
         }
     }
 }
-
-/// Trend indicator (↑↓-) — for ranking change columns.
-struct TrendValue: View {
-    var value: Int
-
-    var body: some View {
-        if value == 0 {
-            Text("-").font(PTFont.footnote).foregroundStyle(PTColor.textTertiary)
-        } else {
-            HStack(spacing: 2) {
-                Image(systemName: value > 0 ? "arrow.up" : "arrow.down")
-                Text("\(abs(value))")
-            }
-            .font(PTFont.footnoteMedium)
-            .foregroundStyle(value > 0 ? PTColor.success : PTColor.danger)
-        }
-    }
-}

@@ -1,0 +1,191 @@
+[
+  {
+    "id": "1978-driver-standings-1-mario-andretti",
+    "year": 1978,
+    "driverId": "mario-andretti",
+    "position": 1,
+    "points": 64,
+    "sourceId": "f1-official-1978-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1978-driver-standings-2-ronnie-peterson",
+    "year": 1978,
+    "driverId": "ronnie-peterson",
+    "position": 2,
+    "points": 51,
+    "sourceId": "f1-official-1978-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1978-driver-standings-3-carlos-reutemann",
+    "year": 1978,
+    "driverId": "carlos-reutemann",
+    "position": 3,
+    "points": 48,
+    "sourceId": "f1-official-1978-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1978-driver-standings-4-niki-lauda",
+    "year": 1978,
+    "driverId": "niki-lauda",
+    "position": 4,
+    "points": 44,
+    "sourceId": "f1-official-1978-drivers",
+    "officialTeamName": "Brabham Alfa Romeo"
+  },
+  {
+    "id": "1978-driver-standings-5-patrick-depailler",
+    "year": 1978,
+    "driverId": "patrick-depailler",
+    "position": 5,
+    "points": 34,
+    "sourceId": "f1-official-1978-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1978-driver-standings-6-john-watson",
+    "year": 1978,
+    "driverId": "john-watson",
+    "position": 6,
+    "points": 25,
+    "sourceId": "f1-official-1978-drivers",
+    "officialTeamName": "Brabham Alfa Romeo"
+  },
+  {
+    "id": "1978-driver-standings-7-jody-scheckter",
+    "year": 1978,
+    "driverId": "jody-scheckter",
+    "position": 7,
+    "points": 24,
+    "sourceId": "f1-official-1978-drivers",
+    "officialTeamName": "Wolf Ford"
+  },
+  {
+    "id": "1978-driver-standings-8-jacques-laffite",
+    "year": 1978,
+    "driverId": "jacques-laffite",
+    "position": 8,
+    "points": 19,
+    "sourceId": "f1-official-1978-drivers",
+    "officialTeamName": "Ligier Matra"
+  },
+  {
+    "id": "1978-driver-standings-9-gilles-villeneuve",
+    "year": 1978,
+    "driverId": "gilles-villeneuve",
+    "position": 9,
+    "points": 17,
+    "sourceId": "f1-official-1978-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1978-driver-standings-9-emerson-fittipaldi",
+    "year": 1978,
+    "driverId": "emerson-fittipaldi",
+    "position": 9,
+    "points": 17,
+    "sourceId": "f1-official-1978-drivers",
+    "officialTeamName": "Fittipaldi Ford"
+  },
+  {
+    "id": "1978-driver-standings-11-alan-jones",
+    "year": 1978,
+    "driverId": "alan-jones",
+    "position": 11,
+    "points": 11,
+    "sourceId": "f1-official-1978-drivers",
+    "officialTeamName": "Williams Ford"
+  },
+  {
+    "id": "1978-driver-standings-11-riccardo-patrese",
+    "year": 1978,
+    "driverId": "riccardo-patrese",
+    "position": 11,
+    "points": 11,
+    "sourceId": "f1-official-1978-drivers",
+    "officialTeamName": "Arrows Ford"
+  },
+  {
+    "id": "1978-driver-standings-13-james-hunt",
+    "year": 1978,
+    "driverId": "james-hunt",
+    "position": 13,
+    "points": 8,
+    "sourceId": "f1-official-1978-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1978-driver-standings-13-patrick-tambay",
+    "year": 1978,
+    "driverId": "patrick-tambay",
+    "position": 13,
+    "points": 8,
+    "sourceId": "f1-official-1978-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1978-driver-standings-15-didier-pironi",
+    "year": 1978,
+    "driverId": "didier-pironi",
+    "position": 15,
+    "points": 7,
+    "sourceId": "f1-official-1978-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1978-driver-standings-16-clay-regazzoni",
+    "year": 1978,
+    "driverId": "clay-regazzoni",
+    "position": 16,
+    "points": 4,
+    "sourceId": "f1-official-1978-drivers",
+    "officialTeamName": "Shadow Ford"
+  },
+  {
+    "id": "1978-driver-standings-17-jean-pierre-jabouille",
+    "year": 1978,
+    "driverId": "jean-pierre-jabouille",
+    "position": 17,
+    "points": 3,
+    "sourceId": "f1-official-1978-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "1978-driver-standings-18-hans-joachim-stuck",
+    "year": 1978,
+    "driverId": "hans-joachim-stuck",
+    "position": 18,
+    "points": 2,
+    "sourceId": "f1-official-1978-drivers",
+    "officialTeamName": "Shadow Ford"
+  },
+  {
+    "id": "1978-driver-standings-19-hector-rebaque",
+    "year": 1978,
+    "driverId": "hector-rebaque",
+    "position": 19,
+    "points": 1,
+    "sourceId": "f1-official-1978-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1978-driver-standings-19-vittorio-brambilla",
+    "year": 1978,
+    "driverId": "vittorio-brambilla",
+    "position": 19,
+    "points": 1,
+    "sourceId": "f1-official-1978-drivers",
+    "officialTeamName": "Surtees Ford"
+  },
+  {
+    "id": "1978-driver-standings-19-derek-daly",
+    "year": 1978,
+    "driverId": "derek-daly",
+    "position": 19,
+    "points": 1,
+    "sourceId": "f1-official-1978-drivers",
+    "officialTeamName": "Ensign Ford"
+  }
+]

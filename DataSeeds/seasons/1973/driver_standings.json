@@ -1,0 +1,191 @@
+[
+  {
+    "id": "1973-driver-standings-1-jackie-stewart",
+    "year": 1973,
+    "driverId": "jackie-stewart",
+    "position": 1,
+    "points": 71,
+    "sourceId": "f1-official-1973-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1973-driver-standings-2-emerson-fittipaldi",
+    "year": 1973,
+    "driverId": "emerson-fittipaldi",
+    "position": 2,
+    "points": 55,
+    "sourceId": "f1-official-1973-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1973-driver-standings-3-ronnie-peterson",
+    "year": 1973,
+    "driverId": "ronnie-peterson",
+    "position": 3,
+    "points": 52,
+    "sourceId": "f1-official-1973-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1973-driver-standings-4-francois-cevert",
+    "year": 1973,
+    "driverId": "francois-cevert",
+    "position": 4,
+    "points": 47,
+    "sourceId": "f1-official-1973-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1973-driver-standings-5-peter-revson",
+    "year": 1973,
+    "driverId": "peter-revson",
+    "position": 5,
+    "points": 38,
+    "sourceId": "f1-official-1973-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1973-driver-standings-6-denny-hulme",
+    "year": 1973,
+    "driverId": "denny-hulme",
+    "position": 6,
+    "points": 26,
+    "sourceId": "f1-official-1973-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1973-driver-standings-7-carlos-reutemann",
+    "year": 1973,
+    "driverId": "carlos-reutemann",
+    "position": 7,
+    "points": 16,
+    "sourceId": "f1-official-1973-drivers",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1973-driver-standings-8-james-hunt",
+    "year": 1973,
+    "driverId": "james-hunt",
+    "position": 8,
+    "points": 14,
+    "sourceId": "f1-official-1973-drivers",
+    "officialTeamName": "March Ford"
+  },
+  {
+    "id": "1973-driver-standings-9-jacky-ickx",
+    "year": 1973,
+    "driverId": "jacky-ickx",
+    "position": 9,
+    "points": 12,
+    "sourceId": "f1-official-1973-drivers",
+    "officialTeamName": "Iso Marlboro Ford"
+  },
+  {
+    "id": "1973-driver-standings-10-jean-pierre-beltoise",
+    "year": 1973,
+    "driverId": "jean-pierre-beltoise",
+    "position": 10,
+    "points": 9,
+    "sourceId": "f1-official-1973-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1973-driver-standings-11-carlos-pace",
+    "year": 1973,
+    "driverId": "carlos-pace",
+    "position": 11,
+    "points": 7,
+    "sourceId": "f1-official-1973-drivers",
+    "officialTeamName": "Surtees Ford"
+  },
+  {
+    "id": "1973-driver-standings-12-arturo-merzario",
+    "year": 1973,
+    "driverId": "arturo-merzario",
+    "position": 12,
+    "points": 6,
+    "sourceId": "f1-official-1973-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1973-driver-standings-13-george-follmer",
+    "year": 1973,
+    "driverId": "george-follmer",
+    "position": 13,
+    "points": 5,
+    "sourceId": "f1-official-1973-drivers",
+    "officialTeamName": "Shadow Ford"
+  },
+  {
+    "id": "1973-driver-standings-14-jackie-oliver",
+    "year": 1973,
+    "driverId": "jackie-oliver",
+    "position": 14,
+    "points": 4,
+    "sourceId": "f1-official-1973-drivers",
+    "officialTeamName": "Shadow Ford"
+  },
+  {
+    "id": "1973-driver-standings-15-andrea-de-adamich",
+    "year": 1973,
+    "driverId": "andrea-de-adamich",
+    "position": 15,
+    "points": 3,
+    "sourceId": "f1-official-1973-drivers",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1973-driver-standings-15-wilson-fittipaldi",
+    "year": 1973,
+    "driverId": "wilson-fittipaldi",
+    "position": 15,
+    "points": 3,
+    "sourceId": "f1-official-1973-drivers",
+    "officialTeamName": "Brabham Ford"
+  },
+  {
+    "id": "1973-driver-standings-17-niki-lauda",
+    "year": 1973,
+    "driverId": "niki-lauda",
+    "position": 17,
+    "points": 2,
+    "sourceId": "f1-official-1973-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1973-driver-standings-17-clay-regazzoni",
+    "year": 1973,
+    "driverId": "clay-regazzoni",
+    "position": 17,
+    "points": 2,
+    "sourceId": "f1-official-1973-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1973-driver-standings-19-chris-amon",
+    "year": 1973,
+    "driverId": "chris-amon",
+    "position": 19,
+    "points": 1,
+    "sourceId": "f1-official-1973-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1973-driver-standings-19-gijs-van-lennep",
+    "year": 1973,
+    "driverId": "gijs-van-lennep",
+    "position": 19,
+    "points": 1,
+    "sourceId": "f1-official-1973-drivers",
+    "officialTeamName": "Iso Marlboro Ford"
+  },
+  {
+    "id": "1973-driver-standings-19-howden-ganley",
+    "year": 1973,
+    "driverId": "howden-ganley",
+    "position": 19,
+    "points": 1,
+    "sourceId": "f1-official-1973-drivers",
+    "officialTeamName": "Iso Marlboro Ford"
+  }
+]

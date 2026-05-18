@@ -1,0 +1,101 @@
+[
+  {
+    "id": "2006-constructor-standings-1",
+    "year": 2006,
+    "teamId": "renault",
+    "position": 1,
+    "points": 206,
+    "sourceId": "f1-official-2006-constructors",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2006-constructor-standings-2",
+    "year": 2006,
+    "teamId": "ferrari",
+    "position": 2,
+    "points": 201,
+    "sourceId": "f1-official-2006-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2006-constructor-standings-3",
+    "year": 2006,
+    "teamId": "mclaren",
+    "position": 3,
+    "points": 110,
+    "sourceId": "f1-official-2006-constructors",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2006-constructor-standings-4",
+    "year": 2006,
+    "teamId": "honda",
+    "position": 4,
+    "points": 86,
+    "sourceId": "f1-official-2006-constructors",
+    "officialTeamName": "Honda"
+  },
+  {
+    "id": "2006-constructor-standings-5",
+    "year": 2006,
+    "teamId": "sauber",
+    "position": 5,
+    "points": 36,
+    "sourceId": "f1-official-2006-constructors",
+    "officialTeamName": "Sauber BMW"
+  },
+  {
+    "id": "2006-constructor-standings-6",
+    "year": 2006,
+    "teamId": "toyota",
+    "position": 6,
+    "points": 35,
+    "sourceId": "f1-official-2006-constructors",
+    "officialTeamName": "Toyota"
+  },
+  {
+    "id": "2006-constructor-standings-7",
+    "year": 2006,
+    "teamId": "rbr",
+    "position": 7,
+    "points": 16,
+    "sourceId": "f1-official-2006-constructors",
+    "officialTeamName": "RBR Ferrari"
+  },
+  {
+    "id": "2006-constructor-standings-8",
+    "year": 2006,
+    "teamId": "williams",
+    "position": 8,
+    "points": 11,
+    "sourceId": "f1-official-2006-constructors",
+    "officialTeamName": "Williams Cosworth"
+  },
+  {
+    "id": "2006-constructor-standings-9",
+    "year": 2006,
+    "teamId": "str-cosworth",
+    "position": 9,
+    "points": 1,
+    "sourceId": "f1-official-2006-constructors",
+    "officialTeamName": "STR Cosworth"
+  },
+  {
+    "id": "2006-constructor-standings-10",
+    "year": 2006,
+    "teamId": "mf1-toyota",
+    "position": 10,
+    "points": 0,
+    "sourceId": "f1-official-2006-constructors",
+    "officialTeamName": "MF1 Toyota"
+  },
+  {
+    "id": "2006-constructor-standings-11",
+    "year": 2006,
+    "teamId": "super-aguri",
+    "position": 11,
+    "points": 0,
+    "sourceId": "f1-official-2006-constructors",
+    "officialTeamName": "Super Aguri Honda"
+  }
+]

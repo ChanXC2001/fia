@@ -1,0 +1,200 @@
+[
+  {
+    "id": "2002-driver-standings-1",
+    "year": 2002,
+    "driverId": "michael-schumacher",
+    "position": 1,
+    "points": 144,
+    "sourceId": "f1-official-2002-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2002-driver-standings-2",
+    "year": 2002,
+    "driverId": "rubens-barrichello",
+    "position": 2,
+    "points": 77,
+    "sourceId": "f1-official-2002-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2002-driver-standings-3",
+    "year": 2002,
+    "driverId": "juan-pablo-montoya",
+    "position": 3,
+    "points": 50,
+    "sourceId": "f1-official-2002-drivers",
+    "officialTeamName": "Williams BMW"
+  },
+  {
+    "id": "2002-driver-standings-4",
+    "year": 2002,
+    "driverId": "ralf-schumacher",
+    "position": 4,
+    "points": 42,
+    "sourceId": "f1-official-2002-drivers",
+    "officialTeamName": "Williams BMW"
+  },
+  {
+    "id": "2002-driver-standings-5",
+    "year": 2002,
+    "driverId": "david-coulthard",
+    "position": 5,
+    "points": 41,
+    "sourceId": "f1-official-2002-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2002-driver-standings-6",
+    "year": 2002,
+    "driverId": "kimi-r-ikk-nen",
+    "position": 6,
+    "points": 24,
+    "sourceId": "f1-official-2002-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2002-driver-standings-7",
+    "year": 2002,
+    "driverId": "jenson-button",
+    "position": 7,
+    "points": 14,
+    "sourceId": "f1-official-2002-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2002-driver-standings-8",
+    "year": 2002,
+    "driverId": "jarno-trulli",
+    "position": 8,
+    "points": 9,
+    "sourceId": "f1-official-2002-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2002-driver-standings-9",
+    "year": 2002,
+    "driverId": "eddie-irvine",
+    "position": 9,
+    "points": 8,
+    "sourceId": "f1-official-2002-drivers",
+    "officialTeamName": "Jaguar Cosworth"
+  },
+  {
+    "id": "2002-driver-standings-10",
+    "year": 2002,
+    "driverId": "nick-heidfeld",
+    "position": 10,
+    "points": 7,
+    "sourceId": "f1-official-2002-drivers",
+    "officialTeamName": "Sauber Petronas"
+  },
+  {
+    "id": "2002-driver-standings-11",
+    "year": 2002,
+    "driverId": "giancarlo-fisichella",
+    "position": 11,
+    "points": 7,
+    "sourceId": "f1-official-2002-drivers",
+    "officialTeamName": "Jordan Honda"
+  },
+  {
+    "id": "2002-driver-standings-12",
+    "year": 2002,
+    "driverId": "jacques-villeneuve",
+    "position": 12,
+    "points": 4,
+    "sourceId": "f1-official-2002-drivers",
+    "officialTeamName": "BAR Honda"
+  },
+  {
+    "id": "2002-driver-standings-13",
+    "year": 2002,
+    "driverId": "felipe-massa",
+    "position": 13,
+    "points": 4,
+    "sourceId": "f1-official-2002-drivers",
+    "officialTeamName": "Sauber Petronas"
+  },
+  {
+    "id": "2002-driver-standings-14",
+    "year": 2002,
+    "driverId": "olivier-panis",
+    "position": 14,
+    "points": 3,
+    "sourceId": "f1-official-2002-drivers",
+    "officialTeamName": "BAR Honda"
+  },
+  {
+    "id": "2002-driver-standings-15",
+    "year": 2002,
+    "driverId": "takuma-sato",
+    "position": 15,
+    "points": 2,
+    "sourceId": "f1-official-2002-drivers",
+    "officialTeamName": "Jordan Honda"
+  },
+  {
+    "id": "2002-driver-standings-16",
+    "year": 2002,
+    "driverId": "mark-webber",
+    "position": 16,
+    "points": 2,
+    "sourceId": "f1-official-2002-drivers",
+    "officialTeamName": "Minardi Asiatech"
+  },
+  {
+    "id": "2002-driver-standings-17",
+    "year": 2002,
+    "driverId": "mika-salo",
+    "position": 17,
+    "points": 2,
+    "sourceId": "f1-official-2002-drivers",
+    "officialTeamName": "Toyota"
+  },
+  {
+    "id": "2002-driver-standings-18",
+    "year": 2002,
+    "driverId": "heinz-harald-frentzen",
+    "position": 18,
+    "points": 2,
+    "sourceId": "f1-official-2002-drivers",
+    "officialTeamName": "Sauber Petronas"
+  },
+  {
+    "id": "2002-driver-standings-19",
+    "year": 2002,
+    "driverId": "allan-mcnish",
+    "position": 19,
+    "points": 0,
+    "sourceId": "f1-official-2002-drivers",
+    "officialTeamName": "Toyota"
+  },
+  {
+    "id": "2002-driver-standings-20",
+    "year": 2002,
+    "driverId": "alex-yoong",
+    "position": 20,
+    "points": 0,
+    "sourceId": "f1-official-2002-drivers",
+    "officialTeamName": "Minardi Asiatech"
+  },
+  {
+    "id": "2002-driver-standings-21",
+    "year": 2002,
+    "driverId": "pedro-de-la-rosa",
+    "position": 21,
+    "points": 0,
+    "sourceId": "f1-official-2002-drivers",
+    "officialTeamName": "Jaguar Cosworth"
+  },
+  {
+    "id": "2002-driver-standings-22",
+    "year": 2002,
+    "driverId": "enrique-bernoldi",
+    "position": 22,
+    "points": 0,
+    "sourceId": "f1-official-2002-drivers",
+    "officialTeamName": "Arrows Cosworth"
+  }
+]

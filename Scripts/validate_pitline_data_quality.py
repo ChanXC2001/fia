@@ -37,7 +37,25 @@ SNAPSHOT_TOP_KEYS = {
 
 RACE_STATUSES = {"next", "upcoming", "done", "live"}
 SESSION_STATUSES = {"done", "soon", "live", "idle"}
-SESSION_TYPES = {"FP1", "FP2", "FP3", "SQ", "SPR", "Q", "RACE"}
+SESSION_TYPES = {"FP1", "FP2", "FP3", "SQ", "SPR", "SPRINT", "Q", "RACE"}
+RACE_POINTS_BY_POSITION = {
+    1: 25,
+    2: 18,
+    3: 15,
+    4: 12,
+    5: 10,
+    6: 8,
+    7: 6,
+    8: 4,
+    9: 2,
+    10: 1,
+}
+NON_STANDARD_RACE_POINTS_RACES = {
+    "2021-belgium",
+}
+CONSTRUCTOR_POINTS_ADJUSTMENTS = {
+    (2020, "racing-point"): -15.0,
+}
 
 
 @dataclass
@@ -186,7 +204,7 @@ def validate_archive(cursor: sqlite3.Cursor, year: int, issues: list[Issue]) -> 
         SELECT rs.id, rs.session_type
         FROM race_sessions rs
         JOIN race_weekends rw ON rw.id = rs.race_weekend_id
-        WHERE rw.year = ? AND rs.session_type NOT IN ('FP1','FP2','FP3','SQ','SPR','Q','RACE')
+        WHERE rw.year = ? AND rs.session_type NOT IN ('FP1','FP2','FP3','SQ','SPR','SPRINT','Q','RACE')
         """,
         (year,),
     )
@@ -242,30 +260,166 @@ def validate_archive(cursor: sqlite3.Cursor, year: int, issues: list[Issue]) -> 
         SELECT rw.id
         FROM race_weekends rw
         LEFT JOIN race_results rr ON rr.race_weekend_id = rw.id
+        LEFT JOIN race_sessions rs ON rs.race_weekend_id = rw.id AND rs.session_type = 'RACE'
+        LEFT JOIN openf1_session_results openf1_result ON openf1_result.race_session_id = rs.id
         WHERE rw.year = ? AND rw.status = 'done'
         GROUP BY rw.id
-        HAVING COUNT(rr.id) = 0
+        HAVING COUNT(rr.id) = 0 AND COUNT(openf1_result.id) = 0
         ORDER BY rw.round
         """,
         (year,),
     )
     if resultless_done:
-        add_issue(issues, "blocker", "done_race_without_results", "Done race has no race results.", rows=resultless_done)
+        add_issue(
+            issues,
+            "blocker",
+            "done_race_without_results",
+            "Done race has neither Formula1.com race results nor OpenF1 session results.",
+            rows=resultless_done,
+        )
 
     future_with_results = row_dicts(
         cursor,
         """
-        SELECT rw.id, COUNT(rr.id) AS results
+        SELECT rw.id,
+               COUNT(DISTINCT rr.id) AS raceResults,
+               COUNT(DISTINCT openf1_result.id) AS openf1Results
         FROM race_weekends rw
-        JOIN race_results rr ON rr.race_weekend_id = rw.id
+        LEFT JOIN race_results rr ON rr.race_weekend_id = rw.id
+        LEFT JOIN race_sessions rs ON rs.race_weekend_id = rw.id AND rs.session_type = 'RACE'
+        LEFT JOIN openf1_session_results openf1_result ON openf1_result.race_session_id = rs.id
         WHERE rw.year = ? AND rw.status IN ('next', 'upcoming')
         GROUP BY rw.id
+        HAVING COUNT(DISTINCT rr.id) > 0 OR COUNT(DISTINCT openf1_result.id) > 0
         ORDER BY rw.round
         """,
         (year,),
     )
     if future_with_results:
         add_issue(issues, "warning", "future_race_has_results", "Future race unexpectedly has race results.", rows=future_with_results[:20])
+
+    if year >= 2020:
+        race_point_mismatches = row_dicts(
+            cursor,
+            """
+            SELECT rw.id AS raceWeekendId,
+                   rr.driver_id AS driverId,
+                   rr.classified_position AS classifiedPosition,
+                   rr.fastest_lap_rank AS fastestLapRank,
+                   rr.points AS actualPoints
+            FROM race_results rr
+            JOIN race_weekends rw ON rw.id = rr.race_weekend_id
+            WHERE rw.year = ?
+              AND rr.classified_position BETWEEN 1 AND 10
+            ORDER BY rw.round, rr.classified_position
+            """,
+            (year,),
+        )
+        invalid_race_points: list[dict[str, Any]] = []
+        for row in race_point_mismatches:
+            if row["raceWeekendId"] in NON_STANDARD_RACE_POINTS_RACES:
+                continue
+            expected = float(RACE_POINTS_BY_POSITION.get(row["classifiedPosition"], 0))
+            if 2019 <= year <= 2024 and row["classifiedPosition"] <= 10 and row["fastestLapRank"] == 1:
+                expected += 1
+            if abs(float(row["actualPoints"] or 0) - expected) > 0.001:
+                invalid = dict(row)
+                invalid["expectedPoints"] = expected
+                invalid_race_points.append(invalid)
+        if invalid_race_points:
+            add_issue(
+                issues,
+                "blocker",
+                "race_result_points_mismatch",
+                "Race result points do not match the modern F1 scoring model.",
+                rows=invalid_race_points[:20],
+            )
+
+        driver_points_mismatches = row_dicts(
+            cursor,
+            """
+            WITH race_points AS (
+                SELECT rw.year, rr.driver_id, SUM(rr.points) AS points
+                FROM race_results rr
+                JOIN race_weekends rw ON rw.id = rr.race_weekend_id
+                WHERE rw.year = ?
+                GROUP BY rw.year, rr.driver_id
+            ),
+            sprint_points AS (
+                SELECT rw.year, sr.driver_id, SUM(sr.points) AS points
+                FROM sprint_results sr
+                JOIN race_weekends rw ON rw.id = sr.race_weekend_id
+                WHERE rw.year = ?
+                GROUP BY rw.year, sr.driver_id
+            )
+            SELECT ds.year,
+                   ds.driver_id AS driverId,
+                   ds.points AS standingPoints,
+                   ROUND(COALESCE(rp.points, 0) + COALESCE(sp.points, 0), 3) AS resultPoints
+            FROM driver_season_standings ds
+            LEFT JOIN race_points rp ON rp.year = ds.year AND rp.driver_id = ds.driver_id
+            LEFT JOIN sprint_points sp ON sp.year = ds.year AND sp.driver_id = ds.driver_id
+            WHERE ds.year = ?
+              AND ABS(ds.points - ROUND(COALESCE(rp.points, 0) + COALESCE(sp.points, 0), 3)) > 0.001
+            ORDER BY ds.position
+            """,
+            (year, year, year),
+        )
+        if driver_points_mismatches:
+            add_issue(
+                issues,
+                "blocker",
+                "driver_standing_points_mismatch",
+                "Driver standing points do not match race plus sprint result points.",
+                rows=driver_points_mismatches[:20],
+            )
+
+        constructor_points_rows = row_dicts(
+            cursor,
+            """
+            WITH race_points AS (
+                SELECT rw.year, rr.team_id, SUM(rr.points) AS points
+                FROM race_results rr
+                JOIN race_weekends rw ON rw.id = rr.race_weekend_id
+                WHERE rw.year = ?
+                GROUP BY rw.year, rr.team_id
+            ),
+            sprint_points AS (
+                SELECT rw.year, sr.team_id, SUM(sr.points) AS points
+                FROM sprint_results sr
+                JOIN race_weekends rw ON rw.id = sr.race_weekend_id
+                WHERE rw.year = ?
+                GROUP BY rw.year, sr.team_id
+            )
+            SELECT cs.year,
+                   cs.team_id AS teamId,
+                   cs.points AS standingPoints,
+                   ROUND(COALESCE(rp.points, 0) + COALESCE(sp.points, 0), 3) AS resultPoints
+            FROM constructor_season_standings cs
+            LEFT JOIN race_points rp ON rp.year = cs.year AND rp.team_id = cs.team_id
+            LEFT JOIN sprint_points sp ON sp.year = cs.year AND sp.team_id = cs.team_id
+            WHERE cs.year = ?
+            ORDER BY cs.position
+            """,
+            (year, year, year),
+        )
+        constructor_points_mismatches: list[dict[str, Any]] = []
+        for row in constructor_points_rows:
+            adjustment = CONSTRUCTOR_POINTS_ADJUSTMENTS.get((row["year"], row["teamId"]), 0.0)
+            expected = float(row["resultPoints"] or 0) + adjustment
+            if abs(float(row["standingPoints"] or 0) - expected) > 0.001:
+                invalid = dict(row)
+                invalid["expectedStandingPoints"] = expected
+                invalid["knownAdjustment"] = adjustment
+                constructor_points_mismatches.append(invalid)
+        if constructor_points_mismatches:
+            add_issue(
+                issues,
+                "blocker",
+                "constructor_standing_points_mismatch",
+                "Constructor standing points do not match race plus sprint result points after known penalties.",
+                rows=constructor_points_mismatches[:20],
+            )
 
     source_missing_url = row_dicts(cursor, "SELECT id FROM data_sources WHERE url IS NULL OR url = '' ORDER BY id LIMIT 20")
     metrics["dataSourcesMissingUrl"] = scalar(cursor, "SELECT COUNT(*) FROM data_sources WHERE url IS NULL OR url = ''")

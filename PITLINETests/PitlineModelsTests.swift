@@ -8,6 +8,7 @@ import Foundation
 import Testing
 @testable import PITLINE
 
+@MainActor
 @Suite("PitlineInstant decoder")
 struct PitlineInstantDecoderTests {
     @Test("Z suffix decodes as UTC absolute instant")

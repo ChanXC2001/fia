@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1961-brm-climax",
+    "teamId": "brm-climax",
+    "year": 1961,
+    "entrantName": "BRM Climax",
+    "chassisName": null,
+    "engineName": null,
+    "teamPrincipal": null,
+    "technicalChief": null,
+    "primaryColor": null,
+    "accentColor": null,
+    "sourceId": "f1-official-1961-constructors"
+  },
+  {
+    "id": "1961-cooper-climax",
+    "teamId": "cooper-climax",
+    "year": 1961,
+    "entrantName": "Cooper Climax",
+    "chassisName": null,
+    "engineName": null,
+    "teamPrincipal": null,
+    "technicalChief": null,
+    "primaryColor": null,
+    "accentColor": null,
+    "sourceId": "f1-official-1961-constructors"
+  },
+  {
+    "id": "1961-ferrari",
+    "teamId": "ferrari",
+    "year": 1961,
+    "entrantName": "Ferrari",
+    "chassisName": null,
+    "engineName": null,
+    "teamPrincipal": null,
+    "technicalChief": null,
+    "primaryColor": null,
+    "accentColor": null,
+    "sourceId": "f1-official-1961-constructors"
+  },
+  {
+    "id": "1961-lotus-climax",
+    "teamId": "lotus-climax",
+    "year": 1961,
+    "entrantName": "Lotus Climax",
+    "chassisName": null,
+    "engineName": null,
+    "teamPrincipal": null,
+    "technicalChief": null,
+    "primaryColor": null,
+    "accentColor": null,
+    "sourceId": "f1-official-1961-constructors"
+  },
+  {
+    "id": "1961-porsche",
+    "teamId": "porsche",
+    "year": 1961,
+    "entrantName": "Porsche",
+    "chassisName": null,
+    "engineName": null,
+    "teamPrincipal": null,
+    "technicalChief": null,
+    "primaryColor": null,
+    "accentColor": null,
+    "sourceId": "f1-official-1961-constructors"
+  }
+]

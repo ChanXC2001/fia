@@ -1,0 +1,45 @@
+{
+  "updatedAt": "2026-05-02T11:30:57Z",
+  "phase": "5A-openf1-config",
+  "status": "configured_without_credentials",
+  "scope": "Prepare local OpenF1 OAuth2 configuration and verification tooling without embedding credentials in the iOS app.",
+  "officialDocs": [
+    "https://openf1.org/",
+    "https://openf1.org/docs/",
+    "https://openf1.org/auth.html"
+  ],
+  "securityPolicy": {
+    "credentialsInSwift": false,
+    "credentialsInBundleResources": false,
+    "credentialsInSQLite": false,
+    "localCredentialFile": ".env.openf1",
+    "localCredentialFileIgnoredByGit": true,
+    "trackedTemplate": ".env.openf1.example"
+  },
+  "files": {
+    "config": [
+      ".gitignore",
+      ".env.openf1.example"
+    ],
+    "scripts": [
+      "Scripts/openf1_client.py",
+      "Scripts/verify_openf1_auth.py",
+      "Scripts/validate_openf1_config.py"
+    ],
+    "docs": [
+      "Docs/PITLINE_OpenF1_Phase5A_Runbook.md"
+    ]
+  },
+  "recommendedPITLINEPath": [
+    "Use OpenF1 for 2023-present detailed sessions and live data.",
+    "Keep PITLINE's existing SQLite archive as the stable app read model.",
+    "Route live or paid OpenF1 data through local ETL, cache, or backend code before SwiftUI screens consume it.",
+    "Use MQTT/WebSocket for future live sessions instead of aggressive REST polling."
+  ],
+  "validationCommands": [
+    "python3 Scripts/validate_openf1_config.py",
+    "python3 -m py_compile Scripts/openf1_client.py Scripts/verify_openf1_auth.py Scripts/validate_openf1_config.py",
+    "git diff --check"
+  ],
+  "credentialVerificationCommandAfterSecretsAreFilled": "python3 Scripts/verify_openf1_auth.py"
+}

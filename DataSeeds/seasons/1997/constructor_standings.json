@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1997-constructor-standings-1-williams",
+    "year": 1997,
+    "teamId": "williams",
+    "position": 1,
+    "points": 123,
+    "sourceId": "f1-official-1997-constructors",
+    "officialTeamName": "Williams Renault"
+  },
+  {
+    "id": "1997-constructor-standings-2-ferrari",
+    "year": 1997,
+    "teamId": "ferrari",
+    "position": 2,
+    "points": 102,
+    "sourceId": "f1-official-1997-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1997-constructor-standings-3-benetton",
+    "year": 1997,
+    "teamId": "benetton",
+    "position": 3,
+    "points": 67,
+    "sourceId": "f1-official-1997-constructors",
+    "officialTeamName": "Benetton Renault"
+  },
+  {
+    "id": "1997-constructor-standings-4-mclaren",
+    "year": 1997,
+    "teamId": "mclaren",
+    "position": 4,
+    "points": 63,
+    "sourceId": "f1-official-1997-constructors",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "1997-constructor-standings-5-jordan-peugeot",
+    "year": 1997,
+    "teamId": "jordan-peugeot",
+    "position": 5,
+    "points": 33,
+    "sourceId": "f1-official-1997-constructors",
+    "officialTeamName": "Jordan Peugeot"
+  },
+  {
+    "id": "1997-constructor-standings-6-prost-mugen",
+    "year": 1997,
+    "teamId": "prost-mugen",
+    "position": 6,
+    "points": 21,
+    "sourceId": "f1-official-1997-constructors",
+    "officialTeamName": "Prost Mugen Honda"
+  },
+  {
+    "id": "1997-constructor-standings-7-sauber",
+    "year": 1997,
+    "teamId": "sauber",
+    "position": 7,
+    "points": 16,
+    "sourceId": "f1-official-1997-constructors",
+    "officialTeamName": "Sauber Petronas"
+  },
+  {
+    "id": "1997-constructor-standings-8-arrows-yamaha",
+    "year": 1997,
+    "teamId": "arrows-yamaha",
+    "position": 8,
+    "points": 9,
+    "sourceId": "f1-official-1997-constructors",
+    "officialTeamName": "Arrows Yamaha"
+  },
+  {
+    "id": "1997-constructor-standings-9-stewart-ford",
+    "year": 1997,
+    "teamId": "stewart-ford",
+    "position": 9,
+    "points": 6,
+    "sourceId": "f1-official-1997-constructors",
+    "officialTeamName": "Stewart Ford"
+  },
+  {
+    "id": "1997-constructor-standings-10-tyrrell-ford",
+    "year": 1997,
+    "teamId": "tyrrell-ford",
+    "position": 10,
+    "points": 2,
+    "sourceId": "f1-official-1997-constructors",
+    "officialTeamName": "Tyrrell Ford"
+  }
+]

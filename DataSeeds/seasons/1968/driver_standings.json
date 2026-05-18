@@ -1,0 +1,218 @@
+[
+  {
+    "id": "1968-driver-standings-1-graham-hill",
+    "year": 1968,
+    "driverId": "graham-hill",
+    "position": 1,
+    "points": 48,
+    "sourceId": "f1-official-1968-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1968-driver-standings-2-jackie-stewart",
+    "year": 1968,
+    "driverId": "jackie-stewart",
+    "position": 2,
+    "points": 36,
+    "sourceId": "f1-official-1968-drivers",
+    "officialTeamName": "Matra Ford"
+  },
+  {
+    "id": "1968-driver-standings-3-denny-hulme",
+    "year": 1968,
+    "driverId": "denny-hulme",
+    "position": 3,
+    "points": 33,
+    "sourceId": "f1-official-1968-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1968-driver-standings-4-jacky-ickx",
+    "year": 1968,
+    "driverId": "jacky-ickx",
+    "position": 4,
+    "points": 27,
+    "sourceId": "f1-official-1968-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1968-driver-standings-5-bruce-mclaren",
+    "year": 1968,
+    "driverId": "bruce-mclaren",
+    "position": 5,
+    "points": 22,
+    "sourceId": "f1-official-1968-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1968-driver-standings-6-pedro-rodriguez",
+    "year": 1968,
+    "driverId": "pedro-rodriguez",
+    "position": 6,
+    "points": 18,
+    "sourceId": "f1-official-1968-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1968-driver-standings-7-jo-siffert",
+    "year": 1968,
+    "driverId": "jo-siffert",
+    "position": 7,
+    "points": 12,
+    "sourceId": "f1-official-1968-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1968-driver-standings-7-john-surtees",
+    "year": 1968,
+    "driverId": "john-surtees",
+    "position": 7,
+    "points": 12,
+    "sourceId": "f1-official-1968-drivers",
+    "officialTeamName": "Honda"
+  },
+  {
+    "id": "1968-driver-standings-9-jean-pierre-beltoise",
+    "year": 1968,
+    "driverId": "jean-pierre-beltoise",
+    "position": 9,
+    "points": 11,
+    "sourceId": "f1-official-1968-drivers",
+    "officialTeamName": "Matra"
+  },
+  {
+    "id": "1968-driver-standings-10-chris-amon",
+    "year": 1968,
+    "driverId": "chris-amon",
+    "position": 10,
+    "points": 10,
+    "sourceId": "f1-official-1968-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1968-driver-standings-11-jim-clark",
+    "year": 1968,
+    "driverId": "jim-clark",
+    "position": 11,
+    "points": 9,
+    "sourceId": "f1-official-1968-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1968-driver-standings-12-jochen-rindt",
+    "year": 1968,
+    "driverId": "jochen-rindt",
+    "position": 12,
+    "points": 8,
+    "sourceId": "f1-official-1968-drivers",
+    "officialTeamName": "Brabham Repco"
+  },
+  {
+    "id": "1968-driver-standings-13-richard-attwood",
+    "year": 1968,
+    "driverId": "richard-attwood",
+    "position": 13,
+    "points": 6,
+    "sourceId": "f1-official-1968-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1968-driver-standings-13-johnny-servoz-gavin",
+    "year": 1968,
+    "driverId": "johnny-servoz-gavin",
+    "position": 13,
+    "points": 6,
+    "sourceId": "f1-official-1968-drivers",
+    "officialTeamName": "Matra Ford"
+  },
+  {
+    "id": "1968-driver-standings-13-jackie-oliver",
+    "year": 1968,
+    "driverId": "jackie-oliver",
+    "position": 13,
+    "points": 6,
+    "sourceId": "f1-official-1968-drivers",
+    "officialTeamName": "Lotus Ford"
+  },
+  {
+    "id": "1968-driver-standings-13-ludovico-scarfiotti",
+    "year": 1968,
+    "driverId": "ludovico-scarfiotti",
+    "position": 13,
+    "points": 6,
+    "sourceId": "f1-official-1968-drivers",
+    "officialTeamName": "Cooper BRM"
+  },
+  {
+    "id": "1968-driver-standings-17-lucien-bianchi",
+    "year": 1968,
+    "driverId": "lucien-bianchi",
+    "position": 17,
+    "points": 5,
+    "sourceId": "f1-official-1968-drivers",
+    "officialTeamName": "Cooper BRM"
+  },
+  {
+    "id": "1968-driver-standings-17-vic-elford",
+    "year": 1968,
+    "driverId": "vic-elford",
+    "position": 17,
+    "points": 5,
+    "sourceId": "f1-official-1968-drivers",
+    "officialTeamName": "Cooper BRM"
+  },
+  {
+    "id": "1968-driver-standings-19-brian-redman",
+    "year": 1968,
+    "driverId": "brian-redman",
+    "position": 19,
+    "points": 4,
+    "sourceId": "f1-official-1968-drivers",
+    "officialTeamName": "Cooper BRM"
+  },
+  {
+    "id": "1968-driver-standings-19-piers-courage",
+    "year": 1968,
+    "driverId": "piers-courage",
+    "position": 19,
+    "points": 4,
+    "sourceId": "f1-official-1968-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1968-driver-standings-21-dan-gurney",
+    "year": 1968,
+    "driverId": "dan-gurney",
+    "position": 21,
+    "points": 3,
+    "sourceId": "f1-official-1968-drivers",
+    "officialTeamName": "McLaren Ford"
+  },
+  {
+    "id": "1968-driver-standings-21-jo-bonnier",
+    "year": 1968,
+    "driverId": "jo-bonnier",
+    "position": 21,
+    "points": 3,
+    "sourceId": "f1-official-1968-drivers",
+    "officialTeamName": "Honda"
+  },
+  {
+    "id": "1968-driver-standings-23-silvio-moser",
+    "year": 1968,
+    "driverId": "silvio-moser",
+    "position": 23,
+    "points": 2,
+    "sourceId": "f1-official-1968-drivers",
+    "officialTeamName": "Brabham Repco"
+  },
+  {
+    "id": "1968-driver-standings-23-jack-brabham",
+    "year": 1968,
+    "driverId": "jack-brabham",
+    "position": 23,
+    "points": 2,
+    "sourceId": "f1-official-1968-drivers",
+    "officialTeamName": "Brabham Repco"
+  }
+]

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "retrievedAt": "2026-05-08T07:21:12Z",
+  "source": "https://www.formula1.com/en/teams",
+  "teams": [
+    {
+      "teamId": "alpine",
+      "pageSlug": "alpine",
+      "pageUrl": "https://www.formula1.com/en/teams/alpine",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2025/alpine/2025alpinelogo.webp",
+      "assetName": "team_alpine_logo",
+      "retrievedAt": "2026-05-08T07:21:12Z"
+    },
+    {
+      "teamId": "aston-martin",
+      "pageSlug": "aston-martin",
+      "pageUrl": "https://www.formula1.com/en/teams/aston-martin",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2025/astonmartin/2025astonmartinlogo.webp",
+      "assetName": "team_aston-martin_logo",
+      "retrievedAt": "2026-05-08T07:21:12Z"
+    },
+    {
+      "teamId": "audi",
+      "pageSlug": "audi",
+      "pageUrl": "https://www.formula1.com/en/teams/audi",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2026/audi/2026audilogo.webp",
+      "assetName": "team_audi_logo",
+      "retrievedAt": "2026-05-08T07:21:12Z"
+    },
+    {
+      "teamId": "cadillac",
+      "pageSlug": "cadillac",
+      "pageUrl": "https://www.formula1.com/en/teams/cadillac",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaclogo.webp",
+      "assetName": "team_cadillac_logo",
+      "retrievedAt": "2026-05-08T07:21:12Z"
+    },
+    {
+      "teamId": "ferrari",
+      "pageSlug": "ferrari",
+      "pageUrl": "https://www.formula1.com/en/teams/ferrari",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2025/ferrari/2025ferrarilogo.webp",
+      "assetName": "team_ferrari_logo",
+      "retrievedAt": "2026-05-08T07:21:12Z"
+    },
+    {
+      "teamId": "haas",
+      "pageSlug": "haas",
+      "pageUrl": "https://www.formula1.com/en/teams/haas",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2025/haas/2025haaslogo.webp",
+      "assetName": "team_haas_logo",
+      "retrievedAt": "2026-05-08T07:21:12Z"
+    },
+    {
+      "teamId": "mclaren",
+      "pageSlug": "mclaren",
+      "pageUrl": "https://www.formula1.com/en/teams/mclaren",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2025/mclaren/2025mclarenlogo.webp",
+      "assetName": "team_mclaren_logo",
+      "retrievedAt": "2026-05-08T07:21:12Z"
+    },
+    {
+      "teamId": "mercedes",
+      "pageSlug": "mercedes",
+      "pageUrl": "https://www.formula1.com/en/teams/mercedes",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2025/mercedes/2025mercedeslogo.webp",
+      "assetName": "team_mercedes_logo",
+      "retrievedAt": "2026-05-08T07:21:12Z"
+    },
+    {
+      "teamId": "racing-bulls",
+      "pageSlug": "racing-bulls",
+      "pageUrl": "https://www.formula1.com/en/teams/racing-bulls",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2025/racingbulls/2025racingbullslogo.webp",
+      "assetName": "team_racing-bulls_logo",
+      "retrievedAt": "2026-05-08T07:21:12Z"
+    },
+    {
+      "teamId": "red-bull",
+      "pageSlug": "red-bull-racing",
+      "pageUrl": "https://www.formula1.com/en/teams/red-bull-racing",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2025/redbullracing/2025redbullracinglogo.webp",
+      "assetName": "team_red-bull_logo",
+      "retrievedAt": "2026-05-08T07:21:12Z"
+    },
+    {
+      "teamId": "williams",
+      "pageSlug": "williams",
+      "pageUrl": "https://www.formula1.com/en/teams/williams",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2025/williams/2025williamslogo.webp",
+      "assetName": "team_williams_logo",
+      "retrievedAt": "2026-05-08T07:21:12Z"
+    }
+  ]
+}

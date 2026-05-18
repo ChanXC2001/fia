@@ -1,0 +1,208 @@
+{
+  "exportedAt": "2026-05-18",
+  "project": {
+    "name": "PITLINE",
+    "type": "Native SwiftUI iOS app",
+    "localRoot": "/Users/xc/Desktop/PITLINE/PITLINE",
+    "xcodeProject": "PITLINE.xcodeproj",
+    "scheme": "PITLINE",
+    "bundleId": "com.xc.PITLINE",
+    "localGitStatus": "disabled as .git.disabled"
+  },
+  "designSystem": {
+    "colors": {
+      "primary": "#2F6DF6",
+      "primaryStrong": "#1558EA",
+      "primarySoft": "#D9E7FF",
+      "mint": "#29B89F",
+      "purple": "#8068FF",
+      "coral": "#FF6B64",
+      "orange": "#F09A34",
+      "amber": "#F0B429",
+      "success": "#22B573",
+      "danger": "#EF3B4D"
+    },
+    "spacing": [4, 8, 12, 16, 20, 24, 32, 40],
+    "radius": {
+      "small": 14,
+      "medium": 18,
+      "card": 24,
+      "hero": 32,
+      "pill": 999
+    },
+    "coreFiles": [
+      "PITLINE/DesignSystem/PTColor.swift",
+      "PITLINE/DesignSystem/PTFont.swift",
+      "PITLINE/DesignSystem/PTSpacing.swift",
+      "PITLINE/DesignSystem/PTRadius.swift",
+      "PITLINE/DesignSystem/PTShadow.swift",
+      "PITLINE/DesignSystem/PTMaterial.swift",
+      "PITLINE/DesignSystem/Motion.swift"
+    ]
+  },
+  "navigation": {
+    "root": "RootShell",
+    "tabs": [
+      {"id": "home", "title": "首页", "rootView": "DashboardScreen"},
+      {"id": "schedule", "title": "赛程", "rootView": "ScheduleScreen"},
+      {"id": "standings", "title": "榜单", "rootView": "StandingsScreen"},
+      {"id": "widgets", "title": "更多", "rootView": "WidgetsScreen"},
+      {"id": "profile", "title": "我的", "rootView": "ProfileScreen"}
+    ],
+    "destinations": [
+      {"case": "race(String)", "view": "RaceDetailScreen"},
+      {"case": "seasonRace(year:raceId:)", "view": "RaceDetailScreen"},
+      {"case": "driver(String)", "view": "DriverDetailScreen"},
+      {"case": "team(String)", "view": "TeamDetailScreen"},
+      {"case": "liveRace(String?)", "view": "LiveRaceScreen"},
+      {"case": "seasonOverview(year:)", "view": "SeasonOverviewScreen"},
+      {"case": "picksPrediction(year:raceId:)", "view": "PicksPredictionScreen"},
+      {"case": "postRaceRating(year:raceId:)", "view": "PostRaceRatingScreen"},
+      {"case": "featurePlaceholder", "view": "FeaturePlaceholderView"}
+    ]
+  },
+  "dataSources": {
+    "repository": "LocalRepository",
+    "repositoryContract": "PitlineRepositoryProtocol",
+    "loadingOrder": [
+      "PitlineSnapshot.2026.json",
+      "PitlineArchive.sqlite overlay",
+      "MockData.json fallback",
+      "in-memory fallback"
+    ],
+    "archiveCounts": {
+      "seasons": 77,
+      "race_weekends": 1171,
+      "race_sessions": 460,
+      "drivers": 799,
+      "teams": 292,
+      "race_results": 25467,
+      "qualifying_results": 8424,
+      "sprint_results": 523,
+      "openf1_session_results": 7386,
+      "openf1_weather_samples": 12989,
+      "openf1_race_control_events": 7688
+    },
+    "doNotUpload": [
+      ".env.openf1",
+      ".derivedData",
+      ".git.disabled",
+      "simulator app products",
+      "raw build logs unless curated"
+    ]
+  },
+  "screens": [
+    {
+      "id": "dashboard",
+      "title": "首页",
+      "rootView": "DashboardScreen",
+      "mainFiles": [
+        "Features/Dashboard/DashboardScreen.swift",
+        "Features/Dashboard/HomeDashboardData.swift",
+        "Features/Dashboard/HomeHeroSections.swift",
+        "Features/Dashboard/HomePersonalSections.swift",
+        "Features/Dashboard/HomeExploreSections.swift"
+      ],
+      "layout": ["AppHeader", "Today/Next race hero", "personal sections", "explore/entry sections"],
+      "dataInputs": ["AppStore.snapshot", "LocalRepository.nextRace", "PitlineLiveStore"]
+    },
+    {
+      "id": "schedule",
+      "title": "赛程",
+      "rootView": "ScheduleScreen",
+      "mainFiles": [
+        "Features/Schedule/ScheduleScreen.swift",
+        "Features/Schedule/ScheduleControls.swift",
+        "Features/Schedule/ScheduleHeroSections.swift",
+        "Features/Schedule/ScheduleTimelineCards.swift",
+        "Features/Schedule/ScheduleTimelineData.swift"
+      ],
+      "layout": ["AppHeader", "season controls", "schedule hero", "timeline/race rows"],
+      "dataInputs": ["AppStore.selectedSeason", "LocalRepository(targetYear:)"]
+    },
+    {
+      "id": "race-detail-finished",
+      "title": "赛站详情 / 已结束",
+      "rootView": "RaceDetailScreen",
+      "mainFiles": [
+        "Features/RaceDetail/RaceDetailScreen.swift",
+        "Features/RaceDetail/RaceDetailContentView.swift",
+        "Features/RaceDetail/RaceDetailHeroCards.swift",
+        "Features/RaceDetail/RaceDetailResultsCards.swift",
+        "Features/RaceDetail/RaceDetailInfoCards.swift",
+        "Features/RaceDetail/RaceDetailContextCards.swift",
+        "Features/RaceDetail/RaceDetailState.swift"
+      ],
+      "currentLayout": [
+        "RaceDetailFinishedHeroCard",
+        "RaceDetailResultsCard",
+        "RaceDetailWeatherPreviewCard(title: Race Conditions)",
+        "RaceDetailCircuitOverviewCard",
+        "RaceDetailPostRaceActionsCard"
+      ],
+      "recommendedV2Layout": [
+        "Hero Dossier",
+        "Result Snapshot",
+        "Session Results",
+        "Race Context: weather/circuit",
+        "Post Race"
+      ],
+      "dataInputs": ["RaceDetailData", "Race", "ArchiveRaceClassification", "ArchiveRaceSessionDetail", "PostRaceRatingLocalStore", "PicksLocalStore"],
+      "notes": ["Race Control should remain removed from the main detail page", "Circuit/context must stay before Post Race"]
+    },
+    {
+      "id": "race-detail-upcoming",
+      "title": "赛站详情 / 未开始",
+      "rootView": "RaceDetailScreen",
+      "currentLayout": [
+        "RaceDetailUpcomingHeroCard",
+        "RaceDetailWeekendScheduleCard",
+        "RaceDetailCircuitOverviewCard",
+        "RaceDetailWeatherPreviewCard(title: Weather / Track Condition)",
+        "RaceDetailPredictionCard"
+      ],
+      "recommendedV2Layout": [
+        "Hero Countdown",
+        "Weekend Schedule",
+        "Race Context: circuit/weather",
+        "My Picks"
+      ],
+      "dataInputs": ["RaceDetailData.sessions", "RaceDetailData.countdown", "RaceDetailData.circuitMetrics", "PicksRacePredictionSummary"]
+    },
+    {
+      "id": "widgets",
+      "title": "更多",
+      "rootView": "WidgetsScreen",
+      "mainFiles": [
+        "Features/Widgets/WidgetsScreen.swift",
+        "Features/Widgets/SeasonGlobe/*",
+        "Components/Visuals/Globe/*"
+      ],
+      "layout": ["AppHeader", "Season Globe", "selected race card", "utility widgets"],
+      "interactionPrinciple": "Manual globe viewport should be respected; marker selection updates card without stealing viewport."
+    },
+    {
+      "id": "live-race",
+      "title": "Live Race",
+      "rootView": "LiveRaceScreen",
+      "mainFiles": [
+        "Features/LiveRace/LiveRaceSheet.swift",
+        "Features/LiveRace/LiveRaceHeroViews.swift",
+        "Features/LiveRace/LiveRaceTimelineViews.swift",
+        "Features/LiveRace/LiveRaceConnectionViews.swift",
+        "Data/PitlineLiveStore.swift"
+      ],
+      "dataBoundary": "PITLINE_LIVE_API_BASE_URL -> PitlineLiveAPIClient -> PitlineLiveStore -> SwiftUI"
+    }
+  ],
+  "raceDetailV2": {
+    "name": "Race Atlas",
+    "principles": [
+      "track map is the spatial anchor",
+      "winner/result summary before long tables",
+      "weather and circuit combine into Race Context",
+      "Post Race stays after context",
+      "do not reintroduce Race Control on the main detail screen"
+    ]
+  }
+}

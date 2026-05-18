@@ -1,0 +1,209 @@
+[
+  {
+    "id": "1998-driver-standings-1-mika-hakkinen",
+    "year": 1998,
+    "driverId": "mika-hakkinen",
+    "position": 1,
+    "points": 100,
+    "sourceId": "f1-official-1998-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "1998-driver-standings-2-michael-schumacher",
+    "year": 1998,
+    "driverId": "michael-schumacher",
+    "position": 2,
+    "points": 86,
+    "sourceId": "f1-official-1998-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1998-driver-standings-3-david-coulthard",
+    "year": 1998,
+    "driverId": "david-coulthard",
+    "position": 3,
+    "points": 56,
+    "sourceId": "f1-official-1998-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "1998-driver-standings-4-eddie-irvine",
+    "year": 1998,
+    "driverId": "eddie-irvine",
+    "position": 4,
+    "points": 47,
+    "sourceId": "f1-official-1998-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1998-driver-standings-5-jacques-villeneuve",
+    "year": 1998,
+    "driverId": "jacques-villeneuve",
+    "position": 5,
+    "points": 21,
+    "sourceId": "f1-official-1998-drivers",
+    "officialTeamName": "Williams Mecachrome"
+  },
+  {
+    "id": "1998-driver-standings-6-damon-hill",
+    "year": 1998,
+    "driverId": "damon-hill",
+    "position": 6,
+    "points": 20,
+    "sourceId": "f1-official-1998-drivers",
+    "officialTeamName": "Jordan Mugen Honda"
+  },
+  {
+    "id": "1998-driver-standings-7-heinz-harald-frentzen",
+    "year": 1998,
+    "driverId": "heinz-harald-frentzen",
+    "position": 7,
+    "points": 17,
+    "sourceId": "f1-official-1998-drivers",
+    "officialTeamName": "Williams Mecachrome"
+  },
+  {
+    "id": "1998-driver-standings-8-alexander-wurz",
+    "year": 1998,
+    "driverId": "alexander-wurz",
+    "position": 8,
+    "points": 17,
+    "sourceId": "f1-official-1998-drivers",
+    "officialTeamName": "Benetton Playlife"
+  },
+  {
+    "id": "1998-driver-standings-9-giancarlo-fisichella",
+    "year": 1998,
+    "driverId": "giancarlo-fisichella",
+    "position": 9,
+    "points": 16,
+    "sourceId": "f1-official-1998-drivers",
+    "officialTeamName": "Benetton Playlife"
+  },
+  {
+    "id": "1998-driver-standings-10-ralf-schumacher",
+    "year": 1998,
+    "driverId": "ralf-schumacher",
+    "position": 10,
+    "points": 14,
+    "sourceId": "f1-official-1998-drivers",
+    "officialTeamName": "Jordan Mugen Honda"
+  },
+  {
+    "id": "1998-driver-standings-11-jean-alesi",
+    "year": 1998,
+    "driverId": "jean-alesi",
+    "position": 11,
+    "points": 9,
+    "sourceId": "f1-official-1998-drivers",
+    "officialTeamName": "Sauber Petronas"
+  },
+  {
+    "id": "1998-driver-standings-12-rubens-barrichello",
+    "year": 1998,
+    "driverId": "rubens-barrichello",
+    "position": 12,
+    "points": 4,
+    "sourceId": "f1-official-1998-drivers",
+    "officialTeamName": "Stewart Ford"
+  },
+  {
+    "id": "1998-driver-standings-13-mika-salo",
+    "year": 1998,
+    "driverId": "mika-salo",
+    "position": 13,
+    "points": 3,
+    "sourceId": "f1-official-1998-drivers",
+    "officialTeamName": "Arrows"
+  },
+  {
+    "id": "1998-driver-standings-14-pedro-diniz",
+    "year": 1998,
+    "driverId": "pedro-diniz",
+    "position": 14,
+    "points": 3,
+    "sourceId": "f1-official-1998-drivers",
+    "officialTeamName": "Arrows"
+  },
+  {
+    "id": "1998-driver-standings-15-johnny-herbert",
+    "year": 1998,
+    "driverId": "johnny-herbert",
+    "position": 15,
+    "points": 1,
+    "sourceId": "f1-official-1998-drivers",
+    "officialTeamName": "Sauber Petronas"
+  },
+  {
+    "id": "1998-driver-standings-16-jan-magnussen",
+    "year": 1998,
+    "driverId": "jan-magnussen",
+    "position": 16,
+    "points": 1,
+    "sourceId": "f1-official-1998-drivers",
+    "officialTeamName": "Stewart Ford"
+  },
+  {
+    "id": "1998-driver-standings-17-jarno-trulli",
+    "year": 1998,
+    "driverId": "jarno-trulli",
+    "position": 17,
+    "points": 1,
+    "sourceId": "f1-official-1998-drivers",
+    "officialTeamName": "Prost Peugeot"
+  },
+  {
+    "id": "1998-driver-standings-18-ricardo-rosset",
+    "year": 1998,
+    "driverId": "ricardo-rosset",
+    "position": 18,
+    "points": 0,
+    "sourceId": "f1-official-1998-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1998-driver-standings-19-olivier-panis",
+    "year": 1998,
+    "driverId": "olivier-panis",
+    "position": 19,
+    "points": 0,
+    "sourceId": "f1-official-1998-drivers",
+    "officialTeamName": "Prost Peugeot"
+  },
+  {
+    "id": "1998-driver-standings-20-toranosuke-takagi",
+    "year": 1998,
+    "driverId": "toranosuke-takagi",
+    "position": 20,
+    "points": 0,
+    "sourceId": "f1-official-1998-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1998-driver-standings-21-shinji-nakano",
+    "year": 1998,
+    "driverId": "shinji-nakano",
+    "position": 21,
+    "points": 0,
+    "sourceId": "f1-official-1998-drivers",
+    "officialTeamName": "Minardi Ford"
+  },
+  {
+    "id": "1998-driver-standings-22-esteban-tuero",
+    "year": 1998,
+    "driverId": "esteban-tuero",
+    "position": 22,
+    "points": 0,
+    "sourceId": "f1-official-1998-drivers",
+    "officialTeamName": "Minardi Ford"
+  },
+  {
+    "id": "1998-driver-standings-23-jos-verstappen",
+    "year": 1998,
+    "driverId": "jos-verstappen",
+    "position": 23,
+    "points": 0,
+    "sourceId": "f1-official-1998-drivers",
+    "officialTeamName": "Stewart Ford"
+  }
+]

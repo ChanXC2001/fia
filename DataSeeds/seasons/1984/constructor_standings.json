@@ -1,0 +1,110 @@
+[
+  {
+    "id": "1984-constructor-standings-1-mclaren",
+    "year": 1984,
+    "teamId": "mclaren",
+    "position": 1,
+    "points": 143.5,
+    "sourceId": "f1-official-1984-constructors",
+    "officialTeamName": "McLaren TAG"
+  },
+  {
+    "id": "1984-constructor-standings-2-ferrari",
+    "year": 1984,
+    "teamId": "ferrari",
+    "position": 2,
+    "points": 57.5,
+    "sourceId": "f1-official-1984-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1984-constructor-standings-3-lotus",
+    "year": 1984,
+    "teamId": "lotus",
+    "position": 3,
+    "points": 47,
+    "sourceId": "f1-official-1984-constructors",
+    "officialTeamName": "Lotus Renault"
+  },
+  {
+    "id": "1984-constructor-standings-4-brabham-bmw",
+    "year": 1984,
+    "teamId": "brabham-bmw",
+    "position": 4,
+    "points": 38,
+    "sourceId": "f1-official-1984-constructors",
+    "officialTeamName": "Brabham BMW"
+  },
+  {
+    "id": "1984-constructor-standings-5-renault",
+    "year": 1984,
+    "teamId": "renault",
+    "position": 5,
+    "points": 34,
+    "sourceId": "f1-official-1984-constructors",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "1984-constructor-standings-6-williams",
+    "year": 1984,
+    "teamId": "williams",
+    "position": 6,
+    "points": 25.5,
+    "sourceId": "f1-official-1984-constructors",
+    "officialTeamName": "Williams Honda"
+  },
+  {
+    "id": "1984-constructor-standings-7-toleman-hart",
+    "year": 1984,
+    "teamId": "toleman-hart",
+    "position": 7,
+    "points": 16,
+    "sourceId": "f1-official-1984-constructors",
+    "officialTeamName": "Toleman Hart"
+  },
+  {
+    "id": "1984-constructor-standings-8-alfa-romeo",
+    "year": 1984,
+    "teamId": "alfa-romeo",
+    "position": 8,
+    "points": 11,
+    "sourceId": "f1-official-1984-constructors",
+    "officialTeamName": "Alfa Romeo"
+  },
+  {
+    "id": "1984-constructor-standings-9-arrows-bmw",
+    "year": 1984,
+    "teamId": "arrows-bmw",
+    "position": 9,
+    "points": 3,
+    "sourceId": "f1-official-1984-constructors",
+    "officialTeamName": "Arrows BMW"
+  },
+  {
+    "id": "1984-constructor-standings-10-ligier",
+    "year": 1984,
+    "teamId": "ligier",
+    "position": 10,
+    "points": 3,
+    "sourceId": "f1-official-1984-constructors",
+    "officialTeamName": "Ligier Renault"
+  },
+  {
+    "id": "1984-constructor-standings-11-arrows-ford",
+    "year": 1984,
+    "teamId": "arrows-ford",
+    "position": 11,
+    "points": 3,
+    "sourceId": "f1-official-1984-constructors",
+    "officialTeamName": "Arrows Ford"
+  },
+  {
+    "id": "1984-constructor-standings-12-osella-alfa-romeo",
+    "year": 1984,
+    "teamId": "osella-alfa-romeo",
+    "position": 12,
+    "points": 2,
+    "sourceId": "f1-official-1984-constructors",
+    "officialTeamName": "Osella Alfa Romeo"
+  }
+]

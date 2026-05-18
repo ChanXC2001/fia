@@ -1,0 +1,60 @@
+{
+  "updatedAt": "2026-05-02T13:12:20Z",
+  "phase": "5C-openf1-session-intelligence",
+  "status": "validated",
+  "scope": "Import OpenF1 session_result, starting_grid, race_control, weather, and race-session driver rosters into the local PITLINE archive and repository read model.",
+  "officialDocs": [
+    "https://openf1.org/docs/"
+  ],
+  "securityPolicy": {
+    "historicalFetchRequiresCredentials": false,
+    "credentialsInSwift": false,
+    "credentialsInBundleResources": false,
+    "credentialsInSQLite": false,
+    "localCredentialFile": ".env.openf1",
+    "localCredentialFileIgnoredByGit": true
+  },
+  "dataScope": {
+    "years": [
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "sessionTypes": [
+      "RACE"
+    ],
+    "upcomingSessionsIncluded": false,
+    "startingGridQuerySessionType": "Q"
+  },
+  "files": {
+    "scripts": [
+      "Scripts/fetch_openf1_session_details.py",
+      "Scripts/import_openf1_session_details.py",
+      "Scripts/validate_openf1_session_details.py"
+    ],
+    "docs": [
+      "Docs/PITLINE_OpenF1_Phase5C_Runbook.md"
+    ],
+    "swift": [
+      "PITLINE/Models/ArchiveGraphModels.swift",
+      "PITLINE/Data/ArchiveGraphStore.swift",
+      "PITLINE/Data/Repository.swift",
+      "PITLINETests/ArchiveGraphTests.swift"
+    ],
+    "outputs": [
+      "DataSeeds/openf1/session_details/*.json",
+      "DataSeeds/openf1/normalized/*.json",
+      "DataSeeds/openf1/openf1_session_details_fetch_manifest.json",
+      "DataSeeds/openf1/openf1_session_details_import_manifest.json"
+    ]
+  },
+  "archiveTables": [
+    "openf1_session_driver_rosters",
+    "openf1_session_results",
+    "openf1_starting_grids",
+    "openf1_race_control_events",
+    "openf1_weather_samples"
+  ],
+  "nextPhase": "Expose Phase 5C session intelligence on Race Detail UI without calling OpenF1 directly from SwiftUI."
+}

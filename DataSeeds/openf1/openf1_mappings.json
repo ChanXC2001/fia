@@ -1,0 +1,3932 @@
+{
+  "generatedAt": "2026-05-02T12:02:26Z",
+  "phase": "5B-openf1-metadata-import",
+  "years": [
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "raceMappings": {
+    "2023": [
+      {
+        "raceId": "2023-bahrain",
+        "meetingKey": "1141",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Bahrain Grand Prix"
+      },
+      {
+        "raceId": "2023-saudi-arabia",
+        "meetingKey": "1142",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Saudi Arabian Grand Prix"
+      },
+      {
+        "raceId": "2023-australia",
+        "meetingKey": "1143",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Australian Grand Prix"
+      },
+      {
+        "raceId": "2023-azerbaijan",
+        "meetingKey": "1207",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Azerbaijan Grand Prix"
+      },
+      {
+        "raceId": "2023-miami",
+        "meetingKey": "1208",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Miami Grand Prix"
+      },
+      {
+        "raceId": "2023-monaco",
+        "meetingKey": "1210",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Monaco Grand Prix"
+      },
+      {
+        "raceId": "2023-spain",
+        "meetingKey": "1211",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Spanish Grand Prix"
+      },
+      {
+        "raceId": "2023-canada",
+        "meetingKey": "1212",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Canadian Grand Prix"
+      },
+      {
+        "raceId": "2023-austria",
+        "meetingKey": "1213",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Austrian Grand Prix"
+      },
+      {
+        "raceId": "2023-great-britain",
+        "meetingKey": "1214",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "British Grand Prix"
+      },
+      {
+        "raceId": "2023-hungary",
+        "meetingKey": "1215",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Hungarian Grand Prix"
+      },
+      {
+        "raceId": "2023-belgium",
+        "meetingKey": "1216",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Belgian Grand Prix"
+      },
+      {
+        "raceId": "2023-netherlands",
+        "meetingKey": "1217",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Dutch Grand Prix"
+      },
+      {
+        "raceId": "2023-italy",
+        "meetingKey": "1218",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Italian Grand Prix"
+      },
+      {
+        "raceId": "2023-singapore",
+        "meetingKey": "1219",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Singapore Grand Prix"
+      },
+      {
+        "raceId": "2023-japan",
+        "meetingKey": "1220",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Japanese Grand Prix"
+      },
+      {
+        "raceId": "2023-qatar",
+        "meetingKey": "1221",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Qatar Grand Prix"
+      },
+      {
+        "raceId": "2023-united-states",
+        "meetingKey": "1222",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "United States Grand Prix"
+      },
+      {
+        "raceId": "2023-mexico",
+        "meetingKey": "1223",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Mexico City Grand Prix"
+      },
+      {
+        "raceId": "2023-brazil",
+        "meetingKey": "1224",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "São Paulo Grand Prix"
+      },
+      {
+        "raceId": "2023-las-vegas",
+        "meetingKey": "1225",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Las Vegas Grand Prix"
+      },
+      {
+        "raceId": "2023-abu-dhabi",
+        "meetingKey": "1226",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Abu Dhabi Grand Prix"
+      }
+    ],
+    "2024": [
+      {
+        "raceId": "2024-bahrain",
+        "meetingKey": "1229",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Bahrain Grand Prix"
+      },
+      {
+        "raceId": "2024-saudi-arabia",
+        "meetingKey": "1230",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Saudi Arabian Grand Prix"
+      },
+      {
+        "raceId": "2024-australia",
+        "meetingKey": "1231",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Australian Grand Prix"
+      },
+      {
+        "raceId": "2024-japan",
+        "meetingKey": "1232",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Japanese Grand Prix"
+      },
+      {
+        "raceId": "2024-china",
+        "meetingKey": "1233",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Chinese Grand Prix"
+      },
+      {
+        "raceId": "2024-miami",
+        "meetingKey": "1234",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Miami Grand Prix"
+      },
+      {
+        "raceId": "2024-emilia-romagna",
+        "meetingKey": "1235",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Emilia Romagna Grand Prix"
+      },
+      {
+        "raceId": "2024-monaco",
+        "meetingKey": "1236",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Monaco Grand Prix"
+      },
+      {
+        "raceId": "2024-canada",
+        "meetingKey": "1237",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Canadian Grand Prix"
+      },
+      {
+        "raceId": "2024-spain",
+        "meetingKey": "1238",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Spanish Grand Prix"
+      },
+      {
+        "raceId": "2024-austria",
+        "meetingKey": "1239",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Austrian Grand Prix"
+      },
+      {
+        "raceId": "2024-great-britain",
+        "meetingKey": "1240",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "British Grand Prix"
+      },
+      {
+        "raceId": "2024-hungary",
+        "meetingKey": "1241",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Hungarian Grand Prix"
+      },
+      {
+        "raceId": "2024-belgium",
+        "meetingKey": "1242",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Belgian Grand Prix"
+      },
+      {
+        "raceId": "2024-netherlands",
+        "meetingKey": "1243",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Dutch Grand Prix"
+      },
+      {
+        "raceId": "2024-italy",
+        "meetingKey": "1244",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Italian Grand Prix"
+      },
+      {
+        "raceId": "2024-azerbaijan",
+        "meetingKey": "1245",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Azerbaijan Grand Prix"
+      },
+      {
+        "raceId": "2024-singapore",
+        "meetingKey": "1246",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Singapore Grand Prix"
+      },
+      {
+        "raceId": "2024-united-states",
+        "meetingKey": "1247",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "United States Grand Prix"
+      },
+      {
+        "raceId": "2024-mexico",
+        "meetingKey": "1248",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Mexico City Grand Prix"
+      },
+      {
+        "raceId": "2024-brazil",
+        "meetingKey": "1249",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "São Paulo Grand Prix"
+      },
+      {
+        "raceId": "2024-las-vegas",
+        "meetingKey": "1250",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Las Vegas Grand Prix"
+      },
+      {
+        "raceId": "2024-qatar",
+        "meetingKey": "1251",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Qatar Grand Prix"
+      },
+      {
+        "raceId": "2024-abu-dhabi",
+        "meetingKey": "1252",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Abu Dhabi Grand Prix"
+      }
+    ],
+    "2025": [
+      {
+        "raceId": "2025-australia",
+        "meetingKey": "1254",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Australian Grand Prix"
+      },
+      {
+        "raceId": "2025-china",
+        "meetingKey": "1255",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Chinese Grand Prix"
+      },
+      {
+        "raceId": "2025-japan",
+        "meetingKey": "1256",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Japanese Grand Prix"
+      },
+      {
+        "raceId": "2025-bahrain",
+        "meetingKey": "1257",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Bahrain Grand Prix"
+      },
+      {
+        "raceId": "2025-saudi-arabia",
+        "meetingKey": "1258",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Saudi Arabian Grand Prix"
+      },
+      {
+        "raceId": "2025-miami",
+        "meetingKey": "1259",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Miami Grand Prix"
+      },
+      {
+        "raceId": "2025-emilia-romagna",
+        "meetingKey": "1260",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Emilia Romagna Grand Prix"
+      },
+      {
+        "raceId": "2025-monaco",
+        "meetingKey": "1261",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Monaco Grand Prix"
+      },
+      {
+        "raceId": "2025-spain",
+        "meetingKey": "1262",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Spanish Grand Prix"
+      },
+      {
+        "raceId": "2025-canada",
+        "meetingKey": "1263",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Canadian Grand Prix"
+      },
+      {
+        "raceId": "2025-austria",
+        "meetingKey": "1264",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Austrian Grand Prix"
+      },
+      {
+        "raceId": "2025-great-britain",
+        "meetingKey": "1277",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "British Grand Prix"
+      },
+      {
+        "raceId": "2025-belgium",
+        "meetingKey": "1265",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Belgian Grand Prix"
+      },
+      {
+        "raceId": "2025-hungary",
+        "meetingKey": "1266",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Hungarian Grand Prix"
+      },
+      {
+        "raceId": "2025-netherlands",
+        "meetingKey": "1267",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Dutch Grand Prix"
+      },
+      {
+        "raceId": "2025-italy",
+        "meetingKey": "1268",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Italian Grand Prix"
+      },
+      {
+        "raceId": "2025-azerbaijan",
+        "meetingKey": "1269",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Azerbaijan Grand Prix"
+      },
+      {
+        "raceId": "2025-singapore",
+        "meetingKey": "1270",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Singapore Grand Prix"
+      },
+      {
+        "raceId": "2025-united-states",
+        "meetingKey": "1271",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "United States Grand Prix"
+      },
+      {
+        "raceId": "2025-mexico",
+        "meetingKey": "1272",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Mexico City Grand Prix"
+      },
+      {
+        "raceId": "2025-brazil",
+        "meetingKey": "1273",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "São Paulo Grand Prix"
+      },
+      {
+        "raceId": "2025-las-vegas",
+        "meetingKey": "1274",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Las Vegas Grand Prix"
+      },
+      {
+        "raceId": "2025-qatar",
+        "meetingKey": "1275",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Qatar Grand Prix"
+      },
+      {
+        "raceId": "2025-abu-dhabi",
+        "meetingKey": "1276",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Abu Dhabi Grand Prix"
+      }
+    ],
+    "2026": [
+      {
+        "raceId": "2026-australia",
+        "meetingKey": "1279",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Australian Grand Prix"
+      },
+      {
+        "raceId": "2026-china",
+        "meetingKey": "1280",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Chinese Grand Prix"
+      },
+      {
+        "raceId": "2026-japan",
+        "meetingKey": "1281",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Japanese Grand Prix"
+      },
+      {
+        "raceId": "2026-miami",
+        "meetingKey": "1284",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Miami Grand Prix"
+      },
+      {
+        "raceId": "2026-canada",
+        "meetingKey": "1285",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Canadian Grand Prix"
+      },
+      {
+        "raceId": "2026-monaco",
+        "meetingKey": "1286",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Monaco Grand Prix"
+      },
+      {
+        "raceId": "2026-barcelona-catalunya",
+        "meetingKey": "1287",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Barcelona Grand Prix"
+      },
+      {
+        "raceId": "2026-austria",
+        "meetingKey": "1288",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Austrian Grand Prix"
+      },
+      {
+        "raceId": "2026-great-britain",
+        "meetingKey": "1289",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "British Grand Prix"
+      },
+      {
+        "raceId": "2026-belgium",
+        "meetingKey": "1290",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Belgian Grand Prix"
+      },
+      {
+        "raceId": "2026-hungary",
+        "meetingKey": "1291",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Hungarian Grand Prix"
+      },
+      {
+        "raceId": "2026-netherlands",
+        "meetingKey": "1292",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Dutch Grand Prix"
+      },
+      {
+        "raceId": "2026-italy",
+        "meetingKey": "1293",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Italian Grand Prix"
+      },
+      {
+        "raceId": "2026-spain",
+        "meetingKey": "1294",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Spanish Grand Prix"
+      },
+      {
+        "raceId": "2026-azerbaijan",
+        "meetingKey": "1295",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Azerbaijan Grand Prix"
+      },
+      {
+        "raceId": "2026-singapore",
+        "meetingKey": "1296",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Singapore Grand Prix"
+      },
+      {
+        "raceId": "2026-united-states",
+        "meetingKey": "1297",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "United States Grand Prix"
+      },
+      {
+        "raceId": "2026-mexico",
+        "meetingKey": "1298",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Mexico City Grand Prix"
+      },
+      {
+        "raceId": "2026-brazil",
+        "meetingKey": "1299",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "São Paulo Grand Prix"
+      },
+      {
+        "raceId": "2026-las-vegas",
+        "meetingKey": "1300",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Las Vegas Grand Prix"
+      },
+      {
+        "raceId": "2026-qatar",
+        "meetingKey": "1301",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Qatar Grand Prix"
+      },
+      {
+        "raceId": "2026-abu-dhabi",
+        "meetingKey": "1302",
+        "method": "exact-key",
+        "score": 100.0,
+        "matchedName": "Abu Dhabi Grand Prix"
+      }
+    ]
+  },
+  "sessionMappings": {
+    "2023": [
+      {
+        "raceId": "2023-bahrain",
+        "sessionId": "2023-bahrain-fp1",
+        "sessionKey": "7765",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-bahrain",
+        "sessionId": "2023-bahrain-fp2",
+        "sessionKey": "7766",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-bahrain",
+        "sessionId": "2023-bahrain-fp3",
+        "sessionKey": "7767",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-bahrain",
+        "sessionId": "2023-bahrain-q",
+        "sessionKey": "7768",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-bahrain",
+        "sessionId": "2023-bahrain-race",
+        "sessionKey": "7953",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-saudi-arabia",
+        "sessionId": "2023-saudi-arabia-fp1",
+        "sessionKey": "7772",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-saudi-arabia",
+        "sessionId": "2023-saudi-arabia-fp2",
+        "sessionKey": "7773",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-saudi-arabia",
+        "sessionId": "2023-saudi-arabia-fp3",
+        "sessionKey": "7774",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-saudi-arabia",
+        "sessionId": "2023-saudi-arabia-q",
+        "sessionKey": "7775",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-saudi-arabia",
+        "sessionId": "2023-saudi-arabia-race",
+        "sessionKey": "7779",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-australia",
+        "sessionId": "2023-australia-fp1",
+        "sessionKey": "7780",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-australia",
+        "sessionId": "2023-australia-fp2",
+        "sessionKey": "7781",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-australia",
+        "sessionId": "2023-australia-fp3",
+        "sessionKey": "7782",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-australia",
+        "sessionId": "2023-australia-q",
+        "sessionKey": "7783",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-australia",
+        "sessionId": "2023-australia-race",
+        "sessionKey": "7787",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-azerbaijan",
+        "sessionId": "2023-azerbaijan-fp1",
+        "sessionKey": "9063",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-azerbaijan",
+        "sessionId": "2023-azerbaijan-q",
+        "sessionKey": "9064",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-azerbaijan",
+        "sessionId": "2023-azerbaijan-sprint-qualifying",
+        "sessionKey": "9278",
+        "sessionType": "SQ",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-azerbaijan",
+        "sessionId": "2023-azerbaijan-sprint",
+        "sessionKey": "9069",
+        "sessionType": "SPR",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-azerbaijan",
+        "sessionId": "2023-azerbaijan-race",
+        "sessionKey": "9070",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-miami",
+        "sessionId": "2023-miami-fp1",
+        "sessionKey": "9071",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-miami",
+        "sessionId": "2023-miami-fp2",
+        "sessionKey": "9072",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-miami",
+        "sessionId": "2023-miami-fp3",
+        "sessionKey": "9073",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-miami",
+        "sessionId": "2023-miami-q",
+        "sessionKey": "9074",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-miami",
+        "sessionId": "2023-miami-race",
+        "sessionKey": "9078",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-monaco",
+        "sessionId": "2023-monaco-fp1",
+        "sessionKey": "9087",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-monaco",
+        "sessionId": "2023-monaco-fp2",
+        "sessionKey": "9088",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-monaco",
+        "sessionId": "2023-monaco-fp3",
+        "sessionKey": "9089",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-monaco",
+        "sessionId": "2023-monaco-q",
+        "sessionKey": "9090",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-monaco",
+        "sessionId": "2023-monaco-race",
+        "sessionKey": "9094",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-spain",
+        "sessionId": "2023-spain-fp1",
+        "sessionKey": "9095",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-spain",
+        "sessionId": "2023-spain-fp2",
+        "sessionKey": "9096",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-spain",
+        "sessionId": "2023-spain-fp3",
+        "sessionKey": "9097",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-spain",
+        "sessionId": "2023-spain-q",
+        "sessionKey": "9098",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-spain",
+        "sessionId": "2023-spain-race",
+        "sessionKey": "9102",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-canada",
+        "sessionId": "2023-canada-fp1",
+        "sessionKey": "9103",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-canada",
+        "sessionId": "2023-canada-fp2",
+        "sessionKey": "9104",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-canada",
+        "sessionId": "2023-canada-fp3",
+        "sessionKey": "9105",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-canada",
+        "sessionId": "2023-canada-q",
+        "sessionKey": "9106",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-canada",
+        "sessionId": "2023-canada-race",
+        "sessionKey": "9110",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-austria",
+        "sessionId": "2023-austria-fp1",
+        "sessionKey": "9111",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-austria",
+        "sessionId": "2023-austria-q",
+        "sessionKey": "9112",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-austria",
+        "sessionId": "2023-austria-sprint-qualifying",
+        "sessionKey": "9282",
+        "sessionType": "SQ",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-austria",
+        "sessionId": "2023-austria-sprint",
+        "sessionKey": "9117",
+        "sessionType": "SPR",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-austria",
+        "sessionId": "2023-austria-race",
+        "sessionKey": "9118",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-great-britain",
+        "sessionId": "2023-great-britain-fp1",
+        "sessionKey": "9119",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-great-britain",
+        "sessionId": "2023-great-britain-fp2",
+        "sessionKey": "9120",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-great-britain",
+        "sessionId": "2023-great-britain-fp3",
+        "sessionKey": "9121",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-great-britain",
+        "sessionId": "2023-great-britain-q",
+        "sessionKey": "9122",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-great-britain",
+        "sessionId": "2023-great-britain-race",
+        "sessionKey": "9126",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-hungary",
+        "sessionId": "2023-hungary-fp1",
+        "sessionKey": "9223",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-hungary",
+        "sessionId": "2023-hungary-fp2",
+        "sessionKey": "9127",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-hungary",
+        "sessionId": "2023-hungary-fp3",
+        "sessionKey": "9128",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-hungary",
+        "sessionId": "2023-hungary-q",
+        "sessionKey": "9129",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-hungary",
+        "sessionId": "2023-hungary-race",
+        "sessionKey": "9133",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-belgium",
+        "sessionId": "2023-belgium-fp1",
+        "sessionKey": "9134",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-belgium",
+        "sessionId": "2023-belgium-q",
+        "sessionKey": "9135",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-belgium",
+        "sessionId": "2023-belgium-sprint-qualifying",
+        "sessionKey": "9286",
+        "sessionType": "SQ",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-belgium",
+        "sessionId": "2023-belgium-sprint",
+        "sessionKey": "9140",
+        "sessionType": "SPR",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-belgium",
+        "sessionId": "2023-belgium-race",
+        "sessionKey": "9141",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-netherlands",
+        "sessionId": "2023-netherlands-fp1",
+        "sessionKey": "9142",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-netherlands",
+        "sessionId": "2023-netherlands-fp2",
+        "sessionKey": "9143",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-netherlands",
+        "sessionId": "2023-netherlands-fp3",
+        "sessionKey": "9144",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-netherlands",
+        "sessionId": "2023-netherlands-q",
+        "sessionKey": "9145",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-netherlands",
+        "sessionId": "2023-netherlands-race",
+        "sessionKey": "9149",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-italy",
+        "sessionId": "2023-italy-fp1",
+        "sessionKey": "9150",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-italy",
+        "sessionId": "2023-italy-fp2",
+        "sessionKey": "9151",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-italy",
+        "sessionId": "2023-italy-fp3",
+        "sessionKey": "9152",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-italy",
+        "sessionId": "2023-italy-q",
+        "sessionKey": "9153",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-italy",
+        "sessionId": "2023-italy-race",
+        "sessionKey": "9157",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-singapore",
+        "sessionId": "2023-singapore-fp1",
+        "sessionKey": "9158",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-singapore",
+        "sessionId": "2023-singapore-fp2",
+        "sessionKey": "9159",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-singapore",
+        "sessionId": "2023-singapore-fp3",
+        "sessionKey": "9160",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-singapore",
+        "sessionId": "2023-singapore-q",
+        "sessionKey": "9161",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-singapore",
+        "sessionId": "2023-singapore-race",
+        "sessionKey": "9165",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-japan",
+        "sessionId": "2023-japan-fp1",
+        "sessionKey": "9166",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-japan",
+        "sessionId": "2023-japan-fp2",
+        "sessionKey": "9167",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-japan",
+        "sessionId": "2023-japan-fp3",
+        "sessionKey": "9168",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-japan",
+        "sessionId": "2023-japan-q",
+        "sessionKey": "9169",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-japan",
+        "sessionId": "2023-japan-race",
+        "sessionKey": "9173",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-qatar",
+        "sessionId": "2023-qatar-fp1",
+        "sessionKey": "9214",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-qatar",
+        "sessionId": "2023-qatar-q",
+        "sessionKey": "9215",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-qatar",
+        "sessionId": "2023-qatar-sprint-qualifying",
+        "sessionKey": "9298",
+        "sessionType": "SQ",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-qatar",
+        "sessionId": "2023-qatar-sprint",
+        "sessionKey": "9220",
+        "sessionType": "SPR",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-qatar",
+        "sessionId": "2023-qatar-race",
+        "sessionKey": "9221",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-united-states",
+        "sessionId": "2023-united-states-fp1",
+        "sessionKey": "9206",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-united-states",
+        "sessionId": "2023-united-states-q",
+        "sessionKey": "9207",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-united-states",
+        "sessionId": "2023-united-states-sprint-qualifying",
+        "sessionKey": "9294",
+        "sessionType": "SQ",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-united-states",
+        "sessionId": "2023-united-states-sprint",
+        "sessionKey": "9212",
+        "sessionType": "SPR",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-united-states",
+        "sessionId": "2023-united-states-race",
+        "sessionKey": "9213",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-mexico",
+        "sessionId": "2023-mexico-fp1",
+        "sessionKey": "9174",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-mexico",
+        "sessionId": "2023-mexico-fp2",
+        "sessionKey": "9175",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-mexico",
+        "sessionId": "2023-mexico-fp3",
+        "sessionKey": "9176",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-mexico",
+        "sessionId": "2023-mexico-q",
+        "sessionKey": "9177",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-mexico",
+        "sessionId": "2023-mexico-race",
+        "sessionKey": "9181",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-brazil",
+        "sessionId": "2023-brazil-fp1",
+        "sessionKey": "9198",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-brazil",
+        "sessionId": "2023-brazil-q",
+        "sessionKey": "9304",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-brazil",
+        "sessionId": "2023-brazil-sprint-qualifying",
+        "sessionKey": "9308",
+        "sessionType": "SQ",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-brazil",
+        "sessionId": "2023-brazil-sprint",
+        "sessionKey": "9204",
+        "sessionType": "SPR",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-brazil",
+        "sessionId": "2023-brazil-race",
+        "sessionKey": "9205",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-las-vegas",
+        "sessionId": "2023-las-vegas-fp1",
+        "sessionKey": "9182",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-las-vegas",
+        "sessionId": "2023-las-vegas-fp2",
+        "sessionKey": "9183",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-las-vegas",
+        "sessionId": "2023-las-vegas-fp3",
+        "sessionKey": "9184",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-las-vegas",
+        "sessionId": "2023-las-vegas-q",
+        "sessionKey": "9314",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-las-vegas",
+        "sessionId": "2023-las-vegas-race",
+        "sessionKey": "9189",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-abu-dhabi",
+        "sessionId": "2023-abu-dhabi-fp1",
+        "sessionKey": "9190",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-abu-dhabi",
+        "sessionId": "2023-abu-dhabi-fp2",
+        "sessionKey": "9191",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-abu-dhabi",
+        "sessionId": "2023-abu-dhabi-fp3",
+        "sessionKey": "9192",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-abu-dhabi",
+        "sessionId": "2023-abu-dhabi-q",
+        "sessionKey": "9193",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2023-abu-dhabi",
+        "sessionId": "2023-abu-dhabi-race",
+        "sessionKey": "9197",
+        "sessionType": "RACE",
+        "action": "preserved"
+      }
+    ],
+    "2024": [
+      {
+        "raceId": "2024-bahrain",
+        "sessionId": "2024-bahrain-fp1",
+        "sessionKey": "9465",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-bahrain",
+        "sessionId": "2024-bahrain-fp2",
+        "sessionKey": "9466",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-bahrain",
+        "sessionId": "2024-bahrain-fp3",
+        "sessionKey": "9467",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-bahrain",
+        "sessionId": "2024-bahrain-q",
+        "sessionKey": "9468",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-bahrain",
+        "sessionId": "2024-bahrain-race",
+        "sessionKey": "9472",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-saudi-arabia",
+        "sessionId": "2024-saudi-arabia-fp1",
+        "sessionKey": "9473",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-saudi-arabia",
+        "sessionId": "2024-saudi-arabia-fp2",
+        "sessionKey": "9474",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-saudi-arabia",
+        "sessionId": "2024-saudi-arabia-fp3",
+        "sessionKey": "9475",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-saudi-arabia",
+        "sessionId": "2024-saudi-arabia-q",
+        "sessionKey": "9476",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-saudi-arabia",
+        "sessionId": "2024-saudi-arabia-race",
+        "sessionKey": "9480",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-australia",
+        "sessionId": "2024-australia-fp1",
+        "sessionKey": "9481",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-australia",
+        "sessionId": "2024-australia-fp2",
+        "sessionKey": "9482",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-australia",
+        "sessionId": "2024-australia-fp3",
+        "sessionKey": "9483",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-australia",
+        "sessionId": "2024-australia-q",
+        "sessionKey": "9484",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-australia",
+        "sessionId": "2024-australia-race",
+        "sessionKey": "9488",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-japan",
+        "sessionId": "2024-japan-fp1",
+        "sessionKey": "9489",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-japan",
+        "sessionId": "2024-japan-fp2",
+        "sessionKey": "9490",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-japan",
+        "sessionId": "2024-japan-fp3",
+        "sessionKey": "9491",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-japan",
+        "sessionId": "2024-japan-q",
+        "sessionKey": "9492",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-japan",
+        "sessionId": "2024-japan-race",
+        "sessionKey": "9496",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-china",
+        "sessionId": "2024-china-fp1",
+        "sessionKey": "9663",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-china",
+        "sessionId": "2024-china-sprint-qualifying",
+        "sessionKey": "9668",
+        "sessionType": "SQ",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-china",
+        "sessionId": "2024-china-sprint",
+        "sessionKey": "9672",
+        "sessionType": "SPR",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-china",
+        "sessionId": "2024-china-q",
+        "sessionKey": "9664",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-china",
+        "sessionId": "2024-china-race",
+        "sessionKey": "9673",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-miami",
+        "sessionId": "2024-miami-fp1",
+        "sessionKey": "9497",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-miami",
+        "sessionId": "2024-miami-sprint-qualifying",
+        "sessionKey": "9502",
+        "sessionType": "SQ",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-miami",
+        "sessionId": "2024-miami-sprint",
+        "sessionKey": "9506",
+        "sessionType": "SPR",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-miami",
+        "sessionId": "2024-miami-q",
+        "sessionKey": "9498",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-miami",
+        "sessionId": "2024-miami-race",
+        "sessionKey": "9507",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-emilia-romagna",
+        "sessionId": "2024-emilia-romagna-fp1",
+        "sessionKey": "9508",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-emilia-romagna",
+        "sessionId": "2024-emilia-romagna-fp2",
+        "sessionKey": "9509",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-emilia-romagna",
+        "sessionId": "2024-emilia-romagna-fp3",
+        "sessionKey": "9510",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-emilia-romagna",
+        "sessionId": "2024-emilia-romagna-q",
+        "sessionKey": "9511",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-emilia-romagna",
+        "sessionId": "2024-emilia-romagna-race",
+        "sessionKey": "9515",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-monaco",
+        "sessionId": "2024-monaco-fp1",
+        "sessionKey": "9516",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-monaco",
+        "sessionId": "2024-monaco-fp2",
+        "sessionKey": "9517",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-monaco",
+        "sessionId": "2024-monaco-fp3",
+        "sessionKey": "9518",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-monaco",
+        "sessionId": "2024-monaco-q",
+        "sessionKey": "9519",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-monaco",
+        "sessionId": "2024-monaco-race",
+        "sessionKey": "9523",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-canada",
+        "sessionId": "2024-canada-fp1",
+        "sessionKey": "9524",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-canada",
+        "sessionId": "2024-canada-fp2",
+        "sessionKey": "9525",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-canada",
+        "sessionId": "2024-canada-fp3",
+        "sessionKey": "9526",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-canada",
+        "sessionId": "2024-canada-q",
+        "sessionKey": "9527",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-canada",
+        "sessionId": "2024-canada-race",
+        "sessionKey": "9531",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-spain",
+        "sessionId": "2024-spain-fp1",
+        "sessionKey": "9532",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-spain",
+        "sessionId": "2024-spain-fp2",
+        "sessionKey": "9533",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-spain",
+        "sessionId": "2024-spain-fp3",
+        "sessionKey": "9534",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-spain",
+        "sessionId": "2024-spain-q",
+        "sessionKey": "9535",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-spain",
+        "sessionId": "2024-spain-race",
+        "sessionKey": "9539",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-austria",
+        "sessionId": "2024-austria-fp1",
+        "sessionKey": "9540",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-austria",
+        "sessionId": "2024-austria-sprint-qualifying",
+        "sessionKey": "9545",
+        "sessionType": "SQ",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-austria",
+        "sessionId": "2024-austria-sprint",
+        "sessionKey": "9549",
+        "sessionType": "SPR",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-austria",
+        "sessionId": "2024-austria-q",
+        "sessionKey": "9541",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-austria",
+        "sessionId": "2024-austria-race",
+        "sessionKey": "9550",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-great-britain",
+        "sessionId": "2024-great-britain-fp1",
+        "sessionKey": "9551",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-great-britain",
+        "sessionId": "2024-great-britain-fp2",
+        "sessionKey": "9552",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-great-britain",
+        "sessionId": "2024-great-britain-fp3",
+        "sessionKey": "9553",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-great-britain",
+        "sessionId": "2024-great-britain-q",
+        "sessionKey": "9554",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-great-britain",
+        "sessionId": "2024-great-britain-race",
+        "sessionKey": "9558",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-hungary",
+        "sessionId": "2024-hungary-fp1",
+        "sessionKey": "9559",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-hungary",
+        "sessionId": "2024-hungary-fp2",
+        "sessionKey": "9560",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-hungary",
+        "sessionId": "2024-hungary-fp3",
+        "sessionKey": "9561",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-hungary",
+        "sessionId": "2024-hungary-q",
+        "sessionKey": "9562",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-hungary",
+        "sessionId": "2024-hungary-race",
+        "sessionKey": "9566",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-belgium",
+        "sessionId": "2024-belgium-fp1",
+        "sessionKey": "9567",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-belgium",
+        "sessionId": "2024-belgium-fp2",
+        "sessionKey": "9568",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-belgium",
+        "sessionId": "2024-belgium-fp3",
+        "sessionKey": "9569",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-belgium",
+        "sessionId": "2024-belgium-q",
+        "sessionKey": "9570",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-belgium",
+        "sessionId": "2024-belgium-race",
+        "sessionKey": "9574",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-netherlands",
+        "sessionId": "2024-netherlands-fp1",
+        "sessionKey": "9575",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-netherlands",
+        "sessionId": "2024-netherlands-fp2",
+        "sessionKey": "9576",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-netherlands",
+        "sessionId": "2024-netherlands-fp3",
+        "sessionKey": "9577",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-netherlands",
+        "sessionId": "2024-netherlands-q",
+        "sessionKey": "9578",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-netherlands",
+        "sessionId": "2024-netherlands-race",
+        "sessionKey": "9582",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-italy",
+        "sessionId": "2024-italy-fp1",
+        "sessionKey": "9583",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-italy",
+        "sessionId": "2024-italy-fp2",
+        "sessionKey": "9584",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-italy",
+        "sessionId": "2024-italy-fp3",
+        "sessionKey": "9585",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-italy",
+        "sessionId": "2024-italy-q",
+        "sessionKey": "9586",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-italy",
+        "sessionId": "2024-italy-race",
+        "sessionKey": "9590",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-azerbaijan",
+        "sessionId": "2024-azerbaijan-fp1",
+        "sessionKey": "9591",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-azerbaijan",
+        "sessionId": "2024-azerbaijan-fp2",
+        "sessionKey": "9592",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-azerbaijan",
+        "sessionId": "2024-azerbaijan-fp3",
+        "sessionKey": "9593",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-azerbaijan",
+        "sessionId": "2024-azerbaijan-q",
+        "sessionKey": "9594",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-azerbaijan",
+        "sessionId": "2024-azerbaijan-race",
+        "sessionKey": "9598",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-singapore",
+        "sessionId": "2024-singapore-fp1",
+        "sessionKey": "9599",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-singapore",
+        "sessionId": "2024-singapore-fp2",
+        "sessionKey": "9600",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-singapore",
+        "sessionId": "2024-singapore-fp3",
+        "sessionKey": "9601",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-singapore",
+        "sessionId": "2024-singapore-q",
+        "sessionKey": "9602",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-singapore",
+        "sessionId": "2024-singapore-race",
+        "sessionKey": "9606",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-united-states",
+        "sessionId": "2024-united-states-fp1",
+        "sessionKey": "9607",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-united-states",
+        "sessionId": "2024-united-states-sprint-qualifying",
+        "sessionKey": "9612",
+        "sessionType": "SQ",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-united-states",
+        "sessionId": "2024-united-states-sprint",
+        "sessionKey": "9616",
+        "sessionType": "SPR",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-united-states",
+        "sessionId": "2024-united-states-q",
+        "sessionKey": "9608",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-united-states",
+        "sessionId": "2024-united-states-race",
+        "sessionKey": "9617",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-mexico",
+        "sessionId": "2024-mexico-fp1",
+        "sessionKey": "9618",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-mexico",
+        "sessionId": "2024-mexico-fp2",
+        "sessionKey": "9619",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-mexico",
+        "sessionId": "2024-mexico-fp3",
+        "sessionKey": "9620",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-mexico",
+        "sessionId": "2024-mexico-q",
+        "sessionKey": "9621",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-mexico",
+        "sessionId": "2024-mexico-race",
+        "sessionKey": "9625",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-brazil",
+        "sessionId": "2024-brazil-fp1",
+        "sessionKey": "9626",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-brazil",
+        "sessionId": "2024-brazil-sprint-qualifying",
+        "sessionKey": "9631",
+        "sessionType": "SQ",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-brazil",
+        "sessionId": "2024-brazil-sprint",
+        "sessionKey": "9635",
+        "sessionType": "SPR",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-brazil",
+        "sessionId": "2024-brazil-q",
+        "sessionKey": "9627",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-brazil",
+        "sessionId": "2024-brazil-race",
+        "sessionKey": "9636",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-las-vegas",
+        "sessionId": "2024-las-vegas-fp1",
+        "sessionKey": "9637",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-las-vegas",
+        "sessionId": "2024-las-vegas-fp2",
+        "sessionKey": "9638",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-las-vegas",
+        "sessionId": "2024-las-vegas-fp3",
+        "sessionKey": "9639",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-las-vegas",
+        "sessionId": "2024-las-vegas-q",
+        "sessionKey": "9640",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-las-vegas",
+        "sessionId": "2024-las-vegas-race",
+        "sessionKey": "9644",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-qatar",
+        "sessionId": "2024-qatar-fp1",
+        "sessionKey": "9645",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-qatar",
+        "sessionId": "2024-qatar-sprint-qualifying",
+        "sessionKey": "9650",
+        "sessionType": "SQ",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-qatar",
+        "sessionId": "2024-qatar-sprint",
+        "sessionKey": "9654",
+        "sessionType": "SPR",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-qatar",
+        "sessionId": "2024-qatar-q",
+        "sessionKey": "9646",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-qatar",
+        "sessionId": "2024-qatar-race",
+        "sessionKey": "9655",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-abu-dhabi",
+        "sessionId": "2024-abu-dhabi-fp1",
+        "sessionKey": "9461",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-abu-dhabi",
+        "sessionId": "2024-abu-dhabi-fp2",
+        "sessionKey": "9656",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-abu-dhabi",
+        "sessionId": "2024-abu-dhabi-fp3",
+        "sessionKey": "9657",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-abu-dhabi",
+        "sessionId": "2024-abu-dhabi-q",
+        "sessionKey": "9658",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2024-abu-dhabi",
+        "sessionId": "2024-abu-dhabi-race",
+        "sessionKey": "9662",
+        "sessionType": "RACE",
+        "action": "preserved"
+      }
+    ],
+    "2025": [
+      {
+        "raceId": "2025-australia",
+        "sessionId": "2025-australia-fp1",
+        "sessionKey": "9686",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-australia",
+        "sessionId": "2025-australia-fp2",
+        "sessionKey": "9687",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-australia",
+        "sessionId": "2025-australia-fp3",
+        "sessionKey": "9688",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-australia",
+        "sessionId": "2025-australia-q",
+        "sessionKey": "9689",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-australia",
+        "sessionId": "2025-australia-race",
+        "sessionKey": "9693",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-china",
+        "sessionId": "2025-china-fp1",
+        "sessionKey": "9988",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-china",
+        "sessionId": "2025-china-sprint-qualifying",
+        "sessionKey": "9989",
+        "sessionType": "SQ",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-china",
+        "sessionId": "2025-china-sprint",
+        "sessionKey": "9993",
+        "sessionType": "SPR",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-china",
+        "sessionId": "2025-china-q",
+        "sessionKey": "9994",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-china",
+        "sessionId": "2025-china-race",
+        "sessionKey": "9998",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-japan",
+        "sessionId": "2025-japan-fp1",
+        "sessionKey": "9999",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-japan",
+        "sessionId": "2025-japan-fp2",
+        "sessionKey": "10000",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-japan",
+        "sessionId": "2025-japan-fp3",
+        "sessionKey": "10001",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-japan",
+        "sessionId": "2025-japan-q",
+        "sessionKey": "10002",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-japan",
+        "sessionId": "2025-japan-race",
+        "sessionKey": "10006",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-bahrain",
+        "sessionId": "2025-bahrain-fp1",
+        "sessionKey": "10007",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-bahrain",
+        "sessionId": "2025-bahrain-fp2",
+        "sessionKey": "10008",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-bahrain",
+        "sessionId": "2025-bahrain-fp3",
+        "sessionKey": "10009",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-bahrain",
+        "sessionId": "2025-bahrain-q",
+        "sessionKey": "10010",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-bahrain",
+        "sessionId": "2025-bahrain-race",
+        "sessionKey": "10014",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-saudi-arabia",
+        "sessionId": "2025-saudi-arabia-fp1",
+        "sessionKey": "10015",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-saudi-arabia",
+        "sessionId": "2025-saudi-arabia-fp2",
+        "sessionKey": "10016",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-saudi-arabia",
+        "sessionId": "2025-saudi-arabia-fp3",
+        "sessionKey": "10017",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-saudi-arabia",
+        "sessionId": "2025-saudi-arabia-q",
+        "sessionKey": "10018",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-saudi-arabia",
+        "sessionId": "2025-saudi-arabia-race",
+        "sessionKey": "10022",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-miami",
+        "sessionId": "2025-miami-fp1",
+        "sessionKey": "10023",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-miami",
+        "sessionId": "2025-miami-sprint-qualifying",
+        "sessionKey": "10024",
+        "sessionType": "SQ",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-miami",
+        "sessionId": "2025-miami-sprint",
+        "sessionKey": "10028",
+        "sessionType": "SPR",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-miami",
+        "sessionId": "2025-miami-q",
+        "sessionKey": "10029",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-miami",
+        "sessionId": "2025-miami-race",
+        "sessionKey": "10033",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-emilia-romagna",
+        "sessionId": "2025-emilia-romagna-fp1",
+        "sessionKey": "9980",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-emilia-romagna",
+        "sessionId": "2025-emilia-romagna-fp2",
+        "sessionKey": "9981",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-emilia-romagna",
+        "sessionId": "2025-emilia-romagna-fp3",
+        "sessionKey": "9982",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-emilia-romagna",
+        "sessionId": "2025-emilia-romagna-q",
+        "sessionKey": "9983",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-emilia-romagna",
+        "sessionId": "2025-emilia-romagna-race",
+        "sessionKey": "9987",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-monaco",
+        "sessionId": "2025-monaco-fp1",
+        "sessionKey": "9972",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-monaco",
+        "sessionId": "2025-monaco-fp2",
+        "sessionKey": "9973",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-monaco",
+        "sessionId": "2025-monaco-fp3",
+        "sessionKey": "9974",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-monaco",
+        "sessionId": "2025-monaco-q",
+        "sessionKey": "9975",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-monaco",
+        "sessionId": "2025-monaco-race",
+        "sessionKey": "9979",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-spain",
+        "sessionId": "2025-spain-fp1",
+        "sessionKey": "9964",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-spain",
+        "sessionId": "2025-spain-fp2",
+        "sessionKey": "9965",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-spain",
+        "sessionId": "2025-spain-fp3",
+        "sessionKey": "9966",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-spain",
+        "sessionId": "2025-spain-q",
+        "sessionKey": "9967",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-spain",
+        "sessionId": "2025-spain-race",
+        "sessionKey": "9971",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-canada",
+        "sessionId": "2025-canada-fp1",
+        "sessionKey": "9956",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-canada",
+        "sessionId": "2025-canada-fp2",
+        "sessionKey": "9957",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-canada",
+        "sessionId": "2025-canada-fp3",
+        "sessionKey": "9958",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-canada",
+        "sessionId": "2025-canada-q",
+        "sessionKey": "9959",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-canada",
+        "sessionId": "2025-canada-race",
+        "sessionKey": "9963",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-austria",
+        "sessionId": "2025-austria-fp1",
+        "sessionKey": "9948",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-austria",
+        "sessionId": "2025-austria-fp2",
+        "sessionKey": "9949",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-austria",
+        "sessionId": "2025-austria-fp3",
+        "sessionKey": "9950",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-austria",
+        "sessionId": "2025-austria-q",
+        "sessionKey": "9951",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-austria",
+        "sessionId": "2025-austria-race",
+        "sessionKey": "9955",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-great-britain",
+        "sessionId": "2025-great-britain-fp1",
+        "sessionKey": "9940",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-great-britain",
+        "sessionId": "2025-great-britain-fp2",
+        "sessionKey": "9941",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-great-britain",
+        "sessionId": "2025-great-britain-fp3",
+        "sessionKey": "9942",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-great-britain",
+        "sessionId": "2025-great-britain-q",
+        "sessionKey": "9943",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-great-britain",
+        "sessionId": "2025-great-britain-race",
+        "sessionKey": "9947",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-belgium",
+        "sessionId": "2025-belgium-fp1",
+        "sessionKey": "9929",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-belgium",
+        "sessionId": "2025-belgium-sprint-qualifying",
+        "sessionKey": "9930",
+        "sessionType": "SQ",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-belgium",
+        "sessionId": "2025-belgium-sprint",
+        "sessionKey": "9934",
+        "sessionType": "SPR",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-belgium",
+        "sessionId": "2025-belgium-q",
+        "sessionKey": "9935",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-belgium",
+        "sessionId": "2025-belgium-race",
+        "sessionKey": "9939",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-hungary",
+        "sessionId": "2025-hungary-fp1",
+        "sessionKey": "9921",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-hungary",
+        "sessionId": "2025-hungary-fp2",
+        "sessionKey": "9922",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-hungary",
+        "sessionId": "2025-hungary-fp3",
+        "sessionKey": "9923",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-hungary",
+        "sessionId": "2025-hungary-q",
+        "sessionKey": "9924",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-hungary",
+        "sessionId": "2025-hungary-race",
+        "sessionKey": "9928",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-netherlands",
+        "sessionId": "2025-netherlands-fp1",
+        "sessionKey": "9913",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-netherlands",
+        "sessionId": "2025-netherlands-fp2",
+        "sessionKey": "9914",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-netherlands",
+        "sessionId": "2025-netherlands-fp3",
+        "sessionKey": "9915",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-netherlands",
+        "sessionId": "2025-netherlands-q",
+        "sessionKey": "9916",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-netherlands",
+        "sessionId": "2025-netherlands-race",
+        "sessionKey": "9920",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-italy",
+        "sessionId": "2025-italy-fp1",
+        "sessionKey": "9905",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-italy",
+        "sessionId": "2025-italy-fp2",
+        "sessionKey": "9906",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-italy",
+        "sessionId": "2025-italy-fp3",
+        "sessionKey": "9907",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-italy",
+        "sessionId": "2025-italy-q",
+        "sessionKey": "9908",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-italy",
+        "sessionId": "2025-italy-race",
+        "sessionKey": "9912",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-azerbaijan",
+        "sessionId": "2025-azerbaijan-fp1",
+        "sessionKey": "9897",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-azerbaijan",
+        "sessionId": "2025-azerbaijan-fp2",
+        "sessionKey": "9898",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-azerbaijan",
+        "sessionId": "2025-azerbaijan-fp3",
+        "sessionKey": "9899",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-azerbaijan",
+        "sessionId": "2025-azerbaijan-q",
+        "sessionKey": "9900",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-azerbaijan",
+        "sessionId": "2025-azerbaijan-race",
+        "sessionKey": "9904",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-singapore",
+        "sessionId": "2025-singapore-fp1",
+        "sessionKey": "9889",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-singapore",
+        "sessionId": "2025-singapore-fp2",
+        "sessionKey": "9890",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-singapore",
+        "sessionId": "2025-singapore-fp3",
+        "sessionKey": "9891",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-singapore",
+        "sessionId": "2025-singapore-q",
+        "sessionKey": "9892",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-singapore",
+        "sessionId": "2025-singapore-race",
+        "sessionKey": "9896",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-united-states",
+        "sessionId": "2025-united-states-fp1",
+        "sessionKey": "9878",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-united-states",
+        "sessionId": "2025-united-states-sprint-qualifying",
+        "sessionKey": "9879",
+        "sessionType": "SQ",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-united-states",
+        "sessionId": "2025-united-states-sprint",
+        "sessionKey": "9883",
+        "sessionType": "SPR",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-united-states",
+        "sessionId": "2025-united-states-q",
+        "sessionKey": "9884",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-united-states",
+        "sessionId": "2025-united-states-race",
+        "sessionKey": "9888",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-mexico",
+        "sessionId": "2025-mexico-fp1",
+        "sessionKey": "9870",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-mexico",
+        "sessionId": "2025-mexico-fp2",
+        "sessionKey": "9871",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-mexico",
+        "sessionId": "2025-mexico-fp3",
+        "sessionKey": "9872",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-mexico",
+        "sessionId": "2025-mexico-q",
+        "sessionKey": "9873",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-mexico",
+        "sessionId": "2025-mexico-race",
+        "sessionKey": "9877",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-brazil",
+        "sessionId": "2025-brazil-fp1",
+        "sessionKey": "9859",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-brazil",
+        "sessionId": "2025-brazil-sprint-qualifying",
+        "sessionKey": "9860",
+        "sessionType": "SQ",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-brazil",
+        "sessionId": "2025-brazil-sprint",
+        "sessionKey": "9864",
+        "sessionType": "SPR",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-brazil",
+        "sessionId": "2025-brazil-q",
+        "sessionKey": "9865",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-brazil",
+        "sessionId": "2025-brazil-race",
+        "sessionKey": "9869",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-las-vegas",
+        "sessionId": "2025-las-vegas-fp1",
+        "sessionKey": "9851",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-las-vegas",
+        "sessionId": "2025-las-vegas-fp2",
+        "sessionKey": "9852",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-las-vegas",
+        "sessionId": "2025-las-vegas-fp3",
+        "sessionKey": "9853",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-las-vegas",
+        "sessionId": "2025-las-vegas-q",
+        "sessionKey": "9854",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-las-vegas",
+        "sessionId": "2025-las-vegas-race",
+        "sessionKey": "9858",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-qatar",
+        "sessionId": "2025-qatar-fp1",
+        "sessionKey": "9840",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-qatar",
+        "sessionId": "2025-qatar-sprint-qualifying",
+        "sessionKey": "9841",
+        "sessionType": "SQ",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-qatar",
+        "sessionId": "2025-qatar-sprint",
+        "sessionKey": "9845",
+        "sessionType": "SPR",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-qatar",
+        "sessionId": "2025-qatar-q",
+        "sessionKey": "9846",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-qatar",
+        "sessionId": "2025-qatar-race",
+        "sessionKey": "9850",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-abu-dhabi",
+        "sessionId": "2025-abu-dhabi-fp1",
+        "sessionKey": "9832",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-abu-dhabi",
+        "sessionId": "2025-abu-dhabi-fp2",
+        "sessionKey": "9833",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-abu-dhabi",
+        "sessionId": "2025-abu-dhabi-fp3",
+        "sessionKey": "9834",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-abu-dhabi",
+        "sessionId": "2025-abu-dhabi-q",
+        "sessionKey": "9835",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2025-abu-dhabi",
+        "sessionId": "2025-abu-dhabi-race",
+        "sessionKey": "9839",
+        "sessionType": "RACE",
+        "action": "preserved"
+      }
+    ],
+    "2026": [
+      {
+        "raceId": "2026-australia",
+        "sessionId": "2026-australia-fp1",
+        "sessionKey": "11227",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-australia",
+        "sessionId": "2026-australia-fp2",
+        "sessionKey": "11228",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-australia",
+        "sessionId": "2026-australia-fp3",
+        "sessionKey": "11229",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-australia",
+        "sessionId": "2026-australia-q",
+        "sessionKey": "11230",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-australia",
+        "sessionId": "2026-australia-race",
+        "sessionKey": "11234",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-china",
+        "sessionId": "2026-china-fp1",
+        "sessionKey": "11235",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-china",
+        "sessionId": "2026-china-sq",
+        "sessionKey": "11236",
+        "sessionType": "SQ",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-china",
+        "sessionId": "2026-china-spr",
+        "sessionKey": "11240",
+        "sessionType": "SPR",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-china",
+        "sessionId": "2026-china-q",
+        "sessionKey": "11241",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-china",
+        "sessionId": "2026-china-race",
+        "sessionKey": "11245",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-japan",
+        "sessionId": "2026-japan-fp1",
+        "sessionKey": "11246",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-japan",
+        "sessionId": "2026-japan-fp2",
+        "sessionKey": "11247",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-japan",
+        "sessionId": "2026-japan-fp3",
+        "sessionKey": "11248",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-japan",
+        "sessionId": "2026-japan-q",
+        "sessionKey": "11249",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-japan",
+        "sessionId": "2026-japan-race",
+        "sessionKey": "11253",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-miami",
+        "sessionId": "2026-miami-fp1",
+        "sessionKey": "11270",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-miami",
+        "sessionId": "2026-miami-sq",
+        "sessionKey": "11271",
+        "sessionType": "SQ",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-miami",
+        "sessionId": "2026-miami-spr",
+        "sessionKey": "11275",
+        "sessionType": "SPR",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-miami",
+        "sessionId": "2026-miami-q",
+        "sessionKey": "11276",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-miami",
+        "sessionId": "2026-miami-race",
+        "sessionKey": "11280",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-canada",
+        "sessionId": "2026-canada-fp1",
+        "sessionKey": "11281",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-canada",
+        "sessionId": "2026-canada-sq",
+        "sessionKey": "11282",
+        "sessionType": "SQ",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-canada",
+        "sessionId": "2026-canada-spr",
+        "sessionKey": "11286",
+        "sessionType": "SPR",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-canada",
+        "sessionId": "2026-canada-q",
+        "sessionKey": "11287",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-canada",
+        "sessionId": "2026-canada-race",
+        "sessionKey": "11291",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-monaco",
+        "sessionId": "2026-monaco-fp1",
+        "sessionKey": "11292",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-monaco",
+        "sessionId": "2026-monaco-fp2",
+        "sessionKey": "11293",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-monaco",
+        "sessionId": "2026-monaco-fp3",
+        "sessionKey": "11294",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-monaco",
+        "sessionId": "2026-monaco-q",
+        "sessionKey": "11295",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-monaco",
+        "sessionId": "2026-monaco-race",
+        "sessionKey": "11299",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-barcelona-catalunya",
+        "sessionId": "2026-barcelona-catalunya-fp1",
+        "sessionKey": "11300",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-barcelona-catalunya",
+        "sessionId": "2026-barcelona-catalunya-fp2",
+        "sessionKey": "11301",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-barcelona-catalunya",
+        "sessionId": "2026-barcelona-catalunya-fp3",
+        "sessionKey": "11302",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-barcelona-catalunya",
+        "sessionId": "2026-barcelona-catalunya-q",
+        "sessionKey": "11303",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-barcelona-catalunya",
+        "sessionId": "2026-barcelona-catalunya-race",
+        "sessionKey": "11307",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-austria",
+        "sessionId": "2026-austria-fp1",
+        "sessionKey": "11308",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-austria",
+        "sessionId": "2026-austria-fp2",
+        "sessionKey": "11309",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-austria",
+        "sessionId": "2026-austria-fp3",
+        "sessionKey": "11310",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-austria",
+        "sessionId": "2026-austria-q",
+        "sessionKey": "11311",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-austria",
+        "sessionId": "2026-austria-race",
+        "sessionKey": "11315",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-great-britain",
+        "sessionId": "2026-great-britain-fp1",
+        "sessionKey": "11316",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-great-britain",
+        "sessionId": "2026-great-britain-sq",
+        "sessionKey": "11317",
+        "sessionType": "SQ",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-great-britain",
+        "sessionId": "2026-great-britain-spr",
+        "sessionKey": "11321",
+        "sessionType": "SPR",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-great-britain",
+        "sessionId": "2026-great-britain-q",
+        "sessionKey": "11322",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-great-britain",
+        "sessionId": "2026-great-britain-race",
+        "sessionKey": "11326",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-belgium",
+        "sessionId": "2026-belgium-fp1",
+        "sessionKey": "11327",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-belgium",
+        "sessionId": "2026-belgium-fp2",
+        "sessionKey": "11328",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-belgium",
+        "sessionId": "2026-belgium-fp3",
+        "sessionKey": "11329",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-belgium",
+        "sessionId": "2026-belgium-q",
+        "sessionKey": "11330",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-belgium",
+        "sessionId": "2026-belgium-race",
+        "sessionKey": "11334",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-hungary",
+        "sessionId": "2026-hungary-fp1",
+        "sessionKey": "11335",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-hungary",
+        "sessionId": "2026-hungary-fp2",
+        "sessionKey": "11336",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-hungary",
+        "sessionId": "2026-hungary-fp3",
+        "sessionKey": "11337",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-hungary",
+        "sessionId": "2026-hungary-q",
+        "sessionKey": "11338",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-hungary",
+        "sessionId": "2026-hungary-race",
+        "sessionKey": "11342",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-netherlands",
+        "sessionId": "2026-netherlands-fp1",
+        "sessionKey": "11343",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-netherlands",
+        "sessionId": "2026-netherlands-sq",
+        "sessionKey": "11344",
+        "sessionType": "SQ",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-netherlands",
+        "sessionId": "2026-netherlands-spr",
+        "sessionKey": "11348",
+        "sessionType": "SPR",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-netherlands",
+        "sessionId": "2026-netherlands-q",
+        "sessionKey": "11349",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-netherlands",
+        "sessionId": "2026-netherlands-race",
+        "sessionKey": "11353",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-italy",
+        "sessionId": "2026-italy-fp1",
+        "sessionKey": "11354",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-italy",
+        "sessionId": "2026-italy-fp2",
+        "sessionKey": "11355",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-italy",
+        "sessionId": "2026-italy-fp3",
+        "sessionKey": "11356",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-italy",
+        "sessionId": "2026-italy-q",
+        "sessionKey": "11357",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-italy",
+        "sessionId": "2026-italy-race",
+        "sessionKey": "11361",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-spain",
+        "sessionId": "2026-spain-fp1",
+        "sessionKey": "11362",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-spain",
+        "sessionId": "2026-spain-fp2",
+        "sessionKey": "11363",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-spain",
+        "sessionId": "2026-spain-fp3",
+        "sessionKey": "11364",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-spain",
+        "sessionId": "2026-spain-q",
+        "sessionKey": "11365",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-spain",
+        "sessionId": "2026-spain-race",
+        "sessionKey": "11369",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-azerbaijan",
+        "sessionId": "2026-azerbaijan-fp1",
+        "sessionKey": "11370",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-azerbaijan",
+        "sessionId": "2026-azerbaijan-fp2",
+        "sessionKey": "11371",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-azerbaijan",
+        "sessionId": "2026-azerbaijan-fp3",
+        "sessionKey": "11372",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-azerbaijan",
+        "sessionId": "2026-azerbaijan-q",
+        "sessionKey": "11373",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-azerbaijan",
+        "sessionId": "2026-azerbaijan-race",
+        "sessionKey": "11377",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-singapore",
+        "sessionId": "2026-singapore-fp1",
+        "sessionKey": "11378",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-singapore",
+        "sessionId": "2026-singapore-sq",
+        "sessionKey": "11379",
+        "sessionType": "SQ",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-singapore",
+        "sessionId": "2026-singapore-spr",
+        "sessionKey": "11383",
+        "sessionType": "SPR",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-singapore",
+        "sessionId": "2026-singapore-q",
+        "sessionKey": "11384",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-singapore",
+        "sessionId": "2026-singapore-race",
+        "sessionKey": "11388",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-united-states",
+        "sessionId": "2026-united-states-fp1",
+        "sessionKey": "11389",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-united-states",
+        "sessionId": "2026-united-states-fp2",
+        "sessionKey": "11390",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-united-states",
+        "sessionId": "2026-united-states-fp3",
+        "sessionKey": "11391",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-united-states",
+        "sessionId": "2026-united-states-q",
+        "sessionKey": "11392",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-united-states",
+        "sessionId": "2026-united-states-race",
+        "sessionKey": "11396",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-mexico",
+        "sessionId": "2026-mexico-fp1",
+        "sessionKey": "11397",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-mexico",
+        "sessionId": "2026-mexico-fp2",
+        "sessionKey": "11398",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-mexico",
+        "sessionId": "2026-mexico-fp3",
+        "sessionKey": "11399",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-mexico",
+        "sessionId": "2026-mexico-q",
+        "sessionKey": "11400",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-mexico",
+        "sessionId": "2026-mexico-race",
+        "sessionKey": "11404",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-brazil",
+        "sessionId": "2026-brazil-fp1",
+        "sessionKey": "11405",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-brazil",
+        "sessionId": "2026-brazil-fp2",
+        "sessionKey": "11406",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-brazil",
+        "sessionId": "2026-brazil-fp3",
+        "sessionKey": "11407",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-brazil",
+        "sessionId": "2026-brazil-q",
+        "sessionKey": "11408",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-brazil",
+        "sessionId": "2026-brazil-race",
+        "sessionKey": "11412",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-las-vegas",
+        "sessionId": "2026-las-vegas-fp1",
+        "sessionKey": "11413",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-las-vegas",
+        "sessionId": "2026-las-vegas-fp2",
+        "sessionKey": "11414",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-las-vegas",
+        "sessionId": "2026-las-vegas-fp3",
+        "sessionKey": "11415",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-las-vegas",
+        "sessionId": "2026-las-vegas-q",
+        "sessionKey": "11416",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-las-vegas",
+        "sessionId": "2026-las-vegas-race",
+        "sessionKey": "11420",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-qatar",
+        "sessionId": "2026-qatar-fp1",
+        "sessionKey": "11421",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-qatar",
+        "sessionId": "2026-qatar-fp2",
+        "sessionKey": "11422",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-qatar",
+        "sessionId": "2026-qatar-fp3",
+        "sessionKey": "11423",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-qatar",
+        "sessionId": "2026-qatar-q",
+        "sessionKey": "11424",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-qatar",
+        "sessionId": "2026-qatar-race",
+        "sessionKey": "11428",
+        "sessionType": "RACE",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-abu-dhabi",
+        "sessionId": "2026-abu-dhabi-fp1",
+        "sessionKey": "11429",
+        "sessionType": "FP1",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-abu-dhabi",
+        "sessionId": "2026-abu-dhabi-fp2",
+        "sessionKey": "11430",
+        "sessionType": "FP2",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-abu-dhabi",
+        "sessionId": "2026-abu-dhabi-fp3",
+        "sessionKey": "11431",
+        "sessionType": "FP3",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-abu-dhabi",
+        "sessionId": "2026-abu-dhabi-q",
+        "sessionKey": "11432",
+        "sessionType": "Q",
+        "action": "preserved"
+      },
+      {
+        "raceId": "2026-abu-dhabi",
+        "sessionId": "2026-abu-dhabi-race",
+        "sessionKey": "11436",
+        "sessionType": "RACE",
+        "action": "preserved"
+      }
+    ]
+  },
+  "stats": [
+    {
+      "year": 2023,
+      "races": 22,
+      "matchedRaces": 22,
+      "changedRaces": 0,
+      "sessions": 110,
+      "sessionKeysMapped": 110,
+      "sessionRowsCreatedOrUpdated": 110
+    },
+    {
+      "year": 2024,
+      "races": 24,
+      "matchedRaces": 24,
+      "changedRaces": 0,
+      "sessions": 120,
+      "sessionKeysMapped": 120,
+      "sessionRowsCreatedOrUpdated": 120
+    },
+    {
+      "year": 2025,
+      "races": 24,
+      "matchedRaces": 24,
+      "changedRaces": 0,
+      "sessions": 120,
+      "sessionKeysMapped": 120,
+      "sessionRowsCreatedOrUpdated": 120
+    },
+    {
+      "year": 2026,
+      "races": 22,
+      "matchedRaces": 22,
+      "changedRaces": 0,
+      "sessions": 110,
+      "sessionKeysMapped": 110,
+      "sessionRowsCreatedOrUpdated": 110
+    }
+  ]
+}

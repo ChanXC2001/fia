@@ -41,8 +41,11 @@ CREATE TABLE IF NOT EXISTS drivers (
     nationality TEXT,
     country_code TEXT,
     date_of_birth TEXT,
+    birth_place TEXT,
     headshot_url TEXT,
+    headshot_asset TEXT,
     profile_url TEXT,
+    wikipedia_url TEXT,
     source_id TEXT,
     FOREIGN KEY (source_id) REFERENCES data_sources(id)
 );
@@ -51,6 +54,7 @@ CREATE TABLE IF NOT EXISTS teams (
     id TEXT PRIMARY KEY,
     display_name_zh TEXT NOT NULL,
     display_name_en TEXT NOT NULL,
+    full_name TEXT,
     short_name TEXT,
     code TEXT,
     country TEXT,
@@ -59,7 +63,9 @@ CREATE TABLE IF NOT EXISTS teams (
     primary_color TEXT,
     accent_color TEXT,
     logo_url TEXT,
+    logo_asset TEXT,
     profile_url TEXT,
+    wikipedia_url TEXT,
     source_id TEXT,
     FOREIGN KEY (source_id) REFERENCES data_sources(id)
 );
@@ -73,6 +79,7 @@ CREATE TABLE IF NOT EXISTS team_season_identities (
     engine_name TEXT,
     team_principal TEXT,
     technical_chief TEXT,
+    first_team_entry INTEGER,
     primary_color TEXT,
     accent_color TEXT,
     source_id TEXT,
@@ -120,7 +127,9 @@ CREATE TABLE IF NOT EXISTS circuits (
     race_distance_km REAL,
     lap_record TEXT,
     track_map_path TEXT,
+    track_map_asset TEXT,
     track_map_view_box TEXT,
+    wikipedia_url TEXT,
     source_id TEXT,
     FOREIGN KEY (source_id) REFERENCES data_sources(id)
 );
@@ -150,6 +159,9 @@ CREATE TABLE IF NOT EXISTS race_weekends (
 CREATE INDEX IF NOT EXISTS idx_race_weekends_year_round
 ON race_weekends(year, round);
 
+CREATE INDEX IF NOT EXISTS idx_race_weekends_year_circuit
+ON race_weekends(year, circuit_id);
+
 CREATE TABLE IF NOT EXISTS race_sessions (
     id TEXT PRIMARY KEY,
     race_weekend_id TEXT NOT NULL,
@@ -169,6 +181,181 @@ CREATE TABLE IF NOT EXISTS race_sessions (
 CREATE INDEX IF NOT EXISTS idx_race_sessions_weekend_type
 ON race_sessions(race_weekend_id, session_type);
 
+CREATE TABLE IF NOT EXISTS openf1_session_driver_rosters (
+    id TEXT PRIMARY KEY,
+    race_session_id TEXT NOT NULL,
+    race_weekend_id TEXT NOT NULL,
+    session_key TEXT NOT NULL,
+    meeting_key TEXT,
+    driver_number INTEGER NOT NULL,
+    name_acronym TEXT,
+    full_name TEXT,
+    first_name TEXT,
+    last_name TEXT,
+    broadcast_name TEXT,
+    team_name TEXT,
+    team_colour TEXT,
+    headshot_url TEXT,
+    source_id TEXT,
+    UNIQUE (session_key, driver_number),
+    FOREIGN KEY (race_session_id) REFERENCES race_sessions(id),
+    FOREIGN KEY (race_weekend_id) REFERENCES race_weekends(id),
+    FOREIGN KEY (source_id) REFERENCES data_sources(id)
+);
+
+CREATE INDEX IF NOT EXISTS idx_openf1_driver_rosters_session
+ON openf1_session_driver_rosters(session_key, driver_number);
+
+CREATE TABLE IF NOT EXISTS openf1_session_results (
+    id TEXT PRIMARY KEY,
+    race_session_id TEXT NOT NULL,
+    race_weekend_id TEXT NOT NULL,
+    session_key TEXT NOT NULL,
+    meeting_key TEXT,
+    driver_number INTEGER NOT NULL,
+    position INTEGER,
+    duration TEXT,
+    gap_to_leader TEXT,
+    laps_completed INTEGER,
+    dnf INTEGER NOT NULL DEFAULT 0,
+    dns INTEGER NOT NULL DEFAULT 0,
+    dsq INTEGER NOT NULL DEFAULT 0,
+    source_id TEXT,
+    UNIQUE (session_key, driver_number),
+    FOREIGN KEY (race_session_id) REFERENCES race_sessions(id),
+    FOREIGN KEY (race_weekend_id) REFERENCES race_weekends(id),
+    FOREIGN KEY (source_id) REFERENCES data_sources(id)
+);
+
+CREATE INDEX IF NOT EXISTS idx_openf1_session_results_session_position
+ON openf1_session_results(session_key, position);
+
+CREATE TABLE IF NOT EXISTS openf1_stints (
+    id TEXT PRIMARY KEY,
+    race_session_id TEXT NOT NULL,
+    race_weekend_id TEXT NOT NULL,
+    session_key TEXT NOT NULL,
+    meeting_key TEXT,
+    driver_number INTEGER NOT NULL,
+    stint_number INTEGER,
+    compound TEXT,
+    lap_start INTEGER,
+    lap_end INTEGER,
+    tyre_age_at_start INTEGER,
+    source_id TEXT,
+    UNIQUE (session_key, driver_number, stint_number),
+    FOREIGN KEY (race_session_id) REFERENCES race_sessions(id),
+    FOREIGN KEY (race_weekend_id) REFERENCES race_weekends(id),
+    FOREIGN KEY (source_id) REFERENCES data_sources(id)
+);
+
+CREATE INDEX IF NOT EXISTS idx_openf1_stints_session_driver
+ON openf1_stints(session_key, driver_number, stint_number);
+
+CREATE TABLE IF NOT EXISTS openf1_starting_grids (
+    id TEXT PRIMARY KEY,
+    race_session_id TEXT NOT NULL,
+    race_weekend_id TEXT NOT NULL,
+    session_key TEXT NOT NULL,
+    meeting_key TEXT,
+    driver_number INTEGER NOT NULL,
+    position INTEGER,
+    source_id TEXT,
+    UNIQUE (session_key, driver_number),
+    FOREIGN KEY (race_session_id) REFERENCES race_sessions(id),
+    FOREIGN KEY (race_weekend_id) REFERENCES race_weekends(id),
+    FOREIGN KEY (source_id) REFERENCES data_sources(id)
+);
+
+CREATE INDEX IF NOT EXISTS idx_openf1_starting_grids_session_position
+ON openf1_starting_grids(session_key, position);
+
+CREATE TABLE IF NOT EXISTS openf1_pit_stops (
+    id TEXT PRIMARY KEY,
+    race_session_id TEXT NOT NULL,
+    race_weekend_id TEXT NOT NULL,
+    session_key TEXT NOT NULL,
+    meeting_key TEXT,
+    event_at TEXT NOT NULL,
+    driver_number INTEGER NOT NULL,
+    lap_number INTEGER,
+    lane_duration REAL,
+    stop_duration REAL,
+    source_id TEXT,
+    FOREIGN KEY (race_session_id) REFERENCES race_sessions(id),
+    FOREIGN KEY (race_weekend_id) REFERENCES race_weekends(id),
+    FOREIGN KEY (source_id) REFERENCES data_sources(id)
+);
+
+CREATE INDEX IF NOT EXISTS idx_openf1_pit_stops_session_time
+ON openf1_pit_stops(session_key, event_at);
+
+CREATE TABLE IF NOT EXISTS openf1_overtakes (
+    id TEXT PRIMARY KEY,
+    race_session_id TEXT NOT NULL,
+    race_weekend_id TEXT NOT NULL,
+    session_key TEXT NOT NULL,
+    meeting_key TEXT,
+    event_at TEXT NOT NULL,
+    overtaking_driver_number INTEGER NOT NULL,
+    overtaken_driver_number INTEGER NOT NULL,
+    position INTEGER,
+    source_id TEXT,
+    FOREIGN KEY (race_session_id) REFERENCES race_sessions(id),
+    FOREIGN KEY (race_weekend_id) REFERENCES race_weekends(id),
+    FOREIGN KEY (source_id) REFERENCES data_sources(id)
+);
+
+CREATE INDEX IF NOT EXISTS idx_openf1_overtakes_session_time
+ON openf1_overtakes(session_key, event_at);
+
+CREATE TABLE IF NOT EXISTS openf1_race_control_events (
+    id TEXT PRIMARY KEY,
+    race_session_id TEXT NOT NULL,
+    race_weekend_id TEXT NOT NULL,
+    session_key TEXT NOT NULL,
+    meeting_key TEXT,
+    event_at TEXT NOT NULL,
+    category TEXT,
+    message TEXT,
+    flag TEXT,
+    scope TEXT,
+    driver_number INTEGER,
+    lap_number INTEGER,
+    sector INTEGER,
+    qualifying_phase TEXT,
+    source_id TEXT,
+    FOREIGN KEY (race_session_id) REFERENCES race_sessions(id),
+    FOREIGN KEY (race_weekend_id) REFERENCES race_weekends(id),
+    FOREIGN KEY (source_id) REFERENCES data_sources(id)
+);
+
+CREATE INDEX IF NOT EXISTS idx_openf1_race_control_session_time
+ON openf1_race_control_events(session_key, event_at);
+
+CREATE TABLE IF NOT EXISTS openf1_weather_samples (
+    id TEXT PRIMARY KEY,
+    race_session_id TEXT NOT NULL,
+    race_weekend_id TEXT NOT NULL,
+    session_key TEXT NOT NULL,
+    meeting_key TEXT,
+    sample_at TEXT NOT NULL,
+    air_temperature REAL,
+    track_temperature REAL,
+    humidity REAL,
+    pressure REAL,
+    rainfall INTEGER NOT NULL DEFAULT 0,
+    wind_direction INTEGER,
+    wind_speed REAL,
+    source_id TEXT,
+    FOREIGN KEY (race_session_id) REFERENCES race_sessions(id),
+    FOREIGN KEY (race_weekend_id) REFERENCES race_weekends(id),
+    FOREIGN KEY (source_id) REFERENCES data_sources(id)
+);
+
+CREATE INDEX IF NOT EXISTS idx_openf1_weather_samples_session_time
+ON openf1_weather_samples(session_key, sample_at);
+
 CREATE TABLE IF NOT EXISTS driver_season_standings (
     id TEXT PRIMARY KEY,
     year INTEGER NOT NULL,
@@ -183,7 +370,6 @@ CREATE TABLE IF NOT EXISTS driver_season_standings (
     classified_finishes INTEGER,
     source_id TEXT,
     UNIQUE (year, driver_id),
-    UNIQUE (year, position),
     FOREIGN KEY (year) REFERENCES seasons(year),
     FOREIGN KEY (driver_id) REFERENCES drivers(id),
     FOREIGN KEY (source_id) REFERENCES data_sources(id)
@@ -205,7 +391,6 @@ CREATE TABLE IF NOT EXISTS constructor_season_standings (
     dnfs INTEGER NOT NULL DEFAULT 0,
     source_id TEXT,
     UNIQUE (year, team_id),
-    UNIQUE (year, position),
     FOREIGN KEY (year) REFERENCES seasons(year),
     FOREIGN KEY (team_id) REFERENCES teams(id),
     FOREIGN KEY (source_id) REFERENCES data_sources(id)
@@ -228,7 +413,6 @@ CREATE TABLE IF NOT EXISTS race_results (
     fastest_lap_rank INTEGER,
     fastest_lap_time TEXT,
     source_id TEXT,
-    UNIQUE (race_weekend_id, driver_id),
     FOREIGN KEY (race_weekend_id) REFERENCES race_weekends(id),
     FOREIGN KEY (driver_id) REFERENCES drivers(id),
     FOREIGN KEY (team_id) REFERENCES teams(id),
@@ -237,6 +421,15 @@ CREATE TABLE IF NOT EXISTS race_results (
 
 CREATE INDEX IF NOT EXISTS idx_race_results_weekend_position
 ON race_results(race_weekend_id, classified_position);
+
+CREATE INDEX IF NOT EXISTS idx_race_results_driver
+ON race_results(driver_id);
+
+CREATE INDEX IF NOT EXISTS idx_race_results_team
+ON race_results(team_id);
+
+CREATE INDEX IF NOT EXISTS idx_race_results_weekend_team
+ON race_results(race_weekend_id, team_id);
 
 CREATE TABLE IF NOT EXISTS qualifying_results (
     id TEXT PRIMARY KEY,
@@ -255,6 +448,12 @@ CREATE TABLE IF NOT EXISTS qualifying_results (
     FOREIGN KEY (source_id) REFERENCES data_sources(id)
 );
 
+CREATE INDEX IF NOT EXISTS idx_qualifying_results_driver
+ON qualifying_results(driver_id);
+
+CREATE INDEX IF NOT EXISTS idx_qualifying_results_team
+ON qualifying_results(team_id);
+
 CREATE TABLE IF NOT EXISTS sprint_results (
     id TEXT PRIMARY KEY,
     race_weekend_id TEXT NOT NULL,
@@ -272,6 +471,12 @@ CREATE TABLE IF NOT EXISTS sprint_results (
     FOREIGN KEY (team_id) REFERENCES teams(id),
     FOREIGN KEY (source_id) REFERENCES data_sources(id)
 );
+
+CREATE INDEX IF NOT EXISTS idx_sprint_results_driver
+ON sprint_results(driver_id);
+
+CREATE INDEX IF NOT EXISTS idx_sprint_results_team
+ON sprint_results(team_id);
 
 CREATE TABLE IF NOT EXISTS pit_stops (
     id TEXT PRIMARY KEY,

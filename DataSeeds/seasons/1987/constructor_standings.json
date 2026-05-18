@@ -1,0 +1,119 @@
+[
+  {
+    "id": "1987-constructor-standings-1-williams",
+    "year": 1987,
+    "teamId": "williams",
+    "position": 1,
+    "points": 137,
+    "sourceId": "f1-official-1987-constructors",
+    "officialTeamName": "Williams Honda"
+  },
+  {
+    "id": "1987-constructor-standings-2-mclaren",
+    "year": 1987,
+    "teamId": "mclaren",
+    "position": 2,
+    "points": 76,
+    "sourceId": "f1-official-1987-constructors",
+    "officialTeamName": "McLaren TAG"
+  },
+  {
+    "id": "1987-constructor-standings-3-lotus",
+    "year": 1987,
+    "teamId": "lotus",
+    "position": 3,
+    "points": 64,
+    "sourceId": "f1-official-1987-constructors",
+    "officialTeamName": "Lotus Honda"
+  },
+  {
+    "id": "1987-constructor-standings-4-ferrari",
+    "year": 1987,
+    "teamId": "ferrari",
+    "position": 4,
+    "points": 53,
+    "sourceId": "f1-official-1987-constructors",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1987-constructor-standings-5-benetton-ford",
+    "year": 1987,
+    "teamId": "benetton-ford",
+    "position": 5,
+    "points": 28,
+    "sourceId": "f1-official-1987-constructors",
+    "officialTeamName": "Benetton Ford"
+  },
+  {
+    "id": "1987-constructor-standings-6-tyrrell-ford",
+    "year": 1987,
+    "teamId": "tyrrell-ford",
+    "position": 6,
+    "points": 11,
+    "sourceId": "f1-official-1987-constructors",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1987-constructor-standings-7-arrows-megatron",
+    "year": 1987,
+    "teamId": "arrows-megatron",
+    "position": 7,
+    "points": 11,
+    "sourceId": "f1-official-1987-constructors",
+    "officialTeamName": "Arrows Megatron"
+  },
+  {
+    "id": "1987-constructor-standings-8-brabham-bmw",
+    "year": 1987,
+    "teamId": "brabham-bmw",
+    "position": 8,
+    "points": 10,
+    "sourceId": "f1-official-1987-constructors",
+    "officialTeamName": "Brabham BMW"
+  },
+  {
+    "id": "1987-constructor-standings-9-lola-ford",
+    "year": 1987,
+    "teamId": "lola-ford",
+    "position": 9,
+    "points": 3,
+    "sourceId": "f1-official-1987-constructors",
+    "officialTeamName": "Lola Ford"
+  },
+  {
+    "id": "1987-constructor-standings-10-zakspeed",
+    "year": 1987,
+    "teamId": "zakspeed",
+    "position": 10,
+    "points": 2,
+    "sourceId": "f1-official-1987-constructors",
+    "officialTeamName": "Zakspeed"
+  },
+  {
+    "id": "1987-constructor-standings-11-march-ford",
+    "year": 1987,
+    "teamId": "march-ford",
+    "position": 11,
+    "points": 1,
+    "sourceId": "f1-official-1987-constructors",
+    "officialTeamName": "March Ford"
+  },
+  {
+    "id": "1987-constructor-standings-12-ligier-megatron",
+    "year": 1987,
+    "teamId": "ligier-megatron",
+    "position": 12,
+    "points": 1,
+    "sourceId": "f1-official-1987-constructors",
+    "officialTeamName": "Ligier Megatron"
+  },
+  {
+    "id": "1987-constructor-standings-13-ags-ford",
+    "year": 1987,
+    "teamId": "ags-ford",
+    "position": 13,
+    "points": 1,
+    "sourceId": "f1-official-1987-constructors",
+    "officialTeamName": "AGS Ford"
+  }
+]

@@ -1,0 +1,524 @@
+{
+  "schemaVersion": 1,
+  "year": 2026,
+  "retrievedAt": "2026-05-12T03:59:13Z",
+  "sourcePolicy": {
+    "officialF1": "Use Formula1.com for current-season driver/team line-up and team profile fields.",
+    "wikipedia": "Use Wikipedia/Wikidata for biographical facts and circuit geolocation/corner counts.",
+    "assets": "Official Formula1.com driver portrait source URLs are stored for local testing; downloaded portrait artwork is bundled by asset name in Assets.xcassets and should be replaced by original PITLINE artwork before production release."
+  },
+  "sources": {
+    "f1Teams": "https://www.formula1.com/en/teams",
+    "f1Drivers": "https://www.formula1.com/en/drivers",
+    "madringOfficial": "https://www.madring.com/en",
+    "f1TeamLogos": "https://www.formula1.com/en/teams",
+    "f1DriverPortraits": "https://www.formula1.com/en/drivers"
+  },
+  "assetNaming": {
+    "driverPortrait": "driver_<driver-id>_portrait",
+    "teamLogo": "team_<team-id>_logo",
+    "circuitMap": "circuit_<circuit-id>_map"
+  },
+  "drivers": {
+    "alexander-albon": {
+      "profileUrl": "https://www.formula1.com/en/drivers/alexander-albon",
+      "headshotAsset": "driver_alexander-albon_portrait",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alex_Albon",
+      "dateOfBirth": "1996-03-23",
+      "birthPlace": "Portland Hospital",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/williams/alealb01/2026williamsalealb01right.webp"
+    },
+    "arvid-lindblad": {
+      "profileUrl": "https://www.formula1.com/en/drivers/arvid-lindblad",
+      "headshotAsset": "driver_arvid-lindblad_portrait",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arvid_Lindblad",
+      "dateOfBirth": "2007-08-08",
+      "birthPlace": "London",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/racingbulls/arvlin01/2026racingbullsarvlin01right.webp"
+    },
+    "carlos-sainz": {
+      "profileUrl": "https://www.formula1.com/en/drivers/carlos-sainz",
+      "headshotAsset": "driver_carlos-sainz_portrait",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Carlos_Sainz_Jr.",
+      "dateOfBirth": "1994-09-01",
+      "birthPlace": "Madrid",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/williams/carsai01/2026williamscarsai01right.webp"
+    },
+    "charles-leclerc": {
+      "profileUrl": "https://www.formula1.com/en/drivers/charles-leclerc",
+      "headshotAsset": "driver_charles-leclerc_portrait",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Charles_Leclerc",
+      "dateOfBirth": "1997-10-16",
+      "birthPlace": "Monte Carlo",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/ferrari/chalec01/2026ferrarichalec01right.webp"
+    },
+    "esteban-ocon": {
+      "profileUrl": "https://www.formula1.com/en/drivers/esteban-ocon",
+      "headshotAsset": "driver_esteban-ocon_portrait",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Esteban_Ocon",
+      "dateOfBirth": "1996-09-17",
+      "birthPlace": "Évreux",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/haas/estoco01/2026haasestoco01right.webp"
+    },
+    "fernando-alonso": {
+      "profileUrl": "https://www.formula1.com/en/drivers/fernando-alonso",
+      "headshotAsset": "driver_fernando-alonso_portrait",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fernando_Alonso",
+      "dateOfBirth": "1981-07-29",
+      "birthPlace": "Oviedo",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/astonmartin/feralo01/2026astonmartinferalo01right.webp"
+    },
+    "franco-colapinto": {
+      "profileUrl": "https://www.formula1.com/en/drivers/franco-colapinto",
+      "headshotAsset": "driver_franco-colapinto_portrait",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Franco_Colapinto",
+      "dateOfBirth": "2003-05-27",
+      "birthPlace": "Pilar",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/alpine/fracol01/2026alpinefracol01right.webp"
+    },
+    "gabriel-bortoleto": {
+      "profileUrl": "https://www.formula1.com/en/drivers/gabriel-bortoleto",
+      "headshotAsset": "driver_gabriel-bortoleto_portrait",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gabriel_Bortoleto",
+      "dateOfBirth": "2004-10-14",
+      "birthPlace": "奥萨斯库",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/audi/gabbor01/2026audigabbor01right.webp"
+    },
+    "george-russell": {
+      "profileUrl": "https://www.formula1.com/en/drivers/george-russell",
+      "headshotAsset": "driver_george-russell_portrait",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/George_Russell_%28racing_driver%29",
+      "dateOfBirth": "1998-02-15",
+      "birthPlace": "King's Lynn",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/mercedes/georus01/2026mercedesgeorus01right.webp"
+    },
+    "isack-hadjar": {
+      "profileUrl": "https://www.formula1.com/en/drivers/isack-hadjar",
+      "headshotAsset": "driver_isack-hadjar_portrait",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Isack_Hadjar",
+      "dateOfBirth": "2004-09-28",
+      "birthPlace": "Paris",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/redbullracing/isahad01/2026redbullracingisahad01right.webp"
+    },
+    "kimi-antonelli": {
+      "profileUrl": "https://www.formula1.com/en/drivers/kimi-antonelli",
+      "headshotAsset": "driver_kimi-antonelli_portrait",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kimi_Antonelli",
+      "dateOfBirth": "2006-08-25",
+      "birthPlace": "Bologna",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/mercedes/andant01/2026mercedesandant01right.webp"
+    },
+    "lance-stroll": {
+      "profileUrl": "https://www.formula1.com/en/drivers/lance-stroll",
+      "headshotAsset": "driver_lance-stroll_portrait",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lance_Stroll",
+      "dateOfBirth": "1998-10-29",
+      "birthPlace": "Montreal",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/astonmartin/lanstr01/2026astonmartinlanstr01right.webp"
+    },
+    "lando-norris": {
+      "profileUrl": "https://www.formula1.com/en/drivers/lando-norris",
+      "headshotAsset": "driver_lando-norris_portrait",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lando_Norris",
+      "dateOfBirth": "1999-11-13",
+      "birthPlace": "Bristol",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/mclaren/lannor01/2026mclarenlannor01right.webp"
+    },
+    "lewis-hamilton": {
+      "profileUrl": "https://www.formula1.com/en/drivers/lewis-hamilton",
+      "headshotAsset": "driver_lewis-hamilton_portrait",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lewis_Hamilton",
+      "dateOfBirth": "1985-01-07",
+      "birthPlace": "Stevenage",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/ferrari/lewham01/2026ferrarilewham01right.webp"
+    },
+    "liam-lawson": {
+      "profileUrl": "https://www.formula1.com/en/drivers/liam-lawson",
+      "headshotAsset": "driver_liam-lawson_portrait",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Liam_Lawson",
+      "dateOfBirth": "2002-02-11",
+      "birthPlace": "Hastings",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/racingbulls/lialaw01/2026racingbullslialaw01right.webp"
+    },
+    "max-verstappen": {
+      "profileUrl": "https://www.formula1.com/en/drivers/max-verstappen",
+      "headshotAsset": "driver_max-verstappen_portrait",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Max_Verstappen",
+      "dateOfBirth": "1997-09-30",
+      "birthPlace": "Hasselt",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/redbullracing/maxver01/2026redbullracingmaxver01right.webp"
+    },
+    "nico-hulkenberg": {
+      "profileUrl": "https://www.formula1.com/en/drivers/nico-hulkenberg",
+      "headshotAsset": "driver_nico-hulkenberg_portrait",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nico_H%C3%BClkenberg",
+      "dateOfBirth": "1987-08-19",
+      "birthPlace": "Emmerich am Rhein",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/audi/nichul01/2026audinichul01right.webp"
+    },
+    "oliver-bearman": {
+      "profileUrl": "https://www.formula1.com/en/drivers/oliver-bearman",
+      "headshotAsset": "driver_oliver-bearman_portrait",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oliver_Bearman",
+      "dateOfBirth": "2005-05-08",
+      "birthPlace": "Chelmsford",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/haas/olibea01/2026haasolibea01right.webp"
+    },
+    "oscar-piastri": {
+      "profileUrl": "https://www.formula1.com/en/drivers/oscar-piastri",
+      "headshotAsset": "driver_oscar-piastri_portrait",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oscar_Piastri",
+      "dateOfBirth": "2001-04-06",
+      "birthPlace": "Melbourne",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/mclaren/oscpia01/2026mclarenoscpia01right.webp"
+    },
+    "pierre-gasly": {
+      "profileUrl": "https://www.formula1.com/en/drivers/pierre-gasly",
+      "headshotAsset": "driver_pierre-gasly_portrait",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pierre_Gasly",
+      "dateOfBirth": "1996-02-07",
+      "birthPlace": "Rouen",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/alpine/piegas01/2026alpinepiegas01right.webp"
+    },
+    "sergio-perez": {
+      "profileUrl": "https://www.formula1.com/en/drivers/sergio-perez",
+      "headshotAsset": "driver_sergio-perez_portrait",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sergio_P%C3%A9rez",
+      "dateOfBirth": "1990-01-26",
+      "birthPlace": "Guadalajara",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/cadillac/serper01/2026cadillacserper01right.webp"
+    },
+    "valtteri-bottas": {
+      "profileUrl": "https://www.formula1.com/en/drivers/valtteri-bottas",
+      "headshotAsset": "driver_valtteri-bottas_portrait",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Valtteri_Bottas",
+      "dateOfBirth": "1989-08-28",
+      "birthPlace": "Nastola",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/cadillac/valbot01/2026cadillacvalbot01right.webp"
+    }
+  },
+  "teams": {
+    "alpine": {
+      "profileUrl": "https://www.formula1.com/en/teams/alpine",
+      "logoAsset": "team_alpine_logo",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alpine_F1_Team",
+      "seasonIdentity": {
+        "teamPrincipal": "Flavio Briatore",
+        "technicalChief": "David Sanchez",
+        "chassisName": "A526",
+        "engineName": "Mercedes",
+        "firstTeamEntry": 1986
+      },
+      "fullName": "BWT Alpine Formula One Team",
+      "baseLocation": "Enstone, United Kingdom",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2025/alpine/2025alpinelogo.webp"
+    },
+    "aston-martin": {
+      "profileUrl": "https://www.formula1.com/en/teams/aston-martin",
+      "logoAsset": "team_aston-martin_logo",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aston_Martin_in_Formula_One",
+      "seasonIdentity": {
+        "teamPrincipal": "Adrian Newey",
+        "technicalChief": "Enrico Cardile",
+        "chassisName": "AMR26",
+        "engineName": "Honda",
+        "firstTeamEntry": 2018
+      },
+      "fullName": "Aston Martin Aramco Formula One Team",
+      "baseLocation": "Silverstone, United Kingdom",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2025/astonmartin/2025astonmartinlogo.webp"
+    },
+    "audi": {
+      "profileUrl": "https://www.formula1.com/en/teams/audi",
+      "logoAsset": "team_audi_logo",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Audi_in_Formula_One",
+      "seasonIdentity": {
+        "teamPrincipal": "Mattia Binotto",
+        "technicalChief": "James Key",
+        "chassisName": "R26",
+        "engineName": "Audi",
+        "firstTeamEntry": 2026
+      },
+      "fullName": "Audi Revolut F1 Team",
+      "baseLocation": "Hinwil, Switzerland",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2026/audi/2026audilogo.webp"
+    },
+    "cadillac": {
+      "profileUrl": "https://www.formula1.com/en/teams/cadillac",
+      "logoAsset": "team_cadillac_logo",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cadillac_in_Formula_One",
+      "seasonIdentity": {
+        "teamPrincipal": "Graeme Lowdon",
+        "technicalChief": "Nick Chester",
+        "chassisName": "MAC-26",
+        "engineName": "Ferrari",
+        "firstTeamEntry": 2026
+      },
+      "fullName": "Cadillac Formula 1 Team",
+      "baseLocation": "Silverstone, United Kingdom",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaclogo.webp"
+    },
+    "ferrari": {
+      "profileUrl": "https://www.formula1.com/en/teams/ferrari",
+      "logoAsset": "team_ferrari_logo",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+      "seasonIdentity": {
+        "teamPrincipal": "Frédéric Vasseur",
+        "technicalChief": "Loic Serra / Enrico Gualtieri",
+        "chassisName": "SF-26",
+        "engineName": "Ferrari",
+        "firstTeamEntry": 1950
+      },
+      "fullName": "Scuderia Ferrari HP",
+      "baseLocation": "Maranello, Italy",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2025/ferrari/2025ferrarilogo.webp"
+    },
+    "haas": {
+      "profileUrl": "https://www.formula1.com/en/teams/haas",
+      "logoAsset": "team_haas_logo",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Haas_F1_Team",
+      "seasonIdentity": {
+        "teamPrincipal": "Ayao Komatsu",
+        "technicalChief": "Andrea De Zordo",
+        "chassisName": "VF-26",
+        "engineName": "Ferrari",
+        "firstTeamEntry": 2016
+      },
+      "fullName": "TGR Haas F1 Team",
+      "baseLocation": "Kannapolis, United States",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2025/haas/2025haaslogo.webp"
+    },
+    "mclaren": {
+      "profileUrl": "https://www.formula1.com/en/teams/mclaren",
+      "logoAsset": "team_mclaren_logo",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/McLaren",
+      "seasonIdentity": {
+        "teamPrincipal": "Andrea Stella",
+        "technicalChief": "Peter Prodromou / Neil Houldey",
+        "chassisName": "MCL40",
+        "engineName": "Mercedes",
+        "firstTeamEntry": 1966
+      },
+      "fullName": "McLaren Mastercard F1 Team",
+      "baseLocation": "Woking, United Kingdom",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2025/mclaren/2025mclarenlogo.webp"
+    },
+    "mercedes": {
+      "profileUrl": "https://www.formula1.com/en/teams/mercedes",
+      "logoAsset": "team_mercedes_logo",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One",
+      "seasonIdentity": {
+        "teamPrincipal": "Toto Wolff",
+        "technicalChief": "James Allison",
+        "chassisName": "W17",
+        "engineName": "Mercedes",
+        "firstTeamEntry": 1970
+      },
+      "fullName": "Mercedes-AMG PETRONAS Formula One Team",
+      "baseLocation": "Brackley, United Kingdom",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2025/mercedes/2025mercedeslogo.webp"
+    },
+    "racing-bulls": {
+      "profileUrl": "https://www.formula1.com/en/teams/racing-bulls",
+      "logoAsset": "team_racing-bulls_logo",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Racing_Bulls_S.p.A.",
+      "seasonIdentity": {
+        "teamPrincipal": "Alan Permane",
+        "technicalChief": "Tim Goss",
+        "chassisName": "VCARB 03",
+        "engineName": "Red Bull Ford",
+        "firstTeamEntry": 1985
+      },
+      "fullName": "Visa Cash App Racing Bulls Formula One Team",
+      "baseLocation": "Faenza, Italy",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2025/racingbulls/2025racingbullslogo.webp"
+    },
+    "red-bull": {
+      "profileUrl": "https://www.formula1.com/en/teams/red-bull-racing",
+      "logoAsset": "team_red-bull_logo",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Red_Bull_Racing",
+      "seasonIdentity": {
+        "teamPrincipal": "Laurent Mekies",
+        "technicalChief": "Pierre Waché",
+        "chassisName": "RB22",
+        "engineName": "Red Bull Ford",
+        "firstTeamEntry": 1997
+      },
+      "fullName": "Oracle Red Bull Racing",
+      "baseLocation": "Milton Keynes, United Kingdom",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2025/redbullracing/2025redbullracinglogo.webp"
+    },
+    "williams": {
+      "profileUrl": "https://www.formula1.com/en/teams/williams",
+      "logoAsset": "team_williams_logo",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Williams_Racing",
+      "seasonIdentity": {
+        "teamPrincipal": "James Vowles",
+        "technicalChief": "Pat Fry",
+        "chassisName": "FW48",
+        "engineName": "Mercedes",
+        "firstTeamEntry": 1978
+      },
+      "fullName": "Atlassian Williams F1 Team",
+      "baseLocation": "Grove, United Kingdom",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2025/williams/2025williamslogo.webp"
+    }
+  },
+  "circuits": {
+    "albert-park-grand-prix-circuit": {
+      "trackMapAsset": "circuit_albert-park-grand-prix-circuit_map",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Albert_Park_Circuit",
+      "latitude": -37.849722222222,
+      "longitude": 144.96833333333,
+      "corners": 14
+    },
+    "aut-dromo-hermanos-rodr-guez": {
+      "trackMapAsset": "circuit_aut-dromo-hermanos-rodr-guez_map",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez",
+      "latitude": 19.404197222222,
+      "longitude": -99.088747222222,
+      "corners": 17
+    },
+    "aut-dromo-jos-carlos-pace": {
+      "trackMapAsset": "circuit_aut-dromo-jos-carlos-pace_map",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Interlagos_Circuit",
+      "latitude": -23.701111111111,
+      "longitude": -46.697222222222,
+      "corners": 15
+    },
+    "autodromo-nazionale-monza": {
+      "trackMapAsset": "circuit_autodromo-nazionale-monza_map",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monza_Circuit",
+      "latitude": 45.620555555556,
+      "longitude": 9.2894444444444,
+      "corners": 11
+    },
+    "baku-city-circuit": {
+      "trackMapAsset": "circuit_baku-city-circuit_map",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baku_City_Circuit",
+      "latitude": 40.3725,
+      "longitude": 49.8533,
+      "corners": 20
+    },
+    "circuit-de-barcelona-catalunya": {
+      "trackMapAsset": "circuit_circuit-de-barcelona-catalunya_map",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Circuit_de_Barcelona-Catalunya",
+      "latitude": 41.57,
+      "longitude": 2.2611111111111,
+      "corners": 14
+    },
+    "circuit-de-monaco": {
+      "trackMapAsset": "circuit_circuit-de-monaco_map",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Circuit_de_Monaco",
+      "latitude": 43.734722222222,
+      "longitude": 7.4205555555556,
+      "corners": 19
+    },
+    "circuit-de-spa-francorchamps": {
+      "trackMapAsset": "circuit_circuit-de-spa-francorchamps_map",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Circuit_de_Spa-Francorchamps",
+      "latitude": 50.437222222222,
+      "longitude": 5.9713888888889,
+      "corners": 19
+    },
+    "circuit-gilles-villeneuve": {
+      "trackMapAsset": "circuit_circuit-gilles-villeneuve_map",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Circuit_Gilles_Villeneuve",
+      "latitude": 45.50055555555556,
+      "longitude": -73.5225,
+      "corners": 14
+    },
+    "circuit-of-the-americas": {
+      "trackMapAsset": "circuit_circuit-of-the-americas_map",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Circuit_of_the_Americas",
+      "latitude": 30.1328,
+      "longitude": -97.6411,
+      "corners": 20
+    },
+    "circuit-zandvoort": {
+      "trackMapAsset": "circuit_circuit-zandvoort_map",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Circuit_Zandvoort",
+      "latitude": 52.388292,
+      "longitude": 4.543011,
+      "corners": 14
+    },
+    "hungaroring": {
+      "trackMapAsset": "circuit_hungaroring_map",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hungaroring",
+      "latitude": 47.582222222222,
+      "longitude": 19.251111111111,
+      "corners": 14
+    },
+    "las-vegas-strip-circuit": {
+      "trackMapAsset": "circuit_las-vegas-strip-circuit_map",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Las_Vegas_Strip_Circuit",
+      "latitude": 36.11002777777778,
+      "longitude": -115.16180555555556,
+      "corners": 17
+    },
+    "lusail-international-circuit": {
+      "trackMapAsset": "circuit_lusail-international-circuit_map",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lusail_International_Circuit",
+      "latitude": 25.49,
+      "longitude": 51.45417,
+      "corners": 16
+    },
+    "madring": {
+      "trackMapAsset": "circuit_madring_map",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Madring",
+      "latitude": 40.463611,
+      "longitude": -3.617778,
+      "corners": 22
+    },
+    "marina-bay-street-circuit": {
+      "trackMapAsset": "circuit_marina-bay-street-circuit_map",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Marina_Bay_Street_Circuit",
+      "latitude": 1.291403,
+      "longitude": 103.864147,
+      "corners": 19
+    },
+    "miami-international-autodrome": {
+      "trackMapAsset": "circuit_miami-international-autodrome_map",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Miami_International_Autodrome",
+      "latitude": 25.958055555555557,
+      "longitude": -80.2388888888889,
+      "corners": 19
+    },
+    "red-bull-ring": {
+      "trackMapAsset": "circuit_red-bull-ring_map",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Red_Bull_Ring",
+      "latitude": 47.219722222222,
+      "longitude": 14.764722222222,
+      "corners": 10
+    },
+    "shanghai-international-circuit": {
+      "trackMapAsset": "circuit_shanghai-international-circuit_map",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shanghai_International_Circuit",
+      "latitude": 31.338888888889,
+      "longitude": 121.21972222222,
+      "corners": 16
+    },
+    "silverstone-circuit": {
+      "trackMapAsset": "circuit_silverstone-circuit_map",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Silverstone_Circuit",
+      "latitude": 52.075,
+      "longitude": -1.0166666666666666,
+      "corners": 18
+    },
+    "suzuka-circuit": {
+      "trackMapAsset": "circuit_suzuka-circuit_map",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Suzuka_Circuit",
+      "latitude": 34.84166666666667,
+      "longitude": 136.5388888888889,
+      "corners": 18
+    },
+    "yas-marina-circuit": {
+      "trackMapAsset": "circuit_yas-marina-circuit_map",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yas_Marina_Circuit",
+      "latitude": 24.470244444444,
+      "longitude": 54.606075,
+      "corners": 16
+    }
+  },
+  "fetchFailures": []
+}

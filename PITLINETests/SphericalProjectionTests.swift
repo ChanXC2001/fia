@@ -289,6 +289,8 @@ struct GlobeRaceMarkerTests {
             grandPrixShortEn: marker.grandPrixShortEn,
             circuitDisplayName: marker.circuitDisplayName,
             locationDisplay: marker.locationDisplay,
+            countryShortLabel: marker.countryShortLabel,
+            cityShortLabel: marker.cityShortLabel,
             latitude: marker.latitude, longitude: marker.longitude,
             timeZoneIdentifier: marker.timeZoneIdentifier,
             isSprint: marker.isSprint, status: status,
@@ -297,7 +299,7 @@ struct GlobeRaceMarkerTests {
         #expect(marker.carriesLabel == expected)
     }
 
-    // Phase 6A.11 — cluster label formatting (contiguous range vs +N).
+    // Phase 6A.11 — cluster label formatting (contiguous range vs user copy).
     // These cases lock the behaviour the renderer reads from `LabelPlacement`
     // by exercising the same `displayLabel` helper through a free function
     // that mirrors its math (re-declared here to keep the Tests bundle
@@ -314,12 +316,12 @@ struct GlobeRaceMarkerTests {
         #expect(label == expected)
     }
 
-    @Test("non-contiguous absorbed rounds fall back to +N",
+    @Test("non-contiguous absorbed rounds use user-facing station count",
           arguments: [
-            ([6, 8, 10], "R06 +2"),
-            ([5, 7, 12, 14], "R05 +3"),
+            ([6, 8, 10], "R06 等3站"),
+            ([5, 7, 12, 14], "R05 等4站"),
           ])
-    func nonContiguousFallback(rounds: [Int], expected: String) {
+    func nonContiguousStationCount(rounds: [Int], expected: String) {
         let label = clusterLabel(primaryRound: rounds.min()!, allRounds: rounds)
         #expect(label == expected)
     }
@@ -329,19 +331,48 @@ struct GlobeRaceMarkerTests {
         #expect(clusterLabel(primaryRound: 5, allRounds: [5]) == "R05")
     }
 
+    @Test("hero globe label includes short place name")
+    func heroLabelIncludesPlace() {
+        let marker = sampleMarker(tier: .next, id: "spain")
+        #expect(marker.globeHeroLabel == "R07 · 西班牙")
+    }
+
+    @Test("semantic clusters expose dense season legs")
+    func semanticClustersExposeDenseLegs() {
+        let markers = (1...22).map { round in
+            sampleMarker(
+                tier: .upcomingLater,
+                id: "r\(round)",
+                round: round,
+                country: round <= 14 ? "欧洲" : "美洲",
+                latitude: 40 + Double(round % 5),
+                longitude: Double(round)
+            )
+        }
+        let clusters = GlobeRegionCluster.semanticClusters(from: markers)
+        let europe = clusters.first(where: { $0.id == "europe-leg" })
+        #expect(europe?.subtitle == "R06–R14")
+        #expect(europe?.stationCountLabel == "9站")
+        #expect(europe?.markerIds == (6...14).map { "r\($0)" })
+    }
+
     /// Mirrors `LabelPlacement.displayLabel` so we don't have to expose the
     /// private renderer struct to the test bundle.
     private func clusterLabel(primaryRound: Int, allRounds: [Int]) -> String {
-        let sorted = allRounds.sorted()
-        if sorted.count == 1 { return String(format: "R%02d", sorted[0]) }
-        if let first = sorted.first, let last = sorted.last,
-           last - first + 1 == sorted.count {
-            return "R\(String(format: "%02d", first))–R\(String(format: "%02d", last))"
-        }
-        return "R\(String(format: "%02d", primaryRound)) +\(allRounds.count - 1)"
+        GlobeRaceMarker.clusterDisplayLabel(primaryRound: primaryRound, allRounds: allRounds)
     }
 
     private func sampleMarker(tier: GlobeRaceMarker.Tier, id: String) -> GlobeRaceMarker {
+        sampleMarker(tier: tier, id: id, round: 7, country: "西班牙",
+                     latitude: 40.46, longitude: -3.62)
+    }
+
+    private func sampleMarker(tier: GlobeRaceMarker.Tier,
+                              id: String,
+                              round: Int,
+                              country: String,
+                              latitude: Double,
+                              longitude: Double) -> GlobeRaceMarker {
         let status: RaceStatus = {
             switch tier {
             case .live: return .live
@@ -351,14 +382,16 @@ struct GlobeRaceMarkerTests {
             }
         }()
         return GlobeRaceMarker(
-            id: id, round: 7, roundLabel: "R07",
+            id: id, round: round, roundLabel: String(format: "R%02d", round),
             weekendLabelEn: "JUN 12–14", weekendLabelZh: "6月12–14日",
             flagEmoji: "🇪🇸",
             grandPrixNameZh: "西班牙大奖赛",
             grandPrixShortEn: "Spanish GP",
             circuitDisplayName: "Madring",
             locationDisplay: "Madrid, Spain",
-            latitude: 40.46, longitude: -3.62,
+            countryShortLabel: country,
+            cityShortLabel: "马德里",
+            latitude: latitude, longitude: longitude,
             timeZoneIdentifier: "Europe/Madrid",
             isSprint: false, status: status,
             winnerTeamColorHex: nil, winnerDriverCode: nil, winnerDriverNameZh: nil

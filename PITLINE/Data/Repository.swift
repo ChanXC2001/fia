@@ -1,5 +1,6 @@
 import Foundation
 import Observation
+import os
 
 /// Repository protocol — mirrors `pitline-repository.js`.
 /// Current first-phase implementation is synchronous and bundle-backed; a remote
@@ -11,6 +12,12 @@ protocol PitlineRepositoryProtocol: Sendable {
     func findRace(_ id: String) -> Race?
     func driversByTeam(_ teamId: String) -> [Driver]
     func nextRace() -> Race?
+    func driverCareer(_ driverId: String) -> ArchiveDriverCareer?
+    func driverSeason(driverId: String, year: Int) -> ArchiveDriverSeason?
+    func teamSeason(teamId: String, year: Int) -> ArchiveTeamSeason?
+    func raceClassification(year: Int, raceId: String) -> ArchiveRaceClassification?
+    func raceSessionDetail(year: Int, raceId: String, sessionType: String) -> ArchiveRaceSessionDetail?
+    func circuitHistory(circuitId: String) -> ArchiveCircuitHistory?
     func raceStatusMeta(_ status: RaceStatus) -> StatusMeta
     func sessionStatusMeta(_ status: RaceSessionStatus) -> StatusMeta
 }
@@ -24,6 +31,8 @@ struct StatusMeta {
 /// snapshot first, then falls back to `MockData.json`, then to a minimal
 /// in-memory snapshot if bundled fixtures are unavailable.
 final class LocalRepository: PitlineRepositoryProtocol {
+    fileprivate static let logger = Logger(subsystem: "com.xc.PITLINE", category: "repository")
+
     private struct SnapshotResource: Sendable {
         let name: String
         let description: String
@@ -46,6 +55,9 @@ final class LocalRepository: PitlineRepositoryProtocol {
     private let racesById: [String: Race]
     private let driversByTeamId: [String: [Driver]]
     private let nextRaceValue: Race?
+    private let archiveURL: URL?
+    private let driverCareerArchiveStore: DriverCareerArchiveStore?
+    private var archiveGraphStore: ArchiveGraphStore?
 
     /// Phase 3C: pass a `targetYear` to load a specific season. When `nil`
     /// (default) the shell's own season is used — preserves Phase 3B
@@ -58,6 +70,9 @@ final class LocalRepository: PitlineRepositoryProtocol {
         self.racesById = Dictionary(uniqueKeysWithValues: data.races.map { ($0.id, $0) })
         self.driversByTeamId = Dictionary(grouping: data.drivers, by: \.teamId)
         self.nextRaceValue = data.races.first(where: { $0.status == .next }) ?? data.races.first
+        self.archiveURL = Self.archiveURL()
+        self.driverCareerArchiveStore = DriverCareerArchiveStore(url: Self.driverCareerArchiveURL())
+        self.archiveGraphStore = nil
     }
 
     private static func loadSnapshot(targetYear: Int?) -> PitlineSnapshot {
@@ -87,9 +102,7 @@ final class LocalRepository: PitlineRepositoryProtocol {
             do {
                 let raw = try Data(contentsOf: url)
                 let snapshot = try decoder.decode(PitlineSnapshot.self, from: raw)
-                #if DEBUG
-                print("PITLINE LocalRepository loaded \(resource.description): \(resource.name).json")
-                #endif
+                Self.logger.debug("Loaded \(resource.description, privacy: .public): \(resource.name, privacy: .public).json")
                 return snapshot
             } catch {
                 failures.append("Failed to load \(resource.name).json: \(error)")
@@ -107,25 +120,16 @@ final class LocalRepository: PitlineRepositoryProtocol {
     /// the JSON shell stands alone in that case.
     private static func applySQLiteOverlay(to shell: PitlineSnapshot,
                                            year: Int) -> PitlineSnapshot? {
-        guard let url = Bundle.main.url(
-            forResource: "PitlineArchive",
-            withExtension: "sqlite"
-        ) else {
-            #if DEBUG
-            print("PITLINE LocalRepository: PitlineArchive.sqlite not bundled — JSON-only path")
-            #endif
+        guard let url = archiveURL() else {
+            logger.debug("PitlineArchive.sqlite not bundled; using JSON-only path")
             return nil
         }
         guard let loader = SQLiteSnapshotLoader(url: url) else {
-            #if DEBUG
-            print("PITLINE LocalRepository: SQLite open failed at \(url.path)")
-            #endif
+            logger.error("SQLite open failed at \(url.path, privacy: .public)")
             return nil
         }
         guard let result = loader.load(year: year) else {
-            #if DEBUG
-            print("PITLINE LocalRepository: SQLite has no rows for year \(year)")
-            #endif
+            logger.debug("SQLite has no rows for year \(year, privacy: .public)")
             return nil
         }
         var merged = shell
@@ -133,9 +137,7 @@ final class LocalRepository: PitlineRepositoryProtocol {
         merged.teams = result.teams
         merged.drivers = result.drivers
         merged.races = result.races
-        #if DEBUG
-        print("PITLINE LocalRepository: SQLite overlay applied (year=\(result.season.year), races=\(result.races.count), drivers=\(result.drivers.count), teams=\(result.teams.count))")
-        #endif
+        logger.debug("SQLite overlay applied year=\(result.season.year, privacy: .public) races=\(result.races.count, privacy: .public) drivers=\(result.drivers.count, privacy: .public) teams=\(result.teams.count, privacy: .public)")
         return merged
     }
 
@@ -144,10 +146,7 @@ final class LocalRepository: PitlineRepositoryProtocol {
     /// picker. Returns the seasons in descending order (newest first), or
     /// an empty array if the archive is missing.
     static func discoverAvailableSeasons() -> [Int] {
-        guard let url = Bundle.main.url(
-            forResource: "PitlineArchive",
-            withExtension: "sqlite"
-        ) else { return [] }
+        guard let url = archiveURL() else { return [] }
         guard let connection = SQLiteConnection(url: url) else { return [] }
         let rows = connection.query(
             "SELECT year FROM seasons ORDER BY year DESC"
@@ -157,10 +156,16 @@ final class LocalRepository: PitlineRepositoryProtocol {
         return rows.compactMap { $0 }
     }
 
+    private static func archiveURL() -> URL? {
+        Bundle.main.url(forResource: "PitlineArchive", withExtension: "sqlite")
+    }
+
+    private static func driverCareerArchiveURL() -> URL? {
+        Bundle.main.url(forResource: "DriverCareerArchive", withExtension: "json")
+    }
+
     private static func fallbackSnapshot(reason: String) -> PitlineSnapshot {
-        #if DEBUG
-        print("PITLINE LocalRepository fallback: \(reason)")
-        #endif
+        logger.error("Fallback snapshot: \(reason, privacy: .public)")
         return .repositoryFallback
     }
 
@@ -183,7 +188,82 @@ final class LocalRepository: PitlineRepositoryProtocol {
     }
 
     func nextRace() -> Race? {
-        nextRaceValue
+        // Static snapshot stamps a single race as `.next` ahead of the
+        // season; that pick goes stale once its weekend ends. Layer in
+        // a clock-aware filter so Dashboard's "Today" card jumps to the
+        // genuinely-next race the moment the previous one finishes.
+        let now = Date()
+        let live = data.races.first { race in
+            if case .live = race.effectiveStatus { return true }
+            return false
+        }
+        if let live { return live }
+        let upcoming = data.races
+            .filter { race in
+                switch race.effectiveStatus {
+                case .next, .upcoming: return true
+                default: return false
+                }
+            }
+            .sorted { (a, b) in
+                let ad = a.raceStartDate ?? Date.distantFuture
+                let bd = b.raceStartDate ?? Date.distantFuture
+                return ad < bd
+            }
+        if let upcoming = upcoming.first { return upcoming }
+        // All races appear done. Return the most recently completed
+        // one so the user still sees something useful, falling back to
+        // the static pick if races have no timestamps at all.
+        let recentlyDone = data.races
+            .filter { race in
+                if let raceStart = race.raceStartDate { return raceStart < now }
+                return false
+            }
+            .sorted { (a, b) in
+                let ad = a.raceStartDate ?? Date.distantPast
+                let bd = b.raceStartDate ?? Date.distantPast
+                return ad > bd
+            }
+            .first
+        return recentlyDone ?? nextRaceValue
+    }
+
+    func driverCareer(_ driverId: String) -> ArchiveDriverCareer? {
+        if let driver = driversById[driverId],
+           let career = driverCareerArchiveStore?.driverCareer(driver: driver) {
+            return career
+        }
+        return archiveStore()?.driverCareer(driverId: driverId)
+    }
+
+    func driverSeason(driverId: String, year: Int) -> ArchiveDriverSeason? {
+        archiveStore()?.driverSeason(driverId: driverId, year: year)
+    }
+
+    func teamSeason(teamId: String, year: Int) -> ArchiveTeamSeason? {
+        archiveStore()?.teamSeason(teamId: teamId, year: year)
+    }
+
+    func raceClassification(year: Int, raceId: String) -> ArchiveRaceClassification? {
+        archiveStore()?.raceClassification(year: year, raceId: raceId)
+    }
+
+    func raceSessionDetail(year: Int, raceId: String, sessionType: String = "RACE") -> ArchiveRaceSessionDetail? {
+        archiveStore()?.raceSessionDetail(year: year, raceId: raceId, sessionType: sessionType)
+    }
+
+    func circuitHistory(circuitId: String) -> ArchiveCircuitHistory? {
+        archiveStore()?.circuitHistory(circuitId: circuitId)
+    }
+
+    private func archiveStore() -> ArchiveGraphStore? {
+        if let archiveGraphStore { return archiveGraphStore }
+        guard let archiveURL,
+              let store = ArchiveGraphStore(url: archiveURL) else {
+            return nil
+        }
+        archiveGraphStore = store
+        return store
     }
 
     func raceStatusMeta(_ status: RaceStatus) -> StatusMeta {
@@ -424,9 +504,7 @@ final class AppStore {
         self.repository = newRepository
         self.snapshot = newRepository.snapshot()
         self.selectedSeason = year
-        #if DEBUG
-        print("PITLINE AppStore: switched to \(year) season (\(snapshot.races.count) races)")
-        #endif
+        LocalRepository.logger.debug("Switched to \(year, privacy: .public) season with \(self.snapshot.races.count, privacy: .public) races")
     }
 
     private func startObservingTimeZoneChanges() {

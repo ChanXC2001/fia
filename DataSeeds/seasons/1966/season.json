@@ -1,0 +1,10 @@
+{
+  "year": 1966,
+  "name": "1966 Formula 1 Season",
+  "currentRound": 9,
+  "completedRounds": 9,
+  "totalRounds": 9,
+  "phase": "completed",
+  "sourceId": "f1-official-1966-races",
+  "notes": "Round count is based on Formula1.com race-results rows, not the full future schedule for an in-progress season."
+}

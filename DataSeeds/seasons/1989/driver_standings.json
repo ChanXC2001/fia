@@ -1,0 +1,263 @@
+[
+  {
+    "id": "1989-driver-standings-1-alain-prost",
+    "year": 1989,
+    "driverId": "alain-prost",
+    "position": 1,
+    "points": 76,
+    "sourceId": "f1-official-1989-drivers",
+    "officialTeamName": "McLaren Honda"
+  },
+  {
+    "id": "1989-driver-standings-2-ayrton-senna",
+    "year": 1989,
+    "driverId": "ayrton-senna",
+    "position": 2,
+    "points": 60,
+    "sourceId": "f1-official-1989-drivers",
+    "officialTeamName": "McLaren Honda"
+  },
+  {
+    "id": "1989-driver-standings-3-riccardo-patrese",
+    "year": 1989,
+    "driverId": "riccardo-patrese",
+    "position": 3,
+    "points": 40,
+    "sourceId": "f1-official-1989-drivers",
+    "officialTeamName": "Williams Renault"
+  },
+  {
+    "id": "1989-driver-standings-4-nigel-mansell",
+    "year": 1989,
+    "driverId": "nigel-mansell",
+    "position": 4,
+    "points": 38,
+    "sourceId": "f1-official-1989-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1989-driver-standings-5-thierry-boutsen",
+    "year": 1989,
+    "driverId": "thierry-boutsen",
+    "position": 5,
+    "points": 37,
+    "sourceId": "f1-official-1989-drivers",
+    "officialTeamName": "Williams Renault"
+  },
+  {
+    "id": "1989-driver-standings-6-alessandro-nannini",
+    "year": 1989,
+    "driverId": "alessandro-nannini",
+    "position": 6,
+    "points": 32,
+    "sourceId": "f1-official-1989-drivers",
+    "officialTeamName": "Benetton Ford"
+  },
+  {
+    "id": "1989-driver-standings-7-gerhard-berger",
+    "year": 1989,
+    "driverId": "gerhard-berger",
+    "position": 7,
+    "points": 21,
+    "sourceId": "f1-official-1989-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1989-driver-standings-8-nelson-piquet",
+    "year": 1989,
+    "driverId": "nelson-piquet",
+    "position": 8,
+    "points": 12,
+    "sourceId": "f1-official-1989-drivers",
+    "officialTeamName": "Lotus Judd"
+  },
+  {
+    "id": "1989-driver-standings-9-jean-alesi",
+    "year": 1989,
+    "driverId": "jean-alesi",
+    "position": 9,
+    "points": 8,
+    "sourceId": "f1-official-1989-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1989-driver-standings-10-derek-warwick",
+    "year": 1989,
+    "driverId": "derek-warwick",
+    "position": 10,
+    "points": 7,
+    "sourceId": "f1-official-1989-drivers",
+    "officialTeamName": "Arrows Ford"
+  },
+  {
+    "id": "1989-driver-standings-11-stefan-johansson",
+    "year": 1989,
+    "driverId": "stefan-johansson",
+    "position": 11,
+    "points": 6,
+    "sourceId": "f1-official-1989-drivers",
+    "officialTeamName": "Onyx Ford"
+  },
+  {
+    "id": "1989-driver-standings-11-michele-alboreto",
+    "year": 1989,
+    "driverId": "michele-alboreto",
+    "position": 11,
+    "points": 6,
+    "sourceId": "f1-official-1989-drivers",
+    "officialTeamName": "Lola Lamborghini"
+  },
+  {
+    "id": "1989-driver-standings-11-eddie-cheever",
+    "year": 1989,
+    "driverId": "eddie-cheever",
+    "position": 11,
+    "points": 6,
+    "sourceId": "f1-official-1989-drivers",
+    "officialTeamName": "Arrows Ford"
+  },
+  {
+    "id": "1989-driver-standings-14-johnny-herbert",
+    "year": 1989,
+    "driverId": "johnny-herbert",
+    "position": 14,
+    "points": 5,
+    "sourceId": "f1-official-1989-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1989-driver-standings-15-pierluigi-martini",
+    "year": 1989,
+    "driverId": "pierluigi-martini",
+    "position": 15,
+    "points": 5,
+    "sourceId": "f1-official-1989-drivers",
+    "officialTeamName": "Minardi Ford"
+  },
+  {
+    "id": "1989-driver-standings-16-andrea-de-cesaris",
+    "year": 1989,
+    "driverId": "andrea-de-cesaris",
+    "position": 16,
+    "points": 4,
+    "sourceId": "f1-official-1989-drivers",
+    "officialTeamName": "Dallara Ford"
+  },
+  {
+    "id": "1989-driver-standings-16-mauricio-gugelmin",
+    "year": 1989,
+    "driverId": "mauricio-gugelmin",
+    "position": 16,
+    "points": 4,
+    "sourceId": "f1-official-1989-drivers",
+    "officialTeamName": "March Judd"
+  },
+  {
+    "id": "1989-driver-standings-16-stefano-modena",
+    "year": 1989,
+    "driverId": "stefano-modena",
+    "position": 16,
+    "points": 4,
+    "sourceId": "f1-official-1989-drivers",
+    "officialTeamName": "Brabham Judd"
+  },
+  {
+    "id": "1989-driver-standings-19-alex-caffi",
+    "year": 1989,
+    "driverId": "alex-caffi",
+    "position": 19,
+    "points": 4,
+    "sourceId": "f1-official-1989-drivers",
+    "officialTeamName": "Dallara Ford"
+  },
+  {
+    "id": "1989-driver-standings-20-martin-brundle",
+    "year": 1989,
+    "driverId": "martin-brundle",
+    "position": 20,
+    "points": 4,
+    "sourceId": "f1-official-1989-drivers",
+    "officialTeamName": "Brabham Judd"
+  },
+  {
+    "id": "1989-driver-standings-21-christian-danner",
+    "year": 1989,
+    "driverId": "christian-danner",
+    "position": 21,
+    "points": 3,
+    "sourceId": "f1-official-1989-drivers",
+    "officialTeamName": "Rial Ford"
+  },
+  {
+    "id": "1989-driver-standings-21-satoru-nakajima",
+    "year": 1989,
+    "driverId": "satoru-nakajima",
+    "position": 21,
+    "points": 3,
+    "sourceId": "f1-official-1989-drivers",
+    "officialTeamName": "Lotus Judd"
+  },
+  {
+    "id": "1989-driver-standings-23-rene-arnoux",
+    "year": 1989,
+    "driverId": "rene-arnoux",
+    "position": 23,
+    "points": 2,
+    "sourceId": "f1-official-1989-drivers",
+    "officialTeamName": "Ligier Ford"
+  },
+  {
+    "id": "1989-driver-standings-23-emanuele-pirro",
+    "year": 1989,
+    "driverId": "emanuele-pirro",
+    "position": 23,
+    "points": 2,
+    "sourceId": "f1-official-1989-drivers",
+    "officialTeamName": "Benetton Ford"
+  },
+  {
+    "id": "1989-driver-standings-25-jonathan-palmer",
+    "year": 1989,
+    "driverId": "jonathan-palmer",
+    "position": 25,
+    "points": 2,
+    "sourceId": "f1-official-1989-drivers",
+    "officialTeamName": "Tyrrell Ford"
+  },
+  {
+    "id": "1989-driver-standings-26-gabriele-tarquini",
+    "year": 1989,
+    "driverId": "gabriele-tarquini",
+    "position": 26,
+    "points": 1,
+    "sourceId": "f1-official-1989-drivers",
+    "officialTeamName": "AGS Ford"
+  },
+  {
+    "id": "1989-driver-standings-26-philippe-alliot",
+    "year": 1989,
+    "driverId": "philippe-alliot",
+    "position": 26,
+    "points": 1,
+    "sourceId": "f1-official-1989-drivers",
+    "officialTeamName": "Lola Lamborghini"
+  },
+  {
+    "id": "1989-driver-standings-26-olivier-grouillard",
+    "year": 1989,
+    "driverId": "olivier-grouillard",
+    "position": 26,
+    "points": 1,
+    "sourceId": "f1-official-1989-drivers",
+    "officialTeamName": "Ligier Ford"
+  },
+  {
+    "id": "1989-driver-standings-26-luis-perez-sala",
+    "year": 1989,
+    "driverId": "luis-perez-sala",
+    "position": 26,
+    "points": 1,
+    "sourceId": "f1-official-1989-drivers",
+    "officialTeamName": "Minardi Ford"
+  }
+]

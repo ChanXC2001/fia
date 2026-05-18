@@ -1,0 +1,10 @@
+{
+  "year": 1968,
+  "name": "1968 Formula 1 Season",
+  "currentRound": 12,
+  "completedRounds": 12,
+  "totalRounds": 12,
+  "phase": "completed",
+  "sourceId": "f1-official-1968-races",
+  "notes": "Round count is based on Formula1.com race-results rows, not the full future schedule for an in-progress season."
+}

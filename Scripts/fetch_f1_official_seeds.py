@@ -13,6 +13,7 @@ import datetime as dt
 import html
 import json
 import re
+import socket
 import sys
 import time
 import urllib.error
@@ -62,6 +63,7 @@ TEAM_CANONICAL_RULES: list[tuple[str, str, str]] = [
     ("audi", "audi", "Audi"),
     ("cadillac", "cadillac", "Cadillac"),
     ("renault", "renault", "Renault"),
+    ("mercedes-benz", "mercedes", "Mercedes"),
     ("mercedes", "mercedes", "Mercedes"),
     ("ferrari", "ferrari", "Ferrari"),
 ]
@@ -146,6 +148,11 @@ def parse_points(value: str) -> float:
     if not value:
         return 0.0
     return float(value)
+
+
+def parse_position(value: str) -> int | None:
+    value = collapse(value)
+    return int(value) if value.isdigit() else None
 
 
 def compact_number(value: float) -> int | float:
@@ -243,7 +250,7 @@ def fetch_html(url: str, attempts: int = 3) -> str:
         try:
             with urllib.request.urlopen(request, timeout=30) as response:
                 return response.read().decode("utf-8", "ignore")
-        except (urllib.error.URLError, TimeoutError, ConnectionError) as error:
+        except (urllib.error.URLError, TimeoutError, ConnectionError, OSError, socket.timeout) as error:
             last_error = error
             if attempt < attempts:
                 time.sleep(0.8 * attempt)
@@ -296,7 +303,7 @@ def source_record(source_id: str, name: str, url: str, retrieved_at: str, notes:
     }
 
 
-def collect_year(year: int, retrieved_at: str) -> dict[str, Any]:
+def collect_year(year: int, retrieved_at: str, include_races: bool = True) -> dict[str, Any]:
     print(f"Fetching Formula1.com official results for {year}...")
 
     driver_url = f"{BASE_URL}/en/results/{year}/drivers"
@@ -313,8 +320,15 @@ def collect_year(year: int, retrieved_at: str) -> dict[str, Any]:
     data_sources = [
         source_record(driver_source, f"Formula1.com {year} Drivers' Standings", driver_url, retrieved_at, "Official F1 result page parsed into PITLINE seed format."),
         source_record(constructor_source, f"Formula1.com {year} Teams' Standings", team_url, retrieved_at, "Official F1 result page parsed into PITLINE seed format."),
-        source_record(races_source, f"Formula1.com {year} Race Results", races_url, retrieved_at, "Official F1 race-results page parsed into PITLINE race-weekend skeleton format."),
     ]
+    if include_races:
+        data_sources.append(source_record(
+            races_source,
+            f"Formula1.com {year} Race Results",
+            races_url,
+            retrieved_at,
+            "Official F1 race-results page parsed into PITLINE race-weekend skeleton format.",
+        ))
 
     driver_rows = parse_result_table(driver_url)[1:]
     driver_standings: list[dict[str, Any]] = []
@@ -323,7 +337,9 @@ def collect_year(year: int, retrieved_at: str) -> dict[str, Any]:
     for row in driver_rows:
         if len(row) < 5:
             continue
-        position = int(collapse(row[0].text))
+        position = parse_position(row[0].text)
+        if position is None:
+            continue
         driver_name, code = code_from_driver_text(row[1].text)
         driver_id = driver_id_from_href(row[1].href, driver_name)
         team_id, team_display = canonical_team(row[3].text)
@@ -362,7 +378,7 @@ def collect_year(year: int, retrieved_at: str) -> dict[str, Any]:
 
         driver_standings.append(
             {
-                "id": f"{year}-driver-standings-{position}",
+                "id": f"{year}-driver-standings-{position}-{driver_id}",
                 "year": year,
                 "driverId": driver_id,
                 "position": position,
@@ -385,14 +401,20 @@ def collect_year(year: int, retrieved_at: str) -> dict[str, Any]:
             "officialTeamName": row[3].text,
         }
 
-    constructor_rows = parse_result_table(team_url)[1:]
+    try:
+        constructor_rows = parse_result_table(team_url)[1:]
+    except (RuntimeError, ValueError) as error:
+        print(f"  constructor standings skipped for {year}: {error}", file=sys.stderr)
+        constructor_rows = []
     constructor_standings: list[dict[str, Any]] = []
     team_season_identities: dict[str, dict[str, Any]] = {}
 
     for row in constructor_rows:
         if len(row) < 3:
             continue
-        position = int(collapse(row[0].text))
+        position = parse_position(row[0].text)
+        if position is None:
+            continue
         team_id, team_display = canonical_team(row[1].text)
         points = compact_number(parse_points(row[2].text))
 
@@ -413,7 +435,7 @@ def collect_year(year: int, retrieved_at: str) -> dict[str, Any]:
         }
         constructor_standings.append(
             {
-                "id": f"{year}-constructor-standings-{position}",
+                "id": f"{year}-constructor-standings-{position}-{team_id}",
                 "year": year,
                 "teamId": team_id,
                 "position": position,
@@ -437,68 +459,81 @@ def collect_year(year: int, retrieved_at: str) -> dict[str, Any]:
             "sourceId": constructor_source,
         }
 
-    race_rows = parse_result_table(races_url)[1:]
     races: list[dict[str, Any]] = []
 
-    for index, row in enumerate(race_rows, start=1):
-        if len(row) < 6:
-            continue
-        race_name = row[0].text
-        race_slug, formula1_race_key = race_slug_from_href(row[0].href, race_name)
-        race_id = f"{year}-{race_slug}"
-        circuit_id = f"unknown-{race_slug}"
-        race_date = parse_race_date(row[1].text, year)
-        winner_name, winner_code = code_from_driver_text(row[2].text)
-        winning_team_id, _ = canonical_team(row[3].text)
+    if include_races:
+        race_rows = parse_result_table(races_url)[1:]
+        seen_race_keys: set[str] = set()
+        used_race_ids: set[str] = set()
+        for index, row in enumerate(race_rows, start=1):
+            if len(row) < 6:
+                continue
+            race_name = row[0].text
+            race_slug, formula1_race_key = race_slug_from_href(row[0].href, race_name)
+            dedupe_key = formula1_race_key or full_url(row[0].href) or f"{race_slug}-{row[1].text}"
+            if dedupe_key in seen_race_keys:
+                continue
+            seen_race_keys.add(dedupe_key)
 
-        circuits_catalog[circuit_id] = {
-            "id": circuit_id,
-            "displayNameZh": f"{race_name} 赛道待补齐",
-            "displayNameEn": f"{race_name} circuit pending enrichment",
-            "city": None,
-            "country": None,
-            "countryCode": None,
-            "latitude": None,
-            "longitude": None,
-            "lengthKm": None,
-            "corners": None,
-            "firstGrandPrixYear": None,
-            "raceLaps": int(row[4].text) if row[4].text.isdigit() else None,
-            "lapRecord": None,
-            "trackMapPath": None,
-            "trackMapViewBox": None,
-            "sourceId": races_source,
-            "notes": "Placeholder circuit generated from Formula1.com race-results table; enrich from official race/schedule pages in a later phase.",
-        }
-        races.append(
-            {
-                "id": race_id,
-                "year": year,
-                "round": index,
-                "circuitId": circuit_id,
-                "meetingKey": None,
-                "formula1RaceKey": formula1_race_key,
-                "grandPrixNameZh": f"{race_name}大奖赛",
-                "grandPrixNameEn": race_name if race_name.endswith("Grand Prix") else f"{race_name} Grand Prix",
-                "officialEventName": race_name,
+            base_race_id = f"{year}-{race_slug}"
+            race_id = base_race_id
+            if race_id in used_race_ids:
+                suffix = formula1_race_key or str(index)
+                race_id = f"{base_race_id}-{suffix}"
+            used_race_ids.add(race_id)
+            circuit_id = f"unknown-{race_slug}"
+            race_date = parse_race_date(row[1].text, year)
+            winner_name, winner_code = code_from_driver_text(row[2].text)
+            winning_team_id, _ = canonical_team(row[3].text)
+
+            circuits_catalog[circuit_id] = {
+                "id": circuit_id,
+                "displayNameZh": f"{race_name} 赛道待补齐",
+                "displayNameEn": f"{race_name} circuit pending enrichment",
+                "city": None,
+                "country": None,
                 "countryCode": None,
-                "status": "done",
-                "weekendStartAt": None,
-                "weekendEndAt": None,
-                "raceStartAt": race_date,
-                "raceDateText": row[1].text,
-                "timeZoneIdentifier": None,
-                "officialUrl": full_url(row[0].href),
+                "latitude": None,
+                "longitude": None,
+                "lengthKm": None,
+                "corners": None,
+                "firstGrandPrixYear": None,
+                "raceLaps": int(row[4].text) if row[4].text.isdigit() else None,
+                "lapRecord": None,
+                "trackMapPath": None,
+                "trackMapViewBox": None,
                 "sourceId": races_source,
-                "winnerName": winner_name,
-                "winnerCode": winner_code,
-                "winningTeamId": winning_team_id,
-                "winningTeamName": row[3].text,
-                "laps": int(row[4].text) if row[4].text.isdigit() else None,
-                "winningTime": row[5].text,
-                "notes": "First-pass race result skeleton from Formula1.com; circuit metadata and full classification are not included in this endpoint.",
+                "notes": "Placeholder circuit generated from Formula1.com race-results table; enrich from official race/schedule pages in a later phase.",
             }
-        )
+            races.append(
+                {
+                    "id": race_id,
+                    "year": year,
+                    "round": index,
+                    "circuitId": circuit_id,
+                    "meetingKey": None,
+                    "formula1RaceKey": formula1_race_key,
+                    "grandPrixNameZh": f"{race_name}大奖赛",
+                    "grandPrixNameEn": race_name if race_name.endswith("Grand Prix") else f"{race_name} Grand Prix",
+                    "officialEventName": race_name,
+                    "countryCode": None,
+                    "status": "done",
+                    "weekendStartAt": None,
+                    "weekendEndAt": None,
+                    "raceStartAt": race_date,
+                    "raceDateText": row[1].text,
+                    "timeZoneIdentifier": None,
+                    "officialUrl": full_url(row[0].href),
+                    "sourceId": races_source,
+                    "winnerName": winner_name,
+                    "winnerCode": winner_code,
+                    "winningTeamId": winning_team_id,
+                    "winningTeamName": row[3].text,
+                    "laps": int(row[4].text) if row[4].text.isdigit() else None,
+                    "winningTime": row[5].text,
+                    "notes": "First-pass race result skeleton from Formula1.com; circuit metadata and full classification are not included in this endpoint.",
+                }
+            )
 
     season = {
         "year": year,
@@ -507,8 +542,10 @@ def collect_year(year: int, retrieved_at: str) -> dict[str, Any]:
         "completedRounds": len(races),
         "totalRounds": len(races),
         "phase": "in-progress" if year == max(YEARS) else "completed",
-        "sourceId": races_source,
-        "notes": "Round count is based on Formula1.com race-results rows, not the full future schedule for an in-progress season.",
+        "sourceId": races_source if include_races else driver_source,
+        "notes": "Round count is based on Formula1.com race-results rows, not the full future schedule for an in-progress season."
+        if include_races
+        else "Standings-only historical seed; race-weekend skeletons intentionally omitted to avoid placeholder circuit data.",
     }
 
     return {
@@ -529,6 +566,8 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Fetch PITLINE Phase 1 seeds from Formula1.com official result pages.")
     parser.add_argument("--years", nargs="*", type=int, default=list(YEARS), help="Years to fetch. Defaults to 2020 2021 ... 2026.")
     parser.add_argument("--delay", type=float, default=0.4, help="Delay between years to be gentle with the official site.")
+    parser.add_argument("--standings-only", action="store_true", help="Fetch drivers/constructors/team identities without generating race-weekend skeletons.")
+    parser.add_argument("--keep-going", action="store_true", help="Skip failed years and still write successful years plus catalog updates.")
     args = parser.parse_args()
 
     retrieved_at = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
@@ -538,13 +577,18 @@ def main() -> int:
     all_teams: list[dict[str, Any]] = read_json(DATA_SEEDS / "catalog" / "teams.json", [])
     all_circuits: list[dict[str, Any]] = read_json(DATA_SEEDS / "catalog" / "circuits.json", [])
     manifest: dict[str, Any] = {"retrievedAt": retrieved_at, "years": {}}
+    failed_years: dict[str, str] = {}
 
     for year in args.years:
         try:
-            collected = collect_year(year, retrieved_at)
-        except (RuntimeError, urllib.error.URLError, TimeoutError, ValueError) as error:
+            collected = collect_year(year, retrieved_at, include_races=not args.standings_only)
+        except (RuntimeError, urllib.error.URLError, TimeoutError, OSError, ValueError) as error:
             print(f"Failed to fetch {year}: {error}", file=sys.stderr)
-            return 1
+            if not args.keep_going:
+                return 1
+            failed_years[str(year)] = str(error)
+            manifest["years"][str(year)] = {"error": str(error)}
+            continue
 
         season_dir = DATA_SEEDS / "seasons" / str(year)
         write_json(season_dir / "season.json", collected["season"])
@@ -552,7 +596,12 @@ def main() -> int:
         write_json(season_dir / "constructor_standings.json", collected["constructorStandings"])
         write_json(season_dir / "driver_team_seasons.json", collected["driverTeamSeasons"])
         write_json(season_dir / "team_season_identities.json", collected["teamSeasonIdentities"])
-        write_json(season_dir / "races.json", collected["races"])
+        if args.standings_only:
+            race_path = season_dir / "races.json"
+            if race_path.exists():
+                write_json(race_path, [])
+        else:
+            write_json(season_dir / "races.json", collected["races"])
 
         all_sources.extend(collected["dataSources"])
         all_drivers = merge_by_id(all_drivers, collected["drivers"])
@@ -573,9 +622,14 @@ def main() -> int:
     write_json(DATA_SEEDS / "catalog" / "drivers.json", all_drivers)
     write_json(DATA_SEEDS / "catalog" / "teams.json", all_teams)
     write_json(DATA_SEEDS / "catalog" / "circuits.json", all_circuits)
+    if failed_years:
+        manifest["failedYears"] = failed_years
     write_json(DATA_SEEDS / "manifest.json", manifest)
 
-    print("Seed fetch complete.")
+    if failed_years:
+        print(f"Seed fetch complete with {len(failed_years)} skipped year(s).")
+    else:
+        print("Seed fetch complete.")
     print(json.dumps(manifest, ensure_ascii=False, indent=2))
     return 0
 

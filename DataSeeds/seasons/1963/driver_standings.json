@@ -1,0 +1,155 @@
+[
+  {
+    "id": "1963-driver-standings-1-jim-clark",
+    "year": 1963,
+    "driverId": "jim-clark",
+    "position": 1,
+    "points": 54,
+    "sourceId": "f1-official-1963-drivers",
+    "officialTeamName": "Lotus Climax"
+  },
+  {
+    "id": "1963-driver-standings-2-graham-hill",
+    "year": 1963,
+    "driverId": "graham-hill",
+    "position": 2,
+    "points": 29,
+    "sourceId": "f1-official-1963-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1963-driver-standings-2-richie-ginther",
+    "year": 1963,
+    "driverId": "richie-ginther",
+    "position": 2,
+    "points": 29,
+    "sourceId": "f1-official-1963-drivers",
+    "officialTeamName": "BRM"
+  },
+  {
+    "id": "1963-driver-standings-4-john-surtees",
+    "year": 1963,
+    "driverId": "john-surtees",
+    "position": 4,
+    "points": 22,
+    "sourceId": "f1-official-1963-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1963-driver-standings-5-dan-gurney",
+    "year": 1963,
+    "driverId": "dan-gurney",
+    "position": 5,
+    "points": 19,
+    "sourceId": "f1-official-1963-drivers",
+    "officialTeamName": "Brabham Climax"
+  },
+  {
+    "id": "1963-driver-standings-6-bruce-mclaren",
+    "year": 1963,
+    "driverId": "bruce-mclaren",
+    "position": 6,
+    "points": 17,
+    "sourceId": "f1-official-1963-drivers",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1963-driver-standings-7-jack-brabham",
+    "year": 1963,
+    "driverId": "jack-brabham",
+    "position": 7,
+    "points": 14,
+    "sourceId": "f1-official-1963-drivers",
+    "officialTeamName": "Brabham Climax"
+  },
+  {
+    "id": "1963-driver-standings-8-tony-maggs",
+    "year": 1963,
+    "driverId": "tony-maggs",
+    "position": 8,
+    "points": 9,
+    "sourceId": "f1-official-1963-drivers",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1963-driver-standings-9-innes-ireland",
+    "year": 1963,
+    "driverId": "innes-ireland",
+    "position": 9,
+    "points": 6,
+    "sourceId": "f1-official-1963-drivers",
+    "officialTeamName": "BRP BRM"
+  },
+  {
+    "id": "1963-driver-standings-9-lorenzo-bandini",
+    "year": 1963,
+    "driverId": "lorenzo-bandini",
+    "position": 9,
+    "points": 6,
+    "sourceId": "f1-official-1963-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1963-driver-standings-9-jo-bonnier",
+    "year": 1963,
+    "driverId": "jo-bonnier",
+    "position": 9,
+    "points": 6,
+    "sourceId": "f1-official-1963-drivers",
+    "officialTeamName": "Cooper Climax"
+  },
+  {
+    "id": "1963-driver-standings-12-gerhard-mitter",
+    "year": 1963,
+    "driverId": "gerhard-mitter",
+    "position": 12,
+    "points": 3,
+    "sourceId": "f1-official-1963-drivers",
+    "officialTeamName": "Porsche"
+  },
+  {
+    "id": "1963-driver-standings-12-jim-hall",
+    "year": 1963,
+    "driverId": "jim-hall",
+    "position": 12,
+    "points": 3,
+    "sourceId": "f1-official-1963-drivers",
+    "officialTeamName": "Lotus BRM"
+  },
+  {
+    "id": "1963-driver-standings-14-carel-godin-de-beaufort",
+    "year": 1963,
+    "driverId": "carel-godin-de-beaufort",
+    "position": 14,
+    "points": 2,
+    "sourceId": "f1-official-1963-drivers",
+    "officialTeamName": "Porsche"
+  },
+  {
+    "id": "1963-driver-standings-15-trevor-taylor",
+    "year": 1963,
+    "driverId": "trevor-taylor",
+    "position": 15,
+    "points": 1,
+    "sourceId": "f1-official-1963-drivers",
+    "officialTeamName": "Lotus Climax"
+  },
+  {
+    "id": "1963-driver-standings-15-ludovico-scarfiotti",
+    "year": 1963,
+    "driverId": "ludovico-scarfiotti",
+    "position": 15,
+    "points": 1,
+    "sourceId": "f1-official-1963-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "1963-driver-standings-15-jo-siffert",
+    "year": 1963,
+    "driverId": "jo-siffert",
+    "position": 15,
+    "points": 1,
+    "sourceId": "f1-official-1963-drivers",
+    "officialTeamName": "Lotus BRM"
+  }
+]

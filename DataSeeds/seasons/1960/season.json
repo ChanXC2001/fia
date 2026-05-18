@@ -1,0 +1,10 @@
+{
+  "year": 1960,
+  "name": "1960 Formula 1 Season",
+  "currentRound": 10,
+  "completedRounds": 10,
+  "totalRounds": 10,
+  "phase": "completed",
+  "sourceId": "f1-official-1960-races",
+  "notes": "Round count is based on Formula1.com race-results rows, not the full future schedule for an in-progress season."
+}

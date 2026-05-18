@@ -1,0 +1,227 @@
+[
+  {
+    "id": "2005-driver-standings-1",
+    "year": 2005,
+    "driverId": "fernando-alonso",
+    "position": 1,
+    "points": 133,
+    "sourceId": "f1-official-2005-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2005-driver-standings-2",
+    "year": 2005,
+    "driverId": "kimi-r-ikk-nen",
+    "position": 2,
+    "points": 112,
+    "sourceId": "f1-official-2005-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2005-driver-standings-3",
+    "year": 2005,
+    "driverId": "michael-schumacher",
+    "position": 3,
+    "points": 62,
+    "sourceId": "f1-official-2005-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2005-driver-standings-4",
+    "year": 2005,
+    "driverId": "juan-pablo-montoya",
+    "position": 4,
+    "points": 60,
+    "sourceId": "f1-official-2005-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2005-driver-standings-5",
+    "year": 2005,
+    "driverId": "giancarlo-fisichella",
+    "position": 5,
+    "points": 58,
+    "sourceId": "f1-official-2005-drivers",
+    "officialTeamName": "Renault"
+  },
+  {
+    "id": "2005-driver-standings-6",
+    "year": 2005,
+    "driverId": "ralf-schumacher",
+    "position": 6,
+    "points": 45,
+    "sourceId": "f1-official-2005-drivers",
+    "officialTeamName": "Toyota"
+  },
+  {
+    "id": "2005-driver-standings-7",
+    "year": 2005,
+    "driverId": "jarno-trulli",
+    "position": 7,
+    "points": 43,
+    "sourceId": "f1-official-2005-drivers",
+    "officialTeamName": "Toyota"
+  },
+  {
+    "id": "2005-driver-standings-8",
+    "year": 2005,
+    "driverId": "rubens-barrichello",
+    "position": 8,
+    "points": 38,
+    "sourceId": "f1-official-2005-drivers",
+    "officialTeamName": "Ferrari"
+  },
+  {
+    "id": "2005-driver-standings-9",
+    "year": 2005,
+    "driverId": "jenson-button",
+    "position": 9,
+    "points": 37,
+    "sourceId": "f1-official-2005-drivers",
+    "officialTeamName": "BAR Honda"
+  },
+  {
+    "id": "2005-driver-standings-10",
+    "year": 2005,
+    "driverId": "mark-webber",
+    "position": 10,
+    "points": 36,
+    "sourceId": "f1-official-2005-drivers",
+    "officialTeamName": "Williams BMW"
+  },
+  {
+    "id": "2005-driver-standings-11",
+    "year": 2005,
+    "driverId": "nick-heidfeld",
+    "position": 11,
+    "points": 28,
+    "sourceId": "f1-official-2005-drivers",
+    "officialTeamName": "Williams BMW"
+  },
+  {
+    "id": "2005-driver-standings-12",
+    "year": 2005,
+    "driverId": "david-coulthard",
+    "position": 12,
+    "points": 24,
+    "sourceId": "f1-official-2005-drivers",
+    "officialTeamName": "RBR Cosworth"
+  },
+  {
+    "id": "2005-driver-standings-13",
+    "year": 2005,
+    "driverId": "felipe-massa",
+    "position": 13,
+    "points": 11,
+    "sourceId": "f1-official-2005-drivers",
+    "officialTeamName": "Sauber Petronas"
+  },
+  {
+    "id": "2005-driver-standings-14",
+    "year": 2005,
+    "driverId": "jacques-villeneuve",
+    "position": 14,
+    "points": 9,
+    "sourceId": "f1-official-2005-drivers",
+    "officialTeamName": "Sauber Petronas"
+  },
+  {
+    "id": "2005-driver-standings-15",
+    "year": 2005,
+    "driverId": "christian-klien",
+    "position": 15,
+    "points": 9,
+    "sourceId": "f1-official-2005-drivers",
+    "officialTeamName": "RBR Cosworth"
+  },
+  {
+    "id": "2005-driver-standings-16",
+    "year": 2005,
+    "driverId": "tiago-monteiro",
+    "position": 16,
+    "points": 7,
+    "sourceId": "f1-official-2005-drivers",
+    "officialTeamName": "Jordan Toyota"
+  },
+  {
+    "id": "2005-driver-standings-17",
+    "year": 2005,
+    "driverId": "alexander-wurz",
+    "position": 17,
+    "points": 6,
+    "sourceId": "f1-official-2005-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2005-driver-standings-18",
+    "year": 2005,
+    "driverId": "narain-karthikeyan",
+    "position": 18,
+    "points": 5,
+    "sourceId": "f1-official-2005-drivers",
+    "officialTeamName": "Jordan Toyota"
+  },
+  {
+    "id": "2005-driver-standings-19",
+    "year": 2005,
+    "driverId": "christijan-albers",
+    "position": 19,
+    "points": 4,
+    "sourceId": "f1-official-2005-drivers",
+    "officialTeamName": "Minardi Cosworth"
+  },
+  {
+    "id": "2005-driver-standings-20",
+    "year": 2005,
+    "driverId": "pedro-de-la-rosa",
+    "position": 20,
+    "points": 4,
+    "sourceId": "f1-official-2005-drivers",
+    "officialTeamName": "McLaren Mercedes"
+  },
+  {
+    "id": "2005-driver-standings-21",
+    "year": 2005,
+    "driverId": "patrick-friesacher",
+    "position": 21,
+    "points": 3,
+    "sourceId": "f1-official-2005-drivers",
+    "officialTeamName": "Minardi Cosworth"
+  },
+  {
+    "id": "2005-driver-standings-22",
+    "year": 2005,
+    "driverId": "antonio-pizzonia",
+    "position": 22,
+    "points": 2,
+    "sourceId": "f1-official-2005-drivers",
+    "officialTeamName": "Williams BMW"
+  },
+  {
+    "id": "2005-driver-standings-23",
+    "year": 2005,
+    "driverId": "takuma-sato",
+    "position": 23,
+    "points": 1,
+    "sourceId": "f1-official-2005-drivers",
+    "officialTeamName": "BAR Honda"
+  },
+  {
+    "id": "2005-driver-standings-24",
+    "year": 2005,
+    "driverId": "vitantonio-liuzzi",
+    "position": 24,
+    "points": 1,
+    "sourceId": "f1-official-2005-drivers",
+    "officialTeamName": "RBR Cosworth"
+  },
+  {
+    "id": "2005-driver-standings-25",
+    "year": 2005,
+    "driverId": "robert-doornbos",
+    "position": 25,
+    "points": 0,
+    "sourceId": "f1-official-2005-drivers",
+    "officialTeamName": "Minardi Cosworth"
+  }
+]

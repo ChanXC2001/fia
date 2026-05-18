@@ -8,8 +8,8 @@ Phase 3C lets the user switch between any season present in the bundled
   * SeasonPicker.swift exists and ProfileScreen wires a sheet entry.
   * RootShell composes selectedSeason into its `.id()` so view rebuilds.
   * The bundled SQLite has every season the picker advertises and each
-    season carries at least 15 races (a sane lower bound for a real F1
-    calendar).
+    season carries at least one race. Modern seasons from 1981 onward keep
+    the old 15-race sanity floor; earlier Formula 1 calendars were shorter.
   * The 7-season screenshot matrix is in place under
     `DataSeeds/phase3c/screenshots/`.
 """
@@ -111,10 +111,11 @@ def main() -> int:
                     (year,),
                 )
                 race_count = cur.fetchone()[0]
+                expected_minimum = 15 if year >= 1981 else 1
                 add(
                     f"db.season{year}.raceCount",
-                    race_count >= 15,
-                    f"year={year} races={race_count}",
+                    race_count >= expected_minimum,
+                    f"year={year} races={race_count} expected_minimum={expected_minimum}",
                 )
             con.close()
         except sqlite3.DatabaseError as exc:

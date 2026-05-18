@@ -1,8 +1,10 @@
 {
   "source": {
     "label": "PITLINE SQLite archive seed",
-    "updatedAt": "2026-04-29",
+    "updatedAt": "2026-05-11",
     "links": [
+      "https://api.openf1.org/v1/championship_drivers?session_key=11280",
+      "https://api.openf1.org/v1/championship_teams?session_key=11280",
       "https://www.formula1.com/en/racing/2020/germany",
       "https://www.formula1.com/en/racing/2020/sakhir",
       "https://www.formula1.com/en/racing/2020/tuscany",
@@ -63,6 +65,9 @@
       "https://www.formula1.com/en/results/2026/races/1280/china/sprint-results",
       "https://www.formula1.com/en/results/2026/races/1281/japan/qualifying",
       "https://www.formula1.com/en/results/2026/races/1281/japan/race-result",
+      "https://www.formula1.com/en/results/2026/races/1284/miami/qualifying",
+      "https://www.formula1.com/en/results/2026/races/1284/miami/race-result",
+      "https://www.formula1.com/en/results/2026/races/1284/miami/sprint-results",
       "https://www.formula1.com/en/results/2026/team"
     ]
   },
@@ -74,8 +79,8 @@
   },
   "season": {
     "year": 2026,
-    "currentRound": 4,
-    "completedRounds": 3,
+    "currentRound": 5,
+    "completedRounds": 4,
     "totalRounds": 22,
     "phase": "赛季进行中"
   },
@@ -83,17 +88,29 @@
     {
       "id": "mercedes",
       "rank": 1,
-      "name": "梅赛德斯",
+      "name": "Mercedes",
+      "fullName": "Mercedes-AMG PETRONAS Formula One Team",
       "shortName": "Mercedes",
       "code": "MER",
-      "country": "德国",
-      "color": "#00a19c",
-      "accent": "#baf7f0",
-      "points": 135,
-      "wins": 3,
-      "podiums": 5,
+      "country": "",
+      "baseLocation": "Brackley, United Kingdom",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2025/mercedes/2025mercedeslogo.webp",
+      "logoAsset": "team_mercedes_logo",
+      "profileUrl": "https://www.formula1.com/en/teams/mercedes",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One",
+      "chassisName": "W17",
+      "engineName": "Mercedes",
+      "teamPrincipal": "Toto Wolff",
+      "technicalChief": "James Allison",
+      "firstTeamEntry": 1970,
+      "color": "#2f6df6",
+      "accent": "#dbe7ff",
+      "points": 180,
+      "wins": 4,
+      "podiums": 6,
       "trend": 0,
       "recent": [
+        "W",
         "W",
         "W",
         "W"
@@ -102,49 +119,146 @@
     {
       "id": "ferrari",
       "rank": 2,
-      "name": "法拉利",
+      "name": "Ferrari",
+      "fullName": "Scuderia Ferrari HP",
       "shortName": "Ferrari",
       "code": "FER",
-      "country": "意大利",
-      "color": "#e80020",
-      "accent": "#ffc0c5",
-      "points": 90,
+      "country": "",
+      "baseLocation": "Maranello, Italy",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2025/ferrari/2025ferrarilogo.webp",
+      "logoAsset": "team_ferrari_logo",
+      "profileUrl": "https://www.formula1.com/en/teams/ferrari",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Scuderia_Ferrari",
+      "chassisName": "SF-26",
+      "engineName": "Ferrari",
+      "teamPrincipal": "Frédéric Vasseur",
+      "technicalChief": "Loic Serra / Enrico Gualtieri",
+      "firstTeamEntry": 1950,
+      "color": "#2f6df6",
+      "accent": "#dbe7ff",
+      "points": 110,
       "wins": 0,
       "podiums": 3,
       "trend": 0,
       "recent": [
         "P3",
         "P3",
-        "P3"
+        "P3",
+        "P6"
       ]
     },
     {
       "id": "mclaren",
       "rank": 3,
-      "name": "迈凯伦",
+      "name": "McLaren",
+      "fullName": "McLaren Mastercard F1 Team",
       "shortName": "McLaren",
       "code": "MCL",
-      "country": "英国",
-      "color": "#ff8000",
-      "accent": "#ffd0a3",
-      "points": 46,
+      "country": "",
+      "baseLocation": "Woking, United Kingdom",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2025/mclaren/2025mclarenlogo.webp",
+      "logoAsset": "team_mclaren_logo",
+      "profileUrl": "https://www.formula1.com/en/teams/mclaren",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/McLaren",
+      "chassisName": "MCL40",
+      "engineName": "Mercedes",
+      "teamPrincipal": "Andrea Stella",
+      "technicalChief": "Peter Prodromou / Neil Houldey",
+      "firstTeamEntry": 1966,
+      "color": "#2f6df6",
+      "accent": "#dbe7ff",
+      "points": 94,
       "wins": 0,
-      "podiums": 1,
+      "podiums": 3,
       "trend": 0,
       "recent": [
         "P5",
+        "P2",
         "P2"
       ]
     },
     {
-      "id": "haas",
+      "id": "red-bull",
       "rank": 4,
-      "name": "哈斯",
+      "name": "Red Bull Racing",
+      "fullName": "Oracle Red Bull Racing",
+      "shortName": "Red Bull Racing",
+      "code": "RED",
+      "country": "",
+      "baseLocation": "Milton Keynes, United Kingdom",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2025/redbullracing/2025redbullracinglogo.webp",
+      "logoAsset": "team_red-bull_logo",
+      "profileUrl": "https://www.formula1.com/en/teams/red-bull-racing",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Red_Bull_Racing",
+      "chassisName": "RB22",
+      "engineName": "Red Bull Ford",
+      "teamPrincipal": "Laurent Mekies",
+      "technicalChief": "Pierre Waché",
+      "firstTeamEntry": 1997,
+      "color": "#2f6df6",
+      "accent": "#dbe7ff",
+      "points": 30,
+      "wins": 0,
+      "podiums": 0,
+      "trend": 0,
+      "recent": [
+        "P6",
+        "P8",
+        "P8",
+        "P5"
+      ]
+    },
+    {
+      "id": "alpine",
+      "rank": 5,
+      "name": "阿尔派",
+      "fullName": "BWT Alpine Formula One Team",
+      "shortName": "Alpine",
+      "code": "ALP",
+      "country": "法国",
+      "baseLocation": "Enstone, United Kingdom",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2025/alpine/2025alpinelogo.webp",
+      "logoAsset": "team_alpine_logo",
+      "profileUrl": "https://www.formula1.com/en/teams/alpine",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alpine_F1_Team",
+      "chassisName": "A526",
+      "engineName": "Mercedes",
+      "teamPrincipal": "Flavio Briatore",
+      "technicalChief": "David Sanchez",
+      "firstTeamEntry": 1986,
+      "color": "#2293d1",
+      "accent": "#ff87bc",
+      "points": 23,
+      "wins": 0,
+      "podiums": 0,
+      "trend": 0,
+      "recent": [
+        "P10",
+        "P6",
+        "P7",
+        "P7"
+      ]
+    },
+    {
+      "id": "haas",
+      "rank": 6,
+      "name": "Haas",
+      "fullName": "TGR Haas F1 Team",
       "shortName": "Haas",
       "code": "HAA",
-      "country": "美国",
-      "color": "#b6babd",
-      "accent": "#ffffff",
+      "country": "",
+      "baseLocation": "Kannapolis, United States",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2025/haas/2025haaslogo.webp",
+      "logoAsset": "team_haas_logo",
+      "profileUrl": "https://www.formula1.com/en/teams/haas",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Haas_F1_Team",
+      "chassisName": "VF-26",
+      "engineName": "Ferrari",
+      "teamPrincipal": "Ayao Komatsu",
+      "technicalChief": "Andrea De Zordo",
+      "firstTeamEntry": 2016,
+      "color": "#2f6df6",
+      "accent": "#dbe7ff",
       "points": 18,
       "wins": 0,
       "podiums": 0,
@@ -152,54 +266,28 @@
       "recent": [
         "P7",
         "P5",
-        "P10"
-      ]
-    },
-    {
-      "id": "alpine",
-      "rank": 5,
-      "name": "阿尔派",
-      "shortName": "Alpine",
-      "code": "ALP",
-      "country": "法国",
-      "color": "#2293d1",
-      "accent": "#ff87bc",
-      "points": 16,
-      "wins": 0,
-      "podiums": 0,
-      "trend": 0,
-      "recent": [
         "P10",
-        "P6",
-        "P7"
-      ]
-    },
-    {
-      "id": "red-bull",
-      "rank": 6,
-      "name": "红牛车队",
-      "shortName": "Red Bull Racing",
-      "code": "RBR",
-      "country": "奥地利",
-      "color": "#1e41ff",
-      "accent": "#fcd700",
-      "points": 16,
-      "wins": 0,
-      "podiums": 0,
-      "trend": 0,
-      "recent": [
-        "P6",
-        "P8",
-        "P8"
+        "P11"
       ]
     },
     {
       "id": "racing-bulls",
       "rank": 7,
       "name": "Racing Bulls",
+      "fullName": "Visa Cash App Racing Bulls Formula One Team",
       "shortName": "Racing Bulls",
       "code": "RB",
       "country": "意大利",
+      "baseLocation": "Faenza, Italy",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2025/racingbulls/2025racingbullslogo.webp",
+      "logoAsset": "team_racing-bulls_logo",
+      "profileUrl": "https://www.formula1.com/en/teams/racing-bulls",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Racing_Bulls_S.p.A.",
+      "chassisName": "VCARB 03",
+      "engineName": "Red Bull Ford",
+      "teamPrincipal": "Alan Permane",
+      "technicalChief": "Tim Goss",
+      "firstTeamEntry": 1985,
       "color": "#1634cb",
       "accent": "#d4defd",
       "points": 14,
@@ -209,16 +297,59 @@
       "recent": [
         "P8",
         "P7",
+        "P9",
+        "P14"
+      ]
+    },
+    {
+      "id": "williams",
+      "rank": 8,
+      "name": "Williams",
+      "fullName": "Atlassian Williams F1 Team",
+      "shortName": "Williams",
+      "code": "WIL",
+      "country": "",
+      "baseLocation": "Grove, United Kingdom",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2025/williams/2025williamslogo.webp",
+      "logoAsset": "team_williams_logo",
+      "profileUrl": "https://www.formula1.com/en/teams/williams",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Williams_Racing",
+      "chassisName": "FW48",
+      "engineName": "Mercedes",
+      "teamPrincipal": "James Vowles",
+      "technicalChief": "Pat Fry",
+      "firstTeamEntry": 1978,
+      "color": "#2f6df6",
+      "accent": "#dbe7ff",
+      "points": 5,
+      "wins": 0,
+      "podiums": 0,
+      "trend": 0,
+      "recent": [
+        "P12",
+        "P9",
+        "P15",
         "P9"
       ]
     },
     {
       "id": "audi",
-      "rank": 8,
+      "rank": 9,
       "name": "奥迪",
+      "fullName": "Audi Revolut F1 Team",
       "shortName": "Audi",
       "code": "AUD",
       "country": "德国",
+      "baseLocation": "Hinwil, Switzerland",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2026/audi/2026audilogo.webp",
+      "logoAsset": "team_audi_logo",
+      "profileUrl": "https://www.formula1.com/en/teams/audi",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Audi_in_Formula_One",
+      "chassisName": "R26",
+      "engineName": "Audi",
+      "teamPrincipal": "Mattia Binotto",
+      "technicalChief": "James Key",
+      "firstTeamEntry": 2026,
       "color": "#52e252",
       "accent": "#c9ffc9",
       "points": 2,
@@ -228,35 +359,28 @@
       "recent": [
         "P9",
         "P11",
-        "P11"
-      ]
-    },
-    {
-      "id": "williams",
-      "rank": 9,
-      "name": "威廉姆斯",
-      "shortName": "Williams",
-      "code": "WIL",
-      "country": "英国",
-      "color": "#00a3e0",
-      "accent": "#b7e8ff",
-      "points": 2,
-      "wins": 0,
-      "podiums": 0,
-      "trend": 0,
-      "recent": [
-        "P12",
-        "P9",
-        "P15"
+        "P11",
+        "P12"
       ]
     },
     {
       "id": "cadillac",
       "rank": 10,
       "name": "凯迪拉克",
+      "fullName": "Cadillac Formula 1 Team",
       "shortName": "Cadillac",
       "code": "CAD",
       "country": "美国",
+      "baseLocation": "Silverstone, United Kingdom",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2026/cadillac/2026cadillaclogo.webp",
+      "logoAsset": "team_cadillac_logo",
+      "profileUrl": "https://www.formula1.com/en/teams/cadillac",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cadillac_in_Formula_One",
+      "chassisName": "MAC-26",
+      "engineName": "Ferrari",
+      "teamPrincipal": "Graeme Lowdon",
+      "technicalChief": "Nick Chester",
+      "firstTeamEntry": 2026,
       "color": "#111827",
       "accent": "#d1d5db",
       "points": 0,
@@ -266,16 +390,28 @@
       "recent": [
         "P16",
         "P13",
-        "P17"
+        "P17",
+        "P16"
       ]
     },
     {
       "id": "aston-martin",
       "rank": 11,
       "name": "阿斯顿·马丁",
+      "fullName": "Aston Martin Aramco Formula One Team",
       "shortName": "Aston Martin",
       "code": "AMR",
       "country": "英国",
+      "baseLocation": "Silverstone, United Kingdom",
+      "logoUrl": "https://media.formula1.com/image/upload/c_fit,h_512/q_auto/v1740000001/common/f1/2025/astonmartin/2025astonmartinlogo.webp",
+      "logoAsset": "team_aston-martin_logo",
+      "profileUrl": "https://www.formula1.com/en/teams/aston-martin",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aston_Martin_in_Formula_One",
+      "chassisName": "AMR26",
+      "engineName": "Honda",
+      "teamPrincipal": "Adrian Newey",
+      "technicalChief": "Enrico Cardile",
+      "firstTeamEntry": 2018,
       "color": "#006f62",
       "accent": "#cedc00",
       "points": 0,
@@ -283,7 +419,8 @@
       "podiums": 0,
       "trend": 0,
       "recent": [
-        "P18"
+        "P18",
+        "P15"
       ]
     }
   ],
@@ -297,19 +434,27 @@
       "code": "ANT",
       "nationality": "ITA",
       "teamId": "mercedes",
-      "points": 72,
-      "wins": 2,
-      "podiums": 3,
-      "poles": 2,
+      "dateOfBirth": "2006-08-25",
+      "birthPlace": "Bologna",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/mercedes/andant01/2026mercedesandant01right.webp",
+      "headshotAsset": "driver_kimi-antonelli_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/kimi-antonelli",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kimi_Antonelli",
+      "points": 100,
+      "wins": 3,
+      "podiums": 4,
+      "poles": 3,
       "dnfs": 0,
       "trend": 0,
       "seasonPoints": [
         18,
         47,
-        72
+        72,
+        100
       ],
       "recent": [
         "P2",
+        "P1",
         "P1",
         "P1"
       ]
@@ -318,12 +463,18 @@
       "id": "george-russell",
       "rank": 2,
       "number": "",
-      "name": "乔治·拉塞尔",
+      "name": "George Russell",
       "latinName": "GEORGE RUSSELL",
       "code": "RUS",
       "nationality": "GBR",
       "teamId": "mercedes",
-      "points": 63,
+      "dateOfBirth": "1998-02-15",
+      "birthPlace": "King's Lynn",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/mercedes/georus01/2026mercedesgeorus01right.webp",
+      "headshotAsset": "driver_george-russell_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/george-russell",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/George_Russell_%28racing_driver%29",
+      "points": 80,
       "wins": 1,
       "podiums": 2,
       "poles": 1,
@@ -332,11 +483,13 @@
       "seasonPoints": [
         25,
         51,
-        63
+        63,
+        80
       ],
       "recent": [
         "P1",
         "P2",
+        "P4",
         "P4"
       ]
     },
@@ -344,12 +497,18 @@
       "id": "charles-leclerc",
       "rank": 3,
       "number": "",
-      "name": "夏尔·勒克莱尔",
+      "name": "Charles Leclerc",
       "latinName": "CHARLES LECLERC",
       "code": "LEC",
       "nationality": "MON",
       "teamId": "ferrari",
-      "points": 49,
+      "dateOfBirth": "1997-10-16",
+      "birthPlace": "Monte Carlo",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/ferrari/chalec01/2026ferrarichalec01right.webp",
+      "headshotAsset": "driver_charles-leclerc_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/charles-leclerc",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Charles_Leclerc",
+      "points": 59,
       "wins": 0,
       "podiums": 2,
       "poles": 0,
@@ -358,24 +517,66 @@
       "seasonPoints": [
         15,
         34,
-        49
+        49,
+        59
       ],
       "recent": [
         "P3",
         "P4",
-        "P3"
+        "P3",
+        "P8"
+      ]
+    },
+    {
+      "id": "lando-norris",
+      "rank": 4,
+      "number": "",
+      "name": "Lando Norris",
+      "latinName": "LANDO NORRIS",
+      "code": "NOR",
+      "nationality": "GBR",
+      "teamId": "mclaren",
+      "dateOfBirth": "1999-11-13",
+      "birthPlace": "Bristol",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/mclaren/lannor01/2026mclarenlannor01right.webp",
+      "headshotAsset": "driver_lando-norris_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/lando-norris",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lando_Norris",
+      "points": 51,
+      "wins": 0,
+      "podiums": 1,
+      "poles": 0,
+      "dnfs": 1,
+      "trend": 0,
+      "seasonPoints": [
+        10,
+        15,
+        25,
+        51
+      ],
+      "recent": [
+        "P5",
+        "NC",
+        "P5",
+        "P2"
       ]
     },
     {
       "id": "lewis-hamilton",
-      "rank": 4,
+      "rank": 5,
       "number": "",
-      "name": "刘易斯·汉密尔顿",
+      "name": "Lewis Hamilton",
       "latinName": "LEWIS HAMILTON",
       "code": "HAM",
       "nationality": "GBR",
       "teamId": "ferrari",
-      "points": 41,
+      "dateOfBirth": "1985-01-07",
+      "birthPlace": "Stevenage",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/ferrari/lewham01/2026ferrarilewham01right.webp",
+      "headshotAsset": "driver_lewis-hamilton_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/lewis-hamilton",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lewis_Hamilton",
+      "points": 51,
       "wins": 0,
       "podiums": 1,
       "poles": 0,
@@ -384,38 +585,14 @@
       "seasonPoints": [
         12,
         33,
-        41
+        41,
+        51
       ],
       "recent": [
         "P4",
         "P3",
+        "P6",
         "P6"
-      ]
-    },
-    {
-      "id": "lando-norris",
-      "rank": 5,
-      "number": "",
-      "name": "兰多·诺里斯",
-      "latinName": "LANDO NORRIS",
-      "code": "NOR",
-      "nationality": "GBR",
-      "teamId": "mclaren",
-      "points": 25,
-      "wins": 0,
-      "podiums": 0,
-      "poles": 0,
-      "dnfs": 0,
-      "trend": 0,
-      "seasonPoints": [
-        10,
-        15,
-        25
-      ],
-      "recent": [
-        "P5",
-        "NC",
-        "P5"
       ]
     },
     {
@@ -427,99 +604,131 @@
       "code": "PIA",
       "nationality": "AUS",
       "teamId": "mclaren",
-      "points": 21,
+      "dateOfBirth": "2001-04-06",
+      "birthPlace": "Melbourne",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/mclaren/oscpia01/2026mclarenoscpia01right.webp",
+      "headshotAsset": "driver_oscar-piastri_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/oscar-piastri",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oscar_Piastri",
+      "points": 43,
       "wins": 0,
-      "podiums": 1,
+      "podiums": 2,
       "poles": 0,
-      "dnfs": 0,
+      "dnfs": 2,
       "trend": 0,
       "seasonPoints": [
         0,
         3,
-        21
+        21,
+        43
       ],
       "recent": [
         "NC",
         "NC",
-        "P2"
+        "P2",
+        "P3"
+      ]
+    },
+    {
+      "id": "max-verstappen",
+      "rank": 7,
+      "number": "",
+      "name": "Max Verstappen",
+      "latinName": "MAX VERSTAPPEN",
+      "code": "VER",
+      "nationality": "NED",
+      "teamId": "red-bull",
+      "dateOfBirth": "1997-09-30",
+      "birthPlace": "Hasselt",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/redbullracing/maxver01/2026redbullracingmaxver01right.webp",
+      "headshotAsset": "driver_max-verstappen_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/max-verstappen",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Max_Verstappen",
+      "points": 26,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "dnfs": 1,
+      "trend": 0,
+      "seasonPoints": [
+        8,
+        8,
+        12,
+        26
+      ],
+      "recent": [
+        "P6",
+        "NC",
+        "P8",
+        "P5"
       ]
     },
     {
       "id": "oliver-bearman",
-      "rank": 7,
+      "rank": 8,
       "number": "",
       "name": "奥利弗·贝尔曼",
       "latinName": "OLIVER BEARMAN",
       "code": "BEA",
       "nationality": "GBR",
       "teamId": "haas",
+      "dateOfBirth": "2005-05-08",
+      "birthPlace": "Chelmsford",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/haas/olibea01/2026haasolibea01right.webp",
+      "headshotAsset": "driver_oliver-bearman_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/oliver-bearman",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oliver_Bearman",
       "points": 17,
       "wins": 0,
       "podiums": 0,
       "poles": 0,
-      "dnfs": 0,
+      "dnfs": 1,
       "trend": 0,
       "seasonPoints": [
         6,
+        17,
         17,
         17
       ],
       "recent": [
         "P7",
         "P5",
-        "NC"
+        "NC",
+        "P11"
       ]
     },
     {
       "id": "pierre-gasly",
-      "rank": 8,
+      "rank": 9,
       "number": "",
-      "name": "皮埃尔·加斯利",
+      "name": "Pierre Gasly",
       "latinName": "PIERRE GASLY",
       "code": "GAS",
       "nationality": "FRA",
       "teamId": "alpine",
-      "points": 15,
+      "dateOfBirth": "1996-02-07",
+      "birthPlace": "Rouen",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/alpine/piegas01/2026alpinepiegas01right.webp",
+      "headshotAsset": "driver_pierre-gasly_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/pierre-gasly",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pierre_Gasly",
+      "points": 16,
       "wins": 0,
       "podiums": 0,
       "poles": 0,
-      "dnfs": 0,
+      "dnfs": 1,
       "trend": 0,
       "seasonPoints": [
         1,
         9,
-        15
+        15,
+        16
       ],
       "recent": [
         "P10",
         "P6",
-        "P7"
-      ]
-    },
-    {
-      "id": "max-verstappen",
-      "rank": 9,
-      "number": "",
-      "name": "马克斯·维斯塔潘",
-      "latinName": "MAX VERSTAPPEN",
-      "code": "VER",
-      "nationality": "NED",
-      "teamId": "red-bull",
-      "points": 12,
-      "wins": 0,
-      "podiums": 0,
-      "poles": 0,
-      "dnfs": 0,
-      "trend": 0,
-      "seasonPoints": [
-        8,
-        8,
-        12
-      ],
-      "recent": [
-        "P6",
-        "NC",
-        "P8"
+        "P7",
+        "DNF"
       ]
     },
     {
@@ -531,163 +740,47 @@
       "code": "LAW",
       "nationality": "NZL",
       "teamId": "racing-bulls",
+      "dateOfBirth": "2002-02-11",
+      "birthPlace": "Hastings",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/racingbulls/lialaw01/2026racingbullslialaw01right.webp",
+      "headshotAsset": "driver_liam-lawson_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/liam-lawson",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Liam_Lawson",
       "points": 10,
       "wins": 0,
       "podiums": 0,
       "poles": 0,
-      "dnfs": 0,
+      "dnfs": 1,
       "trend": 0,
       "seasonPoints": [
         0,
         8,
+        10,
         10
       ],
       "recent": [
         "P13",
         "P7",
-        "P9"
-      ]
-    },
-    {
-      "id": "arvid-lindblad",
-      "rank": 11,
-      "number": "",
-      "name": "阿尔维德·林德布拉德",
-      "latinName": "ARVID LINDBLAD",
-      "code": "LIN",
-      "nationality": "GBR",
-      "teamId": "racing-bulls",
-      "points": 4,
-      "wins": 0,
-      "podiums": 0,
-      "poles": 0,
-      "dnfs": 0,
-      "trend": 0,
-      "seasonPoints": [
-        4,
-        4,
-        4
-      ],
-      "recent": [
-        "P8",
-        "P12",
-        "P14"
-      ]
-    },
-    {
-      "id": "isack-hadjar",
-      "rank": 12,
-      "number": "",
-      "name": "伊萨克·哈贾尔",
-      "latinName": "ISACK HADJAR",
-      "code": "HAD",
-      "nationality": "FRA",
-      "teamId": "red-bull",
-      "points": 4,
-      "wins": 0,
-      "podiums": 0,
-      "poles": 0,
-      "dnfs": 0,
-      "trend": 0,
-      "seasonPoints": [
-        0,
-        4,
-        4
-      ],
-      "recent": [
-        "NC",
-        "P8",
-        "P12"
-      ]
-    },
-    {
-      "id": "gabriel-bortoleto",
-      "rank": 13,
-      "number": "",
-      "name": "加布里埃尔·博托莱托",
-      "latinName": "GABRIEL BORTOLETO",
-      "code": "BOR",
-      "nationality": "BRA",
-      "teamId": "audi",
-      "points": 2,
-      "wins": 0,
-      "podiums": 0,
-      "poles": 0,
-      "dnfs": 0,
-      "trend": 0,
-      "seasonPoints": [
-        2,
-        2,
-        2
-      ],
-      "recent": [
         "P9",
-        "NC",
-        "P13"
-      ]
-    },
-    {
-      "id": "carlos-sainz",
-      "rank": 14,
-      "number": "",
-      "name": "卡洛斯·塞恩斯",
-      "latinName": "CARLOS SAINZ",
-      "code": "SAI",
-      "nationality": "ESP",
-      "teamId": "williams",
-      "points": 2,
-      "wins": 0,
-      "podiums": 0,
-      "poles": 0,
-      "dnfs": 0,
-      "trend": 0,
-      "seasonPoints": [
-        0,
-        2,
-        2
-      ],
-      "recent": [
-        "P15",
-        "P9",
-        "P15"
-      ]
-    },
-    {
-      "id": "esteban-ocon",
-      "rank": 15,
-      "number": "",
-      "name": "埃斯特班·奥康",
-      "latinName": "ESTEBAN OCON",
-      "code": "OCO",
-      "nationality": "FRA",
-      "teamId": "haas",
-      "points": 1,
-      "wins": 0,
-      "podiums": 0,
-      "poles": 0,
-      "dnfs": 0,
-      "trend": 0,
-      "seasonPoints": [
-        0,
-        0,
-        1
-      ],
-      "recent": [
-        "P11",
-        "P14",
-        "P10"
+        "DNF"
       ]
     },
     {
       "id": "franco-colapinto",
-      "rank": 16,
+      "rank": 11,
       "number": "",
       "name": "弗朗科·科拉平托",
       "latinName": "FRANCO COLAPINTO",
       "code": "COL",
       "nationality": "ARG",
       "teamId": "alpine",
-      "points": 1,
+      "dateOfBirth": "2003-05-27",
+      "birthPlace": "Pilar",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/alpine/fracol01/2026alpinefracol01right.webp",
+      "headshotAsset": "driver_franco-colapinto_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/franco-colapinto",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Franco_Colapinto",
+      "points": 7,
       "wins": 0,
       "podiums": 0,
       "poles": 0,
@@ -696,30 +789,243 @@
       "seasonPoints": [
         0,
         1,
-        1
+        1,
+        7
       ],
       "recent": [
         "P14",
         "P10",
-        "P16"
+        "P16",
+        "P7"
       ]
     },
     {
-      "id": "nico-hulkenberg",
-      "rank": 17,
+      "id": "arvid-lindblad",
+      "rank": 12,
       "number": "",
-      "name": "尼科·霍肯伯格",
-      "latinName": "NICO HULKENBERG",
-      "code": "HUL",
-      "nationality": "GER",
-      "teamId": "audi",
-      "points": 0,
+      "name": "阿尔维德·林德布拉德",
+      "latinName": "ARVID LINDBLAD",
+      "code": "LIN",
+      "nationality": "GBR",
+      "teamId": "racing-bulls",
+      "dateOfBirth": "2007-08-08",
+      "birthPlace": "London",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/racingbulls/arvlin01/2026racingbullsarvlin01right.webp",
+      "headshotAsset": "driver_arvid-lindblad_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/arvid-lindblad",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arvid_Lindblad",
+      "points": 4,
       "wins": 0,
       "podiums": 0,
       "poles": 0,
       "dnfs": 0,
       "trend": 0,
       "seasonPoints": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "recent": [
+        "P8",
+        "P12",
+        "P14",
+        "P14"
+      ]
+    },
+    {
+      "id": "isack-hadjar",
+      "rank": 13,
+      "number": "",
+      "name": "伊萨克·哈贾尔",
+      "latinName": "ISACK HADJAR",
+      "code": "HAD",
+      "nationality": "FRA",
+      "teamId": "red-bull",
+      "dateOfBirth": "2004-09-28",
+      "birthPlace": "Paris",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/redbullracing/isahad01/2026redbullracingisahad01right.webp",
+      "headshotAsset": "driver_isack-hadjar_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/isack-hadjar",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Isack_Hadjar",
+      "points": 4,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "dnfs": 2,
+      "trend": 0,
+      "seasonPoints": [
+        0,
+        4,
+        4,
+        4
+      ],
+      "recent": [
+        "NC",
+        "P8",
+        "P12",
+        "DNF"
+      ]
+    },
+    {
+      "id": "carlos-sainz",
+      "rank": 14,
+      "number": "",
+      "name": "Carlos Sainz",
+      "latinName": "CARLOS SAINZ",
+      "code": "SAI",
+      "nationality": "ESP",
+      "teamId": "williams",
+      "dateOfBirth": "1994-09-01",
+      "birthPlace": "Madrid",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/williams/carsai01/2026williamscarsai01right.webp",
+      "headshotAsset": "driver_carlos-sainz_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/carlos-sainz",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Carlos_Sainz_Jr.",
+      "points": 4,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "dnfs": 0,
+      "trend": 0,
+      "seasonPoints": [
+        0,
+        2,
+        2,
+        4
+      ],
+      "recent": [
+        "P15",
+        "P9",
+        "P15",
+        "P9"
+      ]
+    },
+    {
+      "id": "gabriel-bortoleto",
+      "rank": 15,
+      "number": "",
+      "name": "加布里埃尔·博托莱托",
+      "latinName": "GABRIEL BORTOLETO",
+      "code": "BOR",
+      "nationality": "BRA",
+      "teamId": "audi",
+      "dateOfBirth": "2004-10-14",
+      "birthPlace": "奥萨斯库",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/audi/gabbor01/2026audigabbor01right.webp",
+      "headshotAsset": "driver_gabriel-bortoleto_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/gabriel-bortoleto",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gabriel_Bortoleto",
+      "points": 2,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "dnfs": 1,
+      "trend": 0,
+      "seasonPoints": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "recent": [
+        "P9",
+        "NC",
+        "P13",
+        "P12"
+      ]
+    },
+    {
+      "id": "esteban-ocon",
+      "rank": 16,
+      "number": "",
+      "name": "Esteban Ocon",
+      "latinName": "ESTEBAN OCON",
+      "code": "OCO",
+      "nationality": "FRA",
+      "teamId": "haas",
+      "dateOfBirth": "1996-09-17",
+      "birthPlace": "Évreux",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/haas/estoco01/2026haasestoco01right.webp",
+      "headshotAsset": "driver_esteban-ocon_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/esteban-ocon",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Esteban_Ocon",
+      "points": 1,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "dnfs": 0,
+      "trend": 0,
+      "seasonPoints": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "recent": [
+        "P11",
+        "P14",
+        "P10",
+        "P13"
+      ]
+    },
+    {
+      "id": "alexander-albon",
+      "rank": 17,
+      "number": "",
+      "name": "Alexander Albon",
+      "latinName": "ALEXANDER ALBON",
+      "code": "ALB",
+      "nationality": "THA",
+      "teamId": "williams",
+      "dateOfBirth": "1996-03-23",
+      "birthPlace": "Portland Hospital",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/williams/alealb01/2026williamsalealb01right.webp",
+      "headshotAsset": "driver_alexander-albon_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/alexander-albon",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alex_Albon",
+      "points": 1,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "dnfs": 1,
+      "trend": 0,
+      "seasonPoints": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "recent": [
+        "P12",
+        "NC",
+        "P20",
+        "P10"
+      ]
+    },
+    {
+      "id": "nico-hulkenberg",
+      "rank": 18,
+      "number": "",
+      "name": "Nico Hulkenberg",
+      "latinName": "NICO HULKENBERG",
+      "code": "HUL",
+      "nationality": "GER",
+      "teamId": "audi",
+      "dateOfBirth": "1987-08-19",
+      "birthPlace": "Emmerich am Rhein",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/audi/nichul01/2026audinichul01right.webp",
+      "headshotAsset": "driver_nico-hulkenberg_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/nico-hulkenberg",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nico_H%C3%BClkenberg",
+      "points": 0,
+      "wins": 0,
+      "podiums": 0,
+      "poles": 0,
+      "dnfs": 2,
+      "trend": 0,
+      "seasonPoints": [
+        0,
         0,
         0,
         0
@@ -727,51 +1033,33 @@
       "recent": [
         "NC",
         "P11",
-        "P11"
-      ]
-    },
-    {
-      "id": "alexander-albon",
-      "rank": 18,
-      "number": "",
-      "name": "亚历山大·阿尔本",
-      "latinName": "ALEXANDER ALBON",
-      "code": "ALB",
-      "nationality": "THA",
-      "teamId": "williams",
-      "points": 0,
-      "wins": 0,
-      "podiums": 0,
-      "poles": 0,
-      "dnfs": 0,
-      "trend": 0,
-      "seasonPoints": [
-        0,
-        0,
-        0
-      ],
-      "recent": [
-        "P12",
-        "NC",
-        "P20"
+        "P11",
+        "DNF"
       ]
     },
     {
       "id": "valtteri-bottas",
       "rank": 19,
       "number": "",
-      "name": "瓦尔特里·博塔斯",
+      "name": "Valtteri Bottas",
       "latinName": "VALTTERI BOTTAS",
       "code": "BOT",
       "nationality": "FIN",
       "teamId": "cadillac",
+      "dateOfBirth": "1989-08-28",
+      "birthPlace": "Nastola",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/cadillac/valbot01/2026cadillacvalbot01right.webp",
+      "headshotAsset": "driver_valtteri-bottas_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/valtteri-bottas",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Valtteri_Bottas",
       "points": 0,
       "wins": 0,
       "podiums": 0,
       "poles": 0,
-      "dnfs": 0,
+      "dnfs": 1,
       "trend": 0,
       "seasonPoints": [
+        0,
         0,
         0,
         0
@@ -779,18 +1067,25 @@
       "recent": [
         "NC",
         "P13",
-        "P19"
+        "P19",
+        "P18"
       ]
     },
     {
       "id": "sergio-perez",
       "rank": 20,
       "number": "",
-      "name": "塞尔吉奥·佩雷兹",
+      "name": "Sergio Perez",
       "latinName": "SERGIO PEREZ",
       "code": "PER",
       "nationality": "MEX",
       "teamId": "cadillac",
+      "dateOfBirth": "1990-01-26",
+      "birthPlace": "Guadalajara",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/cadillac/serper01/2026cadillacserper01right.webp",
+      "headshotAsset": "driver_sergio-perez_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/sergio-perez",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sergio_P%C3%A9rez",
       "points": 0,
       "wins": 0,
       "podiums": 0,
@@ -798,6 +1093,7 @@
       "dnfs": 0,
       "trend": 0,
       "seasonPoints": [
+        0,
         0,
         0,
         0
@@ -805,25 +1101,33 @@
       "recent": [
         "P16",
         "P15",
-        "P17"
+        "P17",
+        "P16"
       ]
     },
     {
       "id": "fernando-alonso",
       "rank": 21,
       "number": "",
-      "name": "费尔南多·阿隆索",
+      "name": "Fernando Alonso",
       "latinName": "FERNANDO ALONSO",
       "code": "ALO",
       "nationality": "ESP",
       "teamId": "aston-martin",
+      "dateOfBirth": "1981-07-29",
+      "birthPlace": "Oviedo",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/astonmartin/feralo01/2026astonmartinferalo01right.webp",
+      "headshotAsset": "driver_fernando-alonso_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/fernando-alonso",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fernando_Alonso",
       "points": 0,
       "wins": 0,
       "podiums": 0,
       "poles": 0,
-      "dnfs": 0,
+      "dnfs": 2,
       "trend": 0,
       "seasonPoints": [
+        0,
         0,
         0,
         0
@@ -831,25 +1135,33 @@
       "recent": [
         "NC",
         "NC",
-        "P18"
+        "P18",
+        "P15"
       ]
     },
     {
       "id": "lance-stroll",
       "rank": 22,
       "number": "",
-      "name": "兰斯·斯特罗尔",
+      "name": "Lance Stroll",
       "latinName": "LANCE STROLL",
       "code": "STR",
       "nationality": "CAN",
       "teamId": "aston-martin",
+      "dateOfBirth": "1998-10-29",
+      "birthPlace": "Montreal",
+      "headshotUrl": "https://media.formula1.com/image/upload/c_fill%2Cw_512%2Ch_512%2Cg_face/q_auto/v1740000001/common/f1/2026/astonmartin/lanstr01/2026astonmartinlanstr01right.webp",
+      "headshotAsset": "driver_lance-stroll_portrait",
+      "profileUrl": "https://www.formula1.com/en/drivers/lance-stroll",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lance_Stroll",
       "points": 0,
       "wins": 0,
       "podiums": 0,
       "poles": 0,
-      "dnfs": 0,
+      "dnfs": 3,
       "trend": 0,
       "seasonPoints": [
+        0,
         0,
         0,
         0
@@ -857,7 +1169,8 @@
       "recent": [
         "NC",
         "NC",
-        "NC"
+        "NC",
+        "P17"
       ]
     }
   ],
@@ -869,9 +1182,18 @@
       "countryFlag": "AU",
       "name": "澳大利亚大奖赛",
       "englishName": "Australia Grand Prix",
-      "circuit": "阿尔伯特公园赛道",
-      "city": "Melbourne",
+      "circuitId": "albert-park-grand-prix-circuit",
+      "circuitEnglishName": "Albert Park Grand Prix Circuit",
+      "circuit": "Albert Park Grand Prix Circuit",
+      "city": "Australia",
       "country": "澳大利亚",
+      "circuitLatitude": -37.849722222222,
+      "circuitLongitude": 144.96833333333,
+      "circuitCorners": 14,
+      "circuitFirstGrandPrixYear": null,
+      "circuitRaceDistanceKm": null,
+      "circuitLapRecord": "1:19.813 · Charles Leclerc (2024)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Albert_Park_Circuit",
       "dateRange": "03.06 - 03.08",
       "localStart": "03/08 正赛 04:00",
       "timezone": "F1 官方 My Time",
@@ -888,24 +1210,14 @@
       },
       "stats": [
         {
-          "label": "赛道长度",
-          "value": "5.278",
-          "unit": "km"
-        },
-        {
-          "label": "首次办赛",
-          "value": "1996",
-          "unit": ""
+          "label": "弯角数量",
+          "value": "14",
+          "unit": "个"
         },
         {
           "label": "比赛圈数",
           "value": "58",
           "unit": "圈"
-        },
-        {
-          "label": "比赛距离",
-          "value": "306.124",
-          "unit": "km"
         },
         {
           "label": "最快圈速",
@@ -960,7 +1272,11 @@
           "status": "done"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_albert-park-grand-prix-circuit_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "china",
@@ -969,9 +1285,18 @@
       "countryFlag": "CN",
       "name": "中国大奖赛",
       "englishName": "China Grand Prix",
-      "circuit": "上海国际赛车场",
+      "circuitId": "shanghai-international-circuit",
+      "circuitEnglishName": "Shanghai International Circuit",
+      "circuit": "Shanghai International Circuit",
       "city": "Shanghai",
       "country": "中国",
+      "circuitLatitude": 31.338888888889,
+      "circuitLongitude": 121.21972222222,
+      "circuitCorners": 16,
+      "circuitFirstGrandPrixYear": null,
+      "circuitRaceDistanceKm": null,
+      "circuitLapRecord": "1:32.238 · Michael Schumacher (2004)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Shanghai_International_Circuit",
       "dateRange": "03.13 - 03.15",
       "localStart": "03/15 正赛 07:00",
       "timezone": "F1 官方 My Time",
@@ -988,24 +1313,14 @@
       },
       "stats": [
         {
-          "label": "赛道长度",
-          "value": "5.451",
-          "unit": "km"
-        },
-        {
-          "label": "首次办赛",
-          "value": "2004",
-          "unit": ""
+          "label": "弯角数量",
+          "value": "16",
+          "unit": "个"
         },
         {
           "label": "比赛圈数",
           "value": "56",
           "unit": "圈"
-        },
-        {
-          "label": "比赛距离",
-          "value": "305.066",
-          "unit": "km"
         },
         {
           "label": "最快圈速",
@@ -1060,7 +1375,11 @@
           "status": "done"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_shanghai-international-circuit_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "japan",
@@ -1069,9 +1388,18 @@
       "countryFlag": "JP",
       "name": "日本大奖赛",
       "englishName": "Japan Grand Prix",
-      "circuit": "铃鹿赛道",
-      "city": "Suzuka",
+      "circuitId": "suzuka-circuit",
+      "circuitEnglishName": "Suzuka Circuit",
+      "circuit": "Suzuka Circuit",
+      "city": "Japan",
       "country": "日本",
+      "circuitLatitude": 34.84166666666667,
+      "circuitLongitude": 136.5388888888889,
+      "circuitCorners": 18,
+      "circuitFirstGrandPrixYear": null,
+      "circuitRaceDistanceKm": null,
+      "circuitLapRecord": "1:30.965 · Kimi Antonelli (2025)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Suzuka_Circuit",
       "dateRange": "03.27 - 03.29",
       "localStart": "03/29 正赛 05:00",
       "timezone": "F1 官方 My Time",
@@ -1088,24 +1416,14 @@
       },
       "stats": [
         {
-          "label": "赛道长度",
-          "value": "5.807",
-          "unit": "km"
-        },
-        {
-          "label": "首次办赛",
-          "value": "1987",
-          "unit": ""
+          "label": "弯角数量",
+          "value": "18",
+          "unit": "个"
         },
         {
           "label": "比赛圈数",
           "value": "53",
           "unit": "圈"
-        },
-        {
-          "label": "比赛距离",
-          "value": "307.471",
-          "unit": "km"
         },
         {
           "label": "最快圈速",
@@ -1160,37 +1478,55 @@
           "status": "done"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_suzuka-circuit_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "miami",
       "round": 4,
-      "status": "next",
+      "status": "done",
       "countryFlag": "US",
       "name": "迈阿密大奖赛",
       "englishName": "Miami Grand Prix",
+      "circuitId": "miami-international-autodrome",
+      "circuitEnglishName": "Miami International Autodrome",
       "circuit": "迈阿密国际赛道",
       "city": "Miami Gardens",
       "country": "美国",
+      "circuitLatitude": 25.958055555555557,
+      "circuitLongitude": -80.2388888888889,
+      "circuitCorners": 19,
+      "circuitFirstGrandPrixYear": 2022,
+      "circuitRaceDistanceKm": 308.326,
+      "circuitLapRecord": "1:29.708 · Max Verstappen (2023)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Miami_International_Autodrome",
       "dateRange": "05.01 - 05.03",
-      "localStart": "05/03 正赛 20:00",
+      "localStart": "05/03 正赛 17:00",
       "timezone": "F1 官方 My Time",
       "timeZoneIdentifier": "UTC",
       "weekendStartAt": "2026-05-01T16:00:00Z",
       "weekendEndAt": "2026-05-03",
-      "raceStartAt": "2026-05-03T20:00:00Z",
+      "raceStartAt": "2026-05-03T17:00:00Z",
       "weather": "天气数据待接入",
       "countdown": {
         "days": "00",
         "hours": "00",
         "minutes": "00",
-        "targetAt": "2026-05-03T20:00:00Z"
+        "targetAt": "2026-05-03T17:00:00Z"
       },
       "stats": [
         {
           "label": "赛道长度",
           "value": "5.412",
           "unit": "km"
+        },
+        {
+          "label": "弯角数量",
+          "value": "19",
+          "unit": "个"
         },
         {
           "label": "首次办赛",
@@ -1221,7 +1557,7 @@
           "time": "16:00 - 17:30",
           "startAt": "2026-05-01T16:00:00Z",
           "endAt": "2026-05-01T17:30:00Z",
-          "status": "soon"
+          "status": "done"
         },
         {
           "type": "SQ",
@@ -1230,7 +1566,7 @@
           "time": "20:30 - 21:14",
           "startAt": "2026-05-01T20:30:00Z",
           "endAt": "2026-05-01T21:14:00Z",
-          "status": "soon"
+          "status": "done"
         },
         {
           "type": "SPR",
@@ -1239,7 +1575,7 @@
           "time": "16:00 - 17:00",
           "startAt": "2026-05-02T16:00:00Z",
           "endAt": "2026-05-02T17:00:00Z",
-          "status": "soon"
+          "status": "done"
         },
         {
           "type": "Q",
@@ -1248,30 +1584,43 @@
           "time": "20:00 - 21:00",
           "startAt": "2026-05-02T20:00:00Z",
           "endAt": "2026-05-02T21:00:00Z",
-          "status": "soon"
+          "status": "done"
         },
         {
           "type": "RACE",
           "name": "正赛",
           "date": "05月03日",
-          "time": "20:00 - 22:00",
-          "startAt": "2026-05-03T20:00:00Z",
-          "endAt": "2026-05-03T22:00:00Z",
-          "status": "soon"
+          "time": "17:00 - 19:00",
+          "startAt": "2026-05-03T17:00:00Z",
+          "endAt": "2026-05-03T19:00:00Z",
+          "status": "done"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_miami-international-autodrome_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "canada",
       "round": 5,
-      "status": "upcoming",
+      "status": "next",
       "countryFlag": "CA",
       "name": "加拿大大奖赛",
       "englishName": "Canada Grand Prix",
-      "circuit": "吉尔·维伦纽夫赛道",
-      "city": "Montréal",
+      "circuitId": "circuit-gilles-villeneuve",
+      "circuitEnglishName": "Circuit Gilles-Villeneuve",
+      "circuit": "Circuit Gilles-Villeneuve",
+      "city": "Canada",
       "country": "加拿大",
+      "circuitLatitude": 45.50055555555556,
+      "circuitLongitude": -73.5225,
+      "circuitCorners": 14,
+      "circuitFirstGrandPrixYear": null,
+      "circuitRaceDistanceKm": null,
+      "circuitLapRecord": "1:13.078 · Valtteri Bottas (2019)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Circuit_Gilles_Villeneuve",
       "dateRange": "05.22 - 05.24",
       "localStart": "05/24 正赛 20:00",
       "timezone": "F1 官方 My Time",
@@ -1288,24 +1637,14 @@
       },
       "stats": [
         {
-          "label": "赛道长度",
-          "value": "4.361",
-          "unit": "km"
-        },
-        {
-          "label": "首次办赛",
-          "value": "1978",
-          "unit": ""
+          "label": "弯角数量",
+          "value": "14",
+          "unit": "个"
         },
         {
           "label": "比赛圈数",
-          "value": "70",
+          "value": "69",
           "unit": "圈"
-        },
-        {
-          "label": "比赛距离",
-          "value": "305.270",
-          "unit": "km"
         },
         {
           "label": "最快圈速",
@@ -1360,7 +1699,11 @@
           "status": "soon"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_circuit-gilles-villeneuve_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "monaco",
@@ -1369,9 +1712,18 @@
       "countryFlag": "MC",
       "name": "摩纳哥大奖赛",
       "englishName": "Monaco Grand Prix",
-      "circuit": "摩纳哥赛道",
+      "circuitId": "circuit-de-monaco",
+      "circuitEnglishName": "Circuit de Monaco",
+      "circuit": "Circuit de Monaco",
       "city": "Monaco",
       "country": "摩纳哥",
+      "circuitLatitude": 43.734722222222,
+      "circuitLongitude": 7.4205555555556,
+      "circuitCorners": 19,
+      "circuitFirstGrandPrixYear": null,
+      "circuitRaceDistanceKm": null,
+      "circuitLapRecord": "1:12.909 · Lewis Hamilton (2021)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Circuit_de_Monaco",
       "dateRange": "06.05 - 06.07",
       "localStart": "06/07 正赛 13:00",
       "timezone": "F1 官方 My Time",
@@ -1388,24 +1740,14 @@
       },
       "stats": [
         {
-          "label": "赛道长度",
-          "value": "3.337",
-          "unit": "km"
-        },
-        {
-          "label": "首次办赛",
-          "value": "1950",
-          "unit": ""
+          "label": "弯角数量",
+          "value": "19",
+          "unit": "个"
         },
         {
           "label": "比赛圈数",
-          "value": "78",
+          "value": "100",
           "unit": "圈"
-        },
-        {
-          "label": "比赛距离",
-          "value": "260.286",
-          "unit": "km"
         },
         {
           "label": "最快圈速",
@@ -1460,7 +1802,11 @@
           "status": "soon"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_circuit-de-monaco_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "barcelona-catalunya",
@@ -1469,9 +1815,18 @@
       "countryFlag": "ES",
       "name": "巴塞罗那-加泰罗尼亚大奖赛",
       "englishName": "Barcelona-Catalunya Grand Prix",
-      "circuit": "巴塞罗那-加泰罗尼亚赛道",
-      "city": "Barcelona",
+      "circuitId": "circuit-de-barcelona-catalunya",
+      "circuitEnglishName": "Circuit de Barcelona-Catalunya",
+      "circuit": "Circuit de Barcelona-Catalunya",
+      "city": "Spain",
       "country": "西班牙",
+      "circuitLatitude": 41.57,
+      "circuitLongitude": 2.2611111111111,
+      "circuitCorners": 14,
+      "circuitFirstGrandPrixYear": null,
+      "circuitRaceDistanceKm": null,
+      "circuitLapRecord": "1:15.641 · Giancarlo Fisichella (2005)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Circuit_de_Barcelona-Catalunya",
       "dateRange": "06.12 - 06.14",
       "localStart": "06/14 正赛 13:00",
       "timezone": "F1 官方 My Time",
@@ -1488,29 +1843,19 @@
       },
       "stats": [
         {
-          "label": "赛道长度",
-          "value": "4.657",
-          "unit": "km"
-        },
-        {
-          "label": "首次办赛",
-          "value": "1991",
-          "unit": ""
+          "label": "弯角数量",
+          "value": "14",
+          "unit": "个"
         },
         {
           "label": "比赛圈数",
-          "value": "66",
+          "value": "65",
           "unit": "圈"
         },
         {
-          "label": "比赛距离",
-          "value": "307.236",
-          "unit": "km"
-        },
-        {
           "label": "最快圈速",
-          "value": "1:15.743",
-          "unit": "Oscar Piastri (2025)"
+          "value": "1:15.641",
+          "unit": "Giancarlo Fisichella (2005)"
         }
       ],
       "sessions": [
@@ -1560,7 +1905,11 @@
           "status": "soon"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_circuit-de-barcelona-catalunya_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "austria",
@@ -1569,9 +1918,18 @@
       "countryFlag": "AT",
       "name": "奥地利大奖赛",
       "englishName": "Austria Grand Prix",
-      "circuit": "红牛环",
-      "city": "Spielberg",
+      "circuitId": "red-bull-ring",
+      "circuitEnglishName": "Red Bull Ring",
+      "circuit": "Red Bull Ring",
+      "city": "Austria",
       "country": "奥地利",
+      "circuitLatitude": 47.219722222222,
+      "circuitLongitude": 14.764722222222,
+      "circuitCorners": 10,
+      "circuitFirstGrandPrixYear": null,
+      "circuitRaceDistanceKm": null,
+      "circuitLapRecord": "1:05.619 · Carlos Sainz (2020)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Red_Bull_Ring",
       "dateRange": "06.26 - 06.28",
       "localStart": "06/28 正赛 13:00",
       "timezone": "F1 官方 My Time",
@@ -1588,14 +1946,9 @@
       },
       "stats": [
         {
-          "label": "赛道长度",
-          "value": "4.326",
-          "unit": "km"
-        },
-        {
-          "label": "首次办赛",
-          "value": "1970",
-          "unit": ""
+          "label": "弯角数量",
+          "value": "10",
+          "unit": "个"
         },
         {
           "label": "比赛圈数",
@@ -1603,14 +1956,9 @@
           "unit": "圈"
         },
         {
-          "label": "比赛距离",
-          "value": "307.018",
-          "unit": "km"
-        },
-        {
           "label": "最快圈速",
-          "value": "1:07.924",
-          "unit": "Oscar Piastri (2025)"
+          "value": "1:05.619",
+          "unit": "Carlos Sainz (2020)"
         }
       ],
       "sessions": [
@@ -1660,7 +2008,11 @@
           "status": "soon"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_red-bull-ring_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "great-britain",
@@ -1669,9 +2021,18 @@
       "countryFlag": "GB",
       "name": "英国大奖赛",
       "englishName": "Great Britain Grand Prix",
-      "circuit": "银石赛道",
-      "city": "Silverstone",
+      "circuitId": "silverstone-circuit",
+      "circuitEnglishName": "Silverstone Circuit",
+      "circuit": "Silverstone Circuit",
+      "city": "Great Britain",
       "country": "英国",
+      "circuitLatitude": 52.075,
+      "circuitLongitude": -1.0166666666666666,
+      "circuitCorners": 18,
+      "circuitFirstGrandPrixYear": null,
+      "circuitRaceDistanceKm": null,
+      "circuitLapRecord": "1:18.739 · Michael Schumacher (2004)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Silverstone_Circuit",
       "dateRange": "07.03 - 07.05",
       "localStart": "07/05 正赛 14:00",
       "timezone": "F1 官方 My Time",
@@ -1688,29 +2049,19 @@
       },
       "stats": [
         {
-          "label": "赛道长度",
-          "value": "5.891",
-          "unit": "km"
-        },
-        {
-          "label": "首次办赛",
-          "value": "1950",
-          "unit": ""
+          "label": "弯角数量",
+          "value": "18",
+          "unit": "个"
         },
         {
           "label": "比赛圈数",
-          "value": "52",
+          "value": "90",
           "unit": "圈"
         },
         {
-          "label": "比赛距离",
-          "value": "306.198",
-          "unit": "km"
-        },
-        {
           "label": "最快圈速",
-          "value": "1:27.097",
-          "unit": "Max Verstappen (2020)"
+          "value": "1:18.739",
+          "unit": "Michael Schumacher (2004)"
         }
       ],
       "sessions": [
@@ -1760,7 +2111,11 @@
           "status": "soon"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_silverstone-circuit_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "belgium",
@@ -1769,9 +2124,18 @@
       "countryFlag": "BE",
       "name": "比利时大奖赛",
       "englishName": "Belgium Grand Prix",
-      "circuit": "斯帕-弗朗科尔尚赛道",
-      "city": "Spa-Francorchamps",
+      "circuitId": "circuit-de-spa-francorchamps",
+      "circuitEnglishName": "Circuit de Spa-Francorchamps",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "city": "Belgium",
       "country": "比利时",
+      "circuitLatitude": 50.437222222222,
+      "circuitLongitude": 5.9713888888889,
+      "circuitCorners": 19,
+      "circuitFirstGrandPrixYear": null,
+      "circuitRaceDistanceKm": null,
+      "circuitLapRecord": "1:44.701 · Sergio Perez (2024)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Circuit_de_Spa-Francorchamps",
       "dateRange": "07.17 - 07.19",
       "localStart": "07/19 正赛 13:00",
       "timezone": "F1 官方 My Time",
@@ -1788,24 +2152,14 @@
       },
       "stats": [
         {
-          "label": "赛道长度",
-          "value": "7.004",
-          "unit": "km"
-        },
-        {
-          "label": "首次办赛",
-          "value": "1950",
-          "unit": ""
+          "label": "弯角数量",
+          "value": "19",
+          "unit": "个"
         },
         {
           "label": "比赛圈数",
-          "value": "44",
+          "value": "36",
           "unit": "圈"
-        },
-        {
-          "label": "比赛距离",
-          "value": "308.052",
-          "unit": "km"
         },
         {
           "label": "最快圈速",
@@ -1860,7 +2214,11 @@
           "status": "soon"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_circuit-de-spa-francorchamps_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "hungary",
@@ -1869,9 +2227,18 @@
       "countryFlag": "HU",
       "name": "匈牙利大奖赛",
       "englishName": "Hungary Grand Prix",
-      "circuit": "亨格罗宁赛道",
-      "city": "Budapest",
+      "circuitId": "hungaroring",
+      "circuitEnglishName": "Hungaroring",
+      "circuit": "Hungaroring",
+      "city": "Hungary",
       "country": "匈牙利",
+      "circuitLatitude": 47.582222222222,
+      "circuitLongitude": 19.251111111111,
+      "circuitCorners": 14,
+      "circuitFirstGrandPrixYear": null,
+      "circuitRaceDistanceKm": null,
+      "circuitLapRecord": "1:16.207 · Michael Schumacher (2002)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Hungaroring",
       "dateRange": "07.24 - 07.26",
       "localStart": "07/26 正赛 13:00",
       "timezone": "F1 官方 My Time",
@@ -1888,29 +2255,19 @@
       },
       "stats": [
         {
-          "label": "赛道长度",
-          "value": "4.381",
-          "unit": "km"
-        },
-        {
-          "label": "首次办赛",
-          "value": "1986",
-          "unit": ""
+          "label": "弯角数量",
+          "value": "14",
+          "unit": "个"
         },
         {
           "label": "比赛圈数",
-          "value": "70",
+          "value": "77",
           "unit": "圈"
         },
         {
-          "label": "比赛距离",
-          "value": "306.630",
-          "unit": "km"
-        },
-        {
           "label": "最快圈速",
-          "value": "1:16.627",
-          "unit": "Lewis Hamilton (2020)"
+          "value": "1:16.207",
+          "unit": "Michael Schumacher (2002)"
         }
       ],
       "sessions": [
@@ -1960,7 +2317,11 @@
           "status": "soon"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_hungaroring_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "netherlands",
@@ -1969,9 +2330,18 @@
       "countryFlag": "NL",
       "name": "荷兰大奖赛",
       "englishName": "Netherlands Grand Prix",
-      "circuit": "赞德沃特赛道",
-      "city": "Zandvoort",
+      "circuitId": "circuit-zandvoort",
+      "circuitEnglishName": "Circuit Zandvoort",
+      "circuit": "Circuit Zandvoort",
+      "city": "Netherlands",
       "country": "荷兰",
+      "circuitLatitude": 52.388292,
+      "circuitLongitude": 4.543011,
+      "circuitCorners": 14,
+      "circuitFirstGrandPrixYear": null,
+      "circuitRaceDistanceKm": null,
+      "circuitLapRecord": "1:11.097 · Lewis Hamilton (2021)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Circuit_Zandvoort",
       "dateRange": "08.21 - 08.23",
       "localStart": "08/23 正赛 13:00",
       "timezone": "F1 官方 My Time",
@@ -1988,24 +2358,14 @@
       },
       "stats": [
         {
-          "label": "赛道长度",
-          "value": "4.259",
-          "unit": "km"
-        },
-        {
-          "label": "首次办赛",
-          "value": "1952",
-          "unit": ""
+          "label": "弯角数量",
+          "value": "14",
+          "unit": "个"
         },
         {
           "label": "比赛圈数",
-          "value": "72",
+          "value": "100",
           "unit": "圈"
-        },
-        {
-          "label": "比赛距离",
-          "value": "306.587",
-          "unit": "km"
         },
         {
           "label": "最快圈速",
@@ -2060,7 +2420,11 @@
           "status": "soon"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_circuit-zandvoort_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "italy",
@@ -2069,9 +2433,18 @@
       "countryFlag": "IT",
       "name": "意大利大奖赛",
       "englishName": "Italy Grand Prix",
-      "circuit": "蒙扎国家赛车场",
-      "city": "Monza",
+      "circuitId": "autodromo-nazionale-monza",
+      "circuitEnglishName": "Autodromo Nazionale Monza",
+      "circuit": "Autodromo Nazionale Monza",
+      "city": "Italy",
       "country": "意大利",
+      "circuitLatitude": 45.620555555556,
+      "circuitLongitude": 9.2894444444444,
+      "circuitCorners": 11,
+      "circuitFirstGrandPrixYear": null,
+      "circuitRaceDistanceKm": null,
+      "circuitLapRecord": "1:20.901 · Lando Norris (2025)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Monza_Circuit",
       "dateRange": "09.04 - 09.06",
       "localStart": "09/06 正赛 13:00",
       "timezone": "F1 官方 My Time",
@@ -2088,24 +2461,14 @@
       },
       "stats": [
         {
-          "label": "赛道长度",
-          "value": "5.793",
-          "unit": "km"
-        },
-        {
-          "label": "首次办赛",
-          "value": "1950",
-          "unit": ""
+          "label": "弯角数量",
+          "value": "11",
+          "unit": "个"
         },
         {
           "label": "比赛圈数",
-          "value": "53",
+          "value": "50",
           "unit": "圈"
-        },
-        {
-          "label": "比赛距离",
-          "value": "306.720",
-          "unit": "km"
         },
         {
           "label": "最快圈速",
@@ -2160,7 +2523,11 @@
           "status": "soon"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_autodromo-nazionale-monza_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "spain",
@@ -2169,9 +2536,18 @@
       "countryFlag": "ES",
       "name": "西班牙大奖赛",
       "englishName": "Spain Grand Prix",
+      "circuitId": "madring",
+      "circuitEnglishName": "Madring",
       "circuit": "Madring 马德里赛道",
       "city": "Madrid",
       "country": "西班牙",
+      "circuitLatitude": 40.463611,
+      "circuitLongitude": -3.617778,
+      "circuitCorners": 22,
+      "circuitFirstGrandPrixYear": 2026,
+      "circuitRaceDistanceKm": 308.524,
+      "circuitLapRecord": null,
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Madring",
       "dateRange": "09.11 - 09.13",
       "localStart": "09/13 正赛 13:00",
       "timezone": "F1 官方 My Time",
@@ -2191,6 +2567,11 @@
           "label": "赛道长度",
           "value": "5.416",
           "unit": "km"
+        },
+        {
+          "label": "弯角数量",
+          "value": "22",
+          "unit": "个"
         },
         {
           "label": "首次办赛",
@@ -2255,7 +2636,11 @@
           "status": "soon"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_madring_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "azerbaijan",
@@ -2264,9 +2649,18 @@
       "countryFlag": "AZ",
       "name": "阿塞拜疆大奖赛",
       "englishName": "Azerbaijan Grand Prix",
-      "circuit": "巴库城市赛道",
+      "circuitId": "baku-city-circuit",
+      "circuitEnglishName": "Baku City Circuit",
+      "circuit": "Baku City Circuit",
       "city": "Baku",
       "country": "阿塞拜疆",
+      "circuitLatitude": 40.3725,
+      "circuitLongitude": 49.8533,
+      "circuitCorners": 20,
+      "circuitFirstGrandPrixYear": null,
+      "circuitRaceDistanceKm": null,
+      "circuitLapRecord": "1:43.009 · Charles Leclerc (2019)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Baku_City_Circuit",
       "dateRange": "09.24 - 09.26",
       "localStart": "09/26 正赛 11:00",
       "timezone": "F1 官方 My Time",
@@ -2283,24 +2677,14 @@
       },
       "stats": [
         {
-          "label": "赛道长度",
-          "value": "6.003",
-          "unit": "km"
-        },
-        {
-          "label": "首次办赛",
-          "value": "2016",
-          "unit": ""
+          "label": "弯角数量",
+          "value": "20",
+          "unit": "个"
         },
         {
           "label": "比赛圈数",
           "value": "51",
           "unit": "圈"
-        },
-        {
-          "label": "比赛距离",
-          "value": "306.049",
-          "unit": "km"
         },
         {
           "label": "最快圈速",
@@ -2355,7 +2739,11 @@
           "status": "soon"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_baku-city-circuit_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "singapore",
@@ -2364,9 +2752,18 @@
       "countryFlag": "SG",
       "name": "新加坡大奖赛",
       "englishName": "Singapore Grand Prix",
-      "circuit": "滨海湾街道赛道",
-      "city": "Marina Bay",
+      "circuitId": "marina-bay-street-circuit",
+      "circuitEnglishName": "Marina Bay Street Circuit",
+      "circuit": "Marina Bay Street Circuit",
+      "city": "Singapore",
       "country": "新加坡",
+      "circuitLatitude": 1.291403,
+      "circuitLongitude": 103.864147,
+      "circuitCorners": 19,
+      "circuitFirstGrandPrixYear": null,
+      "circuitRaceDistanceKm": null,
+      "circuitLapRecord": "1:33.808 · Lewis Hamilton (2025)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Marina_Bay_Street_Circuit",
       "dateRange": "10.09 - 10.11",
       "localStart": "10/11 正赛 12:00",
       "timezone": "F1 官方 My Time",
@@ -2383,24 +2780,14 @@
       },
       "stats": [
         {
-          "label": "赛道长度",
-          "value": "4.927",
-          "unit": "km"
-        },
-        {
-          "label": "首次办赛",
-          "value": "2008",
-          "unit": ""
+          "label": "弯角数量",
+          "value": "19",
+          "unit": "个"
         },
         {
           "label": "比赛圈数",
-          "value": "62",
+          "value": "61",
           "unit": "圈"
-        },
-        {
-          "label": "比赛距离",
-          "value": "305.337",
-          "unit": "km"
         },
         {
           "label": "最快圈速",
@@ -2455,7 +2842,11 @@
           "status": "soon"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_marina-bay-street-circuit_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "united-states",
@@ -2464,9 +2855,18 @@
       "countryFlag": "US",
       "name": "美国大奖赛",
       "englishName": "United States Grand Prix",
-      "circuit": "美洲赛道",
+      "circuitId": "circuit-of-the-americas",
+      "circuitEnglishName": "Circuit of The Americas",
+      "circuit": "Circuit of The Americas",
       "city": "Austin",
       "country": "美国",
+      "circuitLatitude": 30.1328,
+      "circuitLongitude": -97.6411,
+      "circuitCorners": 20,
+      "circuitFirstGrandPrixYear": null,
+      "circuitRaceDistanceKm": null,
+      "circuitLapRecord": "1:36.169 · Charles Leclerc (2019)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Circuit_of_the_Americas",
       "dateRange": "10.23 - 10.25",
       "localStart": "10/25 正赛 20:00",
       "timezone": "F1 官方 My Time",
@@ -2483,24 +2883,14 @@
       },
       "stats": [
         {
-          "label": "赛道长度",
-          "value": "5.513",
-          "unit": "km"
-        },
-        {
-          "label": "首次办赛",
-          "value": "2012",
-          "unit": ""
+          "label": "弯角数量",
+          "value": "20",
+          "unit": "个"
         },
         {
           "label": "比赛圈数",
           "value": "56",
           "unit": "圈"
-        },
-        {
-          "label": "比赛距离",
-          "value": "308.405",
-          "unit": "km"
         },
         {
           "label": "最快圈速",
@@ -2555,7 +2945,11 @@
           "status": "soon"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_circuit-of-the-americas_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "mexico",
@@ -2564,9 +2958,18 @@
       "countryFlag": "MX",
       "name": "墨西哥城大奖赛",
       "englishName": "Mexico Grand Prix",
-      "circuit": "罗德里格斯兄弟赛道",
-      "city": "Mexico City",
+      "circuitId": "aut-dromo-hermanos-rodr-guez",
+      "circuitEnglishName": "Autódromo Hermanos Rodríguez",
+      "circuit": "Autódromo Hermanos Rodríguez",
+      "city": "Mexico",
       "country": "墨西哥",
+      "circuitLatitude": 19.404197222222,
+      "circuitLongitude": -99.088747222222,
+      "circuitCorners": 17,
+      "circuitFirstGrandPrixYear": null,
+      "circuitRaceDistanceKm": null,
+      "circuitLapRecord": "1:17.774 · Valtteri Bottas (2021)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez",
       "dateRange": "10.30 - 11.01",
       "localStart": "11/01 正赛 20:00",
       "timezone": "F1 官方 My Time",
@@ -2583,24 +2986,14 @@
       },
       "stats": [
         {
-          "label": "赛道长度",
-          "value": "4.304",
-          "unit": "km"
-        },
-        {
-          "label": "首次办赛",
-          "value": "1963",
-          "unit": ""
+          "label": "弯角数量",
+          "value": "17",
+          "unit": "个"
         },
         {
           "label": "比赛圈数",
-          "value": "71",
+          "value": "69",
           "unit": "圈"
-        },
-        {
-          "label": "比赛距离",
-          "value": "305.354",
-          "unit": "km"
         },
         {
           "label": "最快圈速",
@@ -2655,7 +3048,11 @@
           "status": "soon"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_aut-dromo-hermanos-rodr-guez_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "brazil",
@@ -2664,9 +3061,18 @@
       "countryFlag": "BR",
       "name": "圣保罗大奖赛",
       "englishName": "Brazil Grand Prix",
-      "circuit": "若泽·卡洛斯·帕塞赛道",
-      "city": "São Paulo",
+      "circuitId": "aut-dromo-jos-carlos-pace",
+      "circuitEnglishName": "Autódromo José Carlos Pace",
+      "circuit": "Autódromo José Carlos Pace",
+      "city": "Brazil",
       "country": "巴西",
+      "circuitLatitude": -23.701111111111,
+      "circuitLongitude": -46.697222222222,
+      "circuitCorners": 15,
+      "circuitFirstGrandPrixYear": null,
+      "circuitRaceDistanceKm": null,
+      "circuitLapRecord": "1:10.540 · Valtteri Bottas (2018)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Interlagos_Circuit",
       "dateRange": "11.06 - 11.08",
       "localStart": "11/08 正赛 17:00",
       "timezone": "F1 官方 My Time",
@@ -2683,24 +3089,14 @@
       },
       "stats": [
         {
-          "label": "赛道长度",
-          "value": "4.309",
-          "unit": "km"
-        },
-        {
-          "label": "首次办赛",
-          "value": "1973",
-          "unit": ""
+          "label": "弯角数量",
+          "value": "15",
+          "unit": "个"
         },
         {
           "label": "比赛圈数",
           "value": "71",
           "unit": "圈"
-        },
-        {
-          "label": "比赛距离",
-          "value": "305.879",
-          "unit": "km"
         },
         {
           "label": "最快圈速",
@@ -2755,7 +3151,11 @@
           "status": "soon"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_aut-dromo-jos-carlos-pace_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "las-vegas",
@@ -2764,9 +3164,18 @@
       "countryFlag": "US",
       "name": "拉斯维加斯大奖赛",
       "englishName": "Las Vegas Grand Prix",
+      "circuitId": "las-vegas-strip-circuit",
+      "circuitEnglishName": "Las Vegas Strip Circuit",
       "circuit": "拉斯维加斯大道赛道",
       "city": "Las Vegas",
       "country": "美国",
+      "circuitLatitude": 36.11002777777778,
+      "circuitLongitude": -115.16180555555556,
+      "circuitCorners": 17,
+      "circuitFirstGrandPrixYear": 2023,
+      "circuitRaceDistanceKm": 309.958,
+      "circuitLapRecord": "1:33.365 · Max Verstappen (2025)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Las_Vegas_Strip_Circuit",
       "dateRange": "11.20 - 11.21",
       "localStart": "11/22 正赛 04:00",
       "timezone": "F1 官方 My Time",
@@ -2786,6 +3195,11 @@
           "label": "赛道长度",
           "value": "6.201",
           "unit": "km"
+        },
+        {
+          "label": "弯角数量",
+          "value": "17",
+          "unit": "个"
         },
         {
           "label": "首次办赛",
@@ -2855,7 +3269,11 @@
           "status": "soon"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_las-vegas-strip-circuit_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "qatar",
@@ -2864,9 +3282,18 @@
       "countryFlag": "QA",
       "name": "卡塔尔大奖赛",
       "englishName": "Qatar Grand Prix",
+      "circuitId": "lusail-international-circuit",
+      "circuitEnglishName": "Lusail International Circuit",
       "circuit": "卢赛尔国际赛道",
       "city": "Lusail",
       "country": "卡塔尔",
+      "circuitLatitude": 25.49,
+      "circuitLongitude": 51.45417,
+      "circuitCorners": 16,
+      "circuitFirstGrandPrixYear": 2021,
+      "circuitRaceDistanceKm": 308.611,
+      "circuitLapRecord": "1:22.384 · Lando Norris (2024)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Lusail_International_Circuit",
       "dateRange": "11.27 - 11.29",
       "localStart": "11/29 正赛 16:00",
       "timezone": "F1 官方 My Time",
@@ -2886,6 +3313,11 @@
           "label": "赛道长度",
           "value": "5.419",
           "unit": "km"
+        },
+        {
+          "label": "弯角数量",
+          "value": "16",
+          "unit": "个"
         },
         {
           "label": "首次办赛",
@@ -2955,7 +3387,11 @@
           "status": "soon"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_lusail-international-circuit_map",
+        "viewBox": "0 0 120 80"
+      }
     },
     {
       "id": "abu-dhabi",
@@ -2964,9 +3400,18 @@
       "countryFlag": "AE",
       "name": "阿布扎比大奖赛",
       "englishName": "Abu Dhabi Grand Prix",
-      "circuit": "亚斯码头赛道",
+      "circuitId": "yas-marina-circuit",
+      "circuitEnglishName": "Yas Marina Circuit",
+      "circuit": "Yas Marina Circuit",
       "city": "Yas Island",
       "country": "阿拉伯联合酋长国",
+      "circuitLatitude": 24.470244444444,
+      "circuitLongitude": 54.606075,
+      "circuitCorners": 16,
+      "circuitFirstGrandPrixYear": null,
+      "circuitRaceDistanceKm": null,
+      "circuitLapRecord": "1:25.637 · Kevin Magnussen (2024)",
+      "circuitWikipediaUrl": "https://en.wikipedia.org/wiki/Yas_Marina_Circuit",
       "dateRange": "12.04 - 12.06",
       "localStart": "12/06 正赛 13:00",
       "timezone": "F1 官方 My Time",
@@ -2983,24 +3428,14 @@
       },
       "stats": [
         {
-          "label": "赛道长度",
-          "value": "5.281",
-          "unit": "km"
-        },
-        {
-          "label": "首次办赛",
-          "value": "2009",
-          "unit": ""
+          "label": "弯角数量",
+          "value": "16",
+          "unit": "个"
         },
         {
           "label": "比赛圈数",
-          "value": "58",
+          "value": "55",
           "unit": "圈"
-        },
-        {
-          "label": "比赛距离",
-          "value": "306.183",
-          "unit": "km"
         },
         {
           "label": "最快圈速",
@@ -3055,19 +3490,23 @@
           "status": "soon"
         }
       ],
-      "trackMap": null
+      "trackMap": {
+        "path": "M18 45 C30 24 57 20 74 30 C96 42 102 60 82 64 C61 68 35 62 18 45 Z",
+        "sourceImage": "circuit_yas-marina-circuit_map",
+        "viewBox": "0 0 120 80"
+      }
     }
   ],
   "liveRace": {
-    "id": "japan-live",
-    "raceId": "japan",
+    "id": "miami-live",
+    "raceId": "miami",
     "status": "比赛进行中",
-    "lap": 41,
-    "totalLaps": 53,
+    "lap": 44,
+    "totalLaps": 57,
     "leaderDriverId": "kimi-antonelli",
     "leaderTeamId": "mercedes",
     "tyre": "M",
-    "gap": "+13.722s",
+    "gap": "+3.264s",
     "nextUpdate": "数据每 3 秒自动更新",
     "eventTypes": [
       {
@@ -3106,7 +3545,7 @@
         "type": "system",
         "time": "12:39:33",
         "label": "间隔",
-        "detail": "PIA 与领先者差距 +13.722s",
+        "detail": "NOR 与领先者差距 +3.264s",
         "position": "P2",
         "tone": "#20b486"
       },
@@ -3137,38 +3576,38 @@
       },
       {
         "position": 2,
-        "driverId": "oscar-piastri",
-        "gap": "+13.722s"
+        "driverId": "lando-norris",
+        "gap": "+3.264s"
       },
       {
         "position": 3,
-        "driverId": "charles-leclerc",
-        "gap": "+15.270s"
+        "driverId": "oscar-piastri",
+        "gap": "+27.092s"
       },
       {
         "position": 4,
         "driverId": "george-russell",
-        "gap": "+15.754s"
+        "gap": "+43.051s"
       },
       {
         "position": 5,
-        "driverId": "lando-norris",
-        "gap": "+23.479s"
+        "driverId": "max-verstappen",
+        "gap": "+48.949s"
       },
       {
         "position": 6,
         "driverId": "lewis-hamilton",
-        "gap": "+25.037s"
+        "gap": "+53.753s"
       },
       {
         "position": 7,
-        "driverId": "pierre-gasly",
-        "gap": "+32.340s"
+        "driverId": "franco-colapinto",
+        "gap": "+61.871s"
       },
       {
         "position": 8,
-        "driverId": "max-verstappen",
-        "gap": "+32.677s"
+        "driverId": "charles-leclerc",
+        "gap": "+64.245s"
       }
     ]
   },
